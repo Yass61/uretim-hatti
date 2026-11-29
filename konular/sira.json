@@ -35,10 +35,6 @@
    "durum": "bekliyor"
   },
   {
-   "slug": "bakara-187-kays-b-sirme",
-   "durum": "bekliyor"
-  },
-  {
    "slug": "nisa-95-ibn-ummi-mektum",
    "durum": "bekliyor"
   },
@@ -51,12 +47,18 @@
    "durum": "bekliyor"
   },
   {
-   "slug": "nisa-11-sad-b-rebi",
+   "slug": "al-i-imran-169-abdullah-b-amr",
    "durum": "bekliyor"
   },
   {
-   "slug": "al-i-imran-169-abdullah-b-amr",
-   "durum": "bekliyor"
+   "slug": "bakara-187-kays-b-sirme",
+   "durum": "bekliyor",
+   "not_": "uzun ayet: tilavet kesiti gelince"
+  },
+  {
+   "slug": "nisa-11-sad-b-rebi",
+   "durum": "bekliyor",
+   "not_": "uzun ayet: tilavet kesiti gelince"
   }
  ]
 }
