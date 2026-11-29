@@ -1,0 +1,11 @@
+{
+ "_not": "Haftalık düzen (29.11.2026 onaylandı). Her bölüm az bilinen bir noktayı merkeze alır.",
+ "takvim": {"Sali": "sahabe-ayet", "Persembe": "veli-hikmet", "Cumartesi": ["peygamberler", "siyer"]},
+ "seriler": {
+  "sahabe-ayet": {"ad": "Bir sahabe, bir ayet", "tilavet": true, "kaynaklar": ["buhari", "muslim", "esbabun-nuzul", "lubabun-nukul", "ruhul-beyan", "isabe", "istiab", "usdul-gabe"]},
+  "veli-hikmet": {"ad": "Bir veli, bir hikmet", "tilavet": false, "kaynaklar": ["tezkire", "kuseyri-risale", "nefehat", "tabakatus-sufiyye", "ihya", "mesnevi", "gulistan", "bostan", "marifetname"]},
+  "peygamberler": {"ad": "Peygamberler yolunda", "tilavet": true, "kart": "harita", "kaynaklar": ["kisasul-enbiya", "arais", "kisas-cevdet"]},
+  "siyer": {"ad": "Siyerden bir an", "tilavet": "varsa", "kaynaklar": ["ibn-hisam", "ibn-sad", "delailun-nubuvve", "sifa"], "eklenecek": "Ömer Öngüt Efendi'nin siyer kitabı (bulunacak)"}
+ },
+ "ertelenen": {"hadis-inkari": "Sayfa oturduktan sonra (2-3 ay), carousel olarak; RAND raporu ve ülke örnekleri doğrulanacak", "kuran-mucizeleri": "Ayrı seri yok; tarihi haberler siyer serisinde"}
+}
