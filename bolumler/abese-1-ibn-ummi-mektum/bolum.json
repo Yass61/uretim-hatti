@@ -1,0 +1,214 @@
+{
+ "baslik": "Bir sahabe, bir ayet: İbn Ümm-i Mektûm ve Abese sûresi",
+ "seri": "Bir sahabe, bir ayet",
+ "alt_baslik": "İbn Ümm-i Mektûm · Abese 1",
+ "ayet": [
+  80,
+  1
+ ],
+ "ayet_etiketi": "Abese, 1",
+ "kaynak_satirlari": [
+  "Tirmizî 3331",
+  "Rûhu'l-Beyân, Abese 1-2",
+  "Ayet metni: Tanzil · Meal: Elmalılı"
+ ],
+ "paylasim_metni": "Gözleri görmüyordu. Onun için bir sûre indi; Resûlullah onu her görüşünde \"merhaba\" dedi.",
+ "cumleler": [
+  {
+   "id": "s1",
+   "metin": "Gözleri görmüyordu, ama onun için bir sûre indi.",
+   "kaynak": "Tirmizî 3331"
+  },
+  {
+   "id": "s2",
+   "metin": "Abdullah İbn Ümm-i Mektûm, ilk muhacirlerdendi.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s3",
+   "metin": "Bir gün Mekke'de Resûlullah, Kureyş'in ileri gelenlerini İslâm'a davet ediyordu.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s4",
+   "metin": "Onlar iman ederse, arkalarından pek çok kişinin geleceğini umuyordu.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s5",
+   "metin": "İbn Ümm-i Mektûm geldi: “Allah'ın sana öğrettiğinden bana da öğret.”",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s6",
+   "metin": "Meclisi göremiyordu; isteğini tekrar tekrar söyledi.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s7",
+   "metin": "Resûlullah ondan yüzünü çevirip ötekilere döndü.",
+   "kaynak": "Tirmizî 3331"
+  },
+  {
+   "id": "s8",
+   "metin": "Bunun üzerine Abese sûresi indi:",
+   "kaynaksiz": "köprü",
+   "altyazi": false
+  },
+  {
+   "id": "tilavet",
+   "bekle": 4.0
+  },
+  {
+   "id": "s9",
+   "metin": "Rivayete göre Resûlullah, hiçbir şeye bu sûreye üzüldüğü kadar üzülmedi.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s10",
+   "metin": "O günden sonra onu her gördüğünde şöyle derdi:",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s11",
+   "metin": "“Rabbimin beni kendisi için uyardığı kişiye merhaba!”",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s12",
+   "metin": "Sefere çıkarken iki kez Medine'yi ona emanet etti.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s13",
+   "metin": "Gözleri görmeyen bu sahabi, Resûlullah'ın müezzinlerinden oldu.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s14",
+   "metin": "Enes, onu Kâdisiye'de zırh giymiş, elinde siyah bir sancakla gördü.",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "id": "s15",
+   "metin": "Herkes büyüklere bakarken, ayet gözü görmeyen bir adamı gösterdi.",
+   "kaynaksiz": "tefekkür"
+  }
+ ],
+ "planlar": [
+  {
+   "cumle": [
+    "s1"
+   ],
+   "istem": "A worn wooden walking staff leaning against a sunlit mud-brick wall in an old desert town, long soft shadow on the wall, warm late afternoon light, dust in the air."
+  },
+  {
+   "cumle": [
+    "s2"
+   ],
+   "istem": "A narrow stone and mud-brick lane in an ancient valley town surrounded by bare rocky mountains, morning haze, a single palm tree, empty and quiet."
+  },
+  {
+   "cumle": [
+    "s3"
+   ],
+   "istem": "An open courtyard of an old Arabian house at midday: woven carpets and cushions arranged in a circle on the ground, brass cups and a clay jug in the middle, rich fabrics, deep shade under a palm-frond awning, no people."
+  },
+  {
+   "cumle": [
+    "s4"
+   ],
+   "istem": "Many sets of footprints in soft sand converging on a single path that leads toward a distant oasis town at sunrise, long shadows, wide open desert."
+  },
+  {
+   "cumle": [
+    "s5",
+    "s6"
+   ],
+   "hareket": "yaklas",
+   "istem": "Close view of a walking staff resting at the edge of a woven carpet in a shaded courtyard, a strip of harsh sunlight on the sandy ground beside it, everything else soft and dim."
+  },
+  {
+   "cumle": [
+    "s7"
+   ],
+   "istem": "The empty end of a woven carpet in a shaded courtyard, a single cushion pushed slightly aside, bright sunlight beyond the edge of the awning, a quiet still mood."
+  },
+  {
+   "kart": "ayet",
+   "cumle": [
+    "s8",
+    "tilavet"
+   ]
+  },
+  {
+   "cumle": [
+    "s9"
+   ],
+   "istem": "A dark night sky over the silhouettes of bare rocky mountains around an ancient valley town, a thin crescent moon, a few faint lamps glowing in distant windows."
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "istem": "A plain woven cloak spread carefully on the packed-earth floor of a simple palm-trunk mosque, soft beams of light falling through gaps in the palm-frond roof."
+  },
+  {
+   "kart": "alinti",
+   "cumle": [
+    "s11"
+   ],
+   "metin": "Rabbimin beni kendisi için uyardığı kişiye merhaba!",
+   "kaynak": "Rûhu'l-Beyân, Abese 1-2"
+  },
+  {
+   "cumle": [
+    "s12"
+   ],
+   "istem": "The edge of an old oasis town at dawn: date palms, low mud-brick houses and a dusty road leading out toward open desert, soft golden mist."
+  },
+  {
+   "cumle": [
+    "s13"
+   ],
+   "huzme": 0.25,
+   "isik_x": 0.5,
+   "isik_y": 0.25,
+   "istem": "The flat mud-brick rooftop of an early mosque before dawn, a palm tree beside it, the sky turning from deep blue to pale gold at the horizon, calm and still."
+  },
+  {
+   "kart": "harita",
+   "cumle": [
+    "s14"
+   ],
+   "baslik": "Medine'den Kâdisiye'ye",
+   "noktalar": [
+    {
+     "ad": "Medine",
+     "enlem": 24.47,
+     "boylam": 39.61
+    },
+    {
+     "ad": "Kâdisiye",
+     "enlem": 31.7,
+     "boylam": 44.47
+    }
+   ],
+   "rota": [
+    "Medine",
+    "Kâdisiye"
+   ]
+  },
+  {
+   "cumle": [
+    "s15"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A wide desert at dusk with a single worn walking staff standing upright in the sand, a deep blue sky above, the first bright star high overhead, a thin band of gold on the horizon."
+  },
+  {
+   "kart": "son",
+   "sure": 3.5
+  }
+ ]
+}
