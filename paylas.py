@@ -1,4 +1,4 @@
-"""Onaylanan videoyu Postproxy üzerinden yayınlar (Instagram Reel; ayar.json "yayin" bölümü).
+"""Onaylanan videoyu Zernio (eski adı Late; ayar.yayin.saglayici) ya da Postproxy üzerinden yayınlar (Instagram Reel; ayar.json "yayin" bölümü).
 
   python3 paylas.py bolumler/<ad>/bolum.json [--deneme]
 
@@ -17,6 +17,7 @@ from zoneinfo import ZoneInfo
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 API = "https://api.postproxy.dev/api"
+ZERNIO = "https://zernio.com/api/v1"
 
 
 def aciklama(bolum: dict) -> str:
@@ -67,6 +68,49 @@ def form(bolum: dict, yayin: dict, zaman: str | None = None) -> list[tuple[str, 
     return alanlar
 
 
+def zernio_paylas(bolum: dict, video: str, yayin: dict, zaman: str | None, klasor: str) -> dict:
+    """Zernio (eski adı Late): presign → PUT → POST /posts. Anahtar: ZERNIO_API_KEY ya da (eski ad) POSTPROXY_API_KEY."""
+    import requests
+
+    anahtar = os.environ.get("ZERNIO_API_KEY") or os.environ.get("POSTPROXY_API_KEY")
+    if not anahtar:
+        raise SystemExit("ZERNIO_API_KEY yok")
+    b = {"Authorization": f"Bearer {anahtar}"}
+    hesap = os.environ.get("ZERNIO_HESAP_ID") or yayin.get("hesap_id")
+    if not hesap:                                                    # kullanıcı adından bul
+        r = requests.get(f"{ZERNIO}/accounts", headers=b, timeout=60)
+        r.raise_for_status()
+        liste = r.json().get("accounts", r.json()) if isinstance(r.json(), dict) else r.json()
+        ad = (yayin.get("kullanici_adi") or "zaviye.tr").lower()
+        bulunan = [a for a in liste if a.get("platform") == "instagram" and
+                   ad in json.dumps(a, ensure_ascii=False).lower()] or [a for a in liste if a.get("platform") == "instagram"]
+        if len(bulunan) != 1:
+            raise SystemExit(f"Instagram hesabı seçilemedi ({len(bulunan)} aday): {[a.get('_id') or a.get('id') for a in bulunan]}")
+        hesap = bulunan[0].get("_id") or bulunan[0].get("id")
+    boyut = os.path.getsize(video)
+    r = requests.post(f"{ZERNIO}/media/presign", headers=b, timeout=60,
+                      json={"filename": f"{os.path.basename(klasor)}.mp4", "contentType": "video/mp4", "size": boyut})
+    if r.status_code >= 400:
+        raise SystemExit(f"Zernio presign {r.status_code}: {r.text[:300]}")
+    up = r.json()
+    with open(video, "rb") as f:
+        r2 = requests.put(up["uploadUrl"], data=f, headers={"Content-Type": "video/mp4"}, timeout=600)
+    if r2.status_code >= 400:
+        raise SystemExit(f"Yükleme {r2.status_code}")
+    govde = {"content": aciklama(bolum), "mediaItems": [{"type": "video", "url": up["publicUrl"]}],
+             "platforms": [{"platform": "instagram", "accountId": hesap}]}
+    if yayin.get("taslak", True):
+        govde["isDraft"] = True
+    elif zaman:
+        govde.update({"scheduledFor": zaman, "timezone": "Europe/Istanbul"})
+    else:
+        govde["publishNow"] = True
+    r3 = requests.post(f"{ZERNIO}/posts", headers=b, json=govde, timeout=120)
+    if r3.status_code >= 400:
+        raise SystemExit(f"Zernio {r3.status_code}: {r3.text[:400]}")
+    return r3.json()
+
+
 def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     import requests
 
@@ -80,6 +124,13 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     alanlar = form(bolum, yayin, zaman)
     if deneme:
         return {"deneme": True, "alanlar": alanlar}
+    if yayin.get("saglayici") == "zernio":
+        sonuc = zernio_paylas(bolum, video, yayin, zaman, klasor)
+        with open(os.path.join(klasor, "yayin.jsonl"), "a", encoding="utf-8") as f:
+            f.write(json.dumps({"zernio": (sonuc.get("post") or sonuc).get("_id") or str(sonuc)[:200],
+                                "taslak": yayin.get("taslak", True),
+                                "zaman": None if yayin.get("taslak", True) else zaman}, ensure_ascii=False) + "\n")
+        return sonuc
     anahtar = os.environ.get("POSTPROXY_API_KEY")
     if not anahtar:
         raise SystemExit("POSTPROXY_API_KEY yok")
