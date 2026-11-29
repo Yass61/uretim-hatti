@@ -1,0 +1,15 @@
+{
+ "slug": "peygambere-itaat",
+ "seri": "Bilgi: Kur'an'ın kendi cümlesiyle",
+ "baslik": "Peygamber'in sözü neden bağlayıcı?",
+ "alt_baslik": "Kur'an'ın kendi cümlesiyle · 5 ayet",
+ "slaytlar": [
+  {"tur": "ayet", "ayet": [4, 59], "etiket": "Nisâ 4:59", "not": "Allah'a itaatin yanında Peygamber'e itaat ayrıca anılır."},
+  {"tur": "ayet", "ayet": [4, 80], "etiket": "Nisâ 4:80", "not": "Peygamber'e itaat, Allah'a itaat olarak sayılır."},
+  {"tur": "ayet", "ayet": [3, 31], "etiket": "Âl-i İmrân 3:31", "not": "Allah sevgisinin ölçüsü: Peygamber'e uymak."},
+  {"tur": "ayet", "ayet": [53, 3], "etiket": "Necm 53:3", "ayet_son": 4, "not": "Peygamber'in konuşması kendi arzusundan değildir."},
+  {"tur": "ayet", "ayet": [33, 21], "etiket": "Ahzâb 33:21", "not": "Resûlullah'ta güzel bir örnek vardır."}
+ ],
+ "paylasim_metni": "Peygamber'in sözüne uymak Kur'an'ın neresinde geçiyor? Beş ayet, hiç yorum katmadan. Kaydır.",
+ "kaynak_satirlari": "Ayet metni: Tanzil · Meal: Elmalılı"
+}
