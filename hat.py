@@ -252,6 +252,10 @@ class Hat:
             self._telegram().video(self.video, aciklama, f"v:{self.ad}")
             import bekleyen
             bekleyen.kayit_yaz(self.klasor, "video", "bekliyor")
+            import maliyet
+            uyari = maliyet.yaz(self.ad, self.kapi.harcanan(), float(self.ayar.get("aylik_butce_usd", 15)))
+            if uyari:
+                self._telegram().mesaj(uyari)
         self._adim("gonderim", "Telegram'a gönderildi" if self.gonder else "gönderilmedi")
         return 0 if gecti else 2
 

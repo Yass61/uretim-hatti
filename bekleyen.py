@@ -46,14 +46,24 @@ def bekleyenler(kok: str = "bolumler") -> list[tuple[str, str]]:
     return sonuc
 
 
+def maliyet_satiri() -> str:
+    try:
+        import maliyet
+
+        ayar = json.load(open("ayar.json", encoding="utf-8"))
+        return maliyet.satir(float(ayar.get("aylik_butce_usd", 15)))
+    except (OSError, ValueError):
+        return ""
+
+
 def metin(liste: list[tuple[str, str]], simdi: datetime | None = None) -> str:
     simdi = (simdi or datetime.now(timezone.utc)).astimezone(timezone(timedelta(hours=3)))
     saat = simdi.strftime("%d.%m %H:%M")
     if not liste:
-        return f"✅ Onay bekleyen video yok\n(güncelleme {saat})"
+        return f"✅ Onay bekleyen video yok\n{maliyet_satiri()}\n(güncelleme {saat})"
     satirlar = [f"⏳ ONAY BEKLEYEN VİDEOLAR ({len(liste)})", ""]
     satirlar += [f"{i}. {baslik}" for i, (_, baslik) in enumerate(liste, 1)]
-    satirlar += ["", "Videolar sohbetin yukarısında; düğmelerle onaylayabilirsin.", f"(güncelleme {saat})"]
+    satirlar += ["", "Videolar sohbetin yukarısında; düğmelerle onaylayabilirsin.", maliyet_satiri(), f"(güncelleme {saat})"]
     return "\n".join(satirlar)
 
 
