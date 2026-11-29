@@ -242,6 +242,19 @@ def test_gorsel_saglayicilari_sahte_ag():
     print("geçti: test_gorsel_saglayicilari_sahte_ag")
 
 
+
+def test_bekleyenler():
+    import tempfile, bekleyen
+    with tempfile.TemporaryDirectory() as k:
+        for ad, kararlar in (("a", ["bekliyor"]), ("b", ["bekliyor", "onay"]), ("c", ["bekliyor", "not"]), ("d", ["red"])):
+            os.makedirs(f"{k}/{ad}")
+            json.dump({"baslik": "Başlık " + ad}, open(f"{k}/{ad}/bolum.json", "w"))
+            with open(f"{k}/{ad}/kararlar.jsonl", "w") as f:
+                for x in kararlar:
+                    f.write(json.dumps({"tur": "video", "karar": x}) + "\n")
+        assert [a for a, _ in bekleyen.bekleyenler(k)] == ["a", "c"]
+    assert "yok" in bekleyen.metin([]) and "(2)" in bekleyen.metin([("a", "A"), ("c", "C")])
+
 if __name__ == "__main__":
     for ad, f in sorted(globals().items()):
         if ad.startswith("test_"):

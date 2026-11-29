@@ -250,6 +250,8 @@ class Hat:
         print(aciklama)
         if self.gonder:
             self._telegram().video(self.video, aciklama, f"v:{self.ad}")
+            import bekleyen
+            bekleyen.kayit_yaz(self.klasor, "video", "bekliyor")
         self._adim("gonderim", "Telegram'a gönderildi" if self.gonder else "gönderilmedi")
         return 0 if gecti else 2
 
