@@ -31,7 +31,7 @@
   "_not": "Postproxy. taslak=true: gönderi taslak açılır, panelden elle yayınlanır. İlk bölümler bu şekilde; güven oluşunca false.",
   "taslak": false,
   "profiller": [
-   "instagram"
+   "pXUmdG"
   ],
   "takvim": {
    "gunler": [
@@ -40,8 +40,6 @@
     5
    ],
    "saat": "19:00"
-  },
-  "saglayici": "zernio",
-  "kullanici_adi": "zaviye.tr"
+  }
  }
 }
