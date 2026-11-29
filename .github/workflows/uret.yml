@@ -110,7 +110,23 @@ jobs:
         if: steps.is.outputs.asama == 'yayinla'
         env:
           BOLUM: ${{ steps.is.outputs.bolum }}
-        run: python3 paylas.py "bolumler/$BOLUM/bolum.json"
+        run: |
+          python3 paylas.py "bolumler/$BOLUM/bolum.json"
+          # Ayrılan yayın saati kaydedilmezse sonraki video aynı saate düşer.
+          python3 - <<'PY'
+          import json, os
+          ad = os.environ["BOLUM"]; s = json.load(open("konular/sira.json", encoding="utf-8"))
+          for k in s["konular"]:
+              if k["slug"] == ad:
+                  k["durum"] = "yayinlandi"
+          json.dump(s, open("konular/sira.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          PY
+          git config user.name "uretim-hatti"
+          git config user.email "actions@users.noreply.github.com"
+          git add "bolumler/$BOLUM/yayin.jsonl" konular/sira.json
+          git diff --cached --quiet || git commit -m "Yayın takvimi: $BOLUM [skip ci]"
+          git pull --rebase --autostash || true
+          git push
       - name: Hattı çalıştır
         if: steps.is.outputs.asama != 'yok' && steps.is.outputs.asama != 'yayinla'
         env:
