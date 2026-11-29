@@ -41,5 +41,10 @@
    ],
    "saat": "19:00"
   }
+ },
+ "haftalik": {
+  "adet": 3,
+  "aylik_ust": 14,
+  "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
  }
 }
