@@ -18,10 +18,54 @@ from datetime import datetime, timedelta, timezone
 MESAJ_DOSYASI = os.path.join("konular", "bekleyen_mesaj.json")
 
 
-def kayit_yaz(bolum_klasoru: str, tur: str, karar: str) -> None:
+def kayit_yaz(bolum_klasoru: str, tur: str, karar: str, mesaj_id: int | None = None) -> None:
+    kayit = {"zaman": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tur": tur, "karar": karar, "not": ""}
+    if mesaj_id:
+        kayit["mesaj_id"] = mesaj_id
     with open(os.path.join(bolum_klasoru, "kararlar.jsonl"), "a", encoding="utf-8") as f:
-        f.write(json.dumps({"zaman": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tur": tur,
-                            "karar": karar, "not": ""}, ensure_ascii=False) + "\n")
+        f.write(json.dumps(kayit, ensure_ascii=False) + "\n")
+
+
+def son_video_mesaji(bolum_klasoru: str) -> int | None:
+    """Onaya gönderilen son videonun Telegram mesaj kimliği (düğmeleri kaldırmak, sabitlemeyi açmak için)."""
+    yol = os.path.join(bolum_klasoru, "kararlar.jsonl")
+    if not os.path.exists(yol):
+        return None
+    son = None
+    for satir in open(yol, encoding="utf-8"):
+        try:
+            k = json.loads(satir)
+        except ValueError:
+            continue
+        if k.get("tur") == "video" and k.get("karar") == "bekliyor" and k.get("mesaj_id"):
+            son = k["mesaj_id"]
+    return son
+
+
+def sabitle(mesaj_id: int) -> None:
+    import telegram
+
+    try:
+        telegram._cagir("pinChatMessage", {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "message_id": mesaj_id,
+                                           "disable_notification": "true"})
+    except RuntimeError as e:
+        print("video sabitlenemedi:", e)
+
+
+def karar_verildi(mesaj_id: int | None) -> None:
+    """Karar verilen videonun düğmelerini kaldırır ve sabitlemesini açar; ikinci kez basılamaz."""
+    if not mesaj_id:
+        return
+    import telegram
+
+    sohbet = os.environ["TELEGRAM_CHAT_ID"]
+    for yontem, veri in (("editMessageReplyMarkup", {"chat_id": sohbet, "message_id": mesaj_id,
+                                                      "reply_markup": json.dumps({"inline_keyboard": []})}),
+                         ("unpinChatMessage", {"chat_id": sohbet, "message_id": mesaj_id})):
+        try:
+            telegram._cagir(yontem, veri)
+        except RuntimeError as e:
+            print(yontem, "yapılamadı:", e)
 
 
 def bekleyenler(kok: str = "bolumler") -> list[tuple[str, str]]:
@@ -67,31 +111,21 @@ def metin(liste: list[tuple[str, str]], simdi: datetime | None = None) -> str:
     return "\n".join(satirlar)
 
 
-def guncelle(liste: list[tuple[str, str]]) -> bool:
+def guncelle(liste: list[tuple[str, str]]) -> None:
+    """Eski düzenden kalan sabit özet mesajını siler. Artık onay bekleyen videoların kendisi sabitlenir:
+    sabit çubuğuna dokununca doğrudan videoya gidilir; karar verilince sabitleme kalkar."""
     import telegram
 
-    govde = metin(liste)
-    sohbet = os.environ["TELEGRAM_CHAT_ID"]
-    onceki = {}
-    if os.path.exists(MESAJ_DOSYASI):
-        onceki = json.load(open(MESAJ_DOSYASI, encoding="utf-8"))
+    if not os.path.exists(MESAJ_DOSYASI):
+        return
+    onceki = json.load(open(MESAJ_DOSYASI, encoding="utf-8"))
     if onceki.get("mesaj_id"):
-        try:
-            telegram._cagir("editMessageText", {"chat_id": sohbet, "message_id": onceki["mesaj_id"], "text": govde})
-            return False
-        except RuntimeError as e:
-            if "not modified" in str(e):
-                return False
-            print("sabit mesaj düzenlenemedi, yenisi gönderilecek:", e)
-    yeni = telegram._cagir("sendMessage", {"chat_id": sohbet, "text": govde})
-    try:
-        telegram._cagir("pinChatMessage", {"chat_id": sohbet, "message_id": yeni["message_id"],
-                                           "disable_notification": "true"})
-    except RuntimeError as e:
-        print("mesaj sabitlenemedi:", e)
-    os.makedirs("konular", exist_ok=True)
-    json.dump({"mesaj_id": yeni["message_id"]}, open(MESAJ_DOSYASI, "w", encoding="utf-8"))
-    return True
+        for yontem in ("unpinChatMessage", "deleteMessage"):
+            try:
+                telegram._cagir(yontem, {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "message_id": onceki["mesaj_id"]})
+            except RuntimeError as e:
+                print(yontem, "yapılamadı:", e)
+    os.remove(MESAJ_DOSYASI)
 
 
 if __name__ == "__main__":

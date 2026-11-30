@@ -249,9 +249,15 @@ class Hat:
                     f"{rapor}" + ("\n\n" + "\n".join("ℹ️ " + n for n in self.durum["notlar"]) if self.durum["notlar"] else ""))
         print(aciklama)
         if self.gonder:
-            self._telegram().video(self.video, aciklama, f"v:{self.ad}")
+            gonderilen = self._telegram().video(self.video, aciklama, f"v:{self.ad}") or {}
             import bekleyen
-            bekleyen.kayit_yaz(self.klasor, "video", "bekliyor")
+            onceki = bekleyen.son_video_mesaji(self.klasor)
+            mid = gonderilen.get("message_id") if isinstance(gonderilen, dict) else None
+            bekleyen.kayit_yaz(self.klasor, "video", "bekliyor", mid)
+            if os.environ.get("TELEGRAM_CHAT_ID"):
+                bekleyen.karar_verildi(onceki)          # aynı bölümün eski videosu varsa düğmeleri kalkar
+                if mid:
+                    bekleyen.sabitle(mid)
             import maliyet
             uyari = maliyet.yaz(self.ad, self.kapi.harcanan(), float(self.ayar.get("aylik_butce_usd", 15)))
             if uyari:

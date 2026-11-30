@@ -243,6 +243,43 @@ def test_gorsel_saglayicilari_sahte_ag():
 
 
 
+def test_cift_onay_ve_bos_slot():
+    import tempfile, onay, paylas
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    eski = os.getcwd()
+    with tempfile.TemporaryDirectory() as k:
+        os.chdir(k)
+        try:
+            os.makedirs("bolumler/x")
+            json.dump({"baslik": "X"}, open("bolumler/x/bolum.json", "w"))
+            yaz = lambda karar: open("bolumler/x/kararlar.jsonl", "a").write(json.dumps({"tur": "video", "karar": karar}) + "\n")
+            yaz("bekliyor")
+            ortam = {"ONAY_KIMLIK": "v:x", "ONAY_KARAR": "onay"}
+            assert onay.coz(ortam)["asama"] == "yayinla"
+            yaz("onay")
+            assert onay.coz(ortam)["asama"] == "yayinla"          # onaylı ama yayına gidememiş: yeniden dener
+            open("bolumler/x/yayin.jsonl", "w").write(json.dumps({"postproxy": "a", "zaman": "2026-12-01T19:00:00+03:00"}) + "\n")
+            assert onay.coz(ortam)["asama"] == "yok"              # ikinci basış yok sayılır
+            yaz("bekliyor")
+            assert onay.coz(ortam)["asama"] == "yayinla"          # yeni video gelince yeniden onaylanabilir
+        finally:
+            os.chdir(eski)
+    tz = ZoneInfo("Europe/Istanbul")
+    with tempfile.TemporaryDirectory() as k:
+        eski_kok, paylas.KOK = paylas.KOK, k
+        try:
+            os.makedirs(f"{k}/bolumler/a"); os.makedirs(f"{k}/bolumler/b")
+            open(f"{k}/bolumler/a/yayin.jsonl", "w").write(
+                json.dumps({"zaman": "2026-12-01T19:00:00+03:00"}) + "\n" +
+                json.dumps({"zaman": "2026-12-03T19:00:00+03:00", "iptal": True}) + "\n")
+            open(f"{k}/bolumler/b/yayin.jsonl", "w").write(json.dumps({"zaman": "2026-12-05T19:00:00+03:00"}) + "\n")
+            s = paylas.sonraki_slot({"takvim": {"gunler": [1, 3, 5], "saat": "19:00"}}, datetime(2026, 11, 30, 4, 0, tzinfo=tz))
+            assert s.startswith("2026-12-03T19:00"), s            # iptal edilen Perşembe boşluğu doldurulur
+        finally:
+            paylas.KOK = eski_kok
+
+
 def test_bekleyenler():
     import tempfile, bekleyen
     with tempfile.TemporaryDirectory() as k:

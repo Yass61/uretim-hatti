@@ -14,7 +14,11 @@ on:
         required: true
         default: "tahmin"
         type: choice
-        options: [tahmin, senaryo, uret, yayinla]
+        options: [tahmin, senaryo, uret, yayinla, iptal]
+      post:
+        description: "iptal için: silinecek Postproxy gönderi kimliği"
+        required: false
+        default: ""
       gonder:
         description: "Telegram'a gönder"
         type: boolean
@@ -24,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: uret-${{ github.event.inputs.bolum || github.event.client_payload.kimlik }}
@@ -106,6 +111,33 @@ jobs:
           path: bolumler/${{ steps.is.outputs.bolum }}/uretim/video.mp4
           key: video-${{ steps.is.outputs.bolum }}-yok
           restore-keys: video-${{ steps.is.outputs.bolum }}-
+      - name: Önbellekte yoksa son üretimin dosyasından getir
+        if: steps.is.outputs.asama == 'yayinla'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOLUM: ${{ steps.is.outputs.bolum }}
+        run: |
+          V="bolumler/$BOLUM/uretim/video.mp4"
+          [ -f "$V" ] && exit 0
+          AD=$(gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
+                 --jq "[.artifacts[]|select(.name|startswith(\"$BOLUM-\"))|select(.expired|not)]|sort_by(.created_at)|last|.name")
+          [ -n "$AD" ] && [ "$AD" != "null" ] && gh run download -R "${{ github.repository }}" -n "$AD" -D /tmp/son && \
+            mkdir -p "bolumler/$BOLUM/uretim" && cp /tmp/son/video.mp4 "$V" || echo "son üretim dosyası bulunamadı"
+      - name: Takvimden sil (Postproxy)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.asama == 'iptal'
+        env:
+          POSTPROXY_API_KEY: ${{ secrets.POSTPROXY_API_KEY }}
+          BOLUM: ${{ github.event.inputs.bolum }}
+          POST: ${{ github.event.inputs.post }}
+        run: |
+          pip install -q requests
+          python3 paylas.py iptal "$BOLUM" "$POST"
+          git config user.name "uretim-hatti"
+          git config user.email "actions@users.noreply.github.com"
+          git add "bolumler/$BOLUM/yayin.jsonl"
+          git commit -m "Takvimden silindi: $BOLUM $POST [skip ci]"
+          git pull --rebase --autostash || true
+          git push
       - name: Yayınla (Postproxy)
         if: steps.is.outputs.asama == 'yayinla'
         env:
@@ -147,7 +179,7 @@ jobs:
           path: onbellek
           key: onbellek-${{ steps.is.outputs.bolum }}-${{ github.run_id }}
       - name: Videoyu yayın için sakla
-        if: success() && steps.is.outputs.asama == 'uret'
+        if: always() && steps.is.outputs.asama == 'uret' && hashFiles(format('bolumler/{0}/uretim/video.mp4', steps.is.outputs.bolum)) != ''
         uses: actions/cache/save@v4
         with:
           path: bolumler/${{ steps.is.outputs.bolum }}/uretim/video.mp4

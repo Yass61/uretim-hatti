@@ -12,7 +12,7 @@ import glob
 import json
 import os
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 KOK = os.path.dirname(os.path.abspath(__file__))
@@ -43,16 +43,17 @@ def sonraki_slot(yayin: dict, simdi: datetime | None = None) -> str | None:
     for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")):
         for satir in open(y, encoding="utf-8"):
             try:
-                z = json.loads(satir).get("zaman")
+                k = json.loads(satir)
             except ValueError:
-                z = None
-            if z:
-                dolu.append(datetime.fromisoformat(z))
-    en_erken = max([simdi + timedelta(minutes=30)] + [d + timedelta(minutes=1) for d in dolu])
+                continue
+            if k.get("zaman") and not k.get("iptal"):
+                dolu.append(datetime.fromisoformat(k["zaman"]))
+    en_erken = simdi + timedelta(minutes=30)
     sa, dk = map(int, t.get("saat", "19:00").split(":"))
-    for gun in range(0, 60):
+    for gun in range(0, 60):                      # ilk BOŞ slot: iptal edilen ya da atlanan günler de doldurulur
         aday = (en_erken + timedelta(days=gun)).astimezone(tz).replace(hour=sa, minute=dk, second=0, microsecond=0)
-        if aday >= en_erken and aday.weekday() in t["gunler"]:
+        if aday >= en_erken and aday.weekday() in t["gunler"] and \
+                all(abs((aday - d).total_seconds()) > 60 for d in dolu):
             return aday.isoformat()
     return None
 
@@ -143,12 +144,33 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     kayit = os.path.join(klasor, "yayin.jsonl")
     with open(kayit, "a", encoding="utf-8") as f:
         f.write(json.dumps({"postproxy": sonuc.get("id") or sonuc, "taslak": yayin.get("taslak", True),
-                            "zaman": None if yayin.get("taslak", True) else zaman},
+                            "zaman": None if yayin.get("taslak", True) else zaman,
+                            "kayit": datetime.now(timezone.utc).isoformat(timespec="seconds")},
                            ensure_ascii=False) + "\n")
     return sonuc
 
 
+def iptal(bolum_ad: str, post_id: str) -> None:
+    """Takvimdeki bir gönderiyi Postproxy'den siler ve yayin.jsonl'de iptal olarak işaretler (slot boşalır)."""
+    import requests
+
+    r = requests.delete(f"{API}/posts/{post_id}", timeout=60,
+                        headers={"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"})
+    if r.status_code >= 400 and r.status_code != 404:
+        raise SystemExit(f"Postproxy silme {r.status_code}: {r.text[:300]}")
+    yol = os.path.join(KOK, "bolumler", bolum_ad, "yayin.jsonl")
+    satirlar = [json.loads(s) for s in open(yol, encoding="utf-8") if s.strip()]
+    for k in satirlar:
+        if k.get("postproxy") == post_id:
+            k["iptal"] = True
+    open(yol, "w", encoding="utf-8").write("".join(json.dumps(k, ensure_ascii=False) + "\n" for k in satirlar))
+    print("silindi:", bolum_ad, post_id, r.status_code)
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "iptal":
+        iptal(sys.argv[2], sys.argv[3])
+        raise SystemExit(0)
     s = paylas(sys.argv[1], "--deneme" in sys.argv)
     print(json.dumps(s, ensure_ascii=False, indent=1)[:1500])
     if "--deneme" not in sys.argv and os.environ.get("TELEGRAM_BOT_TOKEN"):
