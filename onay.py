@@ -34,9 +34,9 @@ def coz(ortam=os.environ) -> dict:
     if not GUVENLI.match(ad):
         raise SystemExit(f"geçersiz bölüm adı: {ad!r}")
     asama = ortam.get("GIRDI_ASAMA") or "tahmin"
-    if asama not in ("tahmin", "senaryo", "uret", "yayinla", "iptal"):
+    if asama not in ("tahmin", "senaryo", "uret", "yayinla", "iptal", "denetle"):
         raise SystemExit(f"geçersiz aşama: {asama!r}")
-    if asama == "iptal":                      # silme ayrı adımda yapılır; hat çalışmaz
+    if asama in ("iptal", "denetle"):                      # silme ayrı adımda yapılır; hat çalışmaz
         asama = "yok"
     return {"bolum": ad, "tur": "", "karar": "", "asama": asama,
             "gonder": "false" if ortam.get("GIRDI_GONDER") == "false" else "true"}

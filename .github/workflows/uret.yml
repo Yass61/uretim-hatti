@@ -14,7 +14,7 @@ on:
         required: true
         default: "tahmin"
         type: choice
-        options: [tahmin, senaryo, uret, yayinla, iptal]
+        options: [tahmin, senaryo, uret, yayinla, iptal, denetle]
       post:
         description: "iptal için: silinecek Postproxy gönderi kimliği"
         required: false
@@ -123,6 +123,11 @@ jobs:
                  --jq "[.artifacts[]|select(.name|startswith(\"$BOLUM-\"))|select(.expired|not)]|sort_by(.created_at)|last|.name")
           [ -n "$AD" ] && [ "$AD" != "null" ] && gh run download -R "${{ github.repository }}" -n "$AD" -D /tmp/son && \
             mkdir -p "bolumler/$BOLUM/uretim" && cp /tmp/son/video.mp4 "$V" || echo "son üretim dosyası bulunamadı"
+      - name: Takvimi denetle (Postproxy)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.asama == 'denetle'
+        run: |
+          pip install -q requests
+          python3 paylas.py denetle
       - name: Takvimden sil (Postproxy)
         if: github.event_name == 'workflow_dispatch' && github.event.inputs.asama == 'iptal'
         env:
@@ -159,6 +164,7 @@ jobs:
           git diff --cached --quiet || git commit -m "Yayın takvimi: $BOLUM [skip ci]"
           git pull --rebase --autostash || true
           git push
+          python3 paylas.py denetle || true
       - name: Hattı çalıştır
         if: steps.is.outputs.asama != 'yok' && steps.is.outputs.asama != 'yayinla'
         env:
@@ -205,6 +211,6 @@ jobs:
           git diff --cached --quiet || git commit -m "Onay bekleyen kaydı [skip ci]"
           git pull --rebase --autostash || true
           python3 bekleyen.py guncelle || true
-          git add konular/bekleyen_mesaj.json
+          git add -A konular/
           git diff --cached --quiet || git commit -m "Sabit mesaj kimliği [skip ci]"
           git push || (git pull --rebase --autostash && git push) || true

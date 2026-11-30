@@ -167,7 +167,56 @@ def iptal(bolum_ad: str, post_id: str) -> None:
     print("silindi:", bolum_ad, post_id, r.status_code)
 
 
+def takvim_denetle() -> list[str]:
+    """Postproxy'deki takvim ile bolumler/*/yayin.jsonl kayıtlarını karşılaştırır. Sorunları liste olarak döndürür:
+    aynı saate iki gönderi, kayıtta olup Postproxy'de olmayan, Postproxy'de olup kayıtta olmayan, başarısız gönderi."""
+    import requests
+
+    h = {"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"}
+    sorun, uzak = [], {}
+    for durum in ("scheduled", "failed"):
+        r = requests.get(f"{API}/posts", headers=h, params={"status": durum, "per_page": 50}, timeout=60)
+        if r.status_code >= 400:
+            return [f"Postproxy takvimi okunamadı ({r.status_code})"]
+        for g in r.json().get("data") or []:
+            uzak[g.get("id")] = g
+            if durum == "failed" or g.get("status") == "failed":
+                sorun.append(f"başarısız gönderi: {g.get('id')}")
+    yerel = {}
+    for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")):
+        ad = os.path.basename(os.path.dirname(y))
+        for s in open(y, encoding="utf-8"):
+            if not s.strip():
+                continue
+            k = json.loads(s)
+            if k.get("iptal") or not k.get("zaman") or not isinstance(k.get("postproxy"), str):
+                continue
+            if datetime.fromisoformat(k["zaman"]) > datetime.now(timezone.utc):
+                yerel[k["postproxy"]] = (ad, k["zaman"])
+    for pid, (ad, z) in yerel.items():
+        if pid not in uzak:
+            sorun.append(f"{ad} ({z[:16]}) kayıtta var, Postproxy takviminde yok")
+    saatler = {}
+    for pid, g in uzak.items():
+        if g.get("status") == "failed":
+            continue
+        if pid not in yerel:
+            sorun.append(f"Postproxy'de kaydımızda olmayan gönderi: {pid} ({str(g.get('scheduled_at'))[:16]})")
+        saatler.setdefault(str(g.get("scheduled_at"))[:16], []).append(pid)
+    for saat, ids in saatler.items():
+        if len(ids) > 1:
+            sorun.append(f"aynı saate {len(ids)} gönderi: {saat} UTC ({', '.join(ids)})")
+    return sorun
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "denetle":
+        sorunlar = takvim_denetle()
+        print("\n".join(sorunlar) or "takvim tutarlı")
+        if sorunlar and os.environ.get("TELEGRAM_BOT_TOKEN"):
+            import telegram
+            telegram.mesaj("⚠️ Yayın takvimi uyarısı:\n" + "\n".join("• " + s for s in sorunlar))
+        raise SystemExit(0)
     if sys.argv[1] == "iptal":
         iptal(sys.argv[2], sys.argv[3])
         raise SystemExit(0)

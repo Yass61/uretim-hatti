@@ -21,11 +21,14 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      POSTPROXY_API_KEY: ${{ secrets.POSTPROXY_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
+      - name: Yayın takvimini Postproxy ile karşılaştır
+        run: python3 paylas.py denetle || true
       - run: python3 haftalik.py
       - name: Kuyruğu kaydet
         run: |
