@@ -243,6 +243,36 @@ def test_gorsel_saglayicilari_sahte_ag():
 
 
 
+def test_toplu_gorsel():
+    import base64
+    import tempfile
+    import gorsel
+    from kapi import Kapi
+
+    cevap = lambda b: {"response": {"candidates": [{"content": {"parts": [{"inlineData": {"data": base64.b64encode(b).decode()}}]}}]}}
+    j = {"done": True, "response": {"inlinedResponses": {"inlinedResponses": [cevap(b"A"), cevap(b"B")]}}}
+    assert len(gorsel._toplu_cevaplar(j)) == 2
+    assert len(gorsel._toplu_cevaplar({"dest": {"inlinedResponses": [cevap(b"A")]}})) == 1
+    assert gorsel._gorsel_baytlari(cevap(b"XY")["response"]) == b"XY"
+    ayar = {"gorsel": {"saglayici": "gemini", "aday": 1, "toplu": True}}
+    bolum = {"planlar": [{"istem": "bir"}, {"istem": "iki"}, {"kart": "ayet"}]}
+    with tempfile.TemporaryDirectory() as k:
+        kapi = Kapi(k + "/defter.jsonl", 5, k + "/on")
+        tutar, yeni, _ = gorsel.tahmin(bolum, ayar, kapi)
+        assert yeni == 2 and abs(tutar - 0.0504) < 1e-6          # iki görsel, yarı fiyat
+        eski, gorsel._gemini_toplu = gorsel._gemini_toplu, lambda m, o, *a, **kw: [b"IMG1", None]
+        eski_anahtar, gorsel.anahtar = gorsel.anahtar, lambda s: "x"
+        eski_cagri = gorsel.CAGRILAR["gemini"]
+        gorsel.CAGRILAR["gemini"] = lambda m, i, t: b"SYNC"           # toplu gelmeyen normal fiyatla üretilir
+        try:
+            gorsel.uret(bolum, ayar, kapi)
+        finally:
+            gorsel._gemini_toplu, gorsel.anahtar = eski, eski_anahtar
+            gorsel.CAGRILAR["gemini"] = eski_cagri
+        assert abs(kapi.harcanan() - (0.0252 + 0.0504)) < 1e-6, kapi.harcanan()
+    print("geçti: test_toplu_gorsel")
+
+
 def test_cift_onay_ve_bos_slot():
     import tempfile, onay, paylas
     from datetime import datetime

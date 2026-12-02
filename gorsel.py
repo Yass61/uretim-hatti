@@ -115,6 +115,92 @@ def _fal(model: str, istem: str, tohum: int) -> bytes:
     return g.content
 
 
+def _toplu_cevaplar(j: dict) -> list:
+    """Batch cevabında 'inlinedResponses' listesini bulur (sürümler arası yol farkı için esnek)."""
+    if isinstance(j, dict):
+        for k, v in j.items():
+            if k in ("inlinedResponses", "inlined_responses"):
+                if isinstance(v, list):
+                    return v
+                if isinstance(v, dict):
+                    ic = _toplu_cevaplar(v)
+                    if ic:
+                        return ic
+            else:
+                ic = _toplu_cevaplar(v) if isinstance(v, (dict, list)) else []
+                if ic:
+                    return ic
+    elif isinstance(j, list):
+        for v in j:
+            ic = _toplu_cevaplar(v)
+            if ic:
+                return ic
+    return []
+
+
+def _gorsel_baytlari(cevap: dict) -> bytes | None:
+    for aday in (cevap.get("candidates") or []):
+        for p in (aday.get("content") or {}).get("parts") or []:
+            veri = p.get("inlineData") or p.get("inline_data")
+            if veri and veri.get("data"):
+                return base64.b64decode(veri["data"])
+    return None
+
+
+def _gemini_toplu(model: str, ogeler: list[tuple[str, int]], bekleme_dk: int = 300, boyut: str = "2K",
+                  aralik: int = 60) -> list[bytes | None]:
+    """Gemini Batch API (yarı fiyat). Her öğe (istem, tohum). Sonuç, girdiyle aynı sırada bayt ya da None.
+    Hedef süre 24 saat; bekleme_dk dolarsa iş iptal edilir ve eksikler None döner (çağıran normal fiyatla üretir)."""
+    import requests
+
+    k = {"x-goog-api-key": anahtar("gemini"), "Content-Type": "application/json"}
+    ust = "https://generativelanguage.googleapis.com/v1beta"
+    govde = {"batch": {"display_name": f"zaviye-{int(time.time())}",
+                       "input_config": {"requests": {"requests": [
+                           {"request": {"contents": [{"parts": [{"text": istem}]}],
+                                        "generationConfig": {"responseModalities": ["IMAGE"], "seed": tohum,
+                                                             "imageConfig": {"aspectRatio": "9:16", "imageSize": boyut}}},
+                            "metadata": {"key": f"r{i}"}} for i, (istem, tohum) in enumerate(ogeler)]}}}}
+    r = requests.post(f"{ust}/models/{model}:batchGenerateContent", headers=k, json=govde, timeout=120)
+    if r.status_code >= 400:
+        print(f"[gorsel] toplu iş açılamadı ({r.status_code}): {r.text[:300]}")
+        return [None] * len(ogeler)
+    ad = r.json().get("name")
+    print(f"[gorsel] toplu iş: {ad} · {len(ogeler)} görsel")
+    bitis = time.time() + bekleme_dk * 60
+    son = {}
+    while time.time() < bitis:
+        time.sleep(aralik)
+        try:
+            son = requests.get(f"{ust}/{ad}", headers=k, timeout=60).json()
+        except Exception as hata:                     # geçici ağ hatası: bir sonraki turda yeniden
+            print("[gorsel] durum okunamadı:", str(hata)[:120])
+            continue
+        durum = (son.get("metadata") or {}).get("state") or son.get("state") or ""
+        if durum.endswith("SUCCEEDED") or (son.get("done") and not son.get("error")):
+            break
+        if durum.endswith(("FAILED", "CANCELLED", "EXPIRED")) or son.get("error"):
+            print(f"[gorsel] toplu iş sonuçsuz: {durum or son.get('error')}")
+            return [None] * len(ogeler)
+    else:
+        try:
+            requests.post(f"{ust}/{ad}:cancel", headers=k, timeout=60)
+        except Exception:
+            pass
+        print(f"[gorsel] toplu iş {bekleme_dk} dk içinde bitmedi; iptal edildi, normal üretime dönülüyor")
+        return [None] * len(ogeler)
+    cevaplar = _toplu_cevaplar(son)
+    sonuc: list[bytes | None] = [None] * len(ogeler)
+    for i, c in enumerate(cevaplar[:len(ogeler)]):
+        ic = c.get("response") or c
+        try:
+            sonuc[i] = _gorsel_baytlari(ic)
+        except Exception:
+            sonuc[i] = None
+    print(f"[gorsel] toplu iş bitti: {sum(1 for s in sonuc if s)}/{len(ogeler)} görsel geldi")
+    return sonuc
+
+
 CAGRILAR = {"gemini": _gemini, "recraft": _recraft, "fal": _fal}
 
 
@@ -144,8 +230,14 @@ def istekler(bolum: dict, ayar: dict, saglayici: str | None = None,
     return liste
 
 
+def toplu_mu(ayar: dict, saglayici: str) -> bool:
+    return saglayici == "gemini" and bool(ayar["gorsel"].get("toplu"))
+
+
 def tahmin(bolum: dict, ayar: dict, kapi: Kapi, saglayici: str | None = None) -> tuple[float, int, int]:
-    usd = ayar_coz(ayar, saglayici)[2]
+    s, _, usd = ayar_coz(ayar, saglayici)
+    if toplu_mu(ayar, s):
+        usd /= 2                                          # Batch API yarı fiyat
     return kapi.tahmin([("gorsel", girdi, "img", usd) for _, _, girdi in istekler(bolum, ayar, saglayici)])
 
 
@@ -157,9 +249,38 @@ def uret(bolum: dict, ayar: dict, kapi: Kapi, cagri=None, saglayici: str | None 
         if not anahtar(s):
             raise RuntimeError(f"{s} görsel anahtarı yok ({' ya da '.join(SAGLAYICILAR[s][2])})")
         cagri = CAGRILAR[s]
+    liste = istekler(bolum, ayar, s, planlar)
+    hazir: dict[str, bytes] = {}
+    if planlar is None and cagri is CAGRILAR.get(s) and toplu_mu(ayar, s):
+        eksik, goruldu = [], set()
+        for _, _, g in liste:
+            o = ozet(g)
+            if o not in goruldu and not kapi.var_mi("gorsel", g, "img"):
+                goruldu.add(o)
+                eksik.append(g)
+        if eksik:
+            veriler = _gemini_toplu(eksik[0]["model"], [(g["istem"], g["tohum"]) for g in eksik],
+                                    int(ayar["gorsel"].get("toplu_bekleme_dk", 300)))
+            hazir = {ozet(g): v for g, v in zip(eksik, veriler) if v}
     sonuc: dict[int, list[str]] = {}
-    for i, a, girdi in istekler(bolum, ayar, s, planlar):
-        yol = kapi.cagir("gorsel", girdi, "img", usd,
-                         lambda g=girdi: cagri(g["model"], g["istem"], g["tohum"]))
+    for i, a, girdi in liste:
+        o = ozet(girdi)
+        fiyat = usd / 2 if o in hazir else usd          # toplu gelen görsel yarı fiyat, eksik kalan normal fiyat
+        yol = kapi.cagir("gorsel", girdi, "img", fiyat,
+                         (lambda b=hazir[o]: b) if o in hazir else
+                         (lambda g=girdi: cagri(g["model"], g["istem"], g["tohum"])))
         sonuc.setdefault(i, []).append(yol)
     return sonuc
+
+
+if __name__ == "__main__":      # python3 gorsel.py toplu-test : gerçek ağda 2 görsellik toplu deneme (≈0,05 USD)
+    import sys
+
+    if sys.argv[1:] == ["toplu-test"]:
+        t0 = time.time()
+        v = _gemini_toplu("gemini-nano-banana-2.1",
+                          [("A quiet mud-brick courtyard at dawn, palm trunks, warm light. " + STIL, 11),
+                           ("An empty woven palm mat on packed earth, soft window light. " + STIL, 12)],
+                          bekleme_dk=int(sys.argv[2]) if len(sys.argv) > 2 else 120, aralik=20)
+        print("sonuç:", [len(b) if b else None for b in v], f"{time.time() - t0:.0f} sn")
+        raise SystemExit(0 if all(v) else 1)

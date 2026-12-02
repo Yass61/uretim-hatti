@@ -11,7 +11,10 @@
   "saglayici": "gemini",
   "aday": 1,
   "_not": "saglayici: gemini | recraft | fal. Model ya da fiyat değişirse 'saglayicilar' altında ezilir; boşsa gorsel.py'deki varsayılanlar geçerli.",
-  "saglayicilar": {}
+  "saglayicilar": {},
+  "toplu": true,
+  "toplu_bekleme_dk": 300,
+  "_toplu": "toplu=true: Gemini Batch API (yarı fiyat, hedef 24 sa). Bölüm üretimi görselleri bekler; toplu_bekleme_dk içinde gelmezse iş iptal edilir ve normal fiyatla üretilir."
  },
  "denetim": {
   "model": "gemini-flash-latest",
