@@ -35,7 +35,9 @@
   ],
   "takvim": {
    "gunler": [
+    0,
     1,
+    2,
     3,
     5
    ],
@@ -43,9 +45,9 @@
   }
  },
  "haftalik": {
-  "adet": 3,
-  "aylik_ust": 14,
+  "adet": 5,
+  "aylik_ust": 22,
   "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
  },
- "aylik_butce_usd": 15
+ "aylik_butce_usd": 16
 }
