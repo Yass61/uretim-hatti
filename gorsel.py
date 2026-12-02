@@ -276,7 +276,7 @@ def uret(bolum: dict, ayar: dict, kapi: Kapi, cagri=None, saglayici: str | None 
 if __name__ == "__main__":      # python3 gorsel.py toplu-test : gerçek ağda 2 görsellik toplu deneme (≈0,05 USD)
     import sys
 
-    if sys.argv[1:] == ["toplu-test"]:
+    if sys.argv[1:2] == ["toplu-test"]:
         t0 = time.time()
         v = _gemini_toplu("gemini-nano-banana-2.1",
                           [("A quiet mud-brick courtyard at dawn, palm trunks, warm light. " + STIL, 11),
