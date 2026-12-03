@@ -1,0 +1,179 @@
+{
+ "baslik": "Bir sahabe, bir ayet: Ebû Bekir ve kesilen nafaka",
+ "seri": "Bir sahabe, bir ayet",
+ "alt_baslik": "Ebû Bekir es-Sıddîk · Nûr 22",
+ "ayet": [
+  24,
+  22
+ ],
+ "ayet_etiketi": "Nûr, 22",
+ "kaynak_satirlari": [
+  "Buhârî 4750",
+  "Rûhu'l-Beyân, Nûr 22",
+  "Ayet metni: Tanzil · Meal: Elmalılı"
+ ],
+ "paylasim_metni": "Ebû Bekir yemin etmişti; bir ayet inince yeminini bozup nafakayı geri verdi.",
+ "cumleler": [
+  {
+   "id": "s1",
+   "metin": "Ebû Bekir yemin etmişti: “Mistah'a bir daha hiçbir şey vermem.”",
+   "kaynak": "Buhârî 4750"
+  },
+  {
+   "id": "s2",
+   "metin": "Mistah, onun teyzesinin oğlu ve Bedir'e katılmış yoksul bir muhacirdi.",
+   "kaynak": "Rûhu'l-Beyân, Nûr 22"
+  },
+  {
+   "id": "s3",
+   "metin": "Ebû Bekir ona akrabalığı ve fakirliği yüzünden nafaka verirdi.",
+   "kaynak": "Buhârî 4750"
+  },
+  {
+   "id": "s4",
+   "metin": "Mistah, Hz. Âişe hakkındaki söylentilere karışınca nafaka kesildi.",
+   "kaynak": "Rûhu'l-Beyân, Nûr 22"
+  },
+  {
+   "id": "s5",
+   "metin": "Bunun üzerine şu ayet indi:",
+   "kaynaksiz": "köprü",
+   "altyazi": false
+  },
+  {
+   "id": "tilavet",
+   "bekle": 20.0
+  },
+  {
+   "id": "s6",
+   "metin": "Ebû Bekir: “Evet, Allah'ın beni bağışlamasını isterim” dedi.",
+   "kaynak": "Buhârî 4750"
+  },
+  {
+   "id": "s7",
+   "metin": "Mistah'a verdiği nafakayı geri döndürdü.",
+   "kaynak": "Buhârî 4750"
+  },
+  {
+   "id": "s8",
+   "metin": "“Allah'a yemin olsun, bir daha asla kesmeyeceğim” dedi.",
+   "kaynak": "Buhârî 4750"
+  },
+  {
+   "id": "s9",
+   "metin": "Rûhu'l-Beyân'a göre yemininin kefaretini de verdi.",
+   "kaynak": "Rûhu'l-Beyân, Nûr 22"
+  },
+  {
+   "id": "s10",
+   "metin": "Aynı kaynakta, Taberânî'nin Mu'cemü'l-Kebîr'inde nafakayı ikiye katladığı geçer.",
+   "kaynak": "Rûhu'l-Beyân, Nûr 22"
+  },
+  {
+   "id": "s11",
+   "metin": "Rûhu'l-Beyân, ayeti affedene verilen bağışlanma müjdesi sayar.",
+   "kaynak": "Rûhu'l-Beyân, Nûr 22"
+  },
+  {
+   "id": "s12",
+   "metin": "Hakkından vazgeçmek de bir cömertliktir.",
+   "kaynaksiz": "tefekkür"
+  },
+  {
+   "id": "s13",
+   "metin": "O gün Ebû Bekir, öfkeyi değil bağışlanmayı seçti.",
+   "kaynaksiz": "tefekkür"
+  }
+ ],
+ "planlar": [
+  {
+   "cumle": [
+    "s1"
+   ],
+   "hareket": "yaklas",
+   "istem": "A bare packed-earth floor in a simple mud-brick room with a small leather purse resting on a low wooden shelf, a thin beam of afternoon light, no people."
+  },
+  {
+   "cumle": [
+    "s2"
+   ],
+   "istem": "A modest mud-brick house at the edge of an old oasis town with a worn walking staff leaning against the doorway, late afternoon light, no people."
+  },
+  {
+   "cumle": [
+    "s3"
+   ],
+   "istem": "A woven basket of dates and a folded cloth sack of grain placed before a closed wooden door in early morning light, no people."
+  },
+  {
+   "cumle": [
+    "s4"
+   ],
+   "istem": "The same wooden door at dusk, the basket gone, bare doorstep with a long shadow and dust in the air."
+  },
+  {
+   "kart": "ayet",
+   "cumle": [
+    "s5",
+    "tilavet"
+   ]
+  },
+  {
+   "cumle": [
+    "s6"
+   ],
+   "istem": "A quiet courtyard of an old Arabian house at dawn, palm fronds overhead, a clay water jug and a small oil lamp, no people."
+  },
+  {
+   "cumle": [
+    "s7"
+   ],
+   "hareket": "yaklas",
+   "istem": "The woven basket of dates and the cloth sack back on the doorstep in warm morning light, no people."
+  },
+  {
+   "kart": "alinti",
+   "cumle": [
+    "s8"
+   ],
+   "metin": "Allah'a yemin olsun, bir daha asla kesmeyeceğim.",
+   "kaynak": "Buhârî 4750"
+  },
+  {
+   "cumle": [
+    "s9"
+   ],
+   "istem": "A small clay bowl of grain beside an open wooden door of a simple room, soft side light, no people."
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "istem": "Two full woven baskets of dates and one cloth sack stacked at an old stone threshold in the golden morning light, no people."
+  },
+  {
+   "cumle": [
+    "s11"
+   ],
+   "istem": "A clear sky over rolling desert dunes after rain, light breaking through thin clouds, wet sand shining, no people."
+  },
+  {
+   "cumle": [
+    "s12"
+   ],
+   "hareket": "yaklas",
+   "istem": "An open palm resting empty on a plain woven cloth, no face visible, soft window light."
+  },
+  {
+   "cumle": [
+    "s13"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A peaceful oasis at sunrise, still water mirroring palms and a pale gold sky, no people."
+  },
+  {
+   "kart": "son",
+   "sure": 3.5
+  }
+ ]
+}

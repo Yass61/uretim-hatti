@@ -10,18 +10,6 @@
    "durum": "yayinlandi"
   },
   {
-   "slug": "hasr-9-ensari-misafir",
-   "durum": "bekliyor"
-  },
-  {
-   "slug": "tevbe-118-kab-b-malik",
-   "durum": "bekliyor"
-  },
-  {
-   "slug": "nur-22-ebu-bekir-mistah",
-   "durum": "bekliyor"
-  },
-  {
    "slug": "ahzab-23-enes-b-nadr",
    "durum": "bekliyor"
   },
@@ -59,6 +47,36 @@
    "slug": "nisa-11-sad-b-rebi",
    "durum": "bekliyor",
    "not_": "uzun ayet: tilavet kesiti gelince"
+  },
+  {
+   "slug": "hasr-9-ensari-misafir",
+   "durum": "yazildi",
+   "seri": "sahabe-ayet",
+   "gun": "Pazartesi"
+  },
+  {
+   "slug": "tevbe-118-kab-b-malik",
+   "durum": "yazildi",
+   "seri": "sahabe-ayet",
+   "gun": "Sali"
+  },
+  {
+   "slug": "nur-22-ebu-bekir-mistah",
+   "durum": "yazildi",
+   "seri": "sahabe-ayet",
+   "gun": "Carsamba"
+  },
+  {
+   "slug": "sakik-i-belhi-ve-kole",
+   "durum": "yazildi",
+   "seri": "veli-hikmet",
+   "gun": "Persembe"
+  },
+  {
+   "slug": "ahkaf-24-hud-ve-ad",
+   "durum": "yazildi",
+   "seri": "peygamberler",
+   "gun": "Cumartesi"
   }
  ]
 }

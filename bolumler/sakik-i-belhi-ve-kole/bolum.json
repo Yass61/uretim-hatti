@@ -1,0 +1,188 @@
+{
+ "baslik": "Bir veli, bir hikmet: Şakîk-i Belhî ve neşeli köle",
+ "seri": "Bir veli, bir hikmet",
+ "alt_baslik": "Şakîk-i Belhî · tevekkül",
+ "kaynak_satirlari": [
+  "Kuşeyrî, Risâle (Şakîk-i Belhî)",
+  "Kaynak: Kuşeyrî, er-Risâle (Şakîk-i Belhî bölümü)"
+ ],
+ "paylasim_metni": "Kıtlık vardı, herkes dertliydi; bir köle ise neşeyle oynuyordu. Şakîk-i Belhî bu neşeden ders aldı.",
+ "cumleler": [
+  {
+   "id": "s1",
+   "metin": "Kıtlık vardı ve herkes rızkının derdindeydi.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s2",
+   "metin": "Şakîk-i Belhî, Horasan şeyhlerindendir; tevekkülden söz ederdi.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s3",
+   "metin": "Kuşeyrî'ye göre zengin bir ailenin çocuğuydu.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s4",
+   "metin": "Rivayete göre bir gün, oynayıp gülen bir köle gördü.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s5",
+   "metin": "Sordu: “İnsanlar kıtlıktan inlerken bu neşe nedir?”",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s6",
+   "metin": "Köle dedi: “Efendimin köyü var, ihtiyacımızı oradan karşılar.”",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s7",
+   "metin": "Şakîk bu sözle kendine geldi.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s8",
+   "metin": "“Efendisi bir mahlûk olan köle, rızkını düşünmüyor.”",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s9",
+   "metin": "“Efendisi zengin olan Müslüman, rızkı için nasıl kaygılanır?”",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s10",
+   "metin": "Bundan sonra zühd yoluna girdi.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s11",
+   "metin": "Hâtim-i Esam ise başka bir sebep aktarır: bir av köpeği.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s11b",
+   "metin": "Belh emirinin kayıp köpeği için, üç gün içinde getirme sözü vermişti.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s11c",
+   "metin": "Üçüncü gün, bir dostu yolda köpeği bulup ona getirdi.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s11d",
+   "metin": "Şakîk bu lütfa uyandı ve tevbe etti.",
+   "kaynak": "Kuşeyrî, Risâle (Şakîk-i Belhî)"
+  },
+  {
+   "id": "s12",
+   "metin": "Hikmet, bazen bir kölenin neşesinde saklıdır.",
+   "kaynaksiz": "tefekkür"
+  }
+ ],
+ "planlar": [
+  {
+   "cumle": [
+    "s1"
+   ],
+   "istem": "A dry cracked riverbed under a pale hot sky in an old desert region, a few withered palms in the distance, empty and still, no people."
+  },
+  {
+   "cumle": [
+    "s2"
+   ],
+   "hareket": "yaklas",
+   "istem": "A mud-brick city gate on the edge of a vast dry plain at dawn, soft haze, long shadows, no people."
+  },
+  {
+   "cumle": [
+    "s3"
+   ],
+   "istem": "A courtyard of an old merchant house with carved wooden doors, brass lamps, thick carpets and a small fountain, warm light, no people."
+  },
+  {
+   "cumle": [
+    "s4"
+   ],
+   "istem": "A sunlit open square in an old town with a rolled-up playing ball made of cloth lying on the dusty ground, a long shadow, no people."
+  },
+  {
+   "cumle": [
+    "s5"
+   ],
+   "istem": "A bare dry market street with empty sacks and closed stalls, harsh midday light, dust in the air, no people."
+  },
+  {
+   "cumle": [
+    "s6"
+   ],
+   "hareket": "yaklas",
+   "istem": "A green walled village garden seen from a distant hill, small fields and a thread of water, golden afternoon light, no people."
+  },
+  {
+   "cumle": [
+    "s7"
+   ],
+   "istem": "A simple stone doorway at dusk with a single oil lamp on the ground beside it, thoughtful stillness, no people."
+  },
+  {
+   "cumle": [
+    "s8"
+   ],
+   "istem": "A heavy iron chain lying slack on a bare earth floor in soft light, no people, quiet mood."
+  },
+  {
+   "cumle": [
+    "s9"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A wide night sky above a quiet old town with thousands of stars over flat rooftops, calm and vast."
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "istem": "A single path across a pale desert leading to a distant mountain at sunrise, no people, long shadows."
+  },
+  {
+   "cumle": [
+    "s11"
+   ],
+   "hareket": "yaklas",
+   "istem": "A leather dog collar with a small brass ring lying on a worn wooden table in warm window light, no animals, no people."
+  },
+  {
+   "cumle": [
+    "s11b"
+   ],
+   "istem": "A dusty road running toward the gate of an old walled city at dawn, a lone palm, long shadows, no people."
+  },
+  {
+   "cumle": [
+    "s11c"
+   ],
+   "istem": "A winding caravan road in the evening light with a worn leather leash lying on the sand, no animals, no people."
+  },
+  {
+   "cumle": [
+    "s11d"
+   ],
+   "istem": "An old painted book box and an unrolled paper sheet on a low wooden desk beside an oil lamp, no readable writing, warm light."
+  },
+  {
+   "cumle": [
+    "s12"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A sunlit stone courtyard with a small cloth ball resting in the golden light, no people, peaceful."
+  },
+  {
+   "kart": "son",
+   "sure": 3.5
+  }
+ ]
+}

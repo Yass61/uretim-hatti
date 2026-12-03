@@ -1,0 +1,196 @@
+{
+ "baslik": "Peygamberler yolunda: Hûd ve Âd'ın bulutu",
+ "seri": "Peygamberler yolunda",
+ "alt_baslik": "Hz. Hûd · Âd kavmi · Ahkâf 24",
+ "ayet": [
+  46,
+  24
+ ],
+ "ayet_etiketi": "Ahkâf, 24",
+ "kaynak_satirlari": [
+  "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)",
+  "Ayet metni: Tanzil · Meal: Elmalılı"
+ ],
+ "paylasim_metni": "Âd kavmi bulutu görünce sevindi; Resûlullah aynı bulutu görünce rengi değişirdi.",
+ "cumleler": [
+  {
+   "id": "s1",
+   "metin": "Âd kavmi, gökte bir bulut görünce sevindi.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s2",
+   "metin": "Onlar Ahkâf denen kum tepelerinde yaşardı.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s3",
+   "metin": "İbn Kesîr'e göre yurtları, Hadramut ile Umman arasında Şihr'deydi.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s4",
+   "metin": "Vadilerinin adı Mugîs'ti.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s5",
+   "metin": "Çadırlarını kocaman direklerle kurarlardı.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s6",
+   "metin": "Peygamberleri Hûd'u yalanladılar.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s7",
+   "metin": "Ayet o anı anlatıyor:",
+   "kaynaksiz": "köprü",
+   "altyazi": false
+  },
+  {
+   "id": "tilavet",
+   "bekle": 12.0
+  },
+  {
+   "id": "s8",
+   "metin": "Hz. Âişe, gökyüzü kapanınca Resûlullah'ın renginin değiştiğini görürdü.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s9",
+   "metin": "Huzursuzca girer, çıkar, ileri geri yürürdü.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s10",
+   "metin": "Âişe sordu: “Herkes bulutu görünce sevinir; sen neden korkuyorsun?”",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s11",
+   "metin": "Resûlullah: “İçinde azap olmadığından nasıl emin olurum?”",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s12",
+   "metin": "Bir başka rivayette: “Belki de Âd kavminin dediği gibidir” buyurdu.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "id": "s13",
+   "metin": "Aynı bulut, kimine sevinç, kimine uyarı getirdi.",
+   "kaynaksiz": "tefekkür"
+  }
+ ],
+ "planlar": [
+  {
+   "cumle": [
+    "s1"
+   ],
+   "hareket": "yaklas",
+   "istem": "A pale cloud bank rolling toward a wide sand-dune valley at midday, dramatic bright sky, empty desert, no people."
+  },
+  {
+   "cumle": [
+    "s2"
+   ],
+   "istem": "Endless rolling red sand dunes under a hazy sky, long ripples in the sand, no people, still air."
+  },
+  {
+   "kart": "harita",
+   "cumle": [
+    "s3"
+   ],
+   "baslik": "Âd yurdu: Hadramut ile Umman arasında",
+   "noktalar": [
+    {
+     "ad": "Hadramut",
+     "enlem": 15.5,
+     "boylam": 49.0
+    },
+    {
+     "ad": "Umman",
+     "enlem": 23.59,
+     "boylam": 58.41
+    }
+   ],
+   "rota": [
+    "Hadramut",
+    "Umman"
+   ]
+  },
+  {
+   "cumle": [
+    "s4"
+   ],
+   "istem": "A wide dry valley between sandstone cliffs with a thin line of green scrub, early morning mist, no people."
+  },
+  {
+   "cumle": [
+    "s5"
+   ],
+   "hareket": "yaklas",
+   "istem": "Tall carved wooden poles and heavy woven tent fabric at the edge of dunes, long afternoon shadows, no people."
+  },
+  {
+   "cumle": [
+    "s6"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A lone rocky ridge above the dunes under a darkening sky, a single windblown acacia tree, no people."
+  },
+  {
+   "kart": "ayet",
+   "cumle": [
+    "s7",
+    "tilavet"
+   ]
+  },
+  {
+   "cumle": [
+    "s8"
+   ],
+   "hareket": "yaklas",
+   "istem": "The dark sky over the flat roofs and palms of an old oasis town just before a storm, wind bending the palm fronds, no people."
+  },
+  {
+   "cumle": [
+    "s9"
+   ],
+   "istem": "The doorway of a palm-trunk room with the door swinging in the wind and a lamp flickering inside, no people."
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "istem": "Heavy grey clouds gathering over a green date grove, light breaking in a thin line at the horizon, no people."
+  },
+  {
+   "cumle": [
+    "s11"
+   ],
+   "istem": "A turbulent sky above a stretch of desert, a wall of dark wind-blown dust far off on the horizon, no people."
+  },
+  {
+   "kart": "alinti",
+   "cumle": [
+    "s12"
+   ],
+   "metin": "Belki de Âd kavminin dediği gibidir.",
+   "kaynak": "İbn Kesîr, Kısasü'l-Enbiyâ (Hûd)"
+  },
+  {
+   "cumle": [
+    "s13"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A calm desert sunset after the storm with a thin crescent moon rising over soft dunes and scattered clouds, no people."
+  },
+  {
+   "kart": "son",
+   "sure": 3.5
+  }
+ ]
+}

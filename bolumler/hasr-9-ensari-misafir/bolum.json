@@ -1,0 +1,161 @@
+{
+ "baslik": "Bir sahabe, bir ayet: Misafir için kandili söndüren Ensârî",
+ "seri": "Bir sahabe, bir ayet",
+ "alt_baslik": "Ensârî bir aile · Haşr 9",
+ "ayet": [
+  59,
+  9
+ ],
+ "ayet_etiketi": "Haşr, 9",
+ "kaynak_satirlari": [
+  "Buhârî 3798",
+  "Buhârî 4889",
+  "Rûhu'l-Beyân, Haşr 9",
+  "Ayet metni: Tanzil · Meal: Elmalılı"
+ ],
+ "paylasim_metni": "Resûlullah'ın evinde misafire verecek yalnız su vardı; o gece bir Ensârî kandili söndürdü.",
+ "cumleler": [
+  {
+   "id": "s1",
+   "metin": "Resûlullah'ın hanımlarının evinde, misafire verecek yalnız su vardı.",
+   "kaynak": "Buhârî 3798"
+  },
+  {
+   "id": "s2",
+   "metin": "Bir adam, açlıktan yakınarak ona gelmişti.",
+   "kaynak": "Buhârî 4889"
+  },
+  {
+   "id": "s3",
+   "metin": "Resûlullah sordu: “Bu geceyi kim ağırlar?”",
+   "kaynak": "Buhârî 4889"
+  },
+  {
+   "id": "s4",
+   "metin": "Ensâr'dan bir adam kalktı: “Ben, yâ Resûlallah.”",
+   "kaynak": "Buhârî 3798"
+  },
+  {
+   "id": "s5",
+   "metin": "Hanımına dedi: “Çocukları uyut, kandili yak, yemeği hazırla.”",
+   "kaynak": "Buhârî 3798"
+  },
+  {
+   "id": "s6",
+   "metin": "Kadın kandili düzeltir gibi kalkıp söndürdü.",
+   "kaynak": "Buhârî 3798"
+  },
+  {
+   "id": "s7",
+   "metin": "Konuk yemek yerken, ikisi de yiyormuş gibi görünüyordu.",
+   "kaynak": "Rûhu'l-Beyân, Haşr 9"
+  },
+  {
+   "id": "s8",
+   "metin": "Sabah Resûlullah dedi: “Allah bu geceki işinize güldü ya da şaşırdı.”",
+   "kaynak": "Buhârî 3798"
+  },
+  {
+   "id": "s9",
+   "metin": "Bunun üzerine şu ayet indi:",
+   "kaynaksiz": "köprü",
+   "altyazi": false
+  },
+  {
+   "id": "tilavet",
+   "bekle": 18.0
+  },
+  {
+   "id": "s10",
+   "metin": "Rûhu'l-Beyân, Tekmile'ye dayanarak ayetin Ebû Talha hakkında indiğini yazar.",
+   "kaynak": "Rûhu'l-Beyân, Haşr 9"
+  },
+  {
+   "id": "s11",
+   "metin": "Buhârî rivayeti ise adamı adıyla anmaz.",
+   "kaynak": "Buhârî 3798"
+  },
+  {
+   "id": "s12",
+   "metin": "Sofrada lokma olmayan bir evde, ikram yine sürdü.",
+   "kaynaksiz": "tefekkür"
+  }
+ ],
+ "planlar": [
+  {
+   "cumle": [
+    "s1"
+   ],
+   "istem": "A plain clay water jug and an empty wooden bowl on a bare packed-earth floor of a small palm-trunk room, soft morning light from a narrow doorway, no people."
+  },
+  {
+   "cumle": [
+    "s2"
+   ],
+   "istem": "A dusty road at dusk leading to the low mud-brick houses of an old oasis town, long shadows, a single date palm, empty and quiet."
+  },
+  {
+   "cumle": [
+    "s3"
+   ],
+   "istem": "The empty prayer space of an early palm-trunk mosque at dusk, a woven mat on the ground, a lamp glowing softly in a niche, no people."
+  },
+  {
+   "cumle": [
+    "s4",
+    "s5"
+   ],
+   "hareket": "yaklas",
+   "istem": "The wooden door of a modest mud-brick house at night, warm lamplight spilling through the crack under it, a few stars above."
+  },
+  {
+   "cumle": [
+    "s6"
+   ],
+   "istem": "A small clay oil lamp on a low wooden stool, its flame bending and going out, a thin thread of smoke rising in the dark room."
+  },
+  {
+   "cumle": [
+    "s7"
+   ],
+   "istem": "A low round tray with flatbread and dates on a woven mat in a dark room lit only by a thin strip of moonlight, no people."
+  },
+  {
+   "cumle": [
+    "s8"
+   ],
+   "istem": "First light of dawn over the flat roofs and palms of an old oasis town, soft golden mist, quiet streets."
+  },
+  {
+   "kart": "ayet",
+   "cumle": [
+    "s9",
+    "tilavet"
+   ]
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "istem": "An old stone garden wall with a simple wooden gate half open to a palm grove in warm afternoon light, no people."
+  },
+  {
+   "cumle": [
+    "s11"
+   ],
+   "hareket": "yaklas",
+   "istem": "An open weathered book lying on a worn carpet, a ray of light across the blank margin, dust in the air, no readable writing."
+  },
+  {
+   "cumle": [
+    "s12"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A single small lamp glowing in the window of a mud-brick house at night under a deep blue sky full of stars."
+  },
+  {
+   "kart": "son",
+   "sure": 3.5
+  }
+ ]
+}

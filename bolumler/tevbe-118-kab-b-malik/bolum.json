@@ -1,0 +1,204 @@
+{
+ "baslik": "Bir sahabe, bir ayet: Ka'b b. Mâlik ve elli gün",
+ "seri": "Bir sahabe, bir ayet",
+ "alt_baslik": "Ka'b b. Mâlik · Tevbe 118",
+ "ayet": [
+  9,
+  118
+ ],
+ "ayet_etiketi": "Tevbe, 118",
+ "kaynak_satirlari": [
+  "Buhârî 4418",
+  "Ayet metni: Tanzil · Meal: Elmalılı"
+ ],
+ "paylasim_metni": "Elli gün kimse onunla konuşmadı; krallık mektubunu ise tandıra attı.",
+ "cumleler": [
+  {
+   "id": "s1",
+   "metin": "Elli gün boyunca kimse Ka'b b. Mâlik'le konuşmadı.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s2",
+   "metin": "Tebük Seferi'ne çıkmayı gün gün erteledi.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s3",
+   "metin": "Dönünce seksen küsur kişi, yeminle özür sundu.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s4",
+   "metin": "Ka'b yalan söylemedi: “Hiçbir özrüm yok.”",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s5",
+   "metin": "Resûlullah, onunla ve iki arkadaşıyla konuşmayı yasakladı.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s6",
+   "metin": "Şam'dan gelen bir tüccar, ona Gassân kralının mektubunu verdi.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s7",
+   "metin": "Mektup, kendilerine katılmasını istiyordu.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s8",
+   "metin": "Ka'b: “Bu da bir imtihan” dedi.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s9",
+   "metin": "Mektubu tandıra atıp yaktı.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s10",
+   "metin": "Ellinci günün sabahı Sel' Dağı'ndan bir ses yükseldi: “Müjde!”",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s11",
+   "metin": "Ka'b secdeye kapandı; müjdeciye iki elbisesini verdi.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s12",
+   "metin": "Sonra şu ayet indi:",
+   "kaynaksiz": "köprü",
+   "altyazi": false
+  },
+  {
+   "id": "tilavet",
+   "bekle": 24.0
+  },
+  {
+   "id": "s13",
+   "metin": "Ka'b: “Beni doğruluk kurtardı” dedi.",
+   "kaynak": "Buhârî 4418"
+  },
+  {
+   "id": "s14",
+   "metin": "Yalan, o gün de kolay çıkıştı.",
+   "kaynaksiz": "tefekkür"
+  }
+ ],
+ "planlar": [
+  {
+   "cumle": [
+    "s1"
+   ],
+   "hareket": "yaklas",
+   "istem": "A narrow dusty lane between mud-brick walls in an old desert town at noon, harsh sun, empty and silent, a single closed wooden door."
+  },
+  {
+   "kart": "harita",
+   "cumle": [
+    "s2"
+   ],
+   "baslik": "Medine'den Tebük'e",
+   "noktalar": [
+    {
+     "ad": "Medine",
+     "enlem": 24.47,
+     "boylam": 39.61
+    },
+    {
+     "ad": "Tebük",
+     "enlem": 28.38,
+     "boylam": 36.57
+    }
+   ],
+   "rota": [
+    "Medine",
+    "Tebük"
+   ]
+  },
+  {
+   "cumle": [
+    "s3"
+   ],
+   "istem": "The courtyard of an early palm-trunk mosque in the afternoon, many sandals lined up by the entrance, no people, warm light."
+  },
+  {
+   "cumle": [
+    "s4"
+   ],
+   "istem": "A single prayer mat laid alone in a quiet corner of a palm-trunk mosque, a shaft of light on the floor, deep shadows around, no people."
+  },
+  {
+   "cumle": [
+    "s5"
+   ],
+   "istem": "An empty stone bench by a market wall at midday, passers' shadows moving past but no faces visible, dust in the air."
+  },
+  {
+   "cumle": [
+    "s6"
+   ],
+   "istem": "A caravan trail through a desert at dawn, a wooden crate of dates beside a tied camel saddle, no people, long shadows."
+  },
+  {
+   "cumle": [
+    "s7"
+   ],
+   "istem": "A rolled papyrus sheet tied with a simple cord lying on a rough wooden table, soft side light, no readable writing."
+  },
+  {
+   "cumle": [
+    "s8"
+   ],
+   "hareket": "yaklas",
+   "istem": "A dark clay oven with a glowing red ember inside, a thin line of smoke rising, evening, close and still."
+  },
+  {
+   "cumle": [
+    "s9"
+   ],
+   "istem": "Flames flaring up inside a clay oven, sparks drifting up into a night sky, nothing else in frame."
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A rocky hill above an old oasis town at first light, the sky turning pale gold, an empty path climbing to the top."
+  },
+  {
+   "cumle": [
+    "s11"
+   ],
+   "istem": "Two folded plain cloaks on a doorstep in soft dawn light, a bare packed-earth yard beyond, no people."
+  },
+  {
+   "kart": "ayet",
+   "cumle": [
+    "s12",
+    "tilavet"
+   ]
+  },
+  {
+   "cumle": [
+    "s13"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A wide quiet desert at sunrise with a straight line of footprints in the sand leading toward the sun, no people."
+  },
+  {
+   "cumle": [
+    "s14"
+   ],
+   "istem": "A closed wooden door at dusk with a thin line of lamplight beneath it, a still courtyard, deep blue sky."
+  },
+  {
+   "kart": "son",
+   "sure": 3.5
+  }
+ ]
+}
