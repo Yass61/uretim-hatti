@@ -23,7 +23,7 @@ UYARI_KALIPLAR = [
     (r"\b(Hanefî|Şâfiî|Mâlikî|Hanbelî)\s+mezheb", "mezhep konusu; içerik mezhep tartışmasına girmez"),
 ]
 EN_UZUN_CUMLE = 14        # kelime; sakin ritim ve okunur altyazı için
-SURE_ARALIGI = (30.0, 95.0)
+SURE_ARALIGI = (30.0, 120.0)
 PLAN_ARALIGI = (2.0, 10.0)
 
 

@@ -17,7 +17,7 @@ import subprocess
 from kapi import Kapi
 from okunus import okunus
 
-ACILIS_SN, ARA_SN, KAPANIS_SN = 0.9, 0.55, 0.6
+ACILIS_SN, ARA_SN, KAPANIS_SN = 0.9, 0.7, 0.8
 # Tahminî birim fiyatlar (USD / 1000 harf); ayar.json'daki "fiyatlar" ile ezilir.
 FIYAT = {"elevenlabs": 0.08, "google": 0.0, "azure": 0.016, "gemini": 0.02}
 
