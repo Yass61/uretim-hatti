@@ -50,33 +50,38 @@
   },
   {
    "slug": "hasr-9-ensari-misafir",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Pazartesi"
+   "gun": "Pazartesi",
+   "uretim": "2026-12-04T07:03:52+00:00"
   },
   {
    "slug": "tevbe-118-kab-b-malik",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Sali"
+   "gun": "Sali",
+   "uretim": "2026-12-04T07:03:53+00:00"
   },
   {
    "slug": "nur-22-ebu-bekir-mistah",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Carsamba"
+   "gun": "Carsamba",
+   "uretim": "2026-12-04T07:03:55+00:00"
   },
   {
    "slug": "sakik-i-belhi-ve-kole",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "veli-hikmet",
-   "gun": "Persembe"
+   "gun": "Persembe",
+   "uretim": "2026-12-04T07:03:56+00:00"
   },
   {
    "slug": "ahkaf-24-hud-ve-ad",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "peygamberler",
-   "gun": "Cumartesi"
+   "gun": "Cumartesi",
+   "uretim": "2026-12-04T07:03:57+00:00"
   }
  ]
 }
