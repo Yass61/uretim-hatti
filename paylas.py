@@ -31,6 +31,22 @@ def aciklama(bolum: dict) -> str:
     return "\n".join(satirlar)[:2200]                       # Instagram açıklama sınırı
 
 
+def _uzak_dolu() -> list[datetime]:
+    """Postproxy'de planlı gönderilerin saatleri (anahtar yoksa ya da okunamazsa boş)."""
+    if not os.environ.get("POSTPROXY_API_KEY"):
+        return []
+    try:
+        import requests
+
+        r = requests.get(f"{API}/posts", headers={"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"},
+                         params={"status": "scheduled", "per_page": 50}, timeout=60)
+        return [datetime.fromisoformat(str(g["scheduled_at"]).replace("Z", "+00:00"))
+                for g in (r.json().get("data") or []) if g.get("scheduled_at")]
+    except Exception as e:
+        print("Postproxy takvimi okunamadı:", str(e)[:120])
+        return []
+
+
 def sonraki_slot(yayin: dict, simdi: datetime | None = None) -> str | None:
     """ayar.yayin.takvim ({"gunler":[1,3,5],"saat":"19:00"}; 0=Pazartesi) içinden, daha önce ayrılmış
     en geç slottan sonraki ilk boş zamanı ISO 8601 olarak verir. Takvim yoksa None (hemen/taslak)."""
@@ -48,6 +64,7 @@ def sonraki_slot(yayin: dict, simdi: datetime | None = None) -> str | None:
                 continue
             if k.get("zaman") and not k.get("iptal"):
                 dolu.append(datetime.fromisoformat(k["zaman"]))
+    dolu += _uzak_dolu()                          # eşzamanlı onaylar: başka koşunun az önce ayırdığı saat
     en_erken = simdi + timedelta(minutes=30)
     sa, dk = map(int, t.get("saat", "19:00").split(":"))
     for gun in range(0, 60):                      # ilk BOŞ slot: iptal edilen ya da atlanan günler de doldurulur
