@@ -1,0 +1,3 @@
+bolumler/*/kararlar.jsonl merge=union
+bolumler/*/yayin.jsonl merge=union
+konular/maliyet.jsonl merge=union
