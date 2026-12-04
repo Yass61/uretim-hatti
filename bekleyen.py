@@ -111,11 +111,28 @@ def metin(liste: list[tuple[str, str]], simdi: datetime | None = None) -> str:
     return "\n".join(satirlar)
 
 
+def sabitleri_esitle(kok: str = "bolumler") -> None:
+    """Sohbetteki bütün sabitleri kaldırır, yalnız onay bekleyen videoları yeniden sabitler.
+    Onaylanan/reddedilen video ne olursa olsun sabitte kalmaz (karar anında unpin kaçmış olsa bile)."""
+    import telegram
+
+    try:
+        telegram._cagir("unpinAllChatMessages", {"chat_id": os.environ["TELEGRAM_CHAT_ID"]})
+    except RuntimeError as e:
+        print("sabitler kaldırılamadı:", e)
+        return
+    for klasor, _ in bekleyenler(kok):
+        mid = son_video_mesaji(klasor)
+        if mid:
+            sabitle(mid)
+
+
 def guncelle(liste: list[tuple[str, str]]) -> None:
     """Eski düzenden kalan sabit özet mesajını siler. Artık onay bekleyen videoların kendisi sabitlenir:
     sabit çubuğuna dokununca doğrudan videoya gidilir; karar verilince sabitleme kalkar."""
     import telegram
 
+    sabitleri_esitle()
     if not os.path.exists(MESAJ_DOSYASI):
         return
     onceki = json.load(open(MESAJ_DOSYASI, encoding="utf-8"))
