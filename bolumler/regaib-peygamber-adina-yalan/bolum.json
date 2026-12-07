@@ -1,19 +1,21 @@
 {
- "baslik": "Kandil mesajlarına dikkat: Peygamber adına yalan",
+ "baslik": "Bu kandil mesajı uydurma: paylaşmadan önce",
  "seri": "ozel",
+ "revizyon": 2,
  "alt_baslik": "Regaib Kandili · uydurma hadis",
  "kaynak_satirlari": [
-  "Buhârî 110 · Müslim, Mukaddime 4",
-  "Tirmizî 2662 · İbn Mâce 38",
-  "Buhârî 39 · Buhârî 69 · Buhârî 6104",
+  "TDV İA «Receb» (H. M. Günay, c. 34, s. 506-507)",
   "TDV İA «Regaib Gecesi» (H. Tekeli, c. 34, s. 535-536)",
-  "TDV İA «Receb» (H. M. Günay, c. 34, s. 506-507)"
+  "Y. Şenol, «Recep Ayı Hakkında Uydurulmuş Hadisler» (Suyûtî, el-Leâli 2/97; Şevkânî, el-Fevâid s. 100)",
+  "Buhârî 110 · Müslim, Mukaddime 4 · Tirmizî 2662",
+  "Tevbe 36 · Buhârî 4662",
+  "Buhârî 6306 · Buhârî 6405"
  ],
- "paylasim_metni": "Bu akşam telefonuna düşecek o kandil mesajındaki söz gerçekten Peygamberimizin mi? Paylaşmadan önce kaynağına bakalım.",
+ "paylasim_metni": "Bu akşam telefonuna düşecek kandil mesajı gerçekten Peygamberimizin sözü mü? Hangisi uydurma, hangisi sahih: paylaşmadan önce bakalım.",
  "etiketler": [
   "regaibkandili",
-  "hadis",
   "uydurmahadis",
+  "hadis",
   "ucaylar",
   "zaviye"
  ],
@@ -21,103 +23,118 @@
  "cumleler": [
   {
    "id": "s1",
-   "metin": "Kandil akşamı telefonuna o tanıdık mesaj düşer.",
+   "metin": "Kandil akşamı telefonuna o mesaj düşer.",
    "kaynaksiz": "kanca"
   },
   {
    "id": "s2",
-   "metin": "“Bu gece şu namazı kıl, şu kadar sevap al; on kişiye gönder.”",
+   "metin": "“Bu gece Regaib namazını kıl, sayısız sevap kazan.”",
    "kaynaksiz": "kanca"
   },
   {
    "id": "s3",
-   "metin": "Önce şunu söyleyelim: kandil geceleri bizim için değerlidir, biz de ibadet ederiz.",
-   "kaynaksiz": "tefekkür"
-  },
-  {
-   "id": "s4",
-   "metin": "Âlimlerimizden o geceyi dua, Kur'an ve namazla geçirmeyi faydalı görenler vardır.",
-   "kaynak": "TDV İA «Regaib Gecesi» · TDV İA «Receb»"
-  },
-  {
-   "id": "s5",
-   "metin": "Bizim derdimiz kandil değil; Peygamberimiz adına uydurulan sözler.",
-   "kaynaksiz": "köprü"
-  },
-  {
-   "id": "s6",
-   "metin": "Regaib namazı diye anlatılan özel namazın hadislerine, hadis âlimleri tek ağızdan “uydurma” der.",
+   "metin": "Bu rivayet uydurmadır; İbnü'l-Cevzî ve hadis âlimleri bunda birleşir.",
    "kaynak": "TDV İA «Receb» · TDV İA «Regaib Gecesi»"
   },
   {
+   "id": "s5",
+   "metin": "Bir mesaj daha: “Receb'de şu kadar oruca şu kadar sevap.”",
+   "kaynaksiz": "kanca"
+  },
+  {
+   "id": "s6",
+   "metin": "Bu da uydurmadır; Suyûtî gibi âlimler böyle kaydeder.",
+   "kaynak": "Y. Şenol, «Recep Ayı Hakkında Uydurulmuş Hadisler»"
+  },
+  {
    "id": "s7",
-   "metin": "Âlim İbnü'l-Cevzî'ye göre Regaib namazı hadisini, 1024'te ölen biri uydurmuştur.",
-   "kaynak": "TDV İA «Regaib Gecesi»"
+   "metin": "Ama “Allah'ım, Receb'i ve Şaban'ı bize mübarek kıl” duası uydurma değildir.",
+   "kaynak": "TDV İA «Receb»"
   },
   {
    "id": "s8",
-   "metin": "Peygamberimiz ise şöyle buyurur:",
-   "kaynaksiz": "köprü"
+   "metin": "Zayıf bir rivayettir; yine de dua olarak okunabilir.",
+   "kaynak": "TDV İA «Receb»"
   },
   {
    "id": "s9",
-   "metin": "“Kim kasten benim adıma yalan uydurursa cehennemdeki yerine hazırlansın.”",
-   "kaynak": "Buhârî 110 · Müslim, Mukaddime 4"
+   "metin": "Keşfetimiz neden bunlarla dolu? Büyük vaat ve kısa yol çok paylaşılır.",
+   "kaynaksiz": "tefekkür"
   },
   {
    "id": "s10",
-   "metin": "Peki bu mesajlar neden bu kadar yayılır?",
-   "kaynaksiz": "köprü"
+   "metin": "“On kişiye gönder” zinciri bunu çoğaltır.",
+   "kaynaksiz": "tefekkür"
   },
   {
    "id": "s11",
-   "metin": "Çünkü abartılı vaat çabuk yayılır; beğeni getirir, takipçi getirir.",
+   "metin": "Bazı hesaplar bunu beğeni ve takipçi için bilerek de yapabilir.",
    "kaynaksiz": "tefekkür"
   },
   {
    "id": "s12",
-   "metin": "Böylece insan, farkında olmadan Peygamberimizin gerçek sünnetinden uzaklaşabilir.",
+   "metin": "Çoğumuz ise iyi niyetle, kaynağını sormadan paylaşırız.",
    "kaynaksiz": "tefekkür"
   },
   {
    "id": "s13",
-   "metin": "Peygamberimiz, yalan olduğunu bildiği ya da sandığı sözü aktaranı da yalancı sayar.",
-   "kaynak": "Tirmizî 2662 · İbn Mâce 38"
+   "metin": "Oysa Peygamberimiz şöyle buyurur:",
+   "kaynaksiz": "köprü"
   },
   {
    "id": "s14",
-   "metin": "Bilmeden iletmiş olabiliriz; ama artık şüphe varsa iletmeyelim, önce kaynağına bakalım.",
-   "kaynaksiz": "tefekkür"
+   "metin": "“Kim kasten benim adıma yalan uydurursa cehennemdeki yerine hazırlansın.”",
+   "kaynak": "Buhârî 110 · Müslim, Mukaddime 4"
   },
   {
    "id": "s15",
-   "metin": "Bir de öbür uç var: uydurmayı görünce herkesi dinden çıkmış sayan sertlik.",
-   "kaynaksiz": "tefekkür"
+   "metin": "Yalan olduğunu bildiği hâlde aktaran da iki yalancıdan biridir.",
+   "kaynak": "Tirmizî 2662"
   },
   {
    "id": "s16",
-   "metin": "Oysa kardeşine “ey kâfir” diyen için bu ağır söz, ikisinden birine döner.",
-   "kaynak": "Buhârî 6104"
+   "metin": "Bilmeden paylaşmış olabiliriz; bundan sonra kaynağını soralım.",
+   "kaynaksiz": "tefekkür"
   },
   {
    "id": "s17",
-   "metin": "Peygamberimiz, “Din kolaylıktır” buyurur ve orta yolu tutmayı öğütler.",
-   "kaynak": "Buhârî 39"
+   "metin": "Sahih olan ne? Receb, dört haram aydan biridir.",
+   "kaynak": "Tevbe 36 · Buhârî 4662"
   },
   {
    "id": "s18",
-   "metin": "Bu gece kalbinle, bildiğin dualarla, Kur'an'la Rabbine yönel.",
-   "kaynaksiz": "tefekkür"
+   "metin": "Âlimlere göre bu aylarda iyiliğin de kötülüğün de karşılığı büyüktür.",
+   "kaynak": "TDV İA «Receb»"
+  },
+  {
+   "id": "s18a",
+   "metin": "Uydurma olan o namaz rivayetidir; Regaib gecesi ise bizim için değerlidir.",
+   "kaynaksiz": "köprü"
   },
   {
    "id": "s19",
-   "metin": "Paylaşmadan önce güvenilir bir kaynağa bak; emin değilsen Diyanet'e ya da bir hocaya sor.",
+   "metin": "İbnü's-Salâh gibi bazı âlimler bu geceyi ibadetle geçirmeyi faydalı görür.",
+   "kaynak": "TDV İA «Receb»"
+  },
+  {
+   "id": "s21",
+   "metin": "Bu gece belli bir şekle bağlamadan namaz kıl, Kur'an oku, tövbe et.",
    "kaynaksiz": "tefekkür"
   },
   {
-   "id": "s20",
-   "metin": "“Kolaylaştırın, zorlaştırmayın; müjdeleyin, nefret ettirmeyin.”",
-   "kaynak": "Buhârî 69"
+   "id": "s22",
+   "metin": "Sahih iki zikir: Seyyidü'l-istiğfar ve “Sübhânallâhi ve bihamdihî.”",
+   "kaynak": "Buhârî 6306 · Buhârî 6405"
+  },
+  {
+   "id": "s23",
+   "metin": "Paylaşmadan önce kaynağına bak; kalbinle Rabbine yönel.",
+   "kaynaksiz": "tefekkür"
+  },
+  {
+   "id": "s24",
+   "metin": "Her kandilde uydurmaları birlikte izleyeceğiz: “Paylaşmadan önce.”",
+   "kaynaksiz": "tefekkür"
   }
  ],
  "planlar": [
@@ -126,94 +143,88 @@
     "s1"
    ],
    "hareket": "yaklas",
-   "istem": "A dark bedside table at night, a phone lying face down with a soft blurred glow of light spilling from its edge onto the wood, a string of wooden prayer beads beside it, a window with a distant lit mosque dome far behind, no text anywhere."
+   "istem": "A dark bedside table at night, a phone lying face down with a soft blurred glow of light spilling from its edge onto the wood, a string of wooden prayer beads beside it, a window with a distant lit mosque dome far behind, no text anywhere, no people."
   },
   {
    "cumle": [
     "s2"
    ],
-   "istem": "Close view of wooden prayer beads coiled on a dark wooden table at night, a faint cold bluish glow falling on them from an unseen phone out of frame, a warm lit window far behind, no text, no screen visible, no people."
+   "istem": "Close view of wooden prayer beads on a dark table at night, washed by a cold bluish blurred glow from an unseen phone out of frame, the warm lit window far behind out of focus, no screen visible, no text, no people."
   },
   {
    "cumle": [
     "s3"
    ],
-   "istem": "A large Ottoman mosque at night seen from afar, strings of warm lights glowing between its minarets as plain points of light, deep blue sky, calm city rooftops below, no people, no writing."
-  },
-  {
-   "cumle": [
-    "s4"
-   ],
-   "istem": "Interior of an empty mosque at night, rows of hanging glass oil lamps glowing warmly above deep red carpets, tall arched windows showing dark blue sky, serene and still, no people, no calligraphy, no writing."
+   "istem": "A dim, lifeless desk in near darkness, loose blank sheets of paper scattered and crumpled in disorder, an extinguished oil lamp with a thin trail of smoke, cold grey light, somber mood, no writing on any paper, no people."
   },
   {
    "cumle": [
     "s5"
    ],
-   "istem": "An old wooden reading desk in a quiet library at night, tall shelves of worn leather-bound books fading into shadow, a single brass oil lamp casting warm light, closed books stacked on the desk, no visible writing."
+   "istem": "A dark windowpane at night with many small blurred points of cold bluish light drifting across it like sparks, a quiet city out of focus behind, abstract and soft, no readable screens, no text, no people."
   },
   {
    "cumle": [
     "s6"
    ],
-   "istem": "Tall shelves of worn leather-bound books with plain spines rising into shadow in an old library, a brass oil lamp on a low shelf casting warm light, dust motes in the air, no visible lettering, no people."
+   "istem": "Blank loose pages scattered on a cold stone floor in a dark empty room, a faint draft lifting one sheet, a burnt-out candle stub beside them, dull grey shadows, no writing on the pages, no people."
   },
   {
    "cumle": [
     "s7"
    ],
-   "istem": "Close view of a closed, heavy leather-bound manuscript volume with a plain cover on a wooden desk, a reed pen and brass inkwell beside it, warm lamplight, dust in the air, no letters or text visible."
+   "istem": "A single clay oil lamp burning with a small steady flame on a windowsill at night, wooden prayer beads coiled next to it, gentle warm light on a plain plaster wall, deep blue sky outside, no text, no people."
+  },
+  {
+   "cumle": [
+    "s8"
+   ],
+   "istem": "A thin crescent moon in a deep blue night sky above quiet tiled rooftops and one slender minaret in silhouette, soft haze, calm and gentle, no people, no writing."
+  },
+  {
+   "cumle": [
+    "s9"
+   ],
+   "istem": "Dozens of tiny cold and warm sparks of light spreading outward over a dark night cityscape like embers carried on the wind, seen from a high window, soft focus, abstract, no screens, no text, no people."
+  },
+  {
+   "cumle": [
+    "s10"
+   ],
+   "istem": "A long chain of small glowing points of bluish light linked one after another, stretching away into darkness above dim rooftops at night, abstract, soft focus, no screens, no text, no people."
+  },
+  {
+   "cumle": [
+    "s11"
+   ],
+   "istem": "A cluster of harsh cold glittering lights flickering against a black background like a restless swarm, slightly out of focus, a small warm oil lamp almost lost in the corner, abstract, no text, no screens, no people."
+  },
+  {
+   "cumle": [
+    "s12"
+   ],
+   "istem": "A calm window at night with a gauze curtain moving gently, a clay oil lamp glowing on the sill, a phone lying face down beside it with only a faint blurred glow at its edge, forgiving quiet mood, no text, no people."
   },
   {
    "kart": "alinti",
    "cumle": [
-    "s8",
-    "s9"
+    "s13",
+    "s14"
    ],
    "metin": "Kim kasten benim adıma yalan uydurursa cehennemdeki yerine hazırlansın.",
    "kaynak": "Buhârî 110 · Müslim, Mukaddime 4"
   },
   {
    "cumle": [
-    "s10"
-   ],
-   "istem": "A dark room at night where many small blurred points of cold bluish light float and scatter across a windowpane like drifting sparks, the reflection of a quiet city behind, abstract and soft, no screens readable, no text, no people."
-  },
-  {
-   "cumle": [
-    "s11"
-   ],
-   "istem": "Dozens of tiny warm and cold sparks of light spreading outward across a dark night cityscape like embers carried on the wind, seen from a high window, soft focus, abstract, no screens, no text, no people."
-  },
-  {
-   "cumle": [
-    "s12"
-   ],
-   "istem": "A wide straight stone path under moonlight leading toward a softly lit mosque on the horizon, with a narrow side track wandering off into dark mist, calm night, no people."
-  },
-  {
-   "cumle": [
-    "s13"
-   ],
-   "istem": "A single clay oil lamp burning steadily on a windowsill at night, wooden prayer beads coiled next to it, gentle warm light on a plain plaster wall, deep blue night outside, no text."
-  },
-  {
-   "cumle": [
-    "s14"
-   ],
-   "istem": "A calm window at night with a gauze curtain moving gently, a clay oil lamp glowing on the sill, the crescent moon in a deep blue sky above quiet rooftops, peaceful and forgiving mood, no people, no text."
-  },
-  {
-   "cumle": [
     "s15"
    ],
-   "istem": "A heavy old wooden mosque door shut tight at night, cold bluish moonlight on rough stone walls, hard shadows, an empty stone courtyard in front, no people, no inscriptions."
+   "istem": "Two identical unlit oil lamps standing side by side on a dark bare shelf, cold dim moonlight from a small window, thin smoke rising from both wicks, austere and still, no text, no people."
   },
   {
    "cumle": [
     "s16"
    ],
-   "istem": "A long high bare stone wall under cold moonlight with a narrow locked iron gate, sharp hard shadows across empty cobblestones, austere and cold, no people, no inscriptions."
+   "istem": "A heavy closed book with a plain leather cover resting on a wooden reading stand, a warm oil lamp being the only light, soft shadows on a plaster wall, hopeful quiet mood, no lettering, no people."
   },
   {
    "cumle": [
@@ -222,27 +233,50 @@
    "huzme": 0.25,
    "isik_x": 0.5,
    "isik_y": 0.3,
-   "istem": "The same old wooden mosque door now standing wide open, warm golden light pouring out across the stone courtyard at night, soft carpet glimpsed inside, welcoming and calm, no people, no writing."
+   "istem": "A large Ottoman mosque at night seen from afar, warm strings of lights glowing between its minarets as plain points of light, a thin crescent moon above, deep blue sky, calm rooftops below, no people, no writing."
   },
   {
    "cumle": [
     "s18"
    ],
-   "istem": "An open Quran resting on a carved wooden stand seen from a distance at a low angle, its pages only a soft blur of light, a candle-like oil lamp beside it, prayer beads on a prayer rug, dark quiet room, no legible text."
+   "istem": "A quiet stone mosque courtyard at night with an empty ablution fountain, still water reflecting warm lantern light, tall arches in soft shadow, deep blue sky, serene, no people, no inscriptions."
+  },
+  {
+   "cumle": [
+    "s18a"
+   ],
+   "istem": "A dim corner where a few blank crumpled sheets of paper lie in cold shadow on the left, while on the right a brass oil lamp burns warmly beside wooden prayer beads on a clean wooden table, clear contrast of dark and warm light, no writing, no people."
   },
   {
    "cumle": [
     "s19"
    ],
-   "istem": "A quiet room before dawn, a prayer rug laid on the floor facing a window, wooden prayer beads resting on it, a small oil lamp burning low, first pale blue light in the sky outside, no people, no text."
+   "istem": "Interior of an empty mosque at night, rows of hanging glass oil lamps glowing warmly above deep red carpets, tall arched windows showing dark blue sky, serene and still, no people, no calligraphy, no writing."
   },
   {
-   "kart": "alinti",
    "cumle": [
-    "s20"
+    "s21"
    ],
-   "metin": "Kolaylaştırın, zorlaştırmayın; müjdeleyin, nefret ettirmeyin.",
-   "kaynak": "Buhârî 69"
+   "istem": "A prayer rug laid on the floor of a quiet dark room facing a window, an open Quran on a carved wooden stand seen from a distance with its pages only a soft blur of light, a small oil lamp beside it, no legible text, no people."
+  },
+  {
+   "cumle": [
+    "s22"
+   ],
+   "istem": "Close view of wooden prayer beads resting on a prayer rug in warm lamplight, each bead softly lit, the dark room falling away behind, peaceful, no text, no people."
+  },
+  {
+   "cumle": [
+    "s23"
+   ],
+   "istem": "A window open to a calm night sky full of stars above a softly lit mosque dome in the distance, a clay oil lamp glowing on the sill, a gauze curtain barely moving, peaceful, no people, no text."
+  },
+  {
+   "cumle": [
+    "s24"
+   ],
+   "hareket": "uzaklas",
+   "istem": "A row of small clay oil lamps burning in a line along an old stone wall at night, leading the eye toward a softly lit mosque on the horizon under a deep blue sky, calm and warm, no people, no writing."
   },
   {
    "kart": "son",

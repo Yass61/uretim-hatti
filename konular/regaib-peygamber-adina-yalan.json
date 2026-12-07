@@ -49,7 +49,33 @@
    "etiket": "TDV İA «Receb»",
    "kunye": "Hacı Mehmet Günay, \"Receb\", TDV İslâm Ansiklopedisi, c. 34, s. 506-507, İstanbul 2007. https://islamansiklopedisi.org.tr/receb (erişim 07.12.2026)",
    "ozet": "Receb'in faziletine ve özel ibadetlere dair rivayetlerin çoğunu hadis âlimleri uydurma, birçoğunu zayıf bulmuştur. Regaib adlandırması ve Regaib namazı rivayetlerinin mevzû (uydurma) olduğunda hadis âlimleri birleşir. Bununla birlikte İbnü's-Salâh ve Ali el-Kârî o geceyi ibadet, namaz, zikir ve hayırla geçirmeyi faydalı görür."
+  },
+  {
+   "etiket": "Y. Şenol, «Recep Ayı Hakkında Uydurulmuş Hadisler»",
+   "kunye": "Yahya Şenol, \"Recep Ayı Hakkında Uydurulmuş Hadisler\", tetkik Muhammed Şahin, Riyad 1429/2008. https://d1.islamhouse.com/data/tr/ih_articles/tk_False_Hadeeths_of_Month_Of_Rajab.pdf (erişim 07.12.2026)",
+   "ozet": "\"Receb Allah'ın ayı, Şaban benim ayım, Ramazan ümmetimin ayı\" diye başlayıp birkaç günlük oruca sayılı sevaplar vaat eden uzun rivayet ve benzerleri: Suyûtî (el-Leâli 2/97-99) ve Şevkânî (el-Fevâid s. 100-101) uydurma sayar; râvilerden en-Nakkâş uydurmakla suçlanır, el-Kisâî tanınmaz. Belgede İbnü'l-Cevzî'nin adı geçmez."
+  },
+  {
+   "etiket": "M. Yılmaz, ÇÜİFD 6/2 (2006)",
+   "kunye": "Muhammet Yılmaz, \"Muayyen Zamanlarda Kılınması Tavsiye Edilen Nafile Namazlar ve Bu Namazlara Kaynaklık Eden Rivayetler\", Çukurova Üniversitesi İlahiyat Fakültesi Dergisi 6/2 (2006), s. 63-99. (erişim 07.12.2026)",
+   "ozet": "İbnü'l-Cevzî Regaib namazı rivayeti için muhaddislerin ittifakıyla uydurma der (Mevzûât 2/46-47); Irâkî, İbn Hacer ve Zehebî aynı yöndedir. Videoda etiket olarak kullanılmadı, 3. cümlenin ek dayanağıdır."
+  },
+  {
+   "etiket": "Buhârî 4662",
+   "ozet": "Ebû Bekre: yıl on iki aydır, dördü haram aydır; üçü peş peşe, dördüncüsü Cumâdâ ile Şaban arasındaki Receb.",
+   "veri": "hadis/bukhari no 4662; Tevbe 36"
+  },
+  {
+   "etiket": "Buhârî 6306 · Buhârî 6405",
+   "ozet": "Seyyidü'l-istiğfar (Şeddâd b. Evs); günde yüz kez 'Sübhânallâhi ve bihamdihî' diyenin hataları bağışlanır (Ebû Hüreyre).",
+   "veri": "hadis/bukhari no 6306, 6405"
+  },
+  {
+   "etiket": "Buhârî 1969",
+   "ozet": "Âişe: Peygamberimiz Ramazan dışında en çok Şaban'da oruç tutardı. Revizyon 2'de süre için videodan çıkarıldı.",
+   "veri": "hadis/bukhari no 1969"
   }
  ],
- "not": "Özetler kendi cümlelerimizdir; hadisler kaynak-kutuphanesi verisinden, TDV maddeleri 07.12.2026'da çevrimiçi okunarak doğrulandı. Amaçlara dair cümleler (beğeni, takipçi) kaynak iddiası değil, tefekkür cümlesidir."
+ "not": "Özetler kendi cümlelerimizdir; hadisler kaynak-kutuphanesi verisinden, TDV maddeleri 07.12.2026'da çevrimiçi okunarak doğrulandı. Amaçlara dair cümleler (beğeni, takipçi) kaynak iddiası değil, tefekkür cümlesidir. Revizyon 2 (07.12.2026): akış konular/regaib-revizyon.md'ye göre yeniden kuruldu; TDV «Receb» duayı zayıf ama Receb rivayetlerinin en güvenilenlerinden sayar; haram aylarda amellerin karşılığının büyüklüğü genel kabuldür.",
+ "revizyon": 2
 }
