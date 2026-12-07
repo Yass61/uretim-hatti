@@ -1,0 +1,141 @@
+{
+ "_not": "«Nafile ve zikir» serisi (Cumartesi, üç aylar boyunca: 12.12.2026–06.03.2027). İlkeler: konular/nafile-zikir-ilkeleri.md. Derece her bölümde söylenir; zayıfın nedeni bir cümleyle açıklanır.",
+ "konular": [
+  {
+   "slug": "nafile-ile-yaklasmak",
+   "baslik": "Nafile neden var?",
+   "oz": "Kudsî hadis: kul farzlarla, sonra nafilelerle yaklaşır; Allah onu sever, gören gözü olur.",
+   "kaynak": "Buhârî 6502 (sahih)",
+   "uygulama": "Farz önce; nafile sevgiyi derinleştirir.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "az-ama-devamli",
+   "baslik": "Az ama devamlı",
+   "oz": "Amellerin Allah'a en sevgilisi az da olsa devamlı olanı.",
+   "kaynak": "Buhârî 6464 (sahih)",
+   "uygulama": "Hz. Âişe'nin anlatımıyla Peygamber'in ameli devamlıydı.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "abdullah-b-amr-keske",
+   "baslik": "'Keşke ruhsatı kabul etseydim'",
+   "oz": "Abdullah b. Amr her gün oruç, her gece namaz ister; Peygamber Dâvûd orucunu önerir; yaşlanınca pişman olur.",
+   "kaynak": "Buhârî 1975 (sahih)",
+   "uygulama": "Dengenin önemi; nefsin hakkı.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "bilalin-iki-rekati",
+   "baslik": "Bilâl'in ayak sesleri",
+   "oz": "Abdest aldıkça iki rekât kılan Bilâl'in ayak sesleri cennette duyulur.",
+   "kaynak": "Buhârî 1149 (sahih)",
+   "uygulama": "Küçük ama devamlı bir alışkanlık.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "on-iki-rekat",
+   "baslik": "Cennette bir ev: on iki rekât sünnet",
+   "oz": "Günde farzlarla birlikte kılınan on iki rekât sünnet için cennette ev.",
+   "kaynak": "Tirmizî 415 (Tirmizî: hasen sahih); Müslim, Salâtü'l-müsâfirîn",
+   "uygulama": "Ümmü Habîbe: 'Bunu duyduktan sonra hiç bırakmadım.'",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ebu-hureyreye-uc-tavsiye",
+   "baslik": "Ebû Hüreyre'ye üç tavsiye",
+   "oz": "Her aydan üç gün oruç, iki rekât kuşluk, uyumadan vitir.",
+   "kaynak": "Buhârî 1981 (sahih)",
+   "uygulama": "Ebû Hüreyre'nin evinde gece üçe bölünürdü (Buhârî 5441).",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "tesbih-namazi",
+   "baslik": "Tesbih namazı: derecesi tartışmalı bir hadis",
+   "oz": "Abbas'a öğretilen tesbih namazı; Tirmizî 'garib' der, âlimler arasında sahih/hasen diyen de zayıf diyen de var. Neden tartışmalı, nasıl amel edilir?",
+   "kaynak": "Tirmizî 482 (Tirmizî: garib); Ebû Dâvûd 1297",
+   "uygulama": "Zayıf hadisle amelin şartları burada anlatılır.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "pazartesi-persembe",
+   "baslik": "Ameller pazartesi ve perşembe arz edilir",
+   "oz": "'Amelimin oruçlu iken arz edilmesini severim.'",
+   "kaynak": "Tirmizî 747 (Tirmizî: hasen garib)",
+   "uygulama": "Hasen ne demek, garib ne demek: bir cümleyle.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "israk-hac-umre",
+   "baslik": "Sabahtan güneş doğana kadar zikir: 'tam hac ve umre'",
+   "oz": "Sabahı cemaatle kılıp güneş doğana dek zikreden sonra iki rekât kılana tam hac ve umre sevabı.",
+   "kaynak": "Tirmizî 586 (Tirmizî: hasen garib; ravi Ebû Zılâl orta derecede)",
+   "uygulama": "Bu hadisle nasıl amel edilir: ihtiyatla, umarak.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "berat-gunduz-orucu",
+   "baslik": "'Şaban'ın yarısının gündüzünü oruçla geçirin' neden çok zayıf?",
+   "oz": "İbn Mâce 1388: ravi İbn Ebî Sebre için Ahmed ve İbn Maîn 'hadis uydururdu' der; böyle rivayetle amel edilmez. Şaban'da oruç ise sahihtir (Buhârî 1969).",
+   "kaynak": "İbn Mâce 1388; Buhârî 1969",
+   "uygulama": "Zayıf ile çok zayıf arasındaki fark.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "zikreden-diri",
+   "baslik": "Zikreden diri, etmeyen ölü",
+   "oz": "Rabbini anan ile anmayanın farkı diri ile ölü gibidir.",
+   "kaynak": "Buhârî 6407 (sahih)",
+   "uygulama": "Kalbin diriliği.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "icinden-anarsa",
+   "baslik": "Beni içinden anarsa",
+   "oz": "Kudsî: 'Kulum beni içinden anarsa ben de onu kendi katımda anarım; bir toplulukta anarsa daha hayırlı bir toplulukta anarım.'",
+   "kaynak": "Buhârî 7405 (sahih); A'râf 205",
+   "uygulama": "Kalpten zikir.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "dil-ve-kalp-zikri",
+   "baslik": "Dil zikri mi kalp zikri mi?",
+   "oz": "Kuşeyrî: zikir ikidir; dil zikri kalbin devamlı zikrine götürür; ikisi birlikteyse kemal. Dekkāk: zikir velâyetin menşurudur.",
+   "kaynak": "Kuşeyrî, Risâle, Zikir bâbı",
+   "uygulama": "Tasavvuf büyüklerinin zikri.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "zikrin-efdali",
+   "baslik": "Zikrin en faziletlisi: Lâ ilâhe illallah",
+   "oz": "Zikrin en faziletlisi lâ ilâhe illallah, duanın en faziletlisi elhamdülillah.",
+   "kaynak": "Tirmizî 3383 (Tirmizî: hasen garib)",
+   "uygulama": "Kelime-i tevhidin kalpteki karşılığı.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ameller-en-hayirlisi-zikir",
+   "baslik": "Altın gümüş dağıtmaktan hayırlı",
+   "oz": "Amellerin en hayırlısı, dereceleri en çok yükselteni: Allah'ı zikretmek.",
+   "kaynak": "Tirmizî 3377 (Tirmizî'nin notu okunacak)",
+   "uygulama": "Muâz b. Cebel'in sözü aynı rivayette.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "kalp-bir-et-parcasi",
+   "baslik": "Bedende bir et parçası",
+   "oz": "Kalp düzelirse beden düzelir.",
+   "kaynak": "Buhârî 52 (sahih)",
+   "uygulama": "Nafile ve zikrin hedefi kalptir.",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "selefin-gece-namazi",
+   "baslik": "Selef geceyi nasıl ihya ederdi?",
+   "oz": "Kûtü'l-Kulûb'un gece namazı ve vird bölümleri: gecenin bölümlenmesi, kalkanların halleri.",
+   "kaynak": "Ebû Tâlib el-Mekkî, Kûtü'l-Kulûb (Fasıl 14-15)",
+   "uygulama": "Allah dostlarının uygulaması; abartı ve uydurma tarif ayıklanır.",
+   "durum": "bekliyor"
+  }
+ ]
+}

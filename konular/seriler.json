@@ -6,10 +6,7 @@
   "Carsamba": "sahabe-ayet",
   "Persembe": "veli-hikmet",
   "Cuma": "karusel",
-  "Cumartesi": [
-   "siyer",
-   "peygamberler"
-  ],
+  "Cumartesi": "nafile-zikir",
   "Pazar": "ayet-tefsir"
  },
  "seriler": {
@@ -123,6 +120,26 @@
     "hadis",
     "tasavvuf"
    ]
+  },
+  "nafile-zikir": {
+   "ad": "Nafile ve zikir",
+   "tilavet": "varsa",
+   "kaynaklar": [
+    "hadis",
+    "kuseyri-risale",
+    "kutul-kulub",
+    "ihya",
+    "hilye"
+   ],
+   "havuz": "konular/nafile-zikir-havuz.json",
+   "ilkeler": "konular/nafile-zikir-ilkeleri.md",
+   "etiketler": [
+    "zikir",
+    "nafile",
+    "hadis",
+    "ucaylar",
+    "zaviye"
+   ]
   }
  },
  "ertelenen": {
@@ -134,5 +151,6 @@
   "tasavvuf",
   "hadis",
   "maneviyat"
- ]
+ ],
+ "takvim_notu": "Cumartesi üç aylar boyunca (06.03.2027'ye kadar) «Nafile ve zikir»; sonra peygamberler/siyer dönüşümüne döner."
 }
