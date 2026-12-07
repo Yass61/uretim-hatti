@@ -7,6 +7,9 @@ Haftada 1 (Cuma yayını). Video değil; Instagram'da kaydırılan 5-8 sayfa. Am
 2. **Sahabe hayatından günlük örnek**: bir olay → bugünkü hayatımızla (iş, komşuluk, aile, para, öfke) somut bağ.
 KONU: konular/karusel-havuz.json'daki durumu "bekliyor" olan İLK konuyu al (sıra Yasin'in onayıyladır), bitince durum="kullanildi" yap. Havuzdaki kaynak etiketini kütüphanede (hadis/<kitap>.jsonl.gz; 'veride no' ile bul) Arapça ve Türkçe metinden yeniden oku; standart numarayı doğrula. Havuz biterse aynı ölçütle yeni konu seç ve son mesajda «karusel havuzu bitti» de. Geçmiş videolarla tekrar etme.
 
+## ÖNCE TAKVİME BAK
+Haftalık konuyu seçmeden önce konular/mubarek-gunler.json'da "tur":"karusel", durumu "bekliyor" ve tarihi bu haftanın Cuması olan konu varsa BU HAFTA onu yaz (havuzdaki sıra bekler). «Paylaşmadan önce» sayfaları: her uydurma/zayıf rivayet ayrı sayfa (duzeltme türü: yanlis = dolaşan mesajın kısa özeti, dogru = «UYDURMA» ya da «ZAYIF» + kimin hükmü + sahih karşılığı), kaynaklar WebFetch/kütüphane ile doğrulanır; kandil ve ibadet küçümsenmez. Yazınca durum="yazildi".
+
 ## Mübarek gün sayfası (tur=mubarek)
 Konu havuzdaki "oz" ve "kaynak"tır. Akış: kapak → günün/ayın sahih fazileti (1 metin sayfası, kaynaklı) → her zikir ya da ibadet için bir sayfa (alinti: Türkçe okunuş + kısa anlam; kaynak etiketi) → «uydurma tarifler yerine bunlar» notu (sakin, kimseyi suçlamadan) → kapanış. Her hadisi kütüphanede (hadis/<kitap>.jsonl.gz) aç ve doğrula. Kandil ve ibadet küçümsenmez.
 

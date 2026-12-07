@@ -1,5 +1,5 @@
 {
- "_not": "Mübarek gün ve geceler takvimi (Diyanet 2026-2027 dinî günler takvimi). Yasin 07.12.2026: «Üç aylara giriyoruz; önemli günlerde nasıl ibadet etmeli, hangi zikirler, sahih kaynaklardan anlatıp doğrusunu göstermeliyiz.» Her konu o gün öğlen ek (ikinci) video olarak yayınlanır (yayin_zamani). İLKE: geceler haktır, ibadeti küçümseme; yalnız sahih/hasen rivayet ve âlimlerin değerlendirmesi; uydurma rekât tarifleri ve abartılı sevaplar verilmez; zayıf rivayet varsa açıkça 'zayıf' denir. Yazar: haftalık senaryo yazarı, o haftaya düşen konuyu ek bölüm olarak yazar.",
+ "_not": "Mübarek gün ve geceler takvimi (Diyanet 2026-2027 dinî günler takvimi). Yasin 07.12.2026: «Üç aylara giriyoruz; önemli günlerde nasıl ibadet etmeli, hangi zikirler, sahih kaynaklardan anlatıp doğrusunu göstermeliyiz.» Her konu o gün öğlen ek (ikinci) video olarak yayınlanır (yayin_zamani). İLKE: geceler haktır, ibadeti küçümseme; yalnız sahih/hasen rivayet ve âlimlerin değerlendirmesi; uydurma rekât tarifleri ve abartılı sevaplar verilmez; zayıf rivayet varsa açıkça 'zayıf' denir. Yazar: haftalık senaryo yazarı, o haftaya düşen konuyu ek bölüm olarak yazar. UYDURMA TAKİBİ (Yasin 07.12.2026: «yalan/uydurma hadislerle ilgili durumları izlemeliyiz»): her mübarek günden önceki Cuma kaydırmalı sayfası «Paylaşmadan önce» olur: o gün için dolaşan uydurma ve zayıf rivayetler (her biri UYDURMA/ZAYIF damgasıyla, kimin hükmü olduğu ve kaynağıyla) + sahih karşılığı.",
  "konular": [
   {
    "tarih": "2026-12-10",
@@ -68,6 +68,42 @@
    "baslik": "Kadir gecesinin duası",
    "oz": "Hz. Âişe sorar: 'Kadir gecesini bilirsem ne diyeyim?' Cevap: 'Allâhümme inneke afüvvün tühibbü'l-afve fa'fu annî' (Tirmizî 3513). Afv: günahı silmek, iz bırakmamak. Bin aydan hayırlı gece (Kadir 3).",
    "kaynak": "Tirmizî 3513; Kadir 1-5",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-01-01",
+   "gun": "Mi'rac öncesi Cuma",
+   "tur": "karusel",
+   "baslik": "Paylaşmadan önce: Mi'rac mesajları",
+   "oz": "Mi'rac gecesine özel namaz ve sayılı sevap vaatleri; gecenin tarihinin ihtilaflı olduğu (TDV İA 'Mi'rac'); sahih karşılığı: namaz, Bakara son ayetleri.",
+   "kaynak": "TDV İA 'Mi'rac', 'Receb'; Buhârî 3887",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-01-22",
+   "gun": "Berat Kandili (Cuma)",
+   "tur": "karusel",
+   "baslik": "Paylaşmadan önce: Berat mesajları",
+   "oz": "Berat gecesine özel yüz rekât (salâtü'l-elfiyye) vb. uydurmalar; 'gündüzünü oruçla geçirin' rivayeti çok zayıf (İbn Mâce 1388; ravi uydurmakla itham); kin tutanın bağışlanmadığı rivayeti (İbn Mâce 1390) ve sahih Şaban orucu (Buhârî 1969).",
+   "kaynak": "TDV İA 'Berat Gecesi'; İbn Mâce 1388, 1390; Buhârî 1969",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-02-05",
+   "gun": "Ramazan öncesi Cuma",
+   "tur": "karusel",
+   "baslik": "Paylaşmadan önce: Ramazan mesajları",
+   "oz": "Ramazan'ın günlerine/teravih gecelerine özel sevap listeleri gibi yaygın uydurmalar; sahih karşılığı: Buhârî 2014 ve 37-38.",
+   "kaynak": "Buhârî 2014; mevzûât kaynakları (WebFetch ile doğrula)",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-02-26",
+   "gun": "Son on gece öncesi Cuma",
+   "tur": "karusel",
+   "baslik": "Paylaşmadan önce: Kadir gecesi mesajları",
+   "oz": "Kadir gecesine özel rekât tarifleri ve 'şu duayı okuyan bin yıllık…' vaatleri; sahih: Buhârî 2017, Tirmizî 3513.",
+   "kaynak": "Buhârî 2017; Tirmizî 3513",
    "durum": "bekliyor"
   }
  ]
