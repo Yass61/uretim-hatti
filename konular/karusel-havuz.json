@@ -1,5 +1,5 @@
 {
- "_not": "Kaydırmalı sayfa (Cuma) konu havuzu. Yasin 07.12.2026'da istedi; kaynaklar uretim kütüphanesinde (Yass61/kaynak-kutuphanesi/hadis) bulunup okundu. Yazar sırayla alır; kullanılanı durum=kullanildi yapar. 'veride no' kütüphanedeki hadis dosyasının numarasıdır; ekrana standart numara yazılır, yazar Arapça metinden yeniden doğrular.",
+ "_not": "Kaydırmalı sayfa (Cuma) konu havuzu. Yasin 07.12.2026'da istedi; kaynaklar uretim kütüphanesinde (Yass61/kaynak-kutuphanesi/hadis) bulunup okundu. Yazar sırayla alır; kullanılanı durum=kullanildi yapar. 'veride no' kütüphanedeki hadis dosyasının numarasıdır; ekrana standart numara yazılır, yazar Arapça metinden yeniden doğrular. 07.12: ayet-tefsir sayfaları (tur=ayet-tefsir) hadis/sahabe konularıyla dönüşümlü dizildi.",
  "elenen": [
   {
    "konu": "Deveni bağla, sonra tevekkül et",
@@ -33,12 +33,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-1-5",
+   "tur": "ayet-tefsir",
+   "ayet": "1:5",
+   "baslik": "'Yalnız Sana ibadet ederiz'",
+   "oz": "Önce Mâbûd'a, sonra ibadete bakmak; ibadeti 'benim amelim' değil, kul ile Allah arasındaki bağ olarak görmek.",
+   "kaynak": "Rûhu'l-Beyân, 1:5 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "ebu-zer-ve-kolesi",
    "tur": "ornek",
    "baslik": "Kölesine kendi giydiğini giydiren sahabi",
    "oz": "Ebu Zer bir adamı annesiyle ayıplar; uyarılınca kölesine kendi elbisesinin eşini giydirir.",
    "bugun": "Çalışanına, yardımcına, kuryeye nasıl konuşuyoruz?",
    "kaynak": "Buhârî, Îmân 30",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-26-89",
+   "tur": "ayet-tefsir",
+   "ayet": "26:89",
+   "baslik": "Selim kalp nedir?",
+   "oz": "İbn Atâ: kâinatın afetlerinin bulandıramadığı kalp.",
+   "kaynak": "Rûhu'l-Beyân, 26:89 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -51,12 +69,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-3-159",
+   "tur": "ayet-tefsir",
+   "ayet": "3:159",
+   "baslik": "'Katı kalpli olsaydın dağılırlardı'",
+   "oz": "Peygamber'e uyan bile katı söze dayanamazdı; yumuşak söz kalbe daha hızlı ulaşır.",
+   "kaynak": "Rûhu'l-Beyân, 3:159 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "abdurrahman-b-avf-carsi",
    "tur": "ornek",
    "baslik": "'Bana çarşının yolunu gösterin'",
    "oz": "Sa'd malının yarısını teklif eder; Abdurrahman teşekkür edip çarşıya gider, kendi emeğiyle kazanır.",
    "bugun": "İş ararken onur, yardımı kabul etmeden önce kendi emeği.",
    "kaynak": "Buhârî, Büyû' 2048-2049; Menâkıbü'l-Ensâr 3937",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-68-4",
+   "tur": "ayet-tefsir",
+   "ayet": "68:4",
+   "baslik": "'Sen yüce bir ahlâk üzeresin'",
+   "oz": "Peygamber'i görmeyen Kur'an'a baksın (Hz. Âişe: 'Ahlâkı Kur'an'dı').",
+   "kaynak": "Rûhu'l-Beyân, 68:4 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -69,12 +105,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-76-8",
+   "tur": "ayet-tefsir",
+   "ayet": "76:8",
+   "baslik": "Sevdiği hâlde yemeğini vermek",
+   "oz": "Bütün ibadetler iki şeyde toplanır: Allah'ın emrine itaat ve halka şefkat.",
+   "kaynak": "Rûhu'l-Beyân, 76:8 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "selman-ve-ebud-derda",
    "tur": "ornek",
    "baslik": "'Ailenin de senin üzerinde hakkı var'",
    "oz": "Selmân, gece gündüz ibadetten eşini ihmal eden Ebu'd-Derdâ'yı uyutur, yedirir; Hz. Peygamber 'Selmân doğru söyledi' der.",
    "bugun": "İbadet, iş, aile, uyku: her birinin hakkı.",
    "kaynak": "Buhârî, Savm 1968; Edeb 6139",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-18-28",
+   "tur": "ayet-tefsir",
+   "ayet": "18:28",
+   "baslik": "Sabah akşam Rabbine yalvaranlarla sabret",
+   "oz": "Zikrin kıymetini ancak büyükler bilir; zikir kalbin aynasının cilasıdır.",
+   "kaynak": "Rûhu'l-Beyân, 18:28 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -87,12 +141,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-29-69",
+   "tur": "ayet-tefsir",
+   "ayet": "29:69",
+   "baslik": "Yolu gösteren kim?",
+   "oz": "Hidayet iki türlü: Allah'ın verdiği tohum ve kulun çabasıyla gelen meyve; tohum önce gelir.",
+   "kaynak": "Rûhu'l-Beyân, 29:69 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "ummu-suleym-sabri",
    "tur": "ornek",
    "baslik": "Ümmü Süleym acı haberi nasıl verdi?",
    "oz": "Oğlu ölür; Ebu Talha'yı yorgun gelince yedirir, dinlendirir, sonra 'emanet geri alınırsa?' diye sorarak söyler.",
    "bugun": "Kötü haberi verirken karşıdakini düşünmek; sabır.",
    "kaynak": "Buhârî, Cenâiz 1301",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-17-26",
+   "tur": "ayet-tefsir",
+   "ayet": "17:26",
+   "baslik": "Nefsin de hakkı var",
+   "oz": "'Yakınına hakkını ver' ayetinin işareti: nefis kalbin yakınıdır; riyazette aşırılık onu bıktırır, taşıyacağı yükten düşürür.",
+   "kaynak": "Rûhu'l-Beyân, 17:26 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -105,12 +177,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-17-52",
+   "tur": "ayet-tefsir",
+   "ayet": "17:52",
+   "baslik": "Öldüğün an kıyametin kopmuştur",
+   "oz": "Ölen kişi cenneti, cehennemi, melekleri görür ve artık amel edemez; kendi kıyameti gelmiştir.",
+   "kaynak": "Rûhu'l-Beyân, 17:52 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "fatima-degirmen-tesbihat",
    "tur": "ornek",
    "baslik": "Yorgun bir kızın babasından istediği",
    "oz": "Hz. Fâtıma elleri değirmenden yara olunca hizmetçi ister; babası yatarken okunacak tesbihatı öğretir.",
    "bugun": "Ev yorgunluğu, ruhun dinlenmesi.",
    "kaynak": "Buhârî, Farzu'l-Humus 3113; Fezâil 3705",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-17-71",
+   "tur": "ayet-tefsir",
+   "ayet": "17:71",
+   "baslik": "Yolda ölen yolcu",
+   "oz": "Kemale ermeden ölen sadık sâlik, Kâbe yolunda ölen hacı gibidir: muradı ona gelir.",
+   "kaynak": "Rûhu'l-Beyân, 17:71 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -123,12 +213,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-17-77",
+   "tur": "ayet-tefsir",
+   "ayet": "17:77",
+   "baslik": "Seni Mevlâ'ya döndüren düşman",
+   "oz": "Büyükler: insanların hayrından, şerrinden kaçtığından çok kaç; şer bedenine, hayır kalbine dokunur. Seni Allah'a döndüren düşman, O'ndan alıkoyan dosttan hayırlıdır.",
+   "kaynak": "Rûhu'l-Beyân, 17:77 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "avf-b-malik-kamci",
    "tur": "ornek",
    "baslik": "Kamçısını bile kimseden istemedi",
    "oz": "Biatte 'insanlardan bir şey istemeyin' sözü verilir; bazıları devedeyken kamçısı düşse kimseye 'ver' demez.",
    "bugun": "Başkasına yük olmamak, küçük işlerde bile.",
    "kaynak": "Müslim, Zekât 1043 (veride no 2403)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-17-84",
+   "tur": "ayet-tefsir",
+   "ayet": "17:84",
+   "baslik": "Herkes kendi hâline göre amel eder",
+   "oz": "Ameller hâllerin delilidir: kendini hayırda bulan hamd etsin, şerde bulan iş elden çıkmadan dönsün.",
+   "kaynak": "Rûhu'l-Beyân, 17:84 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -141,12 +249,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-17-85",
+   "tur": "ayet-tefsir",
+   "ayet": "17:85",
+   "baslik": "Size ilimden az verildi",
+   "oz": "Velînin ilmi peygamber ilmine, peygamberlerinki Peygamberimizinkine, onunki Allah'ın ilmine göre denizden bir damla.",
+   "kaynak": "Rûhu'l-Beyân, 17:85 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "enes-of-demedi",
    "tur": "ornek",
    "baslik": "On yıl, bir kez bile 'öf' yok",
    "oz": "Enes on yıl hizmet eder; bir kez 'öf' ya da 'neden böyle yaptın' duymaz.",
    "bugun": "Çocuğa, çırağa, öğrenciye tahammül.",
    "kaynak": "Müslim, Fezâil 2309 (veride no 6011); 2328 (veride no 6050)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-18-18",
+   "tur": "ayet-tefsir",
+   "ayet": "18:18",
+   "baslik": "Sağa sola çevrilen uyuyanlar",
+   "oz": "Mürid, yıkayıcının önündeki ölü gibi kendini teslim etmeli; Ashâb-ı Kehf'i Allah çevirdi.",
+   "kaynak": "Rûhu'l-Beyân, 18:18 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -159,12 +285,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-18-26",
+   "tur": "ayet-tefsir",
+   "ayet": "18:26",
+   "baslik": "Ey kendi derdiyle dertlenen!",
+   "oz": "Büyüklerden: 'Nefsinin tedbirini bize bıraksan rahat ederdin.'",
+   "kaynak": "Rûhu'l-Beyân, 18:26 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "guclu-kimdir",
    "tur": "duzeltme",
    "baslik": "Gerçek güçlü kimdir?",
    "oz": "Güçlü olan güreşte yenen değil, öfkelendiğinde kendine hâkim olandır.",
    "bugun": "Trafikte, işte, evde öfke anı.",
    "kaynak": "Buhârî, Edeb 6114",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-18-45",
+   "tur": "ayet-tefsir",
+   "ayet": "18:45",
+   "baslik": "Kalp toprak, iman tohum",
+   "oz": "Dünya hayatı yağmur misali; Allah velîleri çiftçi gibi gönderir, iman ve tevhid tohumunu kalbe eker.",
+   "kaynak": "Rûhu'l-Beyân, 18:45 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -177,12 +321,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-18-79",
+   "tur": "ayet-tefsir",
+   "ayet": "18:79",
+   "baslik": "Gemicilerin karşılıksız iyiliği",
+   "oz": "Mûsâ ile Hızır'dan ücret almayan gemicilerin gemisini Allah zalimin elinden kurtardı: iyiliğin karşılığı.",
+   "kaynak": "Rûhu'l-Beyân, 18:79 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "sirri-otuz-yil-istigfar",
    "tur": "metin",
    "baslik": "Bir 'elhamdülillah' için 30 yıl istiğfar",
    "oz": "Bağdat'ta yangın; 'dükkânın kurtuldu' denince Sırrî 'elhamdülillah' der, yalnız kendini düşündüğü için 30 yıl pişman olur.",
    "bugun": "Kendi işimiz yolunda giderken başkasının kaybını unutmak.",
    "kaynak": "Kuşeyrî, Risâle (Sırrî es-Sakatî)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-18-110",
+   "tur": "ayet-tefsir",
+   "ayet": "18:110",
+   "baslik": "Rabbine ibadete kimseyi ortak koşma",
+   "oz": "Az riya da şirktir; amelin sahibi tek olmalı.",
+   "kaynak": "Rûhu'l-Beyân, 18:110 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -195,12 +357,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-20-7",
+   "tur": "ayet-tefsir",
+   "ayet": "20:7",
+   "baslik": "Sırrı ve daha gizliyi bilir",
+   "oz": "Sır kalp ile ruh arasındaki inceliktir; 'daha gizli' ruh ile Hak arasındaki.",
+   "kaynak": "Rûhu'l-Beyân, 20:7 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "rabia-tovbe-cevabi",
    "tur": "metin",
    "baslik": "Tövbe edersem kabul eder mi?",
    "oz": "Râbia: 'Hayır; O sana yönelirse sen tövbe edersin.' (Bakara 222 ile)",
    "bugun": "Tövbeyi ertelemek, rahmeti kendi gücüne bağlamak.",
    "kaynak": "Kuşeyrî, Risâle, Tevbe bâbı",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-20-18",
+   "tur": "ayet-tefsir",
+   "ayet": "20:18",
+   "baslik": "Mûsâ'nın asası",
+   "oz": "Asanın işareti: peygamberler insanlığın çobanıdır; nefsin aslanından ve şeytanın kurdundan korurlar.",
+   "kaynak": "Rûhu'l-Beyân, 20:18 tefsiri",
    "durum": "bekliyor"
   },
   {
@@ -213,12 +393,30 @@
    "durum": "bekliyor"
   },
   {
+   "slug": "ayet-20-82",
+   "tur": "ayet-tefsir",
+   "ayet": "20:82",
+   "baslik": "'Tövbe edip doğru yolda kalanı bağışlarım'",
+   "oz": "İbn Atâ: muhalefetten muvafakate dönmek ve orada kalmak, başka yol aramamak.",
+   "kaynak": "Rûhu'l-Beyân, 20:82 tefsiri",
+   "durum": "bekliyor"
+  },
+  {
    "slug": "hz-ali-ve-kolesi",
    "tur": "metin",
    "baslik": "Cevap vermeyen köle",
    "oz": "'Neden cevap vermedin?' 'Cezandan emindim, tembellik ettim.' Hz. Ali onu azat eder.",
    "bugun": "Yumuşaklığın kötüye kullanılmasına bile kızmamak.",
    "kaynak": "Kuşeyrî, Risâle, Hulk bâbı",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ayet-20-94",
+   "tur": "ayet-tefsir",
+   "ayet": "20:94",
+   "baslik": "'Ey annemin oğlu'",
+   "oz": "Hârûn öfkeli Mûsâ'ya 'annemin oğlu' der; büyükler: nübüvveti rahmetten verilmişti ve rahmet en çok annededir.",
+   "kaynak": "Rûhu'l-Beyân, 20:94 tefsiri",
    "durum": "bekliyor"
   },
   {

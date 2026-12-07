@@ -10,7 +10,7 @@
    "siyer",
    "peygamberler"
   ],
-  "Pazar": "veli-hikmet"
+  "Pazar": "ayet-tefsir"
  },
  "seriler": {
   "sahabe-ayet": {
@@ -62,6 +62,15 @@
     "sifa"
    ],
    "eklenecek": "Ömer Öngüt Efendi'nin siyer kitabı (bulunacak)"
+  },
+  "ayet-tefsir": {
+   "ad": "Bir ayet, bir tefsir",
+   "tilavet": true,
+   "kaynaklar": [
+    "ruhul-beyan",
+    "hadis"
+   ],
+   "havuz": "konular/ayet-tefsir-havuz.json"
   }
  },
  "ertelenen": {
