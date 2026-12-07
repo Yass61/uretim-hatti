@@ -1,0 +1,124 @@
+{
+ "_not": "Yasin 07.12.2026: «Sadece kıssa değil; ayetin tefsirinde hoş bölümleri alıp bir ayet bir tefsir gibi bölüm yapalım.» Rûhu'l-Beyân'dan doğrudan okunarak seçilen işâret/incelikler. Kaynak: Rûhu'l-Beyân, ilgili ayetin tefsiri (scripts/ara.py <ayet> --ayet --eser ruhul-beyan). Onay bekliyor.",
+ "adaylar": [
+  {
+   "ayet": "13:28",
+   "baslik": "Kalpler neyle huzur bulur?",
+   "oz": "Bursevî kalbin hallerini ayırır: katı kalp dünyayla, unutan mümin kalbi zikirle, peygamber ve velîlerin kalbi doğrudan Allah'la huzur bulur. Zikir kalbin cilasıdır.",
+   "kaynak": "Rûhu'l-Beyân, 13:28 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "94:5",
+   "baslik": "Zorlukla beraber kolaylık",
+   "oz": "'Sonra' değil 'beraber': İbnü'l-Arabî'ye göre kolaylık zorluğun içine karışmıştır. Zorluk belirli (el-usr), kolaylık belirsiz: dünya zorluk yurdudur, kolaylık sürprizdir.",
+   "kaynak": "Rûhu'l-Beyân, 94:5 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "2:260",
+   "baslik": "İbrâhim'in dört kuşu",
+   "oz": "Kuşeyrî'den: tavus süs, karga uzun emel, horoz şehvet, ördek hırs. Nefsini mücahedeyle kesmeyenin kalbi dirilmez.",
+   "kaynak": "Rûhu'l-Beyân, 2:260 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "28:24",
+   "baslik": "'Rabbim, bana indireceğin her hayra muhtacım'",
+   "oz": "Mûsâ yolda aç ve yalnızken bunu ister; yıllar sonra 'kendini bana göster' der (A'râf 143). Talep büyür. İbn Atâ: bu istek değil, kulun Rabbine muhtaçlığının itirafıdır.",
+   "kaynak": "Rûhu'l-Beyân, 28:24 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "20:12",
+   "baslik": "'Ayakkabılarını çıkar'",
+   "oz": "Bursevî: iki nalın dünya ve ahiret; ya da eş, çocuk, geçim düşüncesi. 'Kalbini her şeyden soyup gel.'",
+   "kaynak": "Rûhu'l-Beyân, 20:12 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "21:83",
+   "baslik": "Eyyûb neden dua etmekte geç kaldı?",
+   "oz": "Eşi 'dua etsen' der; 'Rahat günlerimiz kaç yıl sürdü?' 'Seksen.' 'Belam o kadar sürmeden istemeye utanırım.'",
+   "kaynak": "Rûhu'l-Beyân, 21:83 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "65:3",
+   "baslik": "Takvâ ile çıkış yolu: peygamberler neden fakirdi?",
+   "oz": "Darlık da rızık da hem dünyevî hem manevîdir. Bursevî: temiz kalplilere manevî rızık bol verilir; dıştaki fakirlik içteki zenginliğe denk düşsün diye.",
+   "kaynak": "Rûhu'l-Beyân, 65:3 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "29:69",
+   "baslik": "'Bizim yolumuzda çabalayanlara yollarımızı gösteririz'",
+   "oz": "Hidayet iki türlü: Allah'ın verdiği tohum ve kulun çabasıyla gelen meyve. Tohum önce gelir. İbn Mübârek: mücahede hizmetin edebidir.",
+   "kaynak": "Rûhu'l-Beyân, 29:69 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "5:54",
+   "baslik": "Bir ömür mü, bir an mı?",
+   "oz": "Kimi yolu yetmiş yılda, kimi bir yılda, kimi bir anda alır. Firavun'un sihirbazları bir anda: 'Âlemlerin Rabbine iman ettik.'",
+   "kaynak": "Rûhu'l-Beyân, 5:54 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "24:35",
+   "baslik": "Nûr ayeti: nur dört türlüdür",
+   "oz": "Güneş nuru gösterir ama görmez; göz nuru gösterir ve görür; akıl nuru görünmeyeni gösterir; Hakk'ın nuru yoktan var eder.",
+   "kaynak": "Rûhu'l-Beyân, 24:35 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "1:5",
+   "baslik": "'Yalnız Sana ibadet ederiz'",
+   "oz": "Önce Mâbûd'a, sonra ibadete bakmak: ibadeti 'benim amelim' diye değil, Allah ile kul arasındaki bir bağ olarak görmek.",
+   "kaynak": "Rûhu'l-Beyân, 1:5 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "26:89",
+   "baslik": "Selim kalp nedir?",
+   "oz": "İbn Atâ: kâinatın afetlerinin bulandıramadığı kalp. Bâyezîd'in yolculuğu: çölleri, melekûtu geçip Melik'e varmak.",
+   "kaynak": "Rûhu'l-Beyân, 26:89 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "3:159",
+   "baslik": "'Katı kalpli olsaydın dağılırlardı'",
+   "oz": "Peygamber'e uyan bile katı söze dayanamazdı; yumuşak söz kalbe daha hızlı ulaşır. Musa'ya da Firavun'a yumuşak söz söyle denmişti.",
+   "kaynak": "Rûhu'l-Beyân, 3:159 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "68:4",
+   "baslik": "'Sen yüce bir ahlâk üzeresin'",
+   "oz": "Büyükler: Peygamber'i görmeyen Kur'an'a baksın (Hz. Âişe: 'Ahlâkı Kur'an'dı'). Bursevî: Azîm'in mazharı olduğu için ahlâkı azîmdir.",
+   "kaynak": "Rûhu'l-Beyân, 68:4 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "39:53",
+   "baslik": "'Rahmetimden ümit kesmeyin'",
+   "oz": "Ümitsizlik, kişide fıtrat nurunun söndüğünün işaretidir; içinde ışık kalan kul, gazabı geçen rahmetin izini mutlaka sezer.",
+   "kaynak": "Rûhu'l-Beyân, 39:53 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "76:8",
+   "baslik": "Sevdiği hâlde yemeğini yoksula vermek",
+   "oz": "Bütün ibadetler iki şeyde toplanır: Allah'ın emrine itaat (adağı yerine getirmek) ve halka şefkat (yemek yedirmek).",
+   "kaynak": "Rûhu'l-Beyân, 76:8 tefsiri",
+   "durum": "aday"
+  },
+  {
+   "ayet": "18:28",
+   "baslik": "Sabah akşam Rabbine yalvaranlarla sabret",
+   "oz": "Fakir sahabeyi meclisten uzaklaştırmama emri; zikrin kıymetini ancak büyükler bilir. Zikir kalbin aynasının cilasıdır.",
+   "kaynak": "Rûhu'l-Beyân, 18:28 tefsiri",
+   "durum": "aday"
+  }
+ ]
+}
