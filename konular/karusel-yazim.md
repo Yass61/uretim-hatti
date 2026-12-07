@@ -7,6 +7,9 @@ Haftada 1 (Cuma yayını). Video değil; Instagram'da kaydırılan 5-8 sayfa. Am
 2. **Sahabe hayatından günlük örnek**: bir olay → bugünkü hayatımızla (iş, komşuluk, aile, para, öfke) somut bağ.
 KONU: konular/karusel-havuz.json'daki durumu "bekliyor" olan İLK konuyu al (sıra Yasin'in onayıyladır), bitince durum="kullanildi" yap. Havuzdaki kaynak etiketini kütüphanede (hadis/<kitap>.jsonl.gz; 'veride no' ile bul) Arapça ve Türkçe metinden yeniden oku; standart numarayı doğrula. Havuz biterse aynı ölçütle yeni konu seç ve son mesajda «karusel havuzu bitti» de. Geçmiş videolarla tekrar etme.
 
+## Mübarek gün sayfası (tur=mubarek)
+Konu havuzdaki "oz" ve "kaynak"tır. Akış: kapak → günün/ayın sahih fazileti (1 metin sayfası, kaynaklı) → her zikir ya da ibadet için bir sayfa (alinti: Türkçe okunuş + kısa anlam; kaynak etiketi) → «uydurma tarifler yerine bunlar» notu (sakin, kimseyi suçlamadan) → kapanış. Her hadisi kütüphanede (hadis/<kitap>.jsonl.gz) aç ve doğrula. Kandil ve ibadet küçümsenmez.
+
 ## Ayet-tefsir sayfası (tur=ayet-tefsir)
 Akış: kapak (soru ya da ayetten çarpıcı söz) → ayet sayfası (Arapça + meal, kuran/kuran.jsonl.gz'den birebir) → ayetin açık anlamı (1 metin sayfası) → Rûhu'l-Beyân'daki incelik (1-2 metin/alıntı sayfası; «Bursevî», «İbn Atâ», «büyükler» diye sahibini an) → «Bugün bizim hayatımızda» → kapanış. Kaynak: scripts/ara.py <ayet> --ayet --eser ruhul-beyan ile tefsiri oku; incelik metinde birebir olmalı. Derinlik kuralındaki öncesi/sonrası şartı bu türde aranmaz; yerine ayetin bağlamı ve inceliğin bugüne anlamı yeter.
 
