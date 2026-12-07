@@ -5,7 +5,7 @@ Haftada 1 (Cuma yayını). Video değil; Instagram'da kaydırılan 5-8 sayfa. Am
 ## Konu türleri (dönüşümlü)
 1. **Az bilinen ya da yanlış bilinen bilgiyi düzeltmek** (örn. «Hz. X şöyledir diye bilinir; kaynaklarda şöyle geçer»).
 2. **Sahabe hayatından günlük örnek**: bir olay → bugünkü hayatımızla (iş, komşuluk, aile, para, öfke) somut bağ.
-Her hafta kuyruktaki konulara (konular/havuz.json, sahabe kuyruğu) ve geçmiş karuseller ile videolara bak; tekrar etme.
+KONU: konular/karusel-havuz.json'daki durumu "bekliyor" olan İLK konuyu al (sıra Yasin'in onayıyladır), bitince durum="kullanildi" yap. Havuzdaki kaynak etiketini kütüphanede (hadis/<kitap>.jsonl.gz; 'veride no' ile bul) Arapça ve Türkçe metinden yeniden oku; standart numarayı doğrula. Havuz biterse aynı ölçütle yeni konu seç ve son mesajda «karusel havuzu bitti» de. Geçmiş videolarla tekrar etme.
 
 ## Kaynak kuralı (video ile aynı)
 Her bilgi sayfası kaynak etiketi taşır (ör. «Buhârî, Megâzî 4418»). Kaynak-kütüphanesinde (Yass61/kaynak-kutuphanesi) ve Kur'an verisinde bulamadığın hiçbir ayrıntıyı yazma. Zayıf/uydurma rivayet yok. Emin olmadığın yerde «rivayet edilir» de, ama kaynağını yaz.

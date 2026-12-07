@@ -1,0 +1,164 @@
+{
+ "_not": "Kaydırmalı sayfa (Cuma) konu havuzu. Yasin 07.12.2026'da istedi; kaynaklar uretim kütüphanesinde (Yass61/kaynak-kutuphanesi/hadis) bulunup okundu. Yazar sırayla alır; kullanılanı durum=kullanildi yapar. 'veride no' kütüphanedeki hadis dosyasının numarasıdır; ekrana standart numara yazılır, yazar Arapça metinden yeniden doğrular.",
+ "elenen": [
+  {
+   "konu": "Deveni bağla, sonra tevekkül et",
+   "neden": "Tirmizî 2517'nin kendi notunda 'garib', Yahyâ'dan 'münker' kaydı var; zayıf rivayet kullanılmaz."
+  }
+ ],
+ "konular": [
+  {
+   "slug": "hanzala-dindar-gulmez-mi",
+   "tur": "duzeltme",
+   "baslik": "Dindar insan hiç gülmez mi?",
+   "oz": "Hanzala 'münafık oldum' sanır; Hz. Peygamber 'bir saat şöyle, bir saat böyle' diye cevap verir.",
+   "bugun": "Evde çocuklarla gülmek, eşle şakalaşmak imanı eksiltmez.",
+   "kaynak": "Müslim, Tevbe 2750 (veride no 6966-6967)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ebu-zer-ve-kolesi",
+   "tur": "ornek",
+   "baslik": "Kölesine kendi giydiğini giydiren sahabi",
+   "oz": "Ebu Zer bir adamı annesiyle ayıplar; uyarılınca kölesine kendi elbisesinin eşini giydirir.",
+   "bugun": "Çalışanına, yardımcına, kuryeye nasıl konuşuyoruz?",
+   "kaynak": "Buhârî, Îmân 30",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ev-islerinde-peygamber",
+   "tur": "duzeltme",
+   "baslik": "Ev işi kimin işi?",
+   "oz": "Hz. Âişe: 'Evinde ailesinin hizmetinde olurdu; ezanı duyunca namaza çıkardı.'",
+   "bugun": "Evde bulaşık, sofra, çocuk; sünnet olan yardım.",
+   "kaynak": "Buhârî, Ezân 676; Nafakât 5363",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "abdurrahman-b-avf-carsi",
+   "tur": "ornek",
+   "baslik": "'Bana çarşının yolunu gösterin'",
+   "oz": "Sa'd malının yarısını teklif eder; Abdurrahman teşekkür edip çarşıya gider, kendi emeğiyle kazanır.",
+   "bugun": "İş ararken onur, yardımı kabul etmeden önce kendi emeği.",
+   "kaynak": "Buhârî, Büyû' 2048-2049; Menâkıbü'l-Ensâr 3937",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "cennet-annelerin-ayaklari-alti",
+   "tur": "duzeltme",
+   "baslik": "'Cennet annelerin ayakları altında' sözünün hikâyesi",
+   "oz": "Sözün geçtiği yer: savaşa gitmek isteyen Câhime'ye 'Annen var mı? Onun yanından ayrılma' denmesi.",
+   "bugun": "Büyük işler ararken evdeki anneyi ihmal etmek.",
+   "kaynak": "Nesâî, Cihâd 3104 (veride Türkçe yok; Arapçadan)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "selman-ve-ebud-derda",
+   "tur": "ornek",
+   "baslik": "'Ailenin de senin üzerinde hakkı var'",
+   "oz": "Selmân, gece gündüz ibadetten eşini ihmal eden Ebu'd-Derdâ'yı uyutur, yedirir; Hz. Peygamber 'Selmân doğru söyledi' der.",
+   "bugun": "İbadet, iş, aile, uyku: her birinin hakkı.",
+   "kaynak": "Buhârî, Savm 1968; Edeb 6139",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "uc-kisinin-yemini",
+   "tur": "duzeltme",
+   "baslik": "Daha çok ibadet her zaman daha iyi mi?",
+   "oz": "Biri hep oruç, biri hiç uyumamak, biri evlenmemek ister; cevap: 'Ben oruç tutarım da yerim de… sünnetimden yüz çeviren benden değil.'",
+   "bugun": "Aşırılık değil devamlılık.",
+   "kaynak": "Buhârî, Nikâh 5063",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "ummu-suleym-sabri",
+   "tur": "ornek",
+   "baslik": "Ümmü Süleym acı haberi nasıl verdi?",
+   "oz": "Oğlu ölür; Ebu Talha'yı yorgun gelince yedirir, dinlendirir, sonra 'emanet geri alınırsa?' diye sorarak söyler.",
+   "bugun": "Kötü haberi verirken karşıdakini düşünmek; sabır.",
+   "kaynak": "Buhârî, Cenâiz 1301",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "tuhur-imanin-yarisi",
+   "tur": "duzeltme",
+   "baslik": "Temizlik hakkındaki sözün sahih hâli",
+   "oz": "Müslim'deki lafız: 'et-Tuhûr (temizlik/abdest) imanın yarısıdır'; devamında elhamdülillah, namaz, sabır.",
+   "bugun": "Beden temizliği ile kalp temizliği birlikte.",
+   "kaynak": "Müslim, Tahâret 223 (veride no 534)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "fatima-degirmen-tesbihat",
+   "tur": "ornek",
+   "baslik": "Yorgun bir kızın babasından istediği",
+   "oz": "Hz. Fâtıma elleri değirmenden yara olunca hizmetçi ister; babası yatarken okunacak tesbihatı öğretir.",
+   "bugun": "Ev yorgunluğu, ruhun dinlenmesi.",
+   "kaynak": "Buhârî, Farzu'l-Humus 3113; Fezâil 3705",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "hataya-yumusaklik",
+   "tur": "duzeltme",
+   "baslik": "Hataya sert çıkmak dindarlık mı?",
+   "oz": "Mescide idrar eden bedeviye 'bırakın' denir, üstüne bir kova su dökülür; namazda konuşan Muâviye b. Hakem azarlanmaz, öğretilir.",
+   "bugun": "Hata yapan çocuğa, gence, yeni başlayana nasıl davranıyoruz?",
+   "kaynak": "Buhârî, Vudû 220; Edeb 6025; Müslim, Mesâcid 537 (veride no 1199)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "avf-b-malik-kamci",
+   "tur": "ornek",
+   "baslik": "Kamçısını bile kimseden istemedi",
+   "oz": "Biatte 'insanlardan bir şey istemeyin' sözü verilir; bazıları devedeyken kamçısı düşse kimseye 'ver' demez.",
+   "bugun": "Başkasına yük olmamak, küçük işlerde bile.",
+   "kaynak": "Müslim, Zekât 1043 (veride no 2403)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "muaz-namazi-uzatti",
+   "tur": "ornek",
+   "baslik": "Tarladan yorgun gelen adam ve uzun namaz",
+   "oz": "Muâz yatsıda Bakara okur, develeriyle gelen adam ayrılır; Hz. Peygamber 'Fitneci mi oluyorsun?' der.",
+   "bugun": "İbadette ve hayırda başkasının hâlini gözetmek.",
+   "kaynak": "Buhârî, Ezân 701, 705",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "enes-of-demedi",
+   "tur": "ornek",
+   "baslik": "On yıl, bir kez bile 'öf' yok",
+   "oz": "Enes on yıl hizmet eder; bir kez 'öf' ya da 'neden böyle yaptın' duymaz.",
+   "bugun": "Çocuğa, çırağa, öğrenciye tahammül.",
+   "kaynak": "Müslim, Fezâil 2309 (veride no 6011); 2328 (veride no 6050)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "yemek-ayiplamadi",
+   "tur": "ornek",
+   "baslik": "Hiçbir yemeği ayıplamadı",
+   "oz": "Canı çekerse yer, çekmezse bırakırdı; kusur saymazdı.",
+   "bugun": "Sofrada, misafirlikte, evde yemeğe söylenmek.",
+   "kaynak": "Buhârî, Menâkıb 3563; Et'ıme 5409",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "guclu-kimdir",
+   "tur": "duzeltme",
+   "baslik": "Gerçek güçlü kimdir?",
+   "oz": "Güçlü olan güreşte yenen değil, öfkelendiğinde kendine hâkim olandır.",
+   "bugun": "Trafikte, işte, evde öfke anı.",
+   "kaynak": "Buhârî, Edeb 6114",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "tebessum-sadaka",
+   "tur": "ornek",
+   "baslik": "Bedava sadakalar",
+   "oz": "Kardeşine gülümsemek, yol göstermek, yoldan taşı kaldırmak sadakadır.",
+   "bugun": "Parası olmayanın da verecek bir şeyi var.",
+   "kaynak": "Tirmizî, Birr 1956",
+   "durum": "bekliyor"
+  }
+ ]
+}
