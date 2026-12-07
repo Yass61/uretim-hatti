@@ -4,6 +4,22 @@
   {
    "konu": "Deveni bağla, sonra tevekkül et",
    "neden": "Tirmizî 2517'nin kendi notunda 'garib', Yahyâ'dan 'münker' kaydı var; zayıf rivayet kullanılmaz."
+  },
+  {
+   "konu": "Hâtem el-Esam'ın sağır taklidi",
+   "neden": "Yasin 07.12.2026 beğenmedi"
+  },
+  {
+   "konu": "Ma'rûf-i Kerhî ve Mushafı çalan kadın",
+   "neden": "Yasin 07.12.2026 beğenmedi"
+  },
+  {
+   "konu": "Ebû Sehl es-Su'lûkî ve ibrik",
+   "neden": "Yasin 07.12.2026 beğenmedi"
+  },
+  {
+   "konu": "Ahnef b. Kays ve söven adam",
+   "neden": "Yasin 07.12.2026 beğenmedi"
   }
  ],
  "konular": [
@@ -158,6 +174,60 @@
    "oz": "Kardeşine gülümsemek, yol göstermek, yoldan taşı kaldırmak sadakadır.",
    "bugun": "Parası olmayanın da verecek bir şeyi var.",
    "kaynak": "Tirmizî, Birr 1956",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "sirri-otuz-yil-istigfar",
+   "tur": "metin",
+   "baslik": "Bir 'elhamdülillah' için 30 yıl istiğfar",
+   "oz": "Bağdat'ta yangın; 'dükkânın kurtuldu' denince Sırrî 'elhamdülillah' der, yalnız kendini düşündüğü için 30 yıl pişman olur.",
+   "bugun": "Kendi işimiz yolunda giderken başkasının kaybını unutmak.",
+   "kaynak": "Kuşeyrî, Risâle (Sırrî es-Sakatî)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "hatem-sabah-sorusu",
+   "tur": "metin",
+   "baslik": "Her sabahın sorusu",
+   "oz": "Şeytan 'ne yiyeceksin, ne giyeceksin, nerede oturacaksın?' der; Hâtem: 'ölümü, kefeni, kabri'. Günün afiyeti: o gün günaha girmemek.",
+   "bugun": "Sabah kaygıları ve asıl afiyet.",
+   "kaynak": "Kuşeyrî, Risâle (Hâtem el-Esam)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "rabia-tovbe-cevabi",
+   "tur": "metin",
+   "baslik": "Tövbe edersem kabul eder mi?",
+   "oz": "Râbia: 'Hayır; O sana yönelirse sen tövbe edersin.' (Bakara 222 ile)",
+   "bugun": "Tövbeyi ertelemek, rahmeti kendi gücüne bağlamak.",
+   "kaynak": "Kuşeyrî, Risâle, Tevbe bâbı",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "fudayl-yol-kesiciden-veliye",
+   "tur": "metin",
+   "baslik": "Yol kesiciden veliye",
+   "oz": "Fudayl Ebîverd-Serahs arasında yol keserken tövbe eder (tövbe anı tam metinden doğrulanacak).",
+   "bugun": "Hiç kimse dönüş için geç kalmış değildir.",
+   "kaynak": "Kuşeyrî, Risâle (Fudayl b. İyâz)",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "hz-ali-ve-kolesi",
+   "tur": "metin",
+   "baslik": "Cevap vermeyen köle",
+   "oz": "'Neden cevap vermedin?' 'Cezandan emindim, tembellik ettim.' Hz. Ali onu azat eder.",
+   "bugun": "Yumuşaklığın kötüye kullanılmasına bile kızmamak.",
+   "kaynak": "Kuşeyrî, Risâle, Hulk bâbı",
+   "durum": "bekliyor"
+  },
+  {
+   "slug": "davud-et-tai-ebu-yusuf",
+   "tur": "metin",
+   "baslik": "Kim daha aza razı?",
+   "oz": "Ebû Yûsuf: 'Senin kadar azla yetinen görmedim.' Dâvûd: 'Bütün dünyayı ahirete karşılık alan benden daha azına razı olmuştur.'",
+   "bugun": "Neyle yetindiğimizi yeniden düşünmek.",
+   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ (Dâvûd et-Tâî)",
    "durum": "bekliyor"
   }
  ]
