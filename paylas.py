@@ -129,12 +129,50 @@ def zernio_paylas(bolum: dict, video: str, yayin: dict, zaman: str | None, klaso
     return r3.json()
 
 
+def karusel_paylas(bolum: dict, bolum_yolu: str, yayin: dict, klasor: str, deneme: bool) -> dict:
+    """Kaydırmalı sayfa: sayfalar yeniden çizilir (deterministik), Postproxy'ye media[] olarak yüklenir."""
+    import requests
+    import karusel
+
+    zaman = sonraki_slot(yayin)
+    alanlar = [("post[body]", aciklama(bolum)), ("platforms[instagram][format]", "post")]
+    alanlar += [("profiles[]", x) for x in yayin.get("profiller") or ["instagram"]]
+    if yayin.get("taslak", True):
+        alanlar.append(("post[draft]", "true"))
+    elif zaman:
+        alanlar.append(("post[scheduled_at]", zaman))
+    if deneme:
+        return {"deneme": True, "alanlar": alanlar}
+    anahtar = os.environ.get("POSTPROXY_API_KEY")
+    if not anahtar:
+        raise SystemExit("POSTPROXY_API_KEY yok")
+    yollar = karusel.uret(bolum_yolu, os.path.join(klasor, "uretim"))
+    acik = [open(y, "rb") for y in yollar]
+    try:
+        r = requests.post(f"{API}/posts", headers={"Authorization": f"Bearer {anahtar}"}, data=alanlar,
+                          files=[("media[]", (os.path.basename(y), f, "image/jpeg")) for y, f in zip(yollar, acik)],
+                          timeout=600)
+    finally:
+        for f in acik:
+            f.close()
+    if r.status_code >= 400:
+        raise SystemExit(f"Postproxy {r.status_code}: {r.text[:400]}")
+    sonuc = r.json()
+    with open(os.path.join(klasor, "yayin.jsonl"), "a", encoding="utf-8") as f:
+        f.write(json.dumps({"postproxy": sonuc.get("id") or sonuc, "taslak": yayin.get("taslak", True),
+                            "zaman": None if yayin.get("taslak", True) else zaman, "tur": "karusel",
+                            "kayit": datetime.now(timezone.utc).isoformat(timespec="seconds")}, ensure_ascii=False) + "\n")
+    return sonuc
+
+
 def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     import requests
 
     klasor = os.path.dirname(os.path.abspath(bolum_yolu))
     bolum = json.load(open(bolum_yolu, encoding="utf-8"))
     yayin = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8")).get("yayin") or {}
+    if bolum.get("tur") == "karusel":
+        return karusel_paylas(bolum, bolum_yolu, yayin, klasor, deneme)
     video = os.path.join(klasor, "uretim", "video.mp4")
     if not os.path.exists(video):
         raise SystemExit("video yok: önce üretim gerekli")

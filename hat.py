@@ -266,9 +266,42 @@ class Hat:
         return 0 if gecti else 2
 
 
+def karusel_akisi(yol: str, gonder: bool, yalniz_tahmin: bool = False) -> int:
+    """Kaydırmalı sayfa: denetle → sayfaları çiz (ücretsiz) → Telegram'a albüm + onay düğmesi."""
+    import karusel
+    k = json.load(open(yol, encoding="utf-8"))
+    klasor = os.path.dirname(os.path.abspath(yol))
+    ad = os.path.basename(klasor)
+    sorun = karusel.denetle(k)
+    if sorun:
+        print("Kaydırmalı sayfa denetimi kaldı:\n- " + "\n- ".join(sorun))
+        if gonder and os.environ.get("TELEGRAM_BOT_TOKEN"):
+            import telegram
+            telegram.mesaj(f"Zâviye kaydırmalı sayfa ({ad}) üretilemedi:\n- " + "\n- ".join(sorun))
+        return 1
+    yollar = karusel.uret(yol, os.path.join(klasor, "uretim"))
+    print(f"{len(yollar)} sayfa çizildi (maliyet 0 USD)")
+    if yalniz_tahmin or not (gonder and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
+        return 0
+    import bekleyen
+    import telegram
+    telegram.album(yollar[:10], [k["baslik"]] + [""] * (len(yollar[:10]) - 1))
+    onceki = bekleyen.son_video_mesaji(klasor)
+    g = telegram.mesaj(f"Kaydırmalı sayfa: {k['baslik']}\n{len(yollar)} sayfa · maliyet 0 USD\n\n{k['paylasim_metni']}", f"v:{ad}") or {}
+    mid = (g.get("result") or g).get("message_id") if isinstance(g, dict) else None
+    bekleyen.kayit_yaz(klasor, "video", "bekliyor", mid)
+    bekleyen.karar_verildi(onceki)
+    if mid:
+        bekleyen.sabitle(mid)
+    return 0
+
+
 def main() -> None:
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
+    ham = json.load(open(sys.argv[1], encoding="utf-8"))
+    if ham.get("tur") == "karusel":
+        raise SystemExit(karusel_akisi(sys.argv[1], gonder="--gonderme" not in sys.argv, yalniz_tahmin="--tahmin" in sys.argv))
     hat = Hat(sys.argv[1], gonder="--gonderme" not in sys.argv)
     if "--tahmin" in sys.argv:
         print(hat.tahmin())

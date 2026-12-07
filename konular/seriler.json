@@ -5,10 +5,7 @@
   "Sali": "sahabe-ayet",
   "Carsamba": "sahabe-ayet",
   "Persembe": "veli-hikmet",
-  "Cuma": [
-   "peygamberler",
-   "siyer"
-  ],
+  "Cuma": "karusel",
   "Cumartesi": [
    "siyer",
    "peygamberler"
