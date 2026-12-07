@@ -42,14 +42,16 @@
     1,
     2,
     3,
-    5
+    4,
+    5,
+    6
    ],
    "saat": "19:00"
   }
  },
  "haftalik": {
-  "adet": 5,
-  "aylik_ust": 22,
+  "adet": 7,
+  "aylik_ust": 31,
   "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
  },
  "aylik_butce_usd": 16

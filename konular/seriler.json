@@ -5,10 +5,15 @@
   "Sali": "sahabe-ayet",
   "Carsamba": "sahabe-ayet",
   "Persembe": "veli-hikmet",
-  "Cumartesi": [
+  "Cuma": [
    "peygamberler",
    "siyer"
-  ]
+  ],
+  "Cumartesi": [
+   "siyer",
+   "peygamberler"
+  ],
+  "Pazar": "veli-hikmet"
  },
  "seriler": {
   "sahabe-ayet": {
