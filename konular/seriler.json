@@ -25,6 +25,13 @@
     "isabe",
     "istiab",
     "usdul-gabe"
+   ],
+   "etiketler": [
+    "sahabe",
+    "kuran",
+    "ayet",
+    "esbabinuzul",
+    "zaviye"
    ]
   },
   "veli-hikmet": {
@@ -40,6 +47,13 @@
     "gulistan",
     "bostan",
     "marifetname"
+   ],
+   "etiketler": [
+    "tasavvuf",
+    "evliya",
+    "hikmet",
+    "menkibe",
+    "zaviye"
    ]
   },
   "peygamberler": {
@@ -50,6 +64,12 @@
     "kisasul-enbiya",
     "arais",
     "kisas-cevdet"
+   ],
+   "etiketler": [
+    "peygamberler",
+    "kissa",
+    "kuran",
+    "zaviye"
    ]
   },
   "siyer": {
@@ -61,7 +81,13 @@
     "delailun-nubuvve",
     "sifa"
    ],
-   "eklenecek": "Ömer Öngüt Efendi'nin siyer kitabı (bulunacak)"
+   "eklenecek": "Ömer Öngüt Efendi'nin siyer kitabı (bulunacak)",
+   "etiketler": [
+    "siyer",
+    "peygamberimiz",
+    "hzmuhammed",
+    "zaviye"
+   ]
   },
   "ayet-tefsir": {
    "ad": "Bir ayet, bir tefsir",
@@ -70,11 +96,43 @@
     "ruhul-beyan",
     "hadis"
    ],
-   "havuz": "konular/ayet-tefsir-havuz.json"
+   "havuz": "konular/ayet-tefsir-havuz.json",
+   "etiketler": [
+    "tefsir",
+    "kuran",
+    "ayet",
+    "ruhulbeyan",
+    "zaviye"
+   ]
+  },
+  "karusel": {
+   "ad": "Kaydırmalı sayfa",
+   "etiketler": [
+    "hadis",
+    "sahabe",
+    "tasavvuf",
+    "maneviyat",
+    "zaviye"
+   ]
+  },
+  "ozel": {
+   "ad": "Özel",
+   "tilavet": false,
+   "etiketler": [
+    "zaviye",
+    "hadis",
+    "tasavvuf"
+   ]
   }
  },
  "ertelenen": {
   "hadis-inkari": "Sayfa oturduktan sonra (2-3 ay), carousel olarak; RAND raporu ve ülke örnekleri doğrulanacak",
   "kuran-mucizeleri": "Ayrı seri yok; tarihi haberler siyer serisinde"
- }
+ },
+ "ortak_etiketler": [
+  "zaviye",
+  "tasavvuf",
+  "hadis",
+  "maneviyat"
+ ]
 }

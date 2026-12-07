@@ -26,9 +26,34 @@ def aciklama(bolum: dict) -> str:
         satirlar.append(bolum["alt_baslik"])
     if bolum.get("kaynak_satirlari"):
         satirlar += ["", "Kaynaklar:"] + [f"• {k}" for k in bolum["kaynak_satirlari"]]
-    if bolum.get("etiketler"):
-        satirlar += ["", " ".join("#" + e.lstrip("#") for e in bolum["etiketler"])]
-    return "\n".join(satirlar)[:2200]                       # Instagram açıklama sınırı
+    etiketler = bolum.get("etiketler") or seri_etiketleri(bolum.get("seri"))
+    if etiketler:
+        satirlar += ["", " ".join("#" + e.lstrip("#") for e in etiketler[:5])]   # Instagram: 3-5 ilgili etiket
+    return "\n".join(satirlar)[:2200]
+
+
+def seri_etiketleri(seri: str | None) -> list[str]:
+    """Bölümde etiket yoksa seriye ait etiketler (konular/seriler.json), yoksa ortak etiketler."""
+    try:
+        s = json.load(open(os.path.join(KOK, "konular", "seriler.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    for anahtar, d in (s.get("seriler") or {}).items():
+        if seri and (seri == anahtar or seri == d.get("ad")):
+            return d.get("etiketler") or s.get("ortak_etiketler") or []
+    return s.get("ortak_etiketler") or []
+
+
+def yayin_zamani(bolum: dict, yayin: dict) -> str | None:
+    """Özel bölüm (örn. kandil öncesi uyarı) kendi saatini taşır; geçmişte kalmışsa olağan slot."""
+    ozel = bolum.get("yayin_zamani")
+    if ozel:
+        try:
+            if datetime.fromisoformat(ozel) > datetime.now(timezone.utc) + timedelta(minutes=20):
+                return ozel
+        except ValueError:
+            pass
+    return sonraki_slot(yayin)                       # Instagram açıklama sınırı
 
 
 def _uzak_dolu() -> list[datetime]:
@@ -134,7 +159,7 @@ def karusel_paylas(bolum: dict, bolum_yolu: str, yayin: dict, klasor: str, denem
     import requests
     import karusel
 
-    zaman = sonraki_slot(yayin)
+    zaman = yayin_zamani(bolum, yayin)
     alanlar = [("post[body]", aciklama(bolum)), ("platforms[instagram][format]", "post")]
     alanlar += [("profiles[]", x) for x in yayin.get("profiller") or ["instagram"]]
     if yayin.get("taslak", True):
@@ -176,7 +201,7 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     video = os.path.join(klasor, "uretim", "video.mp4")
     if not os.path.exists(video):
         raise SystemExit("video yok: önce üretim gerekli")
-    zaman = sonraki_slot(yayin)
+    zaman = yayin_zamani(bolum, yayin)
     alanlar = form(bolum, yayin, zaman)
     if deneme:
         return {"deneme": True, "alanlar": alanlar}
