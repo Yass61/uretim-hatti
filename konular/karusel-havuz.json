@@ -24,6 +24,15 @@
  ],
  "konular": [
   {
+   "slug": "uc-aylar-sahih-ibadet-zikir",
+   "tur": "mubarek",
+   "baslik": "Üç aylara girerken: sahih kaynaklardan ibadet ve zikirler",
+   "oz": "Recep haram aylardandır (Tevbe 36; Buhârî 4662). Peygamberimiz Ramazan dışında en çok Şaban'da oruç tutardı (Buhârî 1969). Her gün yapılabilecek sahih zikirler: 'Sübhânallâhi ve bihamdihî' yüz defa (Buhârî 6405); 'Sübhânallâhi ve bihamdihî, sübhânallâhi'l-azîm' dile hafif mizanda ağır (Buhârî 6682); Seyyidü'l-istiğfâr (Buhârî 6306); yatarken Âyetü'l-kürsî (Buhârî 2311); salavât (Müslim, Salât). Uydurma tarifler yerine bunlar.",
+   "kaynak": "Buhârî 4662, 1969, 6405, 6682, 6306, 2311; Müslim (salavât)",
+   "durum": "bekliyor",
+   "not": "11 Aralık Cuma için; uydurma tarif yok, her zikir sahih kaynaklı ve Arapça okunuşu + kısa anlamıyla."
+  },
+  {
    "slug": "hanzala-dindar-gulmez-mi",
    "tur": "duzeltme",
    "baslik": "Dindar insan hiç gülmez mi?",

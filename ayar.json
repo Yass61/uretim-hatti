@@ -50,8 +50,8 @@
   }
  },
  "haftalik": {
-  "adet": 7,
-  "aylik_ust": 31,
+  "adet": 9,
+  "aylik_ust": 36,
   "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
  },
  "aylik_butce_usd": 16

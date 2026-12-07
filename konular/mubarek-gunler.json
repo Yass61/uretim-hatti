@@ -1,0 +1,74 @@
+{
+ "_not": "Mübarek gün ve geceler takvimi (Diyanet 2026-2027 dinî günler takvimi). Yasin 07.12.2026: «Üç aylara giriyoruz; önemli günlerde nasıl ibadet etmeli, hangi zikirler, sahih kaynaklardan anlatıp doğrusunu göstermeliyiz.» Her konu o gün öğlen ek (ikinci) video olarak yayınlanır (yayin_zamani). İLKE: geceler haktır, ibadeti küçümseme; yalnız sahih/hasen rivayet ve âlimlerin değerlendirmesi; uydurma rekât tarifleri ve abartılı sevaplar verilmez; zayıf rivayet varsa açıkça 'zayıf' denir. Yazar: haftalık senaryo yazarı, o haftaya düşen konuyu ek bölüm olarak yazar.",
+ "konular": [
+  {
+   "tarih": "2026-12-10",
+   "gun": "Regaib Kandili, üç ayların başı",
+   "tur": "video",
+   "yayin_zamani": "2026-12-10T12:30:00+03:00",
+   "slug": "regaib-peygamber-adina-yalan",
+   "durum": "yaziliyor",
+   "baslik": "Kandil mesajlarına dikkat: Peygamber adına yalan",
+   "not": "Ayrı görevle yazılıyor."
+  },
+  {
+   "tarih": "2026-12-11",
+   "gun": "Üç ayların ilk cuması",
+   "tur": "karusel",
+   "baslik": "Üç aylara girerken: sahih kaynaklardan ibadet ve zikirler",
+   "oz": "Recep haram aylardandır (Tevbe 36; Buhârî 4662). Peygamberimiz Ramazan dışında en çok Şaban'da oruç tutardı (Buhârî 1969). Her gün yapılabilecek sahih zikirler: 'Sübhânallâhi ve bihamdihî' yüz defa (Buhârî 6405); 'Sübhânallâhi ve bihamdihî, sübhânallâhi'l-azîm' dile hafif mizanda ağır (Buhârî 6682); Seyyidü'l-istiğfâr (Buhârî 6306); yatarken Âyetü'l-kürsî (Buhârî 2311); salavât (Müslim, Salât). Uydurma tarifler yerine bunlar.",
+   "kaynak": "Buhârî 4662, 1969, 6405, 6682, 6306, 2311; Müslim (salavât)",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-01-04",
+   "gun": "Mi'rac Kandili",
+   "tur": "video",
+   "yayin_zamani": "2027-01-04T12:30:00+03:00",
+   "baslik": "Mi'racın hediyesi: namaz",
+   "oz": "Mi'racın asıl hediyesi beş vakit namazdır (Buhârî 3887; Mi'rac hadisi). Bakara'nın son iki ayeti de o gece verilenlerdendir (Müslim, Îmân). Gecenin tarihi âlimler arasında ihtilaflıdır; ama namazı güzelleştirmek, Bakara'nın son ayetlerini okumak her gece sahih bir ibadettir.",
+   "kaynak": "Buhârî 3887; Müslim, Îmân (Mi'rac); TDV İA 'Mi'rac'",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-01-22",
+   "gun": "Berat Kandili",
+   "tur": "video",
+   "yayin_zamani": "2027-01-22T12:30:00+03:00",
+   "baslik": "Berat gecesi: küsler barışmadan",
+   "oz": "Şaban'ın faziletinde sahih olan: Peygamberimiz en çok Şaban'da oruç tutardı (Buhârî 1969). Şaban'ın yarısı gecesiyle ilgili rivayetlerde âlimler ihtilaf etmiştir; bazıları hasen sayar: Allah o gece kullarına bakar, müşrik ve kin tutan dışında hepsini bağışlar (İbn Mâce 1390). Kin tutan bağışlanmıyorsa: bu gecenin en güzel ibadeti küsle barışmaktır. 'Gündüzünü oruçlu geçirin' rivayeti zayıftır (İbn Mâce 1388) — açıkça söyle.",
+   "kaynak": "Buhârî 1969; İbn Mâce 1390, 1388; TDV İA 'Berat Gecesi'",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-02-07",
+   "gun": "Ramazan'ın ilk gecesi (ilk teravih)",
+   "tur": "video",
+   "yayin_zamani": "2027-02-07T12:30:00+03:00",
+   "baslik": "Ramazan'a nasıl girmeli?",
+   "oz": "'Kim inanarak ve sevabını Allah'tan umarak Ramazan'ı oruçla geçirirse geçmiş günahları bağışlanır; kim inanarak ve umarak geceleri kıyamla geçirirse…' (Buhârî 2014). İman ve ihtisab: niyet ve samimiyet. Sahih ve sade bir Ramazan.",
+   "kaynak": "Buhârî 2014; Buhârî 37-38",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-02-27",
+   "gun": "Ramazan'ın son on gecesi başlarken",
+   "tur": "video",
+   "yayin_zamani": "2027-02-27T12:30:00+03:00",
+   "baslik": "Son on gece: Kadir'i arayın",
+   "oz": "'Kadir gecesini Ramazan'ın son on gününün tek gecelerinde arayın' (Buhârî 2017). Peygamberimiz son on gecede itikâfa girer, geceleri ihya eder, ailesini uyandırırdı (Buhârî, Fazlu Leyleti'l-Kadr). Tek bir geceye kilitlenmeyip on geceyi değerlendirmek.",
+   "kaynak": "Buhârî 2017, 2024",
+   "durum": "bekliyor"
+  },
+  {
+   "tarih": "2027-03-05",
+   "gun": "Kadir Gecesi (Diyanet takvimi)",
+   "tur": "video",
+   "yayin_zamani": "2027-03-05T12:30:00+03:00",
+   "baslik": "Kadir gecesinin duası",
+   "oz": "Hz. Âişe sorar: 'Kadir gecesini bilirsem ne diyeyim?' Cevap: 'Allâhümme inneke afüvvün tühibbü'l-afve fa'fu annî' (Tirmizî 3513). Afv: günahı silmek, iz bırakmamak. Bin aydan hayırlı gece (Kadir 3).",
+   "kaynak": "Tirmizî 3513; Kadir 1-5",
+   "durum": "bekliyor"
+  }
+ ]
+}
