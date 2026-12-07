@@ -82,3 +82,8 @@ Tur 2 (1 ORTA, 1 KÜÇÜK; ikisi de düzeltildi):
 - «Kandil haktır» → «Regaib gecesi bizim için değerlidir» (hoca: kaynaksız kesin hüküm olmasın).
 - Regaib namazının «on iki rekât» ayrıntısı TDV maddelerinde bulunmadığı için seslendirilmedi.
 - TDV sayfaları ve iki ek kaynak bu oturumda çevrimiçi okundu (07.12.2026).
+
+## Editör (07.12.2026 gece)
+- Kanca güçlendirildi: 1. cümle «Bu akşam telefonuna düşecek mesajı paylaşmadan önce dur.»
+- 3. cümle TDV İA «Regaib Gecesi»ne göre netleştirildi: «Uydurmadır; hadis âlimleri birleşir, İbnü'l-Cevzî uyduranın adını bile verir.» (İbnü'l-Cevzî rivayeti İbn Cehdam'ın uydurduğunu söyler.)
+- Diğer hükümler TDV İA «Receb» ile yeniden doğrulandı (dua zayıf; İbnü's-Salâh ve Ali el-Kārî geceyi ibadetle değerlendirmeyi faydalı görür).
