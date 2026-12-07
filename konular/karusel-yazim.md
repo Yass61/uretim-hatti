@@ -7,6 +7,14 @@ Haftada 1 (Cuma yayını). Video değil; Instagram'da kaydırılan 5-8 sayfa. Am
 2. **Sahabe hayatından günlük örnek**: bir olay → bugünkü hayatımızla (iş, komşuluk, aile, para, öfke) somut bağ.
 KONU: konular/karusel-havuz.json'daki durumu "bekliyor" olan İLK konuyu al (sıra Yasin'in onayıyladır), bitince durum="kullanildi" yap. Havuzdaki kaynak etiketini kütüphanede (hadis/<kitap>.jsonl.gz; 'veride no' ile bul) Arapça ve Türkçe metinden yeniden oku; standart numarayı doğrula. Havuz biterse aynı ölçütle yeni konu seç ve son mesajda «karusel havuzu bitti» de. Geçmiş videolarla tekrar etme.
 
+## Derinlik kuralı (Yasin 07.12.2026: «senaryo ve hikâye olarak yüzeysel olmasın»)
+Tek bir güzel davranış ya da tek cümlelik bir söz yetmez; konu bir HİKÂYE taşımalı:
+- Öncesi: kişi kim, hangi hâlde, ne yaşıyor (dönem ve yer kaynaktan).
+- Dönüm anı: bir olay, bir söz, bir ayet; kişinin içinde ne kırıldı/değişti.
+- Sonrası: bu an hayatını nasıl değiştirdi, bedeli ne oldu, kaynakta görülen sonucu.
+- Manevi katman: olayın arkasındaki ayet/hadis ya da büyüklerin bu olayla ilgili açıklaması (aynı kaynak ya da Rûhu'l-Beyân, İhyâ, Risâle'deki ilgili bab).
+Kaynakta bu katmanlar yoksa (yalnız kısa bir menkıbe varsa) konuyu başka kaynaklarda aynı kişi/olayla zenginleştir; yine de sığ kalıyorsa o konuyu atla, havuzda durum="atlandi" ve nedenini yaz. Uydurma ayrıntıyla derinlik kurma.
+
 ## Kaynak kuralı (video ile aynı)
 Her bilgi sayfası kaynak etiketi taşır (ör. «Buhârî, Megâzî 4418»). Kaynak-kütüphanesinde (Yass61/kaynak-kutuphanesi) ve Kur'an verisinde bulamadığın hiçbir ayrıntıyı yazma. Zayıf/uydurma rivayet yok. Emin olmadığın yerde «rivayet edilir» de, ama kaynağını yaz.
 
