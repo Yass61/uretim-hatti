@@ -230,13 +230,68 @@ def ayet_karti(bolum: dict) -> Image.Image:
     return img
 
 
+def _seri_adi(seri: str) -> str:
+    try:
+        s = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "konular", "seriler.json"),
+                           encoding="utf-8"))["seriler"].get(seri)
+        ad = s.get("ad") if isinstance(s, dict) else s
+    except Exception:
+        ad = None
+    if seri == "ozel" or not seri:
+        return "Zâviye"
+    return ad or seri
+
+
+def _sar(d, metin: str, fnt, genislik: float) -> list[str]:
+    """Satırı genişliğe sığdırır; önce « · » ayraçlarından böler, kelimeden bölmek son çaredir."""
+    if " · " in metin and d.textlength(metin, font=fnt) > genislik:
+        out, cur = [], ""
+        for p in metin.split(" · "):
+            aday = f"{cur} · {p}" if cur else p
+            if cur and d.textlength(aday, font=fnt) > genislik:
+                out.append(cur)
+                cur = p
+            else:
+                cur = aday
+        return [s for p in out + [cur] for s in _sar(d, p, fnt, genislik)]
+    satirlar, cur = [], ""
+    for k in metin.split():
+        aday = f"{cur} {k}" if cur else k
+        if cur and d.textlength(aday, font=fnt) > genislik:
+            satirlar.append(cur)
+            cur = k
+        else:
+            cur = aday
+    return satirlar + ([cur] if cur else [])
+
+
 def son_kart(bolum: dict) -> Image.Image:
+    """Kapanış kartı: seri adı, alt başlık, kaynaklar. Her şey çerçevenin iç kenarı (x 150-930) içinde kalır."""
     img = zemin()
     d = ImageDraw.Draw(img)
-    d.text((W / 2, 800), bolum.get("seri", ""), font=yazi(F_KALIN, 70), fill=KREM, anchor="mm")
-    d.text((W / 2, 910), bolum.get("alt_baslik", ""), font=yazi(F_ORTA, 46), fill=ALTIN, anchor="mm")
-    for i, s in enumerate(bolum.get("kaynak_satirlari", [])):
-        d.text((W / 2, 1060 + i * 54), s, font=yazi(F_ORTA, 34), fill=KREM, anchor="mm")
+    GEN, UST, ALT = 700, 300, 1620
+    for boyut in range(34, 21, -2):
+        fnt = yazi(F_ORTA, boyut)
+        ham = bolum.get("kaynak_satirlari", [])
+        if boyut > 30 and any(d.textlength(k, font=fnt) > GEN for k in ham):
+            continue                                   # önce küçült; satırı bölmek son çare
+        kaynak = [s for k in ham for s in _sar(d, k, fnt, GEN)]
+        adim = boyut * 1.5
+        baslik_fnt, alt_fnt = yazi(F_KALIN, 64 if boyut >= 30 else 56), yazi(F_ORTA, 42 if boyut >= 30 else 38)
+        alt = _sar(d, bolum.get("alt_baslik", ""), alt_fnt, GEN)
+        yuk = 80 + len(alt) * alt_fnt.size * 1.3 + 60 + len(kaynak) * adim
+        if yuk <= ALT - UST:
+            break
+    y = UST + (ALT - UST - yuk) / 2
+    d.text((W / 2, y + 40), _seri_adi(bolum.get("seri", "")), font=baslik_fnt, fill=KREM, anchor="mm")
+    y += 80
+    for s in alt:
+        d.text((W / 2, y + alt_fnt.size * 0.65), s, font=alt_fnt, fill=ALTIN, anchor="mm")
+        y += alt_fnt.size * 1.3
+    y += 60
+    for s in kaynak:
+        d.text((W / 2, y + adim / 2), s, font=fnt, fill=KREM, anchor="mm")
+        y += adim
     return img
 
 
