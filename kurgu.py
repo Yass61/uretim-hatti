@@ -78,8 +78,13 @@ def parcala(metin: str) -> list[str]:
                 p = onceki[-1] + " " + p
         birlesik.append(p)
     if len(birlesik) > 1 and len(birlesik[0].split()) == 1:   # baştaki tek kelime ("“Hayır,") sonrakine katılır
-        birlesik[1] = birlesik[0] + " " + birlesik[1]
-        birlesik.pop(0)
+        sonraki = birlesik[1].split()
+        if len(birlesik[0]) + len(birlesik[1]) <= 32 or len(sonraki) < 3:
+            birlesik[1] = birlesik[0] + " " + birlesik[1]
+            birlesik.pop(0)
+        else:                                                  # uzun öbek ekrana sığmaz: yalnız bir kelime alınır
+            birlesik[0] += " " + sonraki[0]
+            birlesik[1] = " ".join(sonraki[1:])
     return birlesik
 
 
