@@ -16,7 +16,17 @@ def _cagir(yontem: str, veri: dict | None = None, dosyalar: dict | None = None, 
     import requests
 
     url = API.format(token=os.environ["TELEGRAM_BOT_TOKEN"], yontem=yontem)
-    r = requests.post(url, data=veri or {}, files=dosyalar, timeout=zaman_asimi)
+    for deneme in range(4):                      # bağlantı kopmalarına karşı 4 deneme
+        try:
+            for f in (dosyalar or {}).values():
+                if hasattr(f, "seek"):
+                    f.seek(0)
+            r = requests.post(url, data=veri or {}, files=dosyalar, timeout=zaman_asimi)
+            break
+        except (requests.ConnectionError, requests.Timeout):
+            if deneme == 3:
+                raise
+            time.sleep(10 * (deneme + 1))
     cevap = r.json()
     if not cevap.get("ok"):
         raise RuntimeError(f"Telegram {yontem} başarısız: {cevap.get('description')}")
