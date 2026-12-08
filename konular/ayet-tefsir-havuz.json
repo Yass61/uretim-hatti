@@ -1,157 +1,165 @@
 {
- "_not": "Pazar videosu «Bir ayet, bir tefsir» konu havuzu. Yasin 07.12.2026 onayladı. Kaynak Rûhu'l-Beyân (scripts/ara.py <ayet> --ayet --eser ruhul-beyan) + gerektiğinde hadis. Yazar sırayla alır, durum=kullanildi yapar.",
- "konular": [
-  {
-   "ayet": "1:7",
-   "baslik": "Gazaba uğrayanlar ve sapanlar kimdir?",
-   "oz": "Tirmizî'de (Adiyy b. Hâtim hadisi) gazaba uğrayanlar Yahudiler, sapanlar Hristiyanlar diye açıklanır. Bursevî: bu bir sınırlama değil; gazap 'bilip yapmayanın', dalâlet 'bilmeden yapanın' hâlidir. Ayet bize de ayna: ilmimizle amel etmezsek ya da bilmeden ibadet edersek. Ümitle korku birlikte.",
-   "kaynak": "Tirmizî, Tefsîr 2954 (veride 2953); Rûhu'l-Beyân, Fâtiha 7",
-   "not": "Düşmanlık dili YOK; tarihî açıklamayı ver, vurguyu bize çevir.",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "13:28",
-   "baslik": "Kalpler neyle huzur bulur?",
-   "oz": "Katı kalp dünyayla, unutan mümin kalbi zikirle, peygamber ve velî kalbi doğrudan Allah'la huzur bulur. Zikir kalbin cilasıdır.",
-   "kaynak": "Rûhu'l-Beyân, Ra'd 28",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "94:5",
-   "baslik": "Zorlukla 'beraber' kolaylık",
-   "oz": "'Sonra' değil 'beraber': İbnü'l-Arabî'ye göre kolaylık zorluğun içine karışmıştır. Zorluk belirli, kolaylık belirsiz: dünya zorluk yurdu, kolaylık sürpriz.",
-   "kaynak": "Rûhu'l-Beyân, İnşirah 5-6",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "2:260",
-   "baslik": "İbrâhim'in dört kuşu",
-   "oz": "Kuşeyrî'den: tavus süs, karga uzun emel, horoz şehvet, ördek hırs. Nefsini mücahedeyle kesmeyenin kalbi müşahedeyle dirilmez.",
-   "kaynak": "Rûhu'l-Beyân, Bakara 260",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "28:24",
-   "baslik": "'Bana indireceğin her hayra muhtacım'",
-   "oz": "Mûsâ yolda aç ve yalnız bunu ister; yıllar sonra 'kendini bana göster' der (A'râf 143). Talep büyür. İbn Atâ: istek değil, kulluk fakrının itirafı.",
-   "kaynak": "Rûhu'l-Beyân, Kasas 24",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "20:12",
-   "baslik": "'Ayakkabılarını çıkar'",
-   "oz": "İki nalın: dünya ve ahiret; ya da eş, çocuk, geçim kaygısı. 'Kalbini her şeyden soyup gel.'",
-   "kaynak": "Rûhu'l-Beyân, Tâhâ 12",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "20:10",
-   "baslik": "Ateş arayan Mûsâ",
-   "oz": "Soğuk gecede ailesi için ateş arar; Allah ona aradığı sûrette, ateşte tecelli eder ki yüz çevirmesin. Bursevî: nur muhabbetin, ateş aşkın sembolüdür.",
-   "kaynak": "Rûhu'l-Beyân, Tâhâ 10-11",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "20:40",
-   "baslik": "Hoşlanmadığın şeyin içindeki hayır",
-   "oz": "Kıptî'nin ölümü Mûsâ'yı kaçırdı, kaçış onu Şuayb'ın hizmetine, hizmet nübüvvete hazırladı. Bursevî: 'Bak, Allah mekruhun içine mahbubu koydu; gerisini buna kıyas et.'",
-   "kaynak": "Rûhu'l-Beyân, Tâhâ 40",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "21:83",
-   "baslik": "Eyyûb neden dua etmekte geç kaldı?",
-   "oz": "Eşi 'dua etsen' der; 'Rahat günlerimiz kaç yıl sürdü?' 'Seksen.' 'Belam o kadar sürmeden istemeye utanırım.'",
-   "kaynak": "Rûhu'l-Beyân, Enbiyâ 83",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "17:1",
-   "baslik": "Neden 'kulunu' yürüttü?",
-   "oz": "Mi'rac ayetinde 'Peygamberini' değil 'kulunu' denir. Râzî'den: kulluk halktan Hakk'a dönüştür; en yüce makamda bile ad 'kul'dur.",
-   "kaynak": "Rûhu'l-Beyân, İsrâ 1",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "17:109",
-   "baslik": "Ağlayarak secdeye kapanırlar",
-   "oz": "Bursevî: tevazu ve secde ruhun işidir, ağlama ve huşu bedenin; ruhlar bedenlere bu kulluğu birlikte yapsın diye gönderildi.",
-   "kaynak": "Rûhu'l-Beyân, İsrâ 107-109",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "17:79",
-   "baslik": "Seherin nuru",
-   "oz": "Teheccüd ayeti. Ârifler: Allah seherde uyananların kalbine bakar, nurla doldurur; o nur onlardan gafillerin kalbine taşar.",
-   "kaynak": "Rûhu'l-Beyân, İsrâ 79",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "18:16",
-   "baslik": "Her devrin bir Dakyanus'u var",
-   "oz": "Ashâb-ı Kehf mağaraya sığındı. Bursevî: hiçbir asır Dakyanus'suz değildir; dinini ve kalbini korumak isteyen, kalbinin mağarasına çekilsin.",
-   "kaynak": "Rûhu'l-Beyân, Kehf 16-20",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "18:60",
-   "baslik": "İki denizin buluştuğu yer",
-   "oz": "Mûsâ ve Hızır iki deniz: biri zahirin (şeriat), biri bâtının. Buluştukları yer ilmin tamamlandığı yer.",
-   "kaynak": "Rûhu'l-Beyân, Kehf 60",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "18:69",
-   "baslik": "'İnşallah beni sabredenlerden bulursun'",
-   "oz": "İsmâil 'sabredenlerden' dedi, kendini topluluğa kattı ve sabretti; Mûsâ 'sabırlı' dedi, tek başına söyledi ve sabredemedi. Ârifler: kendini topluluk içinde görmek daha selametlidir. Bir peygamberin talebeliği.",
-   "kaynak": "Rûhu'l-Beyân, Kehf 66-69",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "5:54",
-   "baslik": "Bir ömür mü, bir an mı?",
-   "oz": "Kimi yolu yetmiş yılda, kimi bir anda alır. Firavun'un sihirbazları bir anda: 'Âlemlerin Rabbine iman ettik.' (Tâhâ 72: 'Belayı hafifleten, onu verenin Allah olduğunu bilmektir.')",
-   "kaynak": "Rûhu'l-Beyân, Mâide 54; Tâhâ 72",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "65:3",
-   "baslik": "Takvâ ile çıkış yolu",
-   "oz": "Darlık da rızık da hem dünyevî hem manevîdir; peygamberler dışta fakirdi, içte zengindi: 'Allah'ım, beni Sana muhtaç olmakla zengin et.'",
-   "kaynak": "Rûhu'l-Beyân, Talâk 2-3",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "24:35",
-   "baslik": "Nur dört türlüdür",
-   "oz": "Güneş nuru gösterir ama görmez; göz nuru gösterir ve görür; akıl nuru görünmeyeni gösterir; Hakk'ın nuru yoktan var eder.",
-   "kaynak": "Rûhu'l-Beyân, Nûr 35",
-   "not": "",
-   "durum": "bekliyor"
-  },
-  {
-   "ayet": "39:53",
-   "baslik": "Ümitsizlik nurun sönmesidir",
-   "oz": "Ümitsizlik fıtrat nurunun söndüğünün işaretidir; içinde ışık kalan kul, gazabı geçen rahmetin izini mutlaka sezer.",
-   "kaynak": "Rûhu'l-Beyân, Zümer 53",
-   "not": "",
-   "durum": "bekliyor"
-  }
- ]
+  "_not": "Pazar videosu «Bir ayet, bir tefsir» konu havuzu. Yasin 07.12.2026 onayladı. Kaynak Rûhu'l-Beyân (scripts/ara.py <ayet> --ayet --eser ruhul-beyan) + gerektiğinde hadis. Yazar sırayla alır, durum=kullanildi yapar.",
+  "konular": [
+    {
+      "ayet": "1:7",
+      "baslik": "Gazaba uğrayanlar ve sapanlar kimdir?",
+      "oz": "Tirmizî'de (Adiyy b. Hâtim hadisi) gazaba uğrayanlar Yahudiler, sapanlar Hristiyanlar diye açıklanır. Bursevî: bu bir sınırlama değil; gazap 'bilip yapmayanın', dalâlet 'bilmeden yapanın' hâlidir. Ayet bize de ayna: ilmimizle amel etmezsek ya da bilmeden ibadet edersek. Ümitle korku birlikte.",
+      "kaynak": "Tirmizî, Tefsîr 2954 (veride 2953); Rûhu'l-Beyân, Fâtiha 7",
+      "not": "Düşmanlık dili YOK; tarihî açıklamayı ver, vurguyu bize çevir.",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "33:1",
+      "baslik": "Allah neden hiç «Yâ Muhammed» demez?",
+      "oz": "Bursevî, Ahzâb 1'de açıkça söyler: Allah Âdem, Nûh, Mûsâ, Îsâ, Zekeriyyâ ve Yahyâ'ya ismiyle seslenir; Peygamberimize ise ismiyle değil 'Ey Peygamber' diye seslenir. Bunu şeref ve yücelik için yapar. Adının açıkça geçtiği 'Muhammed Allah'ın Resûlüdür' (Fetih 29) gibi ayetler ise insanlara O'nun Allah'ın elçisi olduğunu öğretmek içindir. Bugüne bağ: Allah'ın bile ismiyle seslenmediği Peygamberi biz de saygıyla, salavatla anarız (Ahzâb 56).",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1 («ناداه تعالى بالنبى لا باسمه ... تشريفا»); Fetih 29; Ahzâb 56",
+      "not": "Yasin'in beğendiği bir paylaşımdan (08.12.2026) ilham; kopyalama, merkez Bursevî'nin açıklaması. Sayı verilecekse YALNIZ Allah'ın hitabını say ve kütüphanedeki metinden doğrula: insanların, meleklerin ya da Şeytan'ın 'Yâ Âdem/Yâ İbrâhim' demesi sayılmaz (ör. Tâhâ 120 Şeytan, Hûd 76 melekler, Meryem 46 Âzer). Ön sayım: Âdem 4 (2:33, 2:35, 7:19, 20:117), Nûh 2 (11:46, 11:48), İbrâhim 1 (37:104), Îsâ 3 (3:55, 5:110, 5:116), Dâvûd, Zekeriyyâ, Yahyâ 1'er; 'Ey Peygamber' 13 ayette. Mûsâ sayısını ayrıca doğrula. Kaydırmalı sayfaya da çok uygun (liste, kaydetmelik).",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "13:28",
+      "baslik": "Kalpler neyle huzur bulur?",
+      "oz": "Katı kalp dünyayla, unutan mümin kalbi zikirle, peygamber ve velî kalbi doğrudan Allah'la huzur bulur. Zikir kalbin cilasıdır.",
+      "kaynak": "Rûhu'l-Beyân, Ra'd 28",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "94:5",
+      "baslik": "Zorlukla 'beraber' kolaylık",
+      "oz": "'Sonra' değil 'beraber': İbnü'l-Arabî'ye göre kolaylık zorluğun içine karışmıştır. Zorluk belirli, kolaylık belirsiz: dünya zorluk yurdu, kolaylık sürpriz.",
+      "kaynak": "Rûhu'l-Beyân, İnşirah 5-6",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "2:260",
+      "baslik": "İbrâhim'in dört kuşu",
+      "oz": "Kuşeyrî'den: tavus süs, karga uzun emel, horoz şehvet, ördek hırs. Nefsini mücahedeyle kesmeyenin kalbi müşahedeyle dirilmez.",
+      "kaynak": "Rûhu'l-Beyân, Bakara 260",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "28:24",
+      "baslik": "'Bana indireceğin her hayra muhtacım'",
+      "oz": "Mûsâ yolda aç ve yalnız bunu ister; yıllar sonra 'kendini bana göster' der (A'râf 143). Talep büyür. İbn Atâ: istek değil, kulluk fakrının itirafı.",
+      "kaynak": "Rûhu'l-Beyân, Kasas 24",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "20:12",
+      "baslik": "'Ayakkabılarını çıkar'",
+      "oz": "İki nalın: dünya ve ahiret; ya da eş, çocuk, geçim kaygısı. 'Kalbini her şeyden soyup gel.'",
+      "kaynak": "Rûhu'l-Beyân, Tâhâ 12",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "20:10",
+      "baslik": "Ateş arayan Mûsâ",
+      "oz": "Soğuk gecede ailesi için ateş arar; Allah ona aradığı sûrette, ateşte tecelli eder ki yüz çevirmesin. Bursevî: nur muhabbetin, ateş aşkın sembolüdür.",
+      "kaynak": "Rûhu'l-Beyân, Tâhâ 10-11",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "20:40",
+      "baslik": "Hoşlanmadığın şeyin içindeki hayır",
+      "oz": "Kıptî'nin ölümü Mûsâ'yı kaçırdı, kaçış onu Şuayb'ın hizmetine, hizmet nübüvvete hazırladı. Bursevî: 'Bak, Allah mekruhun içine mahbubu koydu; gerisini buna kıyas et.'",
+      "kaynak": "Rûhu'l-Beyân, Tâhâ 40",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "21:83",
+      "baslik": "Eyyûb neden dua etmekte geç kaldı?",
+      "oz": "Eşi 'dua etsen' der; 'Rahat günlerimiz kaç yıl sürdü?' 'Seksen.' 'Belam o kadar sürmeden istemeye utanırım.'",
+      "kaynak": "Rûhu'l-Beyân, Enbiyâ 83",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "17:1",
+      "baslik": "Neden 'kulunu' yürüttü?",
+      "oz": "Mi'rac ayetinde 'Peygamberini' değil 'kulunu' denir. Râzî'den: kulluk halktan Hakk'a dönüştür; en yüce makamda bile ad 'kul'dur.",
+      "kaynak": "Rûhu'l-Beyân, İsrâ 1",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "17:109",
+      "baslik": "Ağlayarak secdeye kapanırlar",
+      "oz": "Bursevî: tevazu ve secde ruhun işidir, ağlama ve huşu bedenin; ruhlar bedenlere bu kulluğu birlikte yapsın diye gönderildi.",
+      "kaynak": "Rûhu'l-Beyân, İsrâ 107-109",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "17:79",
+      "baslik": "Seherin nuru",
+      "oz": "Teheccüd ayeti. Ârifler: Allah seherde uyananların kalbine bakar, nurla doldurur; o nur onlardan gafillerin kalbine taşar.",
+      "kaynak": "Rûhu'l-Beyân, İsrâ 79",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "18:16",
+      "baslik": "Her devrin bir Dakyanus'u var",
+      "oz": "Ashâb-ı Kehf mağaraya sığındı. Bursevî: hiçbir asır Dakyanus'suz değildir; dinini ve kalbini korumak isteyen, kalbinin mağarasına çekilsin.",
+      "kaynak": "Rûhu'l-Beyân, Kehf 16-20",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "18:60",
+      "baslik": "İki denizin buluştuğu yer",
+      "oz": "Mûsâ ve Hızır iki deniz: biri zahirin (şeriat), biri bâtının. Buluştukları yer ilmin tamamlandığı yer.",
+      "kaynak": "Rûhu'l-Beyân, Kehf 60",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "18:69",
+      "baslik": "'İnşallah beni sabredenlerden bulursun'",
+      "oz": "İsmâil 'sabredenlerden' dedi, kendini topluluğa kattı ve sabretti; Mûsâ 'sabırlı' dedi, tek başına söyledi ve sabredemedi. Ârifler: kendini topluluk içinde görmek daha selametlidir. Bir peygamberin talebeliği.",
+      "kaynak": "Rûhu'l-Beyân, Kehf 66-69",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "5:54",
+      "baslik": "Bir ömür mü, bir an mı?",
+      "oz": "Kimi yolu yetmiş yılda, kimi bir anda alır. Firavun'un sihirbazları bir anda: 'Âlemlerin Rabbine iman ettik.' (Tâhâ 72: 'Belayı hafifleten, onu verenin Allah olduğunu bilmektir.')",
+      "kaynak": "Rûhu'l-Beyân, Mâide 54; Tâhâ 72",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "65:3",
+      "baslik": "Takvâ ile çıkış yolu",
+      "oz": "Darlık da rızık da hem dünyevî hem manevîdir; peygamberler dışta fakirdi, içte zengindi: 'Allah'ım, beni Sana muhtaç olmakla zengin et.'",
+      "kaynak": "Rûhu'l-Beyân, Talâk 2-3",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "24:35",
+      "baslik": "Nur dört türlüdür",
+      "oz": "Güneş nuru gösterir ama görmez; göz nuru gösterir ve görür; akıl nuru görünmeyeni gösterir; Hakk'ın nuru yoktan var eder.",
+      "kaynak": "Rûhu'l-Beyân, Nûr 35",
+      "not": "",
+      "durum": "bekliyor"
+    },
+    {
+      "ayet": "39:53",
+      "baslik": "Ümitsizlik nurun sönmesidir",
+      "oz": "Ümitsizlik fıtrat nurunun söndüğünün işaretidir; içinde ışık kalan kul, gazabı geçen rahmetin izini mutlaka sezer.",
+      "kaynak": "Rûhu'l-Beyân, Zümer 53",
+      "not": "",
+      "durum": "bekliyor"
+    }
+  ]
 }
