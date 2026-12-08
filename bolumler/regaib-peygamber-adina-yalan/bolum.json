@@ -11,7 +11,7 @@
   "Tevbe 36 · Buhârî 4662",
   "Buhârî 110 · Müslim, Mukaddime 4",
   "Ebû Dâvûd 4992 · Müslim, Mukaddime",
-  "Buhârî 1130 · Buhârî 6502 · Buhârî 6464"
+  "Buhârî 1130 · Buhârî 6502 · Buhârî 6464 · Müslim, Birr 2564"
  ],
  "paylasim_metni": "Bu akşam telefonuna düşecek kandil mesajı gerçekten Peygamberimizin sözü mü? Hangisi uydurma, hangisi sahih: paylaşmadan önce bakalım.",
  "etiketler": [
@@ -145,8 +145,8 @@
   },
   {
    "id": "r25",
-   "metin": "Her kandilde uydurmaları birlikte izleyeceğiz: “Paylaşmadan önce.”",
-   "kaynaksiz": "tefekkür"
+   "metin": "Çünkü Allah suretlerinize ve mallarınıza değil, kalplerinize ve amellerinize bakar.",
+   "kaynak": "Müslim, Birr 2564"
   }
  ],
  "planlar": [
