@@ -45,6 +45,11 @@ Hüküm: "geçti" ya da "kaldı". Görmediğin şeyi yazma; emin değilsen görd
 Yalnız şu JSON'u döndür:
 {{"maddeler": [{{"ad": "<madde adı>", "gordugum": "<karede gördüğün>", "hukum": "geçti|kaldı"}}]}}"""
 GECME = 8
+DONEMSIZ = False   # özel (güncel) bölümlerde dönem maddesi aranmaz; hat.py ayarlar
+
+
+def maddeler_sec() -> list:
+    return [m for m in MADDELER if not (DONEMSIZ and m[0] == "donem")]
 
 
 # --------------------------------------------------------------------- ölçüm
@@ -189,12 +194,15 @@ def goz(kare: np.ndarray | str, cumle: str, model: str, sor=_gemini, kart: bool 
     im.thumbnail((720, 1280))
     tampon = io.BytesIO()
     im.save(tampon, "JPEG", quality=88)
+    mad = maddeler_sec()
     istem = ISTEM.format(cumle=cumle or "(cümle yok)",
-                         maddeler="\n".join(f"- {ad}: {aciklama}" for ad, _, aciklama in MADDELER)) + (KART_NOTU if kart else "")
+                         maddeler="\n".join(f"- {ad}: {aciklama}" for ad, _, aciklama in mad)) + (KART_NOTU if kart else "")
+    if DONEMSIZ:
+        istem = istem.replace("7. yüzyıl Medine'sinde geçen dinî", "günümüzde geçen dinî")
     son = (None, ["cevap alınamadı"])
     for _ in range(2):
         try:
-            son = puanla(sor(tampon.getvalue(), istem, model))
+            son = puanla(sor(tampon.getvalue(), istem, model), mad)
         except Exception as hata:
             son = (None, [f"görme modeli hatası: {str(hata)[:160]}"])
         if son[0] is not None:

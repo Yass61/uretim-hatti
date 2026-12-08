@@ -54,8 +54,24 @@ def video(yol: str, aciklama: str, kimlik: str | None = None) -> dict:
     veri = {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": aciklama[:1000], "supports_streaming": "true"}
     if kimlik:
         veri["reply_markup"] = dugmeler(kimlik, ONAY)
-    with open(yol, "rb") as f:      # bot API sınırı 50 MB; 60 sn'lik video bunun çok altında
+    yol = onizleme(yol)            # bot API sınırı 50 MB; uzun videolar için küçültülmüş önizleme
+    with open(yol, "rb") as f:
         return _cagir("sendVideo", veri, {"video": f}, zaman_asimi=600)
+
+
+def onizleme(yol: str, sinir: int = 48 * 1024 * 1024) -> str:
+    """Telegram'a sığmayan videoyu yalnız önizleme için küçültür; yayınlanan dosya değişmez."""
+    import subprocess
+    if os.path.getsize(yol) <= sinir:
+        return yol
+    hedef = yol.rsplit(".", 1)[0] + "_onizleme.mp4"
+    sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", yol],
+                                capture_output=True, text=True).stdout.strip() or 120)
+    kbps = int(sinir * 8 / 1000 / sure * 0.85) - 128          # %15 pay, 128 kbps ses
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", yol, "-c:v", "libx264", "-preset", "veryfast",
+                    "-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k",
+                    "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", hedef], check=True)
+    return hedef
 
 
 def cevap_coz(guncelleme: dict, sohbet: str) -> tuple[str, str, str] | None:

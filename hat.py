@@ -154,6 +154,7 @@ class Hat:
             self._not(f"{saglayici} görsel anahtarı yok; yeni görsel üretilmedi, eldeki yer tutucu görseller kullanıldı.")
             return self._adim("gorsel", "atlandı", neden=f"{saglayici} anahtarı yok")
         adaylar = gorsel.uret(self.bolum, self.ayar, self.kapi, planlar=planlar)
+        denetim.DONEMSIZ = self.bolum.get("seri") == "ozel"
         goz_var = denetim.goz_anahtari() is not None
         secimler = {}
         for i, yollar in adaylar.items():
