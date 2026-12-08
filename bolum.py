@@ -25,6 +25,18 @@ UYARI_KALIPLAR = [
 EN_UZUN_CUMLE = 14        # kelime; sakin ritim ve okunur altyazı için
 SURE_ARALIGI = (30.0, 120.0)
 PLAN_ARALIGI = (2.0, 10.0)
+# Dinî terim bilmeyen izleyici için sade karşılık (konular/sade-dil.md). Bu kökler seslendirmede geçmez.
+AGIR_TERIMLER = {
+    "selef": "ilk nesil Müslümanlar / sahabe ve ilk âlimler",
+    "halef": "sonraki nesil âlimler",
+    "ihya": "ibadetle geçirmek",
+    "haram ay": "Allah'ın saygın kıldığı aylar",
+    "mevzu": "uydurma",
+    "münker": "güvenilmez",
+    "ümmet": "Müslümanlar",
+    "ecr": "sevap", "ecir": "sevap",
+    "vird": "her gün düzenli okunan zikir",
+}
 
 
 def denetle(bolum: dict, klasor: str | None = None, kuran_var=None) -> tuple[list[str], list[str]]:
@@ -119,6 +131,11 @@ def denetle(bolum: dict, klasor: str | None = None, kuran_var=None) -> tuple[lis
                 u.append(f"plan {i}: {sure:.1f} sn; çok kısa, koşuşturmaca hissi verir")
             elif sure > PLAN_ARALIGI[1]:
                 u.append(f"plan {i}: {sure:.1f} sn; çok uzun, ikiye bölünmeli")
+    for c in cumleler:
+        kucuk = " " + (c.get("metin") or "").replace("İ", "i").lower()
+        for kok, sade in AGIR_TERIMLER.items():
+            if " " + kok in kucuk:
+                u.append(f"{c.get('id')}: «{kok}» terimi izleyiciye yabancı; sade söyle: {sade}")
     return h, u
 
 

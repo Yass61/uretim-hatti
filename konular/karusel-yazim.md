@@ -43,3 +43,6 @@ python3 -c "import karusel,json;print(karusel.denetle(json.load(open('bolumler/<
 python3 karusel.py bolumler/<slug>/bolum.json ile sayfaları çiz ve bak (taşma/kesilme olmasın).
 Jüri ve hoca: video senaryosundakiyle aynı (3 Sonnet dinleyici + Opus hoca, veto, en çok 2 tur); özeti bolumler/<slug>/juri.md.
 Sonra konular/sira.json'a {"slug", "durum":"yazildi", "seri":"karusel", "gun":"Cuma"} ekle, commit + push.
+
+## Sade dil
+konular/sade-dil.md kuralı burada da geçerlidir: dinî terim (selef, ihya, haram ay, ecir, vird…) kullanma ya da aynı cümlede açıkla; âlim adını kim olduğuyla an.
