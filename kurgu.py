@@ -32,6 +32,8 @@ F_KALIN = os.path.join(KOK, "fonts/Inter-Bold.otf")
 F_ORTA = os.path.join(KOK, "fonts/Inter-Medium.otf")
 F_SERIF = os.path.join(KOK, "fonts/DejaVuSerif.ttf")
 F_KURAN = os.path.join(KOK, "fonts/AmiriQuran.ttf")
+F_KLASIK = os.path.join(KOK, "fonts/Lora_600SemiBold.ttf")          # "klasik" üslup: tırnaklı altyazı
+F_KLASIK_I = os.path.join(KOK, "fonts/Lora_500Medium_Italic.ttf")
 KREM, ALTIN, KAHVE = (248, 238, 218), (220, 194, 131), (81, 65, 40)
 
 # Sakin anlatım ritmi (pilot sonrası karar): ses yokken süre tahmini
@@ -127,14 +129,32 @@ def obek_zamanlari(ps: list[str], bas: float, bit: float, duraklar: list[float])
         del capa[bos[0]]
     return [(sinir[k], sinir[k + 1]) for k in range(len(ps))]
 
+def parcala_klasik(metin: str, sinir: int = 58) -> list[str]:
+    """Klasik üslup: cümle iki satırlık tek öbek; uzunsa noktalama yerinden bölünür."""
+    metin = " ".join(metin.split())
+    if len(metin) <= sinir:
+        return [metin]
+    for ayrac in ("; ", ": ", "! ", ", "):
+        if ayrac in metin:
+            orta = len(metin) / 2
+            i = min((k for k in range(len(metin)) if metin.startswith(ayrac, k)), key=lambda k: abs(k - orta))
+            a, b = metin[:i + 1].strip(), metin[i + 1:].strip()
+            if len(a) >= 12 and len(b) >= 12:
+                return parcala_klasik(a, sinir) + parcala_klasik(b, sinir)
+    k = metin.split()
+    yari = len(k) // 2
+    return [" ".join(k[:yari]), " ".join(k[yari:])]
+
+
 def cizelge(bolum: dict) -> tuple[list[dict], list[dict], float]:
+    klasik = bolum.get("stil") == "klasik"
     zamanlar = (bolum.get("ses") or {}).get("zamanlar") or {}
     t, cumleler = 0.0, []
     for c in bolum["cumleler"]:
         parcalar = []
         if c["id"] in zamanlar:                       # gerçek ses: süre sesten gelir
             bas, bit = zamanlar[c["id"]]
-            ps = parcala(c.get("metin") or "")
+            ps = (parcala_klasik if klasik else parcala)(c.get("metin") or "")
             duraklar = ((bolum.get("ses") or {}).get("duraklar") or {}).get(c["id"]) or []
             zs = list(obek_zamanlari(ps, bas, bit, duraklar))
             while len(ps) > 1:                           # hâlâ kısa kalan öbek komşusuyla birleşir
@@ -153,7 +173,7 @@ def cizelge(bolum: dict) -> tuple[list[dict], list[dict], float]:
             bit = t
         else:
             bas = t
-            for p in parcala(c["metin"]):
+            for p in (parcala_klasik if klasik else parcala)(c["metin"]):
                 dur = SN_KELIME * len(p.split()) + SN_PARCA + (SN_CUMLE_SONU if p[-1] in ".!?:”" else 0)
                 parcalar.append({"metin": p, "bas": t, "bit": t + dur})
                 t += dur
@@ -312,6 +332,65 @@ def altyazi(metin: str) -> Image.Image:
         d.text((x, 110), k, font=fnt, fill=renk, anchor="lm", stroke_width=7, stroke_fill=KAHVE)
         x += d.textlength(k, font=fnt) + bosluk
     return ov
+
+
+def _golgeli(ov: Image.Image) -> Image.Image:
+    """Yazının arkasına yumuşak koyu gölge: açık zeminde de okunur, kalın çizgi gerekmez."""
+    from PIL import ImageFilter
+    a = ov.getchannel("A").filter(ImageFilter.GaussianBlur(9))
+    g = Image.new("RGBA", ov.size, KAHVE + (0,))
+    g.putalpha(a.point(lambda v: min(255, int(v * 1.5))))
+    return Image.alpha_composite(g, ov)
+
+
+def altyazi_klasik(metin: str, vurgu: list[str] | None = None) -> Image.Image:
+    """Tırnaklı, ortalanmış, en çok iki satır; vurgulanan kelimeler altın."""
+    olc = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    vurgu_k = {v.lower() for ifade in (vurgu or []) for v in ifade.split()}
+    for boyut in range(66, 40, -4):
+        fnt = yazi(F_KLASIK, boyut)
+        satirlar = _sar(olc, metin, fnt, 900)
+        if len(satirlar) <= 2:
+            break
+    ov = Image.new("RGBA", (W, 260), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    adim = boyut * 1.28
+    y = 130 - adim * (len(satirlar) - 1) / 2
+    bosluk = d.textlength(" ", font=fnt)
+    for s in satirlar:
+        x = (W - d.textlength(s, font=fnt)) / 2
+        for k in s.split():
+            sade = k.strip(".,;:!?“”\"'()«»").lower()
+            renk = ALTIN if sade and (sade in vurgu_k or any(sade.startswith(v) and len(v) > 4 for v in vurgu_k)) else KREM
+            d.text((x, y), k, font=fnt, fill=renk, anchor="lm")
+            x += d.textlength(k, font=fnt) + bosluk
+        y += adim
+    return _golgeli(ov)
+
+
+def kaynak_satiri(metin: str) -> Image.Image:
+    fnt = yazi(F_KLASIK_I, 30)
+    ov = Image.new("RGBA", (W, 70), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    d.text((W / 2, 35), metin, font=fnt, fill=KREM + (215,), anchor="mm")
+    return _golgeli(ov)
+
+
+def arapca_ust(metin: str) -> Image.Image:
+    """Ayet ya da hadisin asıl ifadesi: sahnenin üstünde altın hat."""
+    olc = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    for boyut in range(84, 44, -4):
+        fnt = yazi(F_KURAN, boyut)
+        satirlar = _sar(olc, metin, fnt, 900)
+        if len(satirlar) <= 2:
+            break
+    adim = boyut * 1.75
+    ov = Image.new("RGBA", (W, int(adim * len(satirlar) + 60)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    for i, s in enumerate(satirlar):
+        d.text((W / 2, 30 + adim * (i + 0.5)), s, font=fnt, fill=ALTIN, anchor="mm", direction="rtl",
+               features=["-liga"] if False else None)
+    return _golgeli(ov)
 
 
 def rozet(metin: str) -> Image.Image:
@@ -486,6 +565,15 @@ def hazirla(bolum: dict, klasor: str):
                                              hüzme=p.get("huzme", 0.0), isik_x=p.get("isik_x", 0.75),
                                              isik_y=p.get("isik_y", 0.25), tohum=7 + i))
     kartta = alinti_cumleleri(planlar)
+    if bolum.get("stil") == "klasik":
+        yazilar = [(pr["bas"], pr["bit"], altyazi_klasik(pr["metin"], c.get("vurgu")))
+                   for c in cumleler if c.get("altyazi", True) and c["id"] not in kartta for pr in c["parcalar"]]
+        kartli = {cid for p in planlar if p.get("kart") for cid in p.get("cumle") or []}
+        rozetler = [(c["bas"], c["bit"], kaynak_satiri(c["kaynak"]), Y_KAYNAK)
+                    for c in cumleler if c.get("kaynak") and c["id"] not in kartli]
+        rozetler += [(c["bas"], c["bit"] + 0.6, arapca_ust(c["arapca"]), Y_ARAPCA)
+                     for c in cumleler if c.get("arapca")]
+        return cumleler, planlar, toplam, yazilar, rozetler
     yazilar = [(pr["bas"], pr["bit"], altyazi(pr["metin"]))
                for c in cumleler if c.get("altyazi", True) and c["id"] not in kartta for pr in c["parcalar"]]
     rozetler = [(c["bas"], c["bit"], rozet(c["kaynak"])) for c in cumleler if c.get("kaynak")]
@@ -519,6 +607,9 @@ _y = np.linspace(-1, 1, 340)[:, None, None]
 BANT = (0.38 * np.cos(_y * np.pi / 2) ** 2).astype(np.float32)   # ortada %38, kenarlarda 0
 
 
+Y_KAYNAK, Y_ARAPCA = 1215, 250                       # klasik üslupta kaynak satırı ve Arapça üst yazı
+
+
 def kare(t: float, planlar, yazilar, rozetler) -> Image.Image:
     i = max(k for k, p in enumerate(planlar) if p["bas"] <= t + 1e-9)
     p = planlar[i]
@@ -535,11 +626,14 @@ def kare(t: float, planlar, yazilar, rozetler) -> Image.Image:
             k = k.astype(np.uint8)
             break
     img = Image.fromarray(k)
-    for bas, bit, ov in rozetler:
-        if bas <= t < bit:
-            a = belir(t, bas, bit, 0.35)
-            img.paste(ov, ((W - ov.width) // 2, 1430), soluk(ov, a))
-            break
+    konanlar = set()
+    for r in rozetler:
+        bas, bit, ov = r[:3]
+        y = r[3] if len(r) > 3 else 1430
+        if bas <= t < bit and y not in konanlar:
+            konanlar.add(y)
+            a = belir(t, bas, bit, 0.35 if y != Y_ARAPCA else 0.6)
+            img.paste(ov, ((W - ov.width) // 2, y), soluk(ov, a))
     for bas, bit, ov in yazilar:
         if bas <= t < bit:
             a = belir(t, bas, bit, 0.14)

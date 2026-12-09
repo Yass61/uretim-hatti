@@ -53,9 +53,9 @@ def maddeler_sec() -> list:
 
 
 # --------------------------------------------------------------------- ölçüm
-def yazi_olc(cumleler: list[dict]) -> list[str]:
+def yazi_olc(cumleler: list[dict], klasik: bool = False) -> list[str]:
     """Altyazı öbekleri sığıyor mu ve okunacak kadar ekranda mı? (kurgu.cizelge çıktısı üzerinde)"""
-    from kurgu import F_KALIN, F_ORTA, yazi
+    from kurgu import F_KALIN, F_KLASIK, F_ORTA, _sar, yazi
 
     d, sorun = ImageDraw.Draw(Image.new("RGB", (8, 8))), []
     for c in cumleler:
@@ -64,7 +64,10 @@ def yazi_olc(cumleler: list[dict]) -> list[str]:
         if not c.get("altyazi", True):
             continue
         for p in c.get("parcalar", []):
-            if d.textlength(p["metin"], font=yazi(F_KALIN, 48)) > 940:
+            if klasik:
+                if len(_sar(d, p["metin"], yazi(F_KLASIK, 42), 900)) > 2:
+                    sorun.append(f"{c['id']}: altyazı en küçük boyutta bile iki satıra sığmıyor: «{p['metin']}»")
+            elif d.textlength(p["metin"], font=yazi(F_KALIN, 48)) > 940:
                 sorun.append(f"{c['id']}: altyazı en küçük boyutta bile sığmıyor: «{p['metin']}»")
             sure = p["bit"] - p["bas"]
             if sure < 0.45:

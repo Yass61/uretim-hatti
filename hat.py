@@ -183,7 +183,7 @@ class Hat:
 
     def kalite(self) -> bool:
         k, d = self.kurgu, self.ayar["denetim"]
-        sorunlar = denetim.yazi_olc(k["cumleler"])
+        sorunlar = denetim.yazi_olc(k["cumleler"], self.bolum.get("stil") == "klasik")
         sorunlar += denetim.video_olc(self.video, k["sure"], bool(self.bolum.get("ses")))
         goz_var, puanlar = denetim.goz_anahtari() is not None, []
         bozuk: set[int] = set()
