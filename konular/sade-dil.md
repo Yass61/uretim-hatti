@@ -11,3 +11,6 @@ Hedef izleyici: dinî terimleri bilmeyen, kanalı yeni keşfetmiş biri. Bir cü
 2. Âlim adı geçiyorsa kim olduğunu iki üç kelimeyle söyle ("hadis âlimi İbnü'l-Cevzî").
 3. Arapça kalıp, Osmanlıca kelime ve uzun tamlama yok. Bir cümlede tek fikir.
 4. Dinleyici jürisi her senaryoda "anlamadığım kelime ya da isim" listesini ayrıca yazar; listede tek madde varsa cümle düzeltilmeden üretime geçilmez.
+
+## Jüri kuralı (Yasin 09.12.2026)
+Bir bölüm ancak ÜÇ dinleyici de «dil açık ve anlaşılır» derse geçer. Dinleyicilere ayrıca sor: «Dil açık ve anlaşılır mıydı? (evet/hayır; hayırsa hangi cümle)». Bir «hayır» bile varsa gösterilen cümle sadeleştirilir ve o dinleyiciyle yeniden denenir. Dinleyicilerin en sık takıldığı yerler: düşmanın/tarafların söylenmemesi, kimin kime konuştuğunun belirsizliği, art arda gelen isimler, ağır meal dili (ayet kartından sonra anlamı tek sade cümleyle ver), tanıtılmadan anılan kitap adı.

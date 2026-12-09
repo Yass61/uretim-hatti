@@ -9,62 +9,67 @@
   ],
   "ayet_etiketi": "Ahzâb, 23",
   "kaynak_satirlari": [
-    "Buhârî 2805 · Müslim, İmâre 1903",
-    "Rûhu'l-Beyân, Ahzâb 23",
+    "Buhârî 2805 · Müslim, İmâre 1903 · Tirmizî 3200",
     "Ayet metni: Tanzil · Meal: Elmalılı"
   ],
-  "paylasim_metni": "Onu ancak kız kardeşi tanıyabildi. Uhud'un ötesinden aldığı koku neydi?",
+  "paylasim_metni": "Onu yalnız kız kardeşi tanıyabildi. Çünkü bir söz vermişti ve o sözü tuttu.",
   "cumleler": [
     {
       "id": "e1",
-      "metin": "Uhud'un eteğinde bir şehit vardı; onu kimse tanıyamadı.",
+      "metin": "Bir savaş bitmişti; yerde, kimsenin tanıyamadığı bir adam yatıyordu.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
-        "kimse tanıyamadı"
+        "kimsenin tanıyamadığı"
       ]
     },
     {
       "id": "e2",
-      "metin": "Ancak kız kardeşi onu parmak uçlarından tanıyabildi.",
+      "metin": "Bedeninde seksen küsur yara vardı.",
+      "kaynak": "Buhârî 2805",
+      "vurgu": [
+        "seksen küsur"
+      ]
+    },
+    {
+      "id": "e3",
+      "metin": "Onu yalnız kız kardeşi tanıdı; o da parmak uçlarından.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
         "parmak uçlarından"
       ],
-      "arapca": "فَمَا عَرَفَهُ أَحَدٌ إِلَّا أُخْتُهُ بِبَنَانِهِ"
-    },
-    {
-      "id": "e3",
-      "metin": "Bu adam, verdiği bir sözü tutmuştu.",
-      "kaynak": "Buhârî 2805",
-      "vurgu": [
-        "sözü"
-      ]
+      "arapca": "فَمَا عَرَفَهُ أَحَدٌ إِلاَّ أُخْتُهُ بِبَنَانِهِ"
     },
     {
       "id": "e4",
-      "metin": "Adı Enes b. Nadr'dı; sahabi Enes b. Mâlik'in amcasıydı.",
-      "kaynak": "Buhârî 2805"
+      "metin": "Peki kimdi bu adam? Hikâyesi bir sözle başlıyor.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bir sözle"
+      ]
     },
     {
       "id": "e5",
-      "metin": "Müslümanların ilk savaşı Bedir'de oldu; Enes orada bulunamadı.",
+      "metin": "Adı Enes'ti; Peygamberimizin arkadaşlarından biriydi.",
+      "kaynak": "Buhârî 2805",
+      "vurgu": [
+        "Enes'ti"
+      ]
+    },
+    {
+      "id": "e6",
+      "metin": "İlk büyük savaş Bedir'de oldu; Enes orada bulunamadı.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
         "bulunamadı"
       ]
     },
     {
-      "id": "e6",
-      "metin": "Bu, ona çok ağır geldi.",
-      "kaynak": "Müslim, İmâre 1903",
-      "vurgu": [
-        "ağır"
-      ]
-    },
-    {
       "id": "e7",
-      "metin": "Peygamberimize gelip söz verdi:",
-      "kaynak": "Buhârî 2805"
+      "metin": "Bu ona çok ağır geldi; Peygamberimize bir söz verdi:",
+      "kaynak": "Buhârî 2805 · Müslim, İmâre 1903",
+      "vurgu": [
+        "söz verdi"
+      ]
     },
     {
       "id": "e8",
@@ -73,61 +78,62 @@
       "vurgu": [
         "görecek"
       ],
-      "arapca": "لَيَرَيَنَّ اللَّهُ مَا أَصْنَعُ"
+      "arapca": "لَيَرَيَنَّ اللَّهُ مَا أَصْنَعُ"
     },
     {
       "id": "e9",
-      "metin": "Sonra Uhud savaşı geldi; Müslümanların safları dağıldı.",
-      "kaynak": "Buhârî 2805",
+      "metin": "Bir yıl sonra o savaş geldi: Medine'nin yanındaki Uhud Dağı'nda.",
+      "kaynak": "Tirmizî 3200 · Buhârî 2805",
       "vurgu": [
-        "dağıldı"
+        "Uhud"
       ]
     },
     {
       "id": "e10",
-      "metin": "Enes, dağılanlar için Allah'tan özür diledi ve ilerledi.",
+      "metin": "Savaşın en zor anında Müslümanların çoğu geri çekildi.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
-        "özür diledi"
+        "geri çekildi"
       ]
     },
     {
       "id": "e11",
-      "metin": "Yolda Sa'd b. Muâz'a rastladı:",
-      "kaynak": "Buhârî 2805"
+      "metin": "Enes geri çekilmedi; tek başına düşmana doğru yürüdü.",
+      "kaynak": "Buhârî 2805",
+      "vurgu": [
+        "geri çekilmedi"
+      ]
     },
     {
-      "id": "e12",
-      "metin": "“Ey Sa'd! Cennet! Uhud'un ötesinden onun kokusunu alıyorum.”",
+      "id": "e13",
+      "metin": "Yolda bir arkadaşı onu gördü; Enes ona şöyle seslendi:",
+      "kaynak": "Buhârî 2805",
+      "vurgu": [
+        "seslendi"
+      ]
+    },
+    {
+      "id": "e14",
+      "metin": "“Cennet! Onun kokusunu Uhud'un ötesinden alıyorum.”",
       "kaynak": "Buhârî 2805",
       "vurgu": [
         "Cennet",
         "kokusunu"
       ],
-      "arapca": "إِنِّي أَجِدُ رِيحَهَا مِنْ دُونِ أُحُدٍ"
-    },
-    {
-      "id": "e13",
-      "metin": "Sa'd sonra Peygamberimize şöyle dedi: “Onun yaptığını ben yapamadım.”",
-      "kaynak": "Buhârî 2805"
-    },
-    {
-      "id": "e14",
-      "metin": "Savaştan sonra bedeninde seksenden fazla yara bulundu.",
-      "kaynak": "Buhârî 2805",
-      "vurgu": [
-        "seksenden fazla"
-      ]
+      "arapca": "إِنِّي أَجِدُ رِيحَهَا مِنْ دُونِ أُحُدٍ"
     },
     {
       "id": "e15",
-      "metin": "Onu ancak kız kardeşi tanıyabildi.",
-      "kaynak": "Müslim, İmâre 1903"
+      "metin": "Öldürülünceye kadar savaştı; yerde yatan o adam, işte oydu.",
+      "kaynak": "Müslim, İmâre 1903 · Buhârî 2805",
+      "vurgu": [
+        "işte oydu"
+      ]
     },
     {
       "id": "e16",
       "metin": "Ve şu ayet indi:",
-      "kaynaksiz": "köprü",
+      "kaynak": "Müslim, İmâre 1903",
       "altyazi": false
     },
     {
@@ -136,45 +142,34 @@
     },
     {
       "id": "e17",
-      "metin": "Sahabeler, bu ayetin onun gibiler hakkında indiğini düşünürdü.",
-      "kaynak": "Buhârî 2805"
+      "metin": "Yani: Allah'a verdikleri sözü tuttular; kimi canını verdi, kimi sırasını bekliyor.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "sözü tuttular"
+      ]
     },
     {
       "id": "e18",
-      "metin": "Rûhu'l-Beyân tefsirinde, âlim Hakîm Tirmizî'nin şu sözü geçer:",
-      "kaynak": "Rûhu'l-Beyân, Ahzâb 23"
-    },
-    {
-      "id": "e19",
-      "metin": "“Yiğitliğin özü, verilen söze sadakattir.”",
-      "kaynak": "Rûhu'l-Beyân, Ahzâb 23",
+      "metin": "Arkadaşları, bu ayetin Enes gibiler için indiğini söylerdi.",
+      "kaynak": "Buhârî 2805",
       "vurgu": [
-        "sadakattir"
-      ],
-      "arapca": "فَحَقِيقَةُ الرُّجُولِيَّةِ الصِّدْقُ"
+        "Enes gibiler"
+      ]
     },
     {
-      "id": "e20",
-      "metin": "Hepimizin Rabbimize verdiği sözler var: bir tövbe, bir niyet.",
+      "id": "e21",
+      "metin": "Hepimizin Allah'a verdiği sözler var: bir tövbe, bir niyet.",
       "kaynaksiz": "tefekkür",
       "vurgu": [
         "sözler"
       ]
     },
     {
-      "id": "e21",
-      "metin": "Enes sözünü tuttu; cennetin kokusunu Uhud'un ötesinden aldı.",
-      "kaynak": "Buhârî 2805",
-      "vurgu": [
-        "sözünü tuttu"
-      ]
-    },
-    {
       "id": "e22",
-      "metin": "Peki sen, hangi sözünü tutacaksın?",
+      "metin": "O gün kimsenin tanıyamadığı adamı, bugün tuttuğu sözle tanıyoruz.",
       "kaynaksiz": "tefekkür",
       "vurgu": [
-        "hangi sözünü"
+        "tuttuğu sözle"
       ]
     }
   ],
@@ -205,7 +200,13 @@
     },
     {
       "cumle": [
-        "e7",
+        "e7"
+      ],
+      "istem": "Inside an early simple mosque built of palm trunks with a roof of palm fronds, slanting shafts of light falling through gaps in the roof onto a packed-earth floor, quiet and empty, warm dust in the air.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
         "e8"
       ],
       "istem": "Inside an early simple mosque built of palm trunks with a roof of palm fronds, slanting shafts of light falling through gaps in the roof onto a packed-earth floor, quiet and empty, warm dust in the air.",
@@ -216,16 +217,29 @@
     },
     {
       "cumle": [
-        "e9",
-        "e10"
+        "e9"
       ],
       "istem": "The rocky plain at the foot of Mount Uhud at midday, thick clouds of dust swirling across the ground and half hiding the reddish ridge, harsh pale sun, no people.",
       "hareket": "capraz"
     },
     {
       "cumle": [
-        "e11",
-        "e12"
+        "e10"
+      ],
+      "istem": "The rocky plain at the foot of Mount Uhud at midday, thick clouds of dust swirling across the ground and half hiding the reddish ridge, harsh pale sun, no people.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e11"
+      ],
+      "istem": "The rocky plain at the foot of Mount Uhud at midday, thick clouds of dust swirling across the ground and half hiding the reddish ridge, harsh pale sun, no people.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "e13",
+        "e14"
       ],
       "istem": "The ridge of Mount Uhud in late afternoon seen from the plain, a soft warm golden glow rising from behind the mountain, a light breeze lifting fine dust into the golden light.",
       "hareket": "yaklas",
@@ -235,14 +249,6 @@
     },
     {
       "cumle": [
-        "e13"
-      ],
-      "istem": "The ridge of Mount Uhud in late afternoon seen from the plain, a soft warm golden glow rising from behind the mountain, a light breeze lifting fine dust into the golden light.",
-      "hareket": "sola"
-    },
-    {
-      "cumle": [
-        "e14",
         "e15"
       ],
       "istem": "Close view at dusk of a single torn white cloth caught on the thorns of a low acacia bush at the foot of Mount Uhud, dark volcanic stones around it, long golden shadows across the sand.",
@@ -264,22 +270,20 @@
     },
     {
       "cumle": [
-        "e18",
-        "e19"
+        "e18"
       ],
       "istem": "A calm deep blue dusk sky above the dark silhouette of the Mount Uhud ridge along the bottom edge, a thin band of fading gold light on the horizon, the first bright star high above.",
-      "hareket": "yaklas"
+      "hareket": "sola"
     },
     {
       "cumle": [
-        "e20"
+        "e21"
       ],
       "istem": "The ridge of Mount Uhud in late afternoon seen from the plain, a soft warm golden glow rising from behind the mountain, a light breeze lifting fine dust into the golden light.",
       "hareket": "uzaklas"
     },
     {
       "cumle": [
-        "e21",
         "e22"
       ],
       "istem": "Mount Uhud at first light: a long reddish-brown granite ridge across the upper third, below it a wide empty plain of pale sand and scattered dark volcanic stones, cool blue dawn light, thin low mist drifting over the ground.",
