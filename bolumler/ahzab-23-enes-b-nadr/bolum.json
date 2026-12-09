@@ -8,30 +8,26 @@
     23
   ],
   "ayet_etiketi": "Ahzâb, 23",
-  "kaynak_satirlari": [
-    "Buhârî 2805 · Müslim, İmâre 1903 · Tirmizî 3200",
-    "Ayet metni: Tanzil · Meal: Elmalılı"
-  ],
   "paylasim_metni": "Onu yalnız kız kardeşi tanıyabildi. Çünkü bir söz vermişti ve o sözü tuttu.",
   "cumleler": [
     {
-      "id": "e1",
-      "metin": "Bir savaş bitmişti; yerde, kimsenin tanıyamadığı bir adam yatıyordu.",
+      "id": "n1",
+      "metin": "Bir savaş bitmişti; şehitlerin arasında, kimsenin tanıyamadığı bir sahabe efendimiz vardı.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
         "kimsenin tanıyamadığı"
       ]
     },
     {
-      "id": "e2",
-      "metin": "Bedeninde seksen küsur yara vardı.",
+      "id": "n2",
+      "metin": "Mübarek bedeninde seksen küsur yara vardı.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
         "seksen küsur"
       ]
     },
     {
-      "id": "e3",
+      "id": "n3",
       "metin": "Onu yalnız kız kardeşi tanıdı; o da parmak uçlarından.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
@@ -40,39 +36,40 @@
       "arapca": "فَمَا عَرَفَهُ أَحَدٌ إِلاَّ أُخْتُهُ بِبَنَانِهِ"
     },
     {
-      "id": "e4",
-      "metin": "Peki kimdi bu adam? Hikâyesi bir sözle başlıyor.",
+      "id": "n4",
+      "metin": "Peki kimdi bu sahabe efendimiz? Hikâyesi bir sözle başlıyor.",
       "kaynaksiz": "köprü",
       "vurgu": [
         "bir sözle"
       ]
     },
     {
-      "id": "e5",
-      "metin": "Adı Enes'ti; Peygamberimizin arkadaşlarından biriydi.",
+      "id": "n5",
+      "metin": "O, Enes bin Nadr'dı (r.a.); Peygamberimizin (s.a.v.) arkadaşlarındandı.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
-        "Enes'ti"
+        "Enes bin Nadr"
       ]
     },
     {
-      "id": "e6",
-      "metin": "İlk büyük savaş Bedir'de oldu; Enes orada bulunamadı.",
+      "id": "n6",
+      "metin": "İlk büyük savaş Bedir'de oldu; Enes bin Nadr orada bulunamadı.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
         "bulunamadı"
       ]
     },
     {
-      "id": "e7",
-      "metin": "Bu ona çok ağır geldi; Peygamberimize bir söz verdi:",
-      "kaynak": "Buhârî 2805 · Müslim, İmâre 1903",
+      "id": "n7",
+      "metin": "Bu ona çok ağır geldi; Peygamberimize (s.a.v.) bir söz verdi:",
+      "ses_metni": "Bu ona çok ağır geldi; Peygamberimize bir söz verdi:",
+      "kaynak": "Müslim, İmâre 1903",
       "vurgu": [
         "söz verdi"
       ]
     },
     {
-      "id": "e8",
+      "id": "n8",
       "metin": "“Allah bana bir savaş daha gösterirse, ne yapacağımı görecek.”",
       "kaynak": "Buhârî 2805",
       "vurgu": [
@@ -81,39 +78,53 @@
       "arapca": "لَيَرَيَنَّ اللَّهُ مَا أَصْنَعُ"
     },
     {
-      "id": "e9",
+      "id": "n9",
       "metin": "Bir yıl sonra o savaş geldi: Medine'nin yanındaki Uhud Dağı'nda.",
-      "kaynak": "Tirmizî 3200 · Buhârî 2805",
+      "kaynak": "Tirmizî 3200",
       "vurgu": [
         "Uhud"
       ]
     },
     {
-      "id": "e10",
-      "metin": "Savaşın en zor anında Müslümanların çoğu geri çekildi.",
-      "kaynak": "Buhârî 2805",
+      "id": "n10",
+      "metin": "Savaşın ortasında bir haber yayıldı: “Peygamber öldürüldü.” Müslümanların safları sarsıldı.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 23",
       "vurgu": [
-        "geri çekildi"
+        "safları sarsıldı"
       ]
     },
     {
-      "id": "e11",
-      "metin": "Enes geri çekilmedi; düşmana doğru ilerledi.",
-      "kaynak": "Buhârî 2805",
+      "id": "n11",
+      "metin": "Rivayete göre Enes bin Nadr, bu haberle sarsılıp oturup kalmış bazı sahabelere rastladı:",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 23",
       "vurgu": [
-        "geri çekilmedi"
+        "oturup kalmış"
       ]
     },
     {
-      "id": "e13",
-      "metin": "Yolda bir arkadaşı onu gördü; Enes ona şöyle seslendi:",
+      "id": "n12",
+      "metin": "“O'ndan sonra yaşayıp ne yapacaksınız? Kalkın, O'nun yolunda siz de ölün.”",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 23",
+      "vurgu": [
+        "Kalkın"
+      ],
+      "arapca": "فَمَا تَصْنَعُونَ بِالْحَيَاةِ بَعْدَهُ"
+    },
+    {
+      "id": "n13",
+      "metin": "Sonra düşmana doğru ilerledi; yolda bir arkadaşı onu gördü.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
-        "seslendi"
+        "düşmana doğru"
       ]
     },
     {
-      "id": "e14",
+      "id": "n14",
+      "metin": "Enes bin Nadr ona şöyle seslendi:",
+      "kaynak": "Buhârî 2805"
+    },
+    {
+      "id": "n15",
       "metin": "“Cennet! Onun kokusunu Uhud'un ötesinden alıyorum.”",
       "kaynak": "Buhârî 2805",
       "vurgu": [
@@ -123,16 +134,24 @@
       "arapca": "إِنِّي أَجِدُ رِيحَهَا مِنْ دُونِ أُحُدٍ"
     },
     {
-      "id": "e15",
-      "metin": "Öldürülünceye kadar savaştı; yerde yatan o adam, işte oydu.",
-      "kaynak": "Müslim, İmâre 1903 · Buhârî 2805",
+      "id": "n16",
+      "metin": "Şehit oluncaya kadar savaştı.",
+      "kaynak": "Buhârî 2805",
+      "vurgu": [
+        "Şehit"
+      ]
+    },
+    {
+      "id": "n17",
+      "metin": "Şehitlerin arasında tanınamayan o sahabe efendimiz, işte oydu.",
+      "kaynak": "Buhârî 2805",
       "vurgu": [
         "işte oydu"
       ]
     },
     {
-      "id": "e16",
-      "metin": "Ve şu ayet indi:",
+      "id": "n18",
+      "metin": "Bunun üzerine Allah şu ayeti indirdi:",
       "kaynak": "Müslim, İmâre 1903",
       "altyazi": false
     },
@@ -141,7 +160,7 @@
       "bekle": 12.0
     },
     {
-      "id": "e17",
+      "id": "n19",
       "metin": "Yani: Allah'a verdikleri sözü tuttular; kimi canını verdi, kimi sırasını bekliyor.",
       "kaynak": "Meal: Elmalılı",
       "vurgu": [
@@ -149,15 +168,23 @@
       ]
     },
     {
-      "id": "e18",
-      "metin": "Arkadaşları, bu ayetin Enes gibiler için indiğini söylerdi.",
+      "id": "n20",
+      "metin": "Sahabeler, bu ayetin Enes bin Nadr gibiler için indiğini söylerdi.",
       "kaynak": "Buhârî 2805",
       "vurgu": [
-        "Enes gibiler"
+        "Enes bin Nadr gibiler"
       ]
     },
     {
-      "id": "e21",
+      "id": "n21",
+      "metin": "Rûhu'l-Beyân tefsirinde şöyle yazar: Kalpten verilen söz de, dille verilen söz gibi tutulmalıdır.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 23",
+      "vurgu": [
+        "Kalpten verilen söz"
+      ]
+    },
+    {
+      "id": "n22",
       "metin": "Hepimizin Allah'a verdiği sözler var: bir tövbe, bir niyet.",
       "kaynaksiz": "tefekkür",
       "vurgu": [
@@ -165,8 +192,16 @@
       ]
     },
     {
-      "id": "e22",
-      "metin": "O gün kimsenin tanıyamadığı adamı, bugün tuttuğu sözle tanıyoruz.",
+      "id": "n23",
+      "metin": "Enes bin Nadr sözünü tuttu.",
+      "kaynak": "Buhârî 2805",
+      "vurgu": [
+        "sözünü tuttu"
+      ]
+    },
+    {
+      "id": "n24",
+      "metin": "O gün kimsenin tanıyamadığı o sahabeyi, bugün tuttuğu sözle tanıyoruz.",
       "kaynaksiz": "tefekkür",
       "vurgu": [
         "tuttuğu sözle"
@@ -176,38 +211,43 @@
   "planlar": [
     {
       "cumle": [
-        "e1",
-        "e2"
+        "n1"
       ],
-      "istem": "Mount Uhud at first light: a long reddish-brown granite ridge across the upper third, below it a wide empty plain of pale sand and scattered dark volcanic stones, cool blue dawn light, thin low mist drifting over the ground.",
+      "istem": "The wide plain at the foot of Mount Uhud just after a battle at dusk, dust slowly settling, broken spears and a dented round shield half-buried in the sand, a torn white cloth caught on a thorn bush, long shadows, the reddish granite ridge behind.",
       "hareket": "yaklas"
     },
     {
       "cumle": [
-        "e3",
-        "e4"
+        "n2",
+        "n3"
       ],
-      "istem": "Close view at dusk of a single torn white cloth caught on the thorns of a low acacia bush at the foot of Mount Uhud, dark volcanic stones around it, long golden shadows across the sand.",
+      "istem": "The wide plain at the foot of Mount Uhud just after a battle at dusk, dust slowly settling, broken spears and a dented round shield half-buried in the sand, a torn white cloth caught on a thorn bush, long shadows, the reddish granite ridge behind.",
       "hareket": "saga"
     },
     {
       "cumle": [
-        "e5",
-        "e6"
+        "n4"
       ],
-      "istem": "Inside an early simple mosque built of palm trunks with a roof of palm fronds, slanting shafts of light falling through gaps in the roof onto a packed-earth floor, quiet and empty, warm dust in the air.",
+      "istem": "Close view of a single sword standing upright in the sand at sunset on the plain of Uhud, its blade catching the last golden light, fine dust drifting across it, long shadow.",
       "hareket": "yuksel"
     },
     {
       "cumle": [
-        "e7"
+        "n5"
       ],
       "istem": "Inside an early simple mosque built of palm trunks with a roof of palm fronds, slanting shafts of light falling through gaps in the roof onto a packed-earth floor, quiet and empty, warm dust in the air.",
-      "hareket": "sola"
+      "hareket": "yaklas"
     },
     {
       "cumle": [
-        "e8"
+        "n6"
+      ],
+      "istem": "The open desert plain of Badr at first light, a few wells with low stone rims, scattered palm trees and soft dunes, calm empty morning, pale gold sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "n7"
       ],
       "istem": "Inside an early simple mosque built of palm trunks with a roof of palm fronds, slanting shafts of light falling through gaps in the roof onto a packed-earth floor, quiet and empty, warm dust in the air.",
       "hareket": "yaklas",
@@ -217,29 +257,53 @@
     },
     {
       "cumle": [
-        "e9"
+        "n8"
       ],
-      "istem": "The rocky plain at the foot of Mount Uhud at midday, thick clouds of dust swirling across the ground and half hiding the reddish ridge, harsh pale sun, no people.",
+      "istem": "Inside an early simple mosque built of palm trunks with a roof of palm fronds, slanting shafts of light falling through gaps in the roof onto a packed-earth floor, quiet and empty, warm dust in the air.",
+      "hareket": "yuksel",
+      "huzme": 0.2,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "n9"
+      ],
+      "istem": "Mount Uhud on a bright morning, a plain black war banner of wool on a long wooden spear planted on a small rocky hill in the foreground, the cloth snapping in the wind, dust drifting across the plain, no writing or symbols on the banner.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "n10"
+      ],
+      "istem": "Thick swirling dust over the battlefield at the foot of Mount Uhud, legs of horses and scattered spears glimpsed through the haze, a dark war banner fallen and half-buried in the sand, harsh white sunlight.",
       "hareket": "capraz"
     },
     {
       "cumle": [
-        "e10"
+        "n11"
       ],
-      "istem": "The rocky plain at the foot of Mount Uhud at midday, thick clouds of dust swirling across the ground and half hiding the reddish ridge, harsh pale sun, no people.",
+      "istem": "Distant silhouettes of a few men seen from far behind, sitting on rocks at the edge of the battlefield with lowered heads, dust haze in the air, the reddish ridge of Mount Uhud beyond, muted afternoon light.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "n12"
+      ],
+      "istem": "Distant silhouettes of a few men seen from far behind, sitting on rocks at the edge of the battlefield with lowered heads, dust haze in the air, the reddish ridge of Mount Uhud beyond, muted afternoon light.",
       "hareket": "saga"
     },
     {
       "cumle": [
-        "e11"
+        "n13"
       ],
-      "istem": "The rocky plain at the foot of Mount Uhud at midday, thick clouds of dust swirling across the ground and half hiding the reddish ridge, harsh pale sun, no people.",
-      "hareket": "sola"
+      "istem": "Mount Uhud on a bright morning, a plain black war banner of wool on a long wooden spear planted on a small rocky hill in the foreground, the cloth snapping in the wind, dust drifting across the plain, no writing or symbols on the banner.",
+      "hareket": "uzaklas"
     },
     {
       "cumle": [
-        "e13",
-        "e14"
+        "n14",
+        "n15"
       ],
       "istem": "The ridge of Mount Uhud in late afternoon seen from the plain, a soft warm golden glow rising from behind the mountain, a light breeze lifting fine dust into the golden light.",
       "hareket": "yaklas",
@@ -249,49 +313,77 @@
     },
     {
       "cumle": [
-        "e15"
+        "n16"
       ],
-      "istem": "Close view at dusk of a single torn white cloth caught on the thorns of a low acacia bush at the foot of Mount Uhud, dark volcanic stones around it, long golden shadows across the sand.",
+      "istem": "Close view of a single sword standing upright in the sand at sunset on the plain of Uhud, its blade catching the last golden light, fine dust drifting across it, long shadow.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "n17"
+      ],
+      "istem": "The wide plain at the foot of Mount Uhud just after a battle at dusk, dust slowly settling, broken spears and a dented round shield half-buried in the sand, a torn white cloth caught on a thorn bush, long shadows, the reddish granite ridge behind.",
       "hareket": "uzaklas"
     },
     {
       "kart": "ayet",
       "cumle": [
-        "e16",
+        "n18",
         "tilavet"
       ]
     },
     {
       "cumle": [
-        "e17"
+        "n19"
       ],
       "istem": "A calm deep blue dusk sky above the dark silhouette of the Mount Uhud ridge along the bottom edge, a thin band of fading gold light on the horizon, the first bright star high above.",
       "hareket": "yuksel"
     },
     {
       "cumle": [
-        "e18"
+        "n20"
       ],
       "istem": "A calm deep blue dusk sky above the dark silhouette of the Mount Uhud ridge along the bottom edge, a thin band of fading gold light on the horizon, the first bright star high above.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "n21"
+      ],
+      "istem": "The ridge of Mount Uhud in late afternoon seen from the plain, a soft warm golden glow rising from behind the mountain, a light breeze lifting fine dust into the golden light.",
       "hareket": "sola"
     },
     {
       "cumle": [
-        "e21"
+        "n22"
       ],
       "istem": "The ridge of Mount Uhud in late afternoon seen from the plain, a soft warm golden glow rising from behind the mountain, a light breeze lifting fine dust into the golden light.",
-      "hareket": "uzaklas"
+      "hareket": "yaklas"
     },
     {
       "cumle": [
-        "e22"
+        "n23"
       ],
-      "istem": "Mount Uhud at first light: a long reddish-brown granite ridge across the upper third, below it a wide empty plain of pale sand and scattered dark volcanic stones, cool blue dawn light, thin low mist drifting over the ground.",
+      "istem": "Mount Uhud on a bright morning, a plain black war banner of wool on a long wooden spear planted on a small rocky hill in the foreground, the cloth snapping in the wind, dust drifting across the plain, no writing or symbols on the banner.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "n24"
+      ],
+      "istem": "The wide plain at the foot of Mount Uhud just after a battle at dusk, dust slowly settling, broken spears and a dented round shield half-buried in the sand, a torn white cloth caught on a thorn bush, long shadows, the reddish granite ridge behind.",
       "hareket": "yaklas"
     },
     {
       "kart": "son",
       "sure": 3.5
     }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 2805 · Müslim, İmâre 1903 · Tirmizî 3200",
+    "Rûhu'l-Beyân, Ahzâb 23",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
   ]
 }

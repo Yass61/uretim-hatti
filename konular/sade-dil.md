@@ -14,3 +14,9 @@ Hedef izleyici: dinî terimleri bilmeyen, kanalı yeni keşfetmiş biri. Bir cü
 
 ## Jüri kuralı (Yasin 09.12.2026)
 Bir bölüm, dinleyicilerin ORTAK takıldığı (en az iki dinleyicinin gösterdiği) cümleler sadeleştirilince geçer; tek bir dinleyicinin bilmediği bir terim tek başına veto değildir (Yasin 09.12.2026: «jüri çok katı»). Ortak takılma kalmadıysa en çok 2 tur; ikinci turdan sonra yazar karar verir. Dinleyicilere ayrıca sor: «Dil açık ve anlaşılır mıydı? (evet/hayır; hayırsa hangi cümle)». Bir «hayır» bile varsa gösterilen cümle sadeleştirilir ve o dinleyiciyle yeniden denenir. Dinleyicilerin en sık takıldığı yerler: düşmanın/tarafların söylenmemesi, kimin kime konuştuğunun belirsizliği, art arda gelen isimler, ağır meal dili (ayet kartından sonra anlamı tek sade cümleyle ver), tanıtılmadan anılan kitap adı.
+
+## Saygı dili (Yasin 09.12.2026)
+- Sahabe için «adam», «biri», «bu adam» denmez: «sahabe efendimiz», «o sahabe».
+- Sahabenin TAM adı kullanılır («Enes bin Nadr»; tek başına «Enes» yok — Enes bin Mâlik ile karışır).
+- Peygamberimizin adı geçtiğinde altyazıda «(s.a.v.)», sahabenin adında ilk geçişte «(r.a.)»; seslendirmede ilk geçişte tam okunur, sonrakilerde "ses_metni" ile kısaltma düşülür.
+- «Öldürüldü» yerine «şehit oldu». Sahabeler hakkında «çoğu kaçtı» gibi kaynakta olmayan yargı yok; kaynağın ifadesi kullanılır («safları sarsıldı»).
