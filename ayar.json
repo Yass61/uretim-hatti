@@ -1,58 +1,60 @@
 {
- "_not": "Hattın ayarları. Ses: kör prova tur 3'te Gemini TTS Enceladus (3.1 flash) seçildi; paragraf tek parça okunur. Tilavet: Sa'd el-Gâmidî (EveryAyah). Görsel: sahne başına 1 aday; bilgi sahneleri (ayet, harita, alıntı, son) kodla çizilir.",
- "butce_usd": 1.5,
- "ses": {
-  "motor": "gemini",
-  "model": "gemini-3.1-flash-tts-preview",
-  "ses": "Enceladus",
-  "blok": true
- },
- "gorsel": {
-  "saglayici": "gemini",
-  "aday": 1,
-  "_not": "saglayici: gemini | recraft | fal. Model ya da fiyat değişirse 'saglayicilar' altında ezilir; boşsa gorsel.py'deki varsayılanlar geçerli.",
-  "saglayicilar": {},
-  "toplu": true,
-  "toplu_bekleme_dk": 300,
-  "_toplu": "toplu=true: Gemini Batch API (yarı fiyat, hedef 24 sa). Bölüm üretimi görselleri bekler; toplu_bekleme_dk içinde gelmezse iş iptal edilir ve normal fiyatla üretilir."
- },
- "denetim": {
-  "model": "gemini-flash-latest",
-  "gecme_puani": 8,
-  "ornek_kare": 8
- },
- "fiyatlar": {
-  "elevenlabs": 0.08,
-  "google": 0.0,
-  "azure": 0.016,
-  "gemini": 0.02
- },
- "tilavet": {
-  "okuyucu": "Ghamadi_40kbps"
- },
- "yayin": {
-  "_not": "Postproxy. taslak=true: gönderi taslak açılır, panelden elle yayınlanır. İlk bölümler bu şekilde; güven oluşunca false.",
-  "taslak": false,
-  "profiller": [
-   "pXUmdG"
-  ],
-  "takvim": {
-   "gunler": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "saat": "19:00"
-  }
- },
- "haftalik": {
-  "adet": 9,
-  "aylik_ust": 36,
-  "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
- },
- "aylik_butce_usd": 16
+  "_not": "Hattın ayarları. Ses: kör prova tur 3'te Gemini TTS Enceladus (3.1 flash) seçildi; paragraf tek parça okunur. Tilavet: Sa'd el-Gâmidî (EveryAyah). Görsel: sahne başına 1 aday; bilgi sahneleri (ayet, harita, alıntı, son) kodla çizilir.",
+  "butce_usd": 1.5,
+  "ses": {
+    "motor": "gemini",
+    "model": "gemini-3.1-flash-tts-preview",
+    "ses": "Enceladus",
+    "blok": true
+  },
+  "gorsel": {
+    "saglayici": "gemini",
+    "aday": 1,
+    "_not": "saglayici: gemini | recraft | fal. Model ya da fiyat değişirse 'saglayicilar' altında ezilir; boşsa gorsel.py'deki varsayılanlar geçerli.",
+    "saglayicilar": {},
+    "toplu": true,
+    "toplu_bekleme_dk": 300,
+    "_toplu": "toplu=true: Gemini Batch API (yarı fiyat, hedef 24 sa). Bölüm üretimi görselleri bekler; toplu_bekleme_dk içinde gelmezse iş iptal edilir ve normal fiyatla üretilir."
+  },
+  "denetim": {
+    "model": "gemini-flash-latest",
+    "gecme_puani": 8,
+    "ornek_kare": 8
+  },
+  "fiyatlar": {
+    "elevenlabs": 0.08,
+    "google": 0.0,
+    "azure": 0.016,
+    "gemini": 0.02
+  },
+  "tilavet": {
+    "okuyucu": "Ghamadi_40kbps"
+  },
+  "yayin": {
+    "_not": "Postproxy. taslak=true: gönderi taslak açılır, panelden elle yayınlanır. İlk bölümler bu şekilde; güven oluşunca false.",
+    "taslak": false,
+    "profiller": [
+      "pXUmdG"
+    ],
+    "takvim": {
+      "gunler": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "saat": "19:00"
+    },
+    "hemen": true,
+    "ara_saat": 2
+  },
+  "haftalik": {
+    "adet": 9,
+    "aylik_ust": 36,
+    "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
+  },
+  "aylik_butce_usd": 16
 }

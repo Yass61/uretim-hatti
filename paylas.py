@@ -53,7 +53,43 @@ def yayin_zamani(bolum: dict, yayin: dict) -> str | None:
                 return ozel
         except ValueError:
             pass
+    if yayin.get("hemen"):                           # Yasin 09.12.2026: onaylanan video sıra beklemeden çıkar
+        return hemen_zamani(yayin)
     return sonraki_slot(yayin)                       # Instagram açıklama sınırı
+
+
+def _dolu_zamanlar() -> list[datetime]:
+    dolu = []
+    for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")):
+        for satir in open(y, encoding="utf-8"):
+            try:
+                k = json.loads(satir)
+            except ValueError:
+                continue
+            if k.get("zaman") and not k.get("iptal"):
+                dolu.append(datetime.fromisoformat(k["zaman"]))
+    return dolu + _uzak_dolu()
+
+
+def hemen_zamani(yayin: dict, simdi: datetime | None = None) -> str:
+    """Birkaç dakika sonrası; ama başka bir gönderiye "ara_saat"ten (varsayılan 2) yakınsa onun arkasına kayar,
+    böylece aynı anda onaylanan videolar üst üste düşmez."""
+    tz = ZoneInfo("Europe/Istanbul")
+    aday = (simdi or datetime.now(tz)) + timedelta(minutes=5)
+    ara = timedelta(hours=float(yayin.get("ara_saat", 2)))
+    dolu = sorted(_dolu_zamanlar())
+    bas, bit = (int(x) for x in str(yayin.get("saat_araligi", "9-23")).split("-"))
+    degisti = True
+    while degisti:
+        degisti = False
+        for d in dolu:
+            if abs(aday - d) < ara:
+                aday, degisti = d + ara, True
+        yerel = aday.astimezone(tz)
+        if not bas <= yerel.hour < bit:              # gece yayın yok: sabah ilk saate kayar
+            sabah = yerel.replace(hour=bas, minute=0, second=0, microsecond=0)
+            aday, degisti = (sabah if yerel.hour < bas else sabah + timedelta(days=1)), True
+    return aday.astimezone(tz).replace(second=0, microsecond=0).isoformat()
 
 
 def _uzak_dolu() -> list[datetime]:
