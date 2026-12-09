@@ -3,10 +3,10 @@
   "seri": "Nafile ve zikir",
   "stil": "klasik",
   "genlik": 1.6,
-  "sure_ust": 145,
+  "sure_ust": 160,
   "alt_baslik": "Zikir halkaları · Suffe",
   "kaynak_satirlari": [
-    "Müslim, Zikir 2701 · Buhârî 6408",
+    "Müslim, Zikir 2701 · Buhârî 6408 · Müslim, Zikir 2689",
     "Tirmizî 3510 (Tirmizî: hasen garîb)",
     "el-Bahrü'l-Medîd, Bakara 273"
   ],
@@ -14,19 +14,24 @@
   "cumleler": [
     {
       "id": "h0",
-      "metin": "Bir gün Allah, yeryüzünde oturan bir avuç insanla meleklerine övündü.",
+      "metin": "Allah, yeryüzünde oturan bir avuç insanla meleklerine övündü.",
       "kaynak": "Müslim, Zikir 2701",
       "vurgu": [
         "meleklerine övündü"
       ]
     },
     {
-      "id": "h1",
-      "metin": "Peygamberimiz (s.a.v.), ashabından oturan bir halkanın yanına çıktı ve sordu:",
-      "kaynak": "Müslim, Zikir 2701",
+      "id": "h0b",
+      "metin": "Kimdi bu insanlar, ne yapıyorlardı?",
+      "kaynaksiz": "köprü",
       "vurgu": [
-        "halkanın"
+        "ne yapıyorlardı"
       ]
+    },
+    {
+      "id": "h1",
+      "metin": "Peygamberimiz (s.a.v.) bir gün, oturan arkadaşlarının yanına çıktı ve sordu:",
+      "kaynak": "Müslim, Zikir 2701"
     },
     {
       "id": "h2",
@@ -39,7 +44,7 @@
     },
     {
       "id": "h3",
-      "metin": "Onlar cevap verdi: “Allah'ı anmak için; bizi İslam'a hidayet ettiği için O'na hamd ediyoruz.”",
+      "metin": "Onlar cevap verdi: “Allah'ı anmak için; bizi İslam'a ilettiği için O'na şükrediyoruz.”",
       "kaynak": "Müslim, Zikir 2701",
       "vurgu": [
         "Allah'ı anmak"
@@ -74,23 +79,25 @@
     },
     {
       "id": "h9a",
-      "metin": "Peygamberimiz (s.a.v.) başka bir hadiste bu halkalara bir ad verir:",
-      "ses_metni": "Peygamberimiz başka bir hadiste bu halkalara bir ad verir:",
-      "kaynak": "Tirmizî 3510"
+      "metin": "Peygamberimiz (s.a.v.) başka bir sözünde, böyle oturuşlara “cennet bahçeleri” der:",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "cennet bahçeleri"
+      ],
+      "ses_metni": "Peygamberimiz başka bir sözünde, böyle oturuşlara “cennet bahçeleri” der:"
     },
     {
       "id": "h9b",
       "metin": "“Cennet bahçelerine uğradığınızda, doyasıya faydalanın.”",
       "kaynak": "Tirmizî 3510",
       "vurgu": [
-        "Cennet bahçelerine",
         "doyasıya"
       ],
       "arapca": "إِذَا مَرَرْتُمْ بِرِيَاضِ الْجَنَّةِ فَارْتَعُوا"
     },
     {
       "id": "h10",
-      "metin": "“Cennet bahçeleri nedir?” diye soruldu. “Zikir halkalarıdır” buyurdu.",
+      "metin": "Biri sordu: “Cennet bahçeleri nedir?” Peygamberimiz: “Zikir halkalarıdır.”",
       "kaynak": "Tirmizî 3510",
       "vurgu": [
         "Zikir halkalarıdır"
@@ -98,29 +105,37 @@
       "arapca": "حِلَقُ الذِّكْرِ"
     },
     {
+      "id": "h10b",
+      "metin": "Yani Allah'ın birlikte anıldığı meclisler.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "birlikte anıldığı"
+      ]
+    },
+    {
       "id": "h11",
-      "metin": "Medine'de böyle bir halka hep vardı: mescidin sofasında kalan fakir sahabeler.",
+      "metin": "Medine'de böyle bir meclis hep vardı: Mescidin içinde Suffe denen bir yer.",
       "kaynak": "el-Bahrü'l-Medîd, Bakara 273",
       "vurgu": [
-        "fakir sahabeler"
+        "Suffe"
       ]
     },
     {
       "id": "h12",
-      "metin": "Onlara Suffe ehli denirdi; vakitlerini ilim, zikir ve ibadetle geçirirlerdi.",
+      "metin": "Orada fakir sahabeler kalır, vakitlerini ilim, zikir ve ibadetle geçirirdi.",
       "kaynak": "el-Bahrü'l-Medîd, Bakara 273",
       "vurgu": [
-        "Suffe ehli"
+        "zikir"
       ]
     },
     {
       "id": "h13",
-      "metin": "Peygamberimiz (s.a.v.) haber verir: Allah'ın, zikredenleri arayan melekleri vardır.",
-      "ses_metni": "Peygamberimiz haber verir: Allah'ın, zikredenleri arayan melekleri vardır.",
+      "metin": "Peygamberimiz (s.a.v.) bir de şunu haber verir: Allah'ı ananları arayan melekler vardır.",
       "kaynak": "Buhârî 6408",
       "vurgu": [
-        "melekleri"
-      ]
+        "melekler"
+      ],
+      "ses_metni": "Peygamberimiz bir de şunu haber verir: Allah'ı ananları arayan melekler vardır."
     },
     {
       "id": "h14",
@@ -140,12 +155,12 @@
     },
     {
       "id": "h16",
-      "metin": "Melekler: “Seni tesbih ediyor, tekbir getiriyor, sana hamd ediyor, seni yüceltiyorlar.”",
+      "metin": "Melekler der ki: “Sübhânallah, Allâhu ekber, elhamdülillah diyerek seni yüceltiyorlar.”",
       "kaynak": "Buhârî 6408"
     },
     {
       "id": "h17",
-      "metin": "Allah: “Beni gördüler mi?” Melekler: “Hayır, vallahi görmediler.”",
+      "metin": "Allah sorar: “Beni gördüler mi?” Melekler der ki: “Hayır, vallahi görmediler.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "görmediler"
@@ -153,7 +168,7 @@
     },
     {
       "id": "h18",
-      "metin": "Allah: “Ya görselerdi?” Melekler: “Daha çok ibadet eder, daha çok tesbih ederlerdi.”",
+      "metin": "Allah sorar: “Ya görselerdi?” Melekler der ki: “Daha çok ibadet eder, daha çok överlerdi.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "Ya görselerdi"
@@ -161,7 +176,7 @@
     },
     {
       "id": "h19",
-      "metin": "Allah: “Benden ne istiyorlar?” Melekler: “Cennetini istiyorlar.”",
+      "metin": "Allah sorar: “Benden ne istiyorlar?” Melekler der ki: “Cennetini istiyorlar.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "Cennetini"
@@ -169,7 +184,7 @@
     },
     {
       "id": "h20",
-      "metin": "Allah: “Cenneti gördüler mi?” Melekler: “Hayır, görmediler.”",
+      "metin": "Allah sorar: “Cenneti gördüler mi?” Melekler der ki: “Hayır, görmediler.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "görmediler"
@@ -177,7 +192,7 @@
     },
     {
       "id": "h21",
-      "metin": "Allah: “Ya görselerdi?” Melekler: “Daha büyük bir arzuyla isterlerdi.”",
+      "metin": "Allah sorar: “Ya görselerdi?” Melekler der ki: “Daha büyük bir arzuyla isterlerdi.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "arzuyla"
@@ -185,7 +200,7 @@
     },
     {
       "id": "h21b",
-      "metin": "Allah: “Neden sığınıyorlar?” Melekler: “Cehennemden; görselerdi daha çok kaçarlardı.”",
+      "metin": "Allah sorar: “Neden sığınıyorlar?” Melekler der ki: “Cehennemden; görselerdi daha çok kaçarlardı.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "Cehennemden"
@@ -202,7 +217,7 @@
     },
     {
       "id": "h23",
-      "metin": "Bir melek der ki: “Aralarında biri var, onlardan değil; sadece bir işi için gelmişti.”",
+      "metin": "Bir melek der ki: “Aralarında biri var; zikir için değil, bir işi için gelmişti.”",
       "kaynak": "Buhârî 6408",
       "vurgu": [
         "bir işi için"
@@ -210,34 +225,28 @@
     },
     {
       "id": "h24",
-      "metin": "Allah buyurur: “Onlarla oturan, onlar sayesinde bedbaht olmaz.”",
-      "kaynak": "Buhârî 6408",
+      "metin": "Allah buyurur: “Onu da bağışladım. Onlarla oturan, eli boş dönmez.”",
+      "kaynak": "Müslim, Zikir 2689",
       "vurgu": [
-        "bedbaht olmaz"
+        "Onu da",
+        "eli boş dönmez"
       ],
-      "arapca": "هُمُ الْجُلَسَاءُ لاَ يَشْقَى بِهِمْ جَلِيسُهُمْ"
+      "arapca": "وَلَهُ غَفَرْتُ هُمُ الْقَوْمُ لاَ يَشْقَى بِهِمْ جَلِيسُهُمْ"
     },
     {
       "id": "h25a",
-      "metin": "Bir sohbete, bir zikir halkasına rastlarsan geçip gitme; otur.",
+      "metin": "Bir sohbete, Allah'ın anıldığı bir meclise rastlarsan geçip gitme; otur.",
       "kaynaksiz": "tefekkür",
       "vurgu": [
         "otur"
-      ]
-    },
-    {
-      "id": "h25b",
-      "metin": "Çünkü onlarla oturan, bedbaht olmaz.",
-      "kaynak": "Buhârî 6408",
-      "vurgu": [
-        "bedbaht olmaz"
       ]
     }
   ],
   "planlar": [
     {
       "cumle": [
-        "h0"
+        "h0",
+        "h0b"
       ],
       "istem": "A vast clear night sky full of stars above the dark palm-frond roof line of an early simple mosque in Medina, a faint soft glow rising from below, thin luminous mist drifting upward toward the stars.",
       "hareket": "yaklas"
@@ -270,8 +279,7 @@
     },
     {
       "cumle": [
-        "h5",
-        "h6"
+        "h5"
       ],
       "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
       "hareket": "yaklas",
@@ -281,15 +289,29 @@
     },
     {
       "cumle": [
-        "h9a",
-        "h9b"
+        "h6"
+      ],
+      "istem": "A vast clear night sky full of stars above the dark palm-frond roof line of an early simple mosque in Medina, a faint soft glow rising from below, thin luminous mist drifting upward toward the stars.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "h9a"
       ],
       "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
       "hareket": "yaklas"
     },
     {
       "cumle": [
-        "h10"
+        "h9b"
+      ],
+      "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h10",
+        "h10b"
       ],
       "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
       "hareket": "yuksel"
@@ -352,11 +374,17 @@
     },
     {
       "cumle": [
-        "h19",
-        "h20"
+        "h19"
       ],
       "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
       "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h20"
+      ],
+      "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
+      "hareket": "saga"
     },
     {
       "cumle": [
@@ -395,8 +423,7 @@
     },
     {
       "cumle": [
-        "h25a",
-        "h25b"
+        "h25a"
       ],
       "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
       "hareket": "uzaklas"
