@@ -1,0 +1,409 @@
+{
+  "baslik": "Nafile ve zikir: Cennet bahçeleri",
+  "seri": "Nafile ve zikir",
+  "stil": "klasik",
+  "genlik": 1.6,
+  "sure_ust": 145,
+  "alt_baslik": "Zikir halkaları · Suffe",
+  "kaynak_satirlari": [
+    "Müslim, Zikir 2701 · Buhârî 6408",
+    "Tirmizî 3510 (Tirmizî: hasen garîb)",
+    "el-Bahrü'l-Medîd, Bakara 273"
+  ],
+  "paylasim_metni": "Allah, yeryüzünde oturan bir avuç insanla meleklerine övündü. Onlar ne yapıyordu?",
+  "cumleler": [
+    {
+      "id": "h0",
+      "metin": "Bir gün Allah, yeryüzünde oturan bir avuç insanla meleklerine övündü.",
+      "kaynak": "Müslim, Zikir 2701",
+      "vurgu": [
+        "meleklerine övündü"
+      ]
+    },
+    {
+      "id": "h1",
+      "metin": "Peygamberimiz (s.a.v.), ashabından oturan bir halkanın yanına çıktı ve sordu:",
+      "kaynak": "Müslim, Zikir 2701",
+      "vurgu": [
+        "halkanın"
+      ]
+    },
+    {
+      "id": "h2",
+      "metin": "“Sizi burada ne oturttu?”",
+      "kaynak": "Müslim, Zikir 2701",
+      "vurgu": [
+        "ne oturttu"
+      ],
+      "arapca": "مَا أَجْلَسَكُمْ"
+    },
+    {
+      "id": "h3",
+      "metin": "Onlar cevap verdi: “Allah'ı anmak için; bizi İslam'a hidayet ettiği için O'na hamd ediyoruz.”",
+      "kaynak": "Müslim, Zikir 2701",
+      "vurgu": [
+        "Allah'ı anmak"
+      ]
+    },
+    {
+      "id": "h4a",
+      "metin": "Peygamberimiz yeniden sordu: “Allah aşkına, sizi yalnız bu mu oturttu?”",
+      "kaynak": "Müslim, Zikir 2701",
+      "vurgu": [
+        "yalnız bu mu"
+      ]
+    },
+    {
+      "id": "h4b",
+      "metin": "Onlar yemin etti: “Vallahi, yalnız bu.”",
+      "kaynak": "Müslim, Zikir 2701"
+    },
+    {
+      "id": "h5",
+      "metin": "Peygamberimiz buyurdu: “Bunu sizden şüphelendiğim için sormadım.”",
+      "kaynak": "Müslim, Zikir 2701"
+    },
+    {
+      "id": "h6",
+      "metin": "“Bana Cebrail geldi ve Allah'ın sizinle meleklere övündüğünü haber verdi.”",
+      "kaynak": "Müslim, Zikir 2701",
+      "vurgu": [
+        "meleklere övündüğünü"
+      ],
+      "arapca": "فَأَخْبَرَنِي أَنَّ اللَّهَ عَزَّ وَجَلَّ يُبَاهِي بِكُمُ الْمَلاَئِكَةَ"
+    },
+    {
+      "id": "h9a",
+      "metin": "Peygamberimiz (s.a.v.) başka bir hadiste bu halkalara bir ad verir:",
+      "ses_metni": "Peygamberimiz başka bir hadiste bu halkalara bir ad verir:",
+      "kaynak": "Tirmizî 3510"
+    },
+    {
+      "id": "h9b",
+      "metin": "“Cennet bahçelerine uğradığınızda, doyasıya faydalanın.”",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "Cennet bahçelerine",
+        "doyasıya"
+      ],
+      "arapca": "إِذَا مَرَرْتُمْ بِرِيَاضِ الْجَنَّةِ فَارْتَعُوا"
+    },
+    {
+      "id": "h10",
+      "metin": "“Cennet bahçeleri nedir?” diye soruldu. “Zikir halkalarıdır” buyurdu.",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "Zikir halkalarıdır"
+      ],
+      "arapca": "حِلَقُ الذِّكْرِ"
+    },
+    {
+      "id": "h11",
+      "metin": "Medine'de böyle bir halka hep vardı: mescidin sofasında kalan fakir sahabeler.",
+      "kaynak": "el-Bahrü'l-Medîd, Bakara 273",
+      "vurgu": [
+        "fakir sahabeler"
+      ]
+    },
+    {
+      "id": "h12",
+      "metin": "Onlara Suffe ehli denirdi; vakitlerini ilim, zikir ve ibadetle geçirirlerdi.",
+      "kaynak": "el-Bahrü'l-Medîd, Bakara 273",
+      "vurgu": [
+        "Suffe ehli"
+      ]
+    },
+    {
+      "id": "h13",
+      "metin": "Peygamberimiz (s.a.v.) haber verir: Allah'ın, zikredenleri arayan melekleri vardır.",
+      "ses_metni": "Peygamberimiz haber verir: Allah'ın, zikredenleri arayan melekleri vardır.",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "melekleri"
+      ]
+    },
+    {
+      "id": "h14",
+      "metin": "Melekler onları bulunca, kanatlarıyla göğe kadar kuşatırlar.",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "göğe kadar"
+      ]
+    },
+    {
+      "id": "h15",
+      "metin": "Allah, bildiği hâlde meleklere sorar: “Kullarım ne diyor?”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "Kullarım"
+      ]
+    },
+    {
+      "id": "h16",
+      "metin": "Melekler: “Seni tesbih ediyor, tekbir getiriyor, sana hamd ediyor, seni yüceltiyorlar.”",
+      "kaynak": "Buhârî 6408"
+    },
+    {
+      "id": "h17",
+      "metin": "Allah: “Beni gördüler mi?” Melekler: “Hayır, vallahi görmediler.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "görmediler"
+      ]
+    },
+    {
+      "id": "h18",
+      "metin": "Allah: “Ya görselerdi?” Melekler: “Daha çok ibadet eder, daha çok tesbih ederlerdi.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "Ya görselerdi"
+      ]
+    },
+    {
+      "id": "h19",
+      "metin": "Allah: “Benden ne istiyorlar?” Melekler: “Cennetini istiyorlar.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "Cennetini"
+      ]
+    },
+    {
+      "id": "h20",
+      "metin": "Allah: “Cenneti gördüler mi?” Melekler: “Hayır, görmediler.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "görmediler"
+      ]
+    },
+    {
+      "id": "h21",
+      "metin": "Allah: “Ya görselerdi?” Melekler: “Daha büyük bir arzuyla isterlerdi.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "arzuyla"
+      ]
+    },
+    {
+      "id": "h21b",
+      "metin": "Allah: “Neden sığınıyorlar?” Melekler: “Cehennemden; görselerdi daha çok kaçarlardı.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "Cehennemden"
+      ]
+    },
+    {
+      "id": "h22",
+      "metin": "Allah buyurur: “Şahit olun, onları bağışladım.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "bağışladım"
+      ],
+      "arapca": "فَأُشْهِدُكُمْ أَنِّي قَدْ غَفَرْتُ لَهُمْ"
+    },
+    {
+      "id": "h23",
+      "metin": "Bir melek der ki: “Aralarında biri var, onlardan değil; sadece bir işi için gelmişti.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "bir işi için"
+      ]
+    },
+    {
+      "id": "h24",
+      "metin": "Allah buyurur: “Onlarla oturan, onlar sayesinde bedbaht olmaz.”",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "bedbaht olmaz"
+      ],
+      "arapca": "هُمُ الْجُلَسَاءُ لاَ يَشْقَى بِهِمْ جَلِيسُهُمْ"
+    },
+    {
+      "id": "h25a",
+      "metin": "Bir sohbete, bir zikir halkasına rastlarsan geçip gitme; otur.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "otur"
+      ]
+    },
+    {
+      "id": "h25b",
+      "metin": "Çünkü onlarla oturan, bedbaht olmaz.",
+      "kaynak": "Buhârî 6408",
+      "vurgu": [
+        "bedbaht olmaz"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "h0"
+      ],
+      "istem": "A vast clear night sky full of stars above the dark palm-frond roof line of an early simple mosque in Medina, a faint soft glow rising from below, thin luminous mist drifting upward toward the stars.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h1",
+        "h2"
+      ],
+      "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h3"
+      ],
+      "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h4a",
+        "h4b"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "yuksel",
+      "huzme": 0.25,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "h5",
+        "h6"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "yaklas",
+      "huzme": 0.25,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "h9a",
+        "h9b"
+      ],
+      "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h10"
+      ],
+      "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "h11"
+      ],
+      "istem": "A shaded covered platform of palm trunks and palm-frond roof along the wall of an early mosque in Medina, a few rolled wool blankets and a clay water jug on woven mats, morning light, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h12"
+      ],
+      "istem": "A shaded covered platform of palm trunks and palm-frond roof along the wall of an early mosque in Medina, a few rolled wool blankets and a clay water jug on woven mats, morning light, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h13"
+      ],
+      "istem": "A vast clear night sky full of stars above the dark palm-frond roof line of an early simple mosque in Medina, a faint soft glow rising from below, thin luminous mist drifting upward toward the stars.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "h14",
+        "h15"
+      ],
+      "istem": "A vast clear night sky full of stars above the dark palm-frond roof line of an early simple mosque in Medina, a faint soft glow rising from below, thin luminous mist drifting upward toward the stars.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h16"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "sola",
+      "huzme": 0.25,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "h17"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "yaklas",
+      "huzme": 0.25,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "h18"
+      ],
+      "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "h19",
+        "h20"
+      ],
+      "istem": "A quiet garden at first light with a clear stream running between green grass and fruit trees, soft mist over the water, dew shining on leaves, calm and luminous, no buildings.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h21"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h21b"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h22"
+      ],
+      "istem": "A vast clear night sky full of stars above the dark palm-frond roof line of an early simple mosque in Medina, a faint soft glow rising from below, thin luminous mist drifting upward toward the stars.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h23"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "h24"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h25a",
+        "h25b"
+      ],
+      "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

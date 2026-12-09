@@ -97,6 +97,14 @@
    "seri": "ozel",
    "gun": "Persembe",
    "not": "özel; 10.12 12:30"
+  },
+  {
+   "slug": "zikir-halkalari",
+   "durum": "uretiliyor",
+   "seri": "nafile-zikir",
+   "gun": "Cumartesi",
+   "not": "Yasin ile sohbette yazıldı (09.12.2026); jüri 2 tur",
+   "uretim": "2026-12-09T18:50:59+00:00"
   }
  ]
 }
