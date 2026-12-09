@@ -22,4 +22,4 @@ Ana oturum çalıştıracak (istemler: /tmp/juri/D1.txt, D2.txt, D3.txt).
 
 ## 2. tur (09.12.2026)
 D1 6, D2 6, D3 6. Açılış ve kapanış güçlü; orta kısım (Bedir/Uhud bilgisi, özür duası) ve ayet sonrası tefsir alıntısı akışı kesiyor.
-Karar (3. düzenleme, jürisiz): özür duası (e12) ve Rûhu'l-Beyân sözü (e19-e20) çıkarıldı; «tek başına düşmana yürüdü», «sırasını bekliyor», «Enes gibiler» sadeleştirildi. Son söz Yasin'in izlemesinde.
+Karar (3. düzenleme, jürisiz): özür duası (e12) ve Rûhu'l-Beyân sözü (e19-e20) çıkarıldı; «düşmana doğru ilerledi», «sırasını bekliyor», «Enes gibiler» sadeleştirildi. Son söz Yasin'in izlemesinde.
