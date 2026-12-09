@@ -58,7 +58,7 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
                 cur.append(c)
         gruplar.append(cur)
         for gi, grup in enumerate(g for g in gruplar if len(g) > 1):
-            metinler = [okunus(c["metin"]) for c in grup]
+            metinler = [okunus(c.get("ses_metni") or c["metin"]) for c in grup]
             metin = " ".join(metinler)
             girdi = {"motor": s["motor"], "ses": s["ses"], "model": s.get("model"), "stil": s.get("stil"),
                      "metin": metin, "blok": True}
@@ -87,9 +87,9 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
             t += c["bekle"] + ARA_SN
             continue
         i = konusulan.index(c)
-        metin = okunus(c["metin"])
-        aday = {**s, "onceki": okunus(konusulan[i - 1]["metin"]) if i else "",
-                "sonraki": okunus(konusulan[i + 1]["metin"]) if i + 1 < len(konusulan) else ""}
+        metin = okunus(c.get("ses_metni") or c["metin"])
+        aday = {**s, "onceki": okunus(konusulan[i - 1].get("ses_metni") or konusulan[i - 1]["metin"]) if i else "",
+                "sonraki": okunus(konusulan[i + 1].get("ses_metni") or konusulan[i + 1]["metin"]) if i + 1 < len(konusulan) else ""}
         girdi = {"motor": s["motor"], "ses": s["ses"], "model": s.get("model"), "hiz": s.get("hiz"),
                  "metin": metin, "onceki": aday["onceki"], "sonraki": aday["sonraki"]}
         ham = hazir.get(c["id"]) or kapi.cagir("ses", girdi, "mp3", fiyat * len(metin) / 1000,

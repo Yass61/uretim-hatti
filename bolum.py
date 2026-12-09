@@ -120,7 +120,7 @@ def denetle(bolum: dict, klasor: str | None = None, kuran_var=None) -> tuple[lis
         from kurgu import cizelge
 
         _, zp, toplam = cizelge(bolum)
-        ust = float(bolum.get("sure_ust") or SURE_ARALIGI[1]) if bolum.get("seri") == "ozel" else SURE_ARALIGI[1]
+        ust = float(bolum.get("sure_ust") or SURE_ARALIGI[1])
         if not SURE_ARALIGI[0] <= toplam <= min(ust, 180.0):
             u.append(f"tahmini süre {toplam:.0f} sn; hedef {SURE_ARALIGI[0]:.0f}-{min(ust, 180.0):.0f} sn")
         for i, p in enumerate(zp, start=1):
