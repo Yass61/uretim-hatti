@@ -1,0 +1,311 @@
+{
+  "baslik": "Nafile ve zikir: Yaşarken cennet bahçesine uğramak",
+  "seri": "Nafile ve zikir",
+  "stil": "klasik",
+  "genlik": 1.6,
+  "alt_baslik": "Zikir halkaları · Kehf 28",
+  "kaynak_satirlari": [
+    "Tirmizî 3510 · Tirmizî 3509 · derece: hasen garîb",
+    "Kehf 28 · Rûhu'l-Beyân, Kehf 28",
+    "Ayet metni: Tanzil"
+  ],
+  "paylasim_metni": "Peygamberimiz “cennet bahçelerine uğrayın” dedi. Sordular: Neresi? Cevap çok yakındaydı.",
+  "cumleler": [
+    {
+      "id": "z1",
+      "metin": "Peygamberimiz bir gün arkadaşlarına şaşırtıcı bir söz söyledi:",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "şaşırtıcı"
+      ]
+    },
+    {
+      "id": "z2",
+      "metin": "“Cennet bahçelerine uğradığınızda, onlardan nasibinizi alın.”",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "Cennet bahçelerine",
+        "nasibinizi"
+      ],
+      "arapca": "إِذَا مَرَرْتُمْ بِرِيَاضِ الْجَنَّةِ فَارْتَعُوا"
+    },
+    {
+      "id": "z3",
+      "metin": "Sordular: “Cennet bahçeleri nedir?”",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "nedir"
+      ]
+    },
+    {
+      "id": "z4",
+      "metin": "“Zikir halkalarıdır” dedi; yani birlikte Allah'ın anıldığı meclisler.",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "Zikir halkalarıdır"
+      ],
+      "arapca": "حِلَقُ الذِّكْرِ"
+    },
+    {
+      "id": "z5",
+      "metin": "Peki o bahçeden nasıl nasip alınır?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "nasıl"
+      ]
+    },
+    {
+      "id": "z6",
+      "metin": "Başka bir rivayette bunu da sordular; cevap dört kısa cümleydi:",
+      "kaynak": "Tirmizî 3509",
+      "vurgu": [
+        "dört kısa cümleydi"
+      ]
+    },
+    {
+      "id": "z7",
+      "metin": "“Sübhânallah, elhamdülillah, lâ ilâhe illallah, Allâhu ekber.”",
+      "kaynak": "Tirmizî 3509"
+    },
+    {
+      "id": "z9",
+      "metin": "Kur'an, bu halkaların değerini bir olayla anlatır.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "değerini"
+      ]
+    },
+    {
+      "id": "z10",
+      "metin": "Rivayete göre Mekke'nin önde gelenleri bir şart koştu:",
+      "kaynak": "Rûhu'l-Beyân, Kehf 28",
+      "vurgu": [
+        "şart"
+      ]
+    },
+    {
+      "id": "z11",
+      "metin": "“Şu fakirleri yanından uzaklaştır; o zaman seninle otururuz.”",
+      "kaynak": "Rûhu'l-Beyân, Kehf 28",
+      "vurgu": [
+        "uzaklaştır"
+      ]
+    },
+    {
+      "id": "z12",
+      "metin": "O fakirler, sabah akşam Allah'ı anan insanlardı.",
+      "kaynak": "Kehf 28",
+      "vurgu": [
+        "Allah'ı anan"
+      ]
+    },
+    {
+      "id": "z13",
+      "metin": "Cevap ayetle geldi: “Sabah akşam Rablerine yalvaranlarla birlikte sabret.”",
+      "kaynak": "Kehf 28",
+      "vurgu": [
+        "birlikte sabret"
+      ],
+      "arapca": "وَٱصۡبِرۡ نَفۡسَكَ مَعَ ٱلَّذِينَ يَدۡعُونَ رَبَّهُم"
+    },
+    {
+      "id": "z14",
+      "metin": "“Kalbini bizi anmaktan habersiz bıraktığımız kimseye uyma.”",
+      "kaynak": "Kehf 28",
+      "vurgu": [
+        "habersiz"
+      ]
+    },
+    {
+      "id": "z15",
+      "metin": "Demek ki değer zenginlikte değil; Allah'ı anan kalptedir.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "kalptedir"
+      ]
+    },
+    {
+      "id": "z16",
+      "metin": "Rûhu'l-Beyân tefsirinde bu ayetin altında şu söz geçer:",
+      "kaynak": "Rûhu'l-Beyân, Kehf 28"
+    },
+    {
+      "id": "z17",
+      "metin": "“Kalplerin cilası, Allah'ı anmaktır.”",
+      "kaynak": "Rûhu'l-Beyân, Kehf 28",
+      "vurgu": [
+        "cilası"
+      ],
+      "arapca": "صيقل القلوب ذكر علام الغيوب"
+    },
+    {
+      "id": "z18",
+      "metin": "Paslanan ayna nasıl silinirse, kalp de O'nu anarak parlar.",
+      "kaynak": "Rûhu'l-Beyân, Kehf 28",
+      "vurgu": [
+        "parlar"
+      ]
+    },
+    {
+      "id": "z19",
+      "metin": "Aynı yerde şu da yazar: “Lâ ilâhe illallah”, her söylenişte yeni bir karanlığı siler.",
+      "kaynak": "Rûhu'l-Beyân, Kehf 28",
+      "vurgu": [
+        "yeni bir karanlığı"
+      ]
+    },
+    {
+      "id": "z20",
+      "metin": "Belki yakınında böyle bir halka yok.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "z21",
+      "metin": "Ama o dört cümle hep yanında: yolda, işte, yatmadan önce.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "hep yanında"
+      ]
+    },
+    {
+      "id": "z22",
+      "metin": "Şimdi içinden bir kez söyle: Sübhânallah, elhamdülillah, lâ ilâhe illallah, Allâhu ekber.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "içinden"
+      ]
+    },
+    {
+      "id": "z23",
+      "metin": "Ve o sözü hatırla: “Cennet bahçelerine uğradığınızda, nasibinizi alın.”",
+      "kaynak": "Tirmizî 3510",
+      "vurgu": [
+        "nasibinizi alın"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "z1",
+        "z2"
+      ],
+      "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z3",
+        "z4"
+      ],
+      "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z5",
+        "z6"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "yuksel",
+      "huzme": 0.25,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "z7"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "yaklas",
+      "huzme": 0.25,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "z9",
+        "z10"
+      ],
+      "istem": "The empty courtyard of a wealthy stone house in old Mecca at noon, fine woven carpets and embroidered cushions laid out in the shade, a bronze incense burner with a thin line of smoke, harsh light on the bare hills beyond.",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "z11"
+      ],
+      "istem": "The empty courtyard of a wealthy stone house in old Mecca at noon, fine woven carpets and embroidered cushions laid out in the shade, a bronze incense burner with a thin line of smoke, harsh light on the bare hills beyond.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z12",
+        "z13"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at midday, woven palm mats laid in a circle on the earth floor, empty, bright shafts of sunlight falling through the palm-frond roof, warm dust in the air.",
+      "hareket": "uzaklas",
+      "huzme": 0.2,
+      "isik_x": 0.5,
+      "isik_y": 0.15
+    },
+    {
+      "cumle": [
+        "z14",
+        "z15"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "z16",
+        "z17"
+      ],
+      "istem": "Close view of a small round bronze hand mirror lying on a woven palm mat, half of its surface dull and tarnished, the other half polished and catching a warm beam of light, a folded wool cloth beside it.",
+      "hareket": "yaklas",
+      "huzme": 0.2,
+      "isik_x": 0.7,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "z18"
+      ],
+      "istem": "Close view of a small round bronze hand mirror lying on a woven palm mat, half of its surface dull and tarnished, the other half polished and catching a warm beam of light, a folded wool cloth beside it.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "z19"
+      ],
+      "istem": "Close view of a small round bronze hand mirror lying on a woven palm mat, half of its surface dull and tarnished, the other half polished and catching a warm beam of light, a folded wool cloth beside it.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z20",
+        "z21"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "z22"
+      ],
+      "istem": "The same shaded corner of an early palm-trunk mosque at sunset, woven palm mats laid in a circle on the earth floor, empty, deep golden light slanting in low, long soft shadows.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z23"
+      ],
+      "istem": "A shaded corner inside an early simple mosque of palm trunks and palm-frond roof in Medina, woven palm mats laid in a circle on the packed-earth floor, empty, cool blue light of early dawn, a single clay oil lamp glowing.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

@@ -562,6 +562,7 @@ def hazirla(bolum: dict, klasor: str):
             else:
                 d, _ = derinlik_bul(g)
             p["motor"] = Hareket(g, d, Ayar(hareket=p.get("hareket", SIRA[i % len(SIRA)]),
+                                             genlik=float(p.get("genlik", bolum.get("genlik", 1.0))),
                                              hüzme=p.get("huzme", 0.0), isik_x=p.get("isik_x", 0.75),
                                              isik_y=p.get("isik_y", 0.25), tohum=7 + i))
     kartta = alinti_cumleleri(planlar)
