@@ -57,12 +57,26 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
             else:
                 cur.append(c)
         gruplar.append(cur)
+        # uzun paragraf tek çağrıda sese dönmüyor (Gemini boş cevap, 09.12.2026): en çok 6 cümle / 600 harf
+        kisa = []
+        for g in gruplar:
+            parca = []
+            for c in g:
+                if parca and (len(parca) >= 6 or sum(len(x["metin"]) for x in parca) + len(c["metin"]) > 600):
+                    kisa.append(parca); parca = []
+                parca.append(c)
+            kisa.append(parca)
+        gruplar = kisa
         for gi, grup in enumerate(g for g in gruplar if len(g) > 1):
             metinler = [okunus(c.get("ses_metni") or c["metin"]) for c in grup]
             metin = " ".join(metinler)
             girdi = {"motor": s["motor"], "ses": s["ses"], "model": s.get("model"), "stil": s.get("stil"),
                      "metin": metin, "blok": True}
-            ham = kapi.cagir("ses", girdi, "mp3", fiyat * len(metin) / 1000, lambda m=metin: islev(m, dict(s)))
+            try:
+                ham = kapi.cagir("ses", girdi, "mp3", fiyat * len(metin) / 1000, lambda m=metin: islev(m, dict(s)))
+            except RuntimeError as hata:              # paragraf olmazsa cümle cümle okunur
+                print(f"[ses] paragraf {gi} okunamadı ({hata}); cümle cümle üretiliyor")
+                continue
             blok = os.path.join(klasor, f"blok_{gi}.wav")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ham, "-ar", "48000", "-ac", "1", blok],
                            check=True)

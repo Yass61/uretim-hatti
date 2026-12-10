@@ -71,7 +71,13 @@ def gemini(metin: str, aday: dict) -> bytes:
         timeout=300)
     if r.status_code >= 400:
         raise RuntimeError(f"{r.status_code} {r.text[:300]}")
-    pcm = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    cevap = r.json()
+    try:
+        pcm = base64.b64decode(cevap["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    except (KeyError, IndexError):
+        neden = ((cevap.get("candidates") or [{}])[0].get("finishReason") or
+                 (cevap.get("promptFeedback") or {}).get("blockReason") or "boş cevap")
+        raise RuntimeError(f"Gemini ses vermedi ({neden}); metin {len(metin)} harf")
     with tempfile.TemporaryDirectory() as d:
         open(os.path.join(d, "a.pcm"), "wb").write(pcm)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1",

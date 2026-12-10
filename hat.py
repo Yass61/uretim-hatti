@@ -130,8 +130,8 @@ class Hat:
         try:
             s = ses_uretimi.uret(self.bolum, self.ayar, os.path.join(self.cikti, "ses"), self.kapi)
         except RuntimeError as hata:
-            self._not(f"Ses üretilemedi: {hata}. Video sessiz kuruldu.")
-            return self._adim("ses", "atlandı", neden=str(hata))
+            # sessiz video Telegram'a gitmez (Yasin 10.12.2026: zikir videosu sessiz geldi)
+            raise RuntimeError(f"Ses üretilemedi: {hata}") from hata
         t = self.bolum.get("tilavet") or {}
         tyol = os.path.join(self.klasor, t["dosya"]) if t.get("dosya") else None
         if tyol and os.path.exists(tyol) and "tilavet" in s["zamanlar"]:
