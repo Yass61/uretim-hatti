@@ -1,0 +1,328 @@
+{
+  "baslik": "Nafile ve zikir: Nafile neden var?",
+  "seri": "Nafile ve zikir",
+  "stil": "klasik",
+  "alt_baslik": "Kudsî hadis · Rebîa b. Kâ'b",
+  "paylasim_metni": "Allah buyuruyor: “Kulum bana yaklaşmayı sürdürür; sonunda onu severim.” Peki kul neyle yaklaşır?",
+  "cumleler": [
+    {
+      "id": "e1",
+      "metin": "Allah buyuruyor: “Kulum bana yaklaşmayı sürdürür; sonunda onu severim.”",
+      "kaynak": "Buhârî 6502",
+      "vurgu": [
+        "onu severim"
+      ],
+      "arapca": "حَتَّى أُحِبَّهُ"
+    },
+    {
+      "id": "e2",
+      "metin": "Peki kul, Allah'a neyle yaklaşır? Cevap, aynı sözün içinde.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "neyle yaklaşır"
+      ]
+    },
+    {
+      "id": "e3",
+      "metin": "Bu, Peygamberimizin (s.a.v.) Rabbinden aktardığı sahih, yani sağlam bir hadistir.",
+      "kaynak": "Buhârî 6502",
+      "vurgu": [
+        "sahih"
+      ]
+    },
+    {
+      "id": "e5",
+      "metin": "Allah önce şöyle buyurur: “Kulumun bana en sevimli yaklaşması, farz kıldıklarımladır.”",
+      "kaynak": "Buhârî 6502",
+      "vurgu": [
+        "farz kıldıklarımladır"
+      ]
+    },
+    {
+      "id": "e6",
+      "metin": "Farz, beş vakit namaz gibi zorunlu ibadettir; temel odur.",
+      "kaynak": "Fethu'l-Bârî",
+      "vurgu": [
+        "temel odur"
+      ]
+    },
+    {
+      "id": "e7",
+      "metin": "Sonra buyurur: “Kulum, nafilelerle bana yaklaşmayı sürdürür; sonunda onu severim.”",
+      "kaynak": "Buhârî 6502",
+      "vurgu": [
+        "nafilelerle"
+      ],
+      "arapca": "يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ"
+    },
+    {
+      "id": "e8",
+      "metin": "Nafile, farzın üstüne kulun gönüllü eklediği ibadettir.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "gönüllü"
+      ]
+    },
+    {
+      "id": "e9",
+      "metin": "Allah devam eder: “Onu sevince; işiten kulağı, gören gözü olurum.”",
+      "kaynak": "Buhârî 6502",
+      "vurgu": [
+        "işiten kulağı",
+        "gören gözü"
+      ],
+      "arapca": "كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ"
+    },
+    {
+      "id": "e10",
+      "metin": "Hadis âlimi Hattâbî bunu şöyle açıklar: Bu bir benzetmedir; Allah o kulu korur.",
+      "kaynak": "Fethu'l-Bârî",
+      "vurgu": [
+        "benzetmedir"
+      ]
+    },
+    {
+      "id": "e11",
+      "metin": "Kulağını, gözünü haramdan korur; onu iyilikte başarılı kılar.",
+      "kaynak": "Fethu'l-Bârî",
+      "vurgu": [
+        "haramdan korur"
+      ]
+    },
+    {
+      "id": "e12",
+      "metin": "Allah, sevdiği o kul için şunu da buyurur: “Benden isterse mutlaka veririm.”",
+      "kaynak": "Buhârî 6502",
+      "vurgu": [
+        "mutlaka veririm"
+      ],
+      "arapca": "وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ"
+    },
+    {
+      "id": "e13",
+      "metin": "Bu yolu yaşayan bir sahabe var: Rebîa bin Kâ'b (r.a.).",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "Rebîa bin Kâ'b"
+      ]
+    },
+    {
+      "id": "e14",
+      "metin": "Müslim'in sahih hadis kitabında anlatılır: Geceleri Peygamberimizin yanında kalırdı.",
+      "kaynak": "Müslim, Salât 489",
+      "vurgu": [
+        "Geceleri"
+      ]
+    },
+    {
+      "id": "e15",
+      "metin": "Bir gece abdest suyunu getirdi; Peygamberimiz ona “Dile” buyurdu.",
+      "kaynak": "Müslim, Salât 489",
+      "vurgu": [
+        "Dile"
+      ]
+    },
+    {
+      "id": "e16",
+      "metin": "Rebîa bin Kâ'b dedi ki: “Cennette seninle beraber olmayı diliyorum.”",
+      "kaynak": "Müslim, Salât 489",
+      "vurgu": [
+        "seninle beraber"
+      ],
+      "arapca": "أَسْأَلُكَ مُرَافَقَتَكَ فِي الْجَنَّةِ"
+    },
+    {
+      "id": "e17",
+      "metin": "Peygamberimiz buyurdu: “Öyleyse çok secde et; bu dileğin için bana böyle yardımcı ol.”",
+      "kaynak": "Müslim, Salât 489",
+      "vurgu": [
+        "çok secde et"
+      ],
+      "arapca": "فَأَعِنِّي عَلَى نَفْسِكَ بِكَثْرَةِ السُّجُودِ"
+    },
+    {
+      "id": "e18",
+      "metin": "Secde namazdadır; o kapı bugün sana da açık.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "sana da açık"
+      ]
+    },
+    {
+      "id": "e19",
+      "metin": "Bugün küçük bir adım: farzlarını koru; gününe iki rekât gönüllü namaz ekle.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "iki rekât"
+      ]
+    },
+    {
+      "id": "e20",
+      "metin": "Az olsun, ama her gün olsun.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "her gün"
+      ]
+    },
+    {
+      "id": "e21",
+      "metin": "Peki sen, bugün O'na hangi adımla yaklaşacaksın?",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "hangi adımla"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "e1"
+      ],
+      "istem": "Dawn sky over the palm groves of early Medina, a thin gold line on the horizon, the last stars fading, soft rising light, calm.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "cumle": [
+        "e2"
+      ],
+      "istem": "Dawn sky over the palm groves of early Medina, a thin gold line on the horizon, the last stars fading, soft rising light, calm.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "e3"
+      ],
+      "istem": "Inside an early simple mosque of palm trunks with a palm-frond roof in Medina at night, a few clay oil lamps glowing, empty woven mats on the packed-earth floor, quiet.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "e5"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "e6"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e7",
+        "e8"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "e9"
+      ],
+      "istem": "Dawn sky over the palm groves of early Medina, a thin gold line on the horizon, the last stars fading, soft rising light, calm.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e10"
+      ],
+      "istem": "Inside an early simple mosque of palm trunks with a palm-frond roof in Medina at night, a few clay oil lamps glowing, empty woven mats on the packed-earth floor, quiet.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e11"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e12"
+      ],
+      "istem": "Dawn sky over the palm groves of early Medina, a thin gold line on the horizon, the last stars fading, soft rising light, calm.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "e13"
+      ],
+      "istem": "A clay water ewer and a shallow basin set by a wooden doorway at night in early Medina, moonlight on the packed earth, a warm lamp glow from inside, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "e14"
+      ],
+      "istem": "A clay water ewer and a shallow basin set by a wooden doorway at night in early Medina, moonlight on the packed earth, a warm lamp glow from inside, empty.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "e15"
+      ],
+      "istem": "A clay water ewer and a shallow basin set by a wooden doorway at night in early Medina, moonlight on the packed earth, a warm lamp glow from inside, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e16"
+      ],
+      "istem": "A clay water ewer and a shallow basin set by a wooden doorway at night in early Medina, moonlight on the packed earth, a warm lamp glow from inside, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "e17"
+      ],
+      "istem": "Inside an early simple mosque of palm trunks with a palm-frond roof in Medina at night, a few clay oil lamps glowing, empty woven mats on the packed-earth floor, quiet.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "e18"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "e19"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "e20"
+      ],
+      "istem": "A simple woven palm prayer mat on a packed-earth floor in a small dim room before dawn, a single clay oil lamp glowing beside it, soft blue light from a small window, empty.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "e21"
+      ],
+      "istem": "Dawn sky over the palm groves of early Medina, a thin gold line on the horizon, the last stars fading, soft rising light, calm.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 6502 (sahih) · Müslim, Salât 489 (sahih)",
+    "İbn Hacer, Fethu'l-Bârî (Buhârî 6502 şerhi)"
+  ]
+}

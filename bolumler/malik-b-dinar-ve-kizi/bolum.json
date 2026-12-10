@@ -1,0 +1,340 @@
+{
+  "baslik": "Bir veli, bir hikmet: Mâlik b. Dînâr'ı kurtaran rüya",
+  "seri": "Bir veli, bir hikmet",
+  "stil": "klasik",
+  "alt_baslik": "Mâlik b. Dînâr · tevbe",
+  "paylasim_metni": "Rüyasında dev bir yılandan kaçıyordu. Onu, iki yaşında kaybettiği kızı kurtardı ve bir ayet okudu.",
+  "cumleler": [
+    {
+      "id": "d1",
+      "metin": "Bir baba, rüyasında dev bir yılandan kaçıyordu; kimse onu kurtaramıyordu.",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "dev bir yılandan"
+      ]
+    },
+    {
+      "id": "d2",
+      "metin": "Sonunda onu, iki yaşında kaybettiği küçük kızı kurtardı.",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "küçük kızı"
+      ]
+    },
+    {
+      "id": "d3",
+      "metin": "Kimdi bu baba? Ve o rüya, hayatını nasıl değiştirdi?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "nasıl değiştirdi"
+      ]
+    },
+    {
+      "id": "d4",
+      "metin": "O, Mâlik bin Dînâr'dı; Basra'da yaşamış, tanınmış bir Allah dostu.",
+      "kaynak": "Kuşeyrî, Risâle",
+      "vurgu": [
+        "Mâlik bin Dînâr"
+      ]
+    },
+    {
+      "id": "d5",
+      "metin": "Ama önceleri böyle değildi. Anlatıldığına göre hikâyesini kendisi şöyle anlatmış:",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "önceleri böyle değildi"
+      ]
+    },
+    {
+      "id": "d6",
+      "metin": "“Şehrin güvenlik görevlisiydim; içkiye çok düşkündüm.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "içkiye"
+      ]
+    },
+    {
+      "id": "d7",
+      "metin": "“Bir kızım oldu; ona çok bağlandım.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "çok bağlandım"
+      ]
+    },
+    {
+      "id": "d8",
+      "metin": "“İçkiyi önüme koyduğumda gelir, çekip alır, üstüme dökerdi.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "üstüme dökerdi"
+      ]
+    },
+    {
+      "id": "d9",
+      "metin": "“İki yaşına gelince öldü; acısı içimi yaktı.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "acısı"
+      ]
+    },
+    {
+      "id": "d10",
+      "metin": "“Bir gece içkili uyudum; yatsı namazını da kılmamıştım.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "içkili uyudum"
+      ]
+    },
+    {
+      "id": "d11",
+      "metin": "“Rüyamda kıyamet kopmuştu. Dev bir yılan, ağzını açmış bana geliyordu.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "Dev bir yılan"
+      ]
+    },
+    {
+      "id": "d12",
+      "metin": "“Kaçarken güzel kokulu bir ihtiyardan yardım istedim; ‘Ben zayıfım, gücüm yetmez’ dedi.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "Ben zayıfım"
+      ]
+    },
+    {
+      "id": "d13",
+      "metin": "“Bana bir dağı gösterdi: ‘Orada seni bekleyen bir emanetin varsa, o sana yardım eder.’”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "emanetin"
+      ]
+    },
+    {
+      "id": "d14",
+      "metin": "“O emanetler, küçük yaşta ölmüş Müslüman çocuklarıydı; kızım da aralarındaydı.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "kızım da aralarındaydı"
+      ]
+    },
+    {
+      "id": "d15",
+      "metin": "“Beni görünce ağladı, ‘Babam!’ dedi. Elimi tuttu; yılan dönüp kaçtı.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "Elimi tuttu"
+      ]
+    },
+    {
+      "id": "d16",
+      "metin": "“Sonra kucağıma oturdu ve bana Kur'an'dan bir ayet okudu:”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "bir ayet okudu"
+      ]
+    },
+    {
+      "id": "d17",
+      "metin": "“Babacığım! İman edenlerin kalplerinin, Allah'ı anınca saygıyla yumuşama vakti gelmedi mi?”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16 · Hadîd 16",
+      "vurgu": [
+        "vakti gelmedi mi"
+      ],
+      "arapca": "أَلَمۡ يَأۡنِ لِلَّذِينَ ءَامَنُوٓاْ أَن تَخۡشَعَ قُلُوبُهُمۡ"
+    },
+    {
+      "id": "d18",
+      "metin": "“Sordum: ‘O yılan neydi?’ Kızım dedi ki: ‘Senin kötü işlerindi; onu sen güçlendirdin.’”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "kötü işlerindi"
+      ]
+    },
+    {
+      "id": "d19",
+      "metin": "“‘Ya o zayıf ihtiyar?’ dedim. ‘O da iyi işlerindi; onu sen zayıf bıraktın’ dedi.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "iyi işlerindi"
+      ]
+    },
+    {
+      "id": "d20",
+      "metin": "“Korkuyla uyandım. Sabah olunca eski hâlimi bıraktım, tövbe ettim.”",
+      "kaynak": "Rûhu'l-Beyân, Hadîd 16",
+      "vurgu": [
+        "tövbe ettim"
+      ]
+    },
+    {
+      "id": "d21",
+      "metin": "Kötülük de iyilik de bizimle büyür: beslediğimiz güçlenir, unuttuğumuz zayıflar.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "beslediğimiz güçlenir"
+      ]
+    },
+    {
+      "id": "d22",
+      "metin": "Peki sen bugün hangisini besledin?",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "hangisini besledin"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "d1"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "d2",
+        "d3"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "d4"
+      ],
+      "istem": "First light of dawn over the flat roofs and palm groves of old Basra beside a calm river, pale gold sky, thin mist, peaceful.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "d5"
+      ],
+      "istem": "First light of dawn over the flat roofs and palm groves of old Basra beside a calm river, pale gold sky, thin mist, peaceful.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "d6",
+        "d7"
+      ],
+      "istem": "A dim mud-brick room in old Basra at night, a small empty child's cradle of palm wood beside a clay oil lamp, an overturned clay cup on the floor, deep shadows, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "d8",
+        "d9"
+      ],
+      "istem": "A dim mud-brick room in old Basra at night, a small empty child's cradle of palm wood beside a clay oil lamp, an overturned clay cup on the floor, deep shadows, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "d10"
+      ],
+      "istem": "A dim mud-brick room in old Basra at night, a small empty child's cradle of palm wood beside a clay oil lamp, an overturned clay cup on the floor, deep shadows, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "d11"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "d12"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "d13"
+      ],
+      "istem": "A round mountain at night with many small arched openings glowing with warm golden light, silk curtains moving in the openings, bright stars above, dreamlike and serene.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "d14"
+      ],
+      "istem": "A round mountain at night with many small arched openings glowing with warm golden light, silk curtains moving in the openings, bright stars above, dreamlike and serene.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "d15"
+      ],
+      "istem": "A round mountain at night with many small arched openings glowing with warm golden light, silk curtains moving in the openings, bright stars above, dreamlike and serene.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "d16"
+      ],
+      "istem": "A round mountain at night with many small arched openings glowing with warm golden light, silk curtains moving in the openings, bright stars above, dreamlike and serene.",
+      "hareket": "sola",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "cumle": [
+        "d17"
+      ],
+      "istem": "A round mountain at night with many small arched openings glowing with warm golden light, silk curtains moving in the openings, bright stars above, dreamlike and serene.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "cumle": [
+        "d18"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "d19"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "d20"
+      ],
+      "istem": "First light of dawn over the flat roofs and palm groves of old Basra beside a calm river, pale gold sky, thin mist, peaceful.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "d21"
+      ],
+      "istem": "First light of dawn over the flat roofs and palm groves of old Basra beside a calm river, pale gold sky, thin mist, peaceful.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "d22"
+      ],
+      "istem": "A vast dark dreamlike plain under a heavy storm sky, a towering dark cloud coiling like a great serpent on the horizon, pale dust blowing across the ground, eerie dim light.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Rûhu'l-Beyân, Hadîd 16 (menkıbe)",
+    "Kuşeyrî, Risâle (Verâ bâbı) · Hadîd 16"
+  ]
+}

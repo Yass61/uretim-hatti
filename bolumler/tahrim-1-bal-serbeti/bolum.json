@@ -1,0 +1,335 @@
+{
+  "baslik": "Bir sahabe, bir ayet: Bir bardak bal şerbeti",
+  "seri": "Bir sahabe, bir ayet",
+  "stil": "klasik",
+  "alt_baslik": "Hz. Âişe · Tahrîm 1",
+  "ayet": [
+    66,
+    1
+  ],
+  "ayet_etiketi": "Tahrîm, 1",
+  "paylasim_metni": "Bir bardak bal şerbeti yüzünden ayet indi. Peki o şerbetin hikâyesi neydi?",
+  "cumleler": [
+    {
+      "id": "b1",
+      "metin": "Peygamberimiz (s.a.v.) bir gün, bal şerbetini bir daha içmemeye yemin etti.",
+      "kaynak": "Buhârî 4912",
+      "vurgu": [
+        "yemin etti"
+      ]
+    },
+    {
+      "id": "b2",
+      "metin": "Bunun üzerine bir ayet indi; Allah O'na sitemle “Neden?” diyordu.",
+      "kaynak": "Buhârî 5267",
+      "vurgu": [
+        "Neden?"
+      ]
+    },
+    {
+      "id": "b3",
+      "metin": "Peki bir bardak şerbet, nasıl bir ayete sebep oldu?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bir bardak şerbet"
+      ]
+    },
+    {
+      "id": "b4",
+      "metin": "Olayı, Peygamberimizin eşi Hazreti Âişe annemiz (r.anhâ) anlatıyor.",
+      "kaynak": "Buhârî 4912",
+      "vurgu": [
+        "Hazreti Âişe"
+      ]
+    },
+    {
+      "id": "b5",
+      "metin": "Peygamberimiz balı ve tatlı olan her şeyi severdi.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "balı"
+      ]
+    },
+    {
+      "id": "b6",
+      "metin": "Eşlerinden Zeyneb binti Cahş annemize, Mekke'deki akrabaları bal hediye etmişti.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "bal hediye etmişti"
+      ]
+    },
+    {
+      "id": "b7",
+      "metin": "Peygamberimiz ona uğradıkça şerbet içer, bu yüzden yanında biraz daha uzun kalırdı.",
+      "kaynak": "Buhârî 4912 · Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "biraz daha uzun"
+      ]
+    },
+    {
+      "id": "b8",
+      "metin": "Bu durum, eşlerinden bazılarına ağır geldi.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "ağır geldi"
+      ]
+    },
+    {
+      "id": "b9",
+      "metin": "Hazreti Âişe ile Hazreti Hafsa annelerimiz aralarında anlaştı.",
+      "kaynak": "Buhârî 4912",
+      "vurgu": [
+        "anlaştı"
+      ]
+    },
+    {
+      "id": "b9b",
+      "metin": "Peygamberimiz hangisinin yanına gelirse, o şunu soracaktı:",
+      "kaynak": "Buhârî 4912",
+      "vurgu": [
+        "şunu soracaktı"
+      ]
+    },
+    {
+      "id": "b10",
+      "metin": "“Megâfir mi yedin? Sende megâfir kokusu var.”",
+      "kaynak": "Buhârî 4912",
+      "vurgu": [
+        "megâfir kokusu"
+      ],
+      "arapca": "إِنِّي أَجِدُ مِنْكَ رِيحَ مَغَافِيرَ"
+    },
+    {
+      "id": "b11",
+      "metin": "Megâfir, bir çöl ağacından sızan tatlı bir özdü; ama kokusu ağırdı.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "kokusu ağırdı"
+      ]
+    },
+    {
+      "id": "b12",
+      "metin": "Peygamberimiz ise güzel kokuyu sever, hoş olmayan kokudan sakınırdı.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "güzel kokuyu"
+      ]
+    },
+    {
+      "id": "b13",
+      "metin": "Peygamberimiz ikisinden birinin yanına geldi; o da bu soruyu sordu.",
+      "kaynak": "Buhârî 5267"
+    },
+    {
+      "id": "b14",
+      "metin": "Peygamberimiz buyurdu: “Hayır; Zeyneb'in yanında bal şerbeti içtim. Onu bir daha içmeyeceğim.”",
+      "kaynak": "Buhârî 5267",
+      "vurgu": [
+        "bir daha içmeyeceğim"
+      ],
+      "arapca": "وَلَنْ أَعُودَ لَهُ"
+    },
+    {
+      "id": "b15",
+      "metin": "Hazreti Âişe annemizin anlattığına göre, bunun üzerine şu ayet indi:",
+      "kaynak": "Buhârî 5267",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 14.0
+    },
+    {
+      "id": "b16",
+      "metin": "Ey Peygamber! Eşlerini memnun etmek için, Allah'ın sana helal kıldığını neden kendine yasak ediyorsun?",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "neden kendine yasak ediyorsun"
+      ]
+    },
+    {
+      "id": "b17",
+      "metin": "Ayet şöyle biter: Allah çok bağışlayan, çok merhamet edendir.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "çok merhamet edendir"
+      ]
+    },
+    {
+      "id": "b18",
+      "metin": "Osmanlı âlimi Bursevî, bu ayeti açıklarken şöyle yazar:",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "Bursevî"
+      ]
+    },
+    {
+      "id": "b19",
+      "metin": "Allah, Peygamberini hesaba çekmedi; O'nu hatadan korumak için sitem etti.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "hatadan korumak için"
+      ],
+      "arapca": "وانما عاتبك محافظة على عصمتك"
+    },
+    {
+      "id": "b21",
+      "metin": "Biz de bazen birini memnun etmek için, helal bir şeyi kendimize yasak ederiz.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "kendimize yasak ederiz"
+      ]
+    },
+    {
+      "id": "b22",
+      "metin": "Peki sen, Allah'ın sana helal kıldığı neyi kendine yasak ettin?",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "kendine yasak ettin"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "b1"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "b2"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "b3"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "b4"
+      ],
+      "istem": "A row of small simple mud-brick rooms with palm-frond roofs and plain cloth door curtains beside an early mosque in Medina, a quiet sunlit packed-earth courtyard, late afternoon, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "b5",
+        "b6"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "b7",
+        "b8"
+      ],
+      "istem": "A row of small simple mud-brick rooms with palm-frond roofs and plain cloth door curtains beside an early mosque in Medina, a quiet sunlit packed-earth courtyard, late afternoon, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "b9",
+        "b9b"
+      ],
+      "istem": "A row of small simple mud-brick rooms with palm-frond roofs and plain cloth door curtains beside an early mosque in Medina, a quiet sunlit packed-earth courtyard, late afternoon, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "b10",
+        "b11"
+      ],
+      "istem": "A thorny desert acacia shrub with amber drops of resin on its bark, a few bees around small pale blossoms, dry stony ground, warm light.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "b12"
+      ],
+      "istem": "A thorny desert acacia shrub with amber drops of resin on its bark, a few bees around small pale blossoms, dry stony ground, warm light.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "b13"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "b14"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "saga"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "b15",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "b16"
+      ],
+      "istem": "Night over the small mud-brick rooms of early Medina, a warm lamp glow in one doorway, deep blue sky with stars, calm and still.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "b17"
+      ],
+      "istem": "Night over the small mud-brick rooms of early Medina, a warm lamp glow in one doorway, deep blue sky with stars, calm and still.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "b18"
+      ],
+      "istem": "Night over the small mud-brick rooms of early Medina, a warm lamp glow in one doorway, deep blue sky with stars, calm and still.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "b19"
+      ],
+      "istem": "Night over the small mud-brick rooms of early Medina, a warm lamp glow in one doorway, deep blue sky with stars, calm and still.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "b21"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "b22"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 4912 · Buhârî 5267",
+    "Rûhu'l-Beyân, Tahrîm 1",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}

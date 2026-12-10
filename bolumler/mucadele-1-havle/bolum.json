@@ -1,0 +1,343 @@
+{
+  "baslik": "Bir sahabe, bir ayet: Allah'ın işittiği kadın",
+  "seri": "Bir sahabe, bir ayet",
+  "stil": "klasik",
+  "alt_baslik": "Havle bint Sa'lebe · Mücâdele 1",
+  "ayet": [
+    58,
+    1
+  ],
+  "ayet_etiketi": "Mücâdele, 1",
+  "paylasim_metni": "Hz. Ömer yolda yaşlı bir kadın için durdu, uzun uzun dinledi. Peki kimdi o kadın?",
+  "cumleler": [
+    {
+      "id": "c1",
+      "metin": "Halife, yani devlet başkanı Hazreti Ömer (r.a.) bir gün yolda gidiyordu.",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "Hazreti Ömer"
+      ]
+    },
+    {
+      "id": "c2",
+      "metin": "Rivayete göre yaşlı bir kadın onu durdurdu; Hazreti Ömer durdu, onu uzun uzun dinledi.",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "uzun uzun dinledi"
+      ]
+    },
+    {
+      "id": "c4",
+      "metin": "Peki kimdi bu kadın? Yıllar öncesine, Peygamberimizin (s.a.v.) zamanına dönelim.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "kimdi bu kadın"
+      ]
+    },
+    {
+      "id": "c5",
+      "metin": "O, Medineli hanım sahabe Havle bint Sa'lebe'ydi (r.anhâ).",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "Havle bint Sa'lebe"
+      ]
+    },
+    {
+      "id": "c6",
+      "metin": "Kocası Evs bin Sâmit (r.a.) bir gün ona öfkelendi; ağır bir söz söyledi:",
+      "ses_metni": "Kocası Evs bin Sâmit bir gün ona öfkelendi; ağır bir söz söyledi:",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "ağır bir söz"
+      ]
+    },
+    {
+      "id": "c7",
+      "metin": "“Sen artık bana annem gibisin.”",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "annem gibisin"
+      ]
+    },
+    {
+      "id": "c8",
+      "metin": "İslam'dan önceki âdete göre bu söz boşama sayılırdı; evlilik biterdi.",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "evlilik biterdi"
+      ]
+    },
+    {
+      "id": "c9",
+      "metin": "Havle bint Sa'lebe, derdini anlatmak için Peygamberimize geldi.",
+      "kaynak": "Ebû Dâvûd 2214",
+      "vurgu": [
+        "derdini anlatmak"
+      ]
+    },
+    {
+      "id": "c10",
+      "metin": "“O, çocuklarımın babası. Bizi yeniden bir araya getirecek bir yol yok mu?”",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "bir yol yok mu"
+      ]
+    },
+    {
+      "id": "c11",
+      "metin": "Bu konuda henüz ayet inmemişti. Peygamberimiz, “Görünen o ki ona yasak oldun” dedi.",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "henüz ayet inmemişti"
+      ]
+    },
+    {
+      "id": "c12",
+      "metin": "Havle bint Sa'lebe vazgeçmedi: “Çocuklarımı ona bıraksam perişan olurlar; bende kalsalar aç kalırlar.”",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "vazgeçmedi"
+      ],
+      "arapca": "ان ضممتهم الى أبيهم ضاعوا"
+    },
+    {
+      "id": "c13",
+      "metin": "Sonra başını göğe kaldırdı: “Hâlimi Allah'a şikâyet ediyorum” dedi.",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "Allah'a şikâyet ediyorum"
+      ],
+      "arapca": "أشكو الى الله"
+    },
+    {
+      "id": "c14",
+      "metin": "Hazreti Âişe annemiz (r.anhâ) evin bir köşesindeydi; o bile kadının sözlerini duyamıyordu.",
+      "ses_metni": "Hazreti Âişe annemiz evin bir köşesindeydi; o bile kadının sözlerini duyamıyordu.",
+      "kaynak": "İbn Mâce 188",
+      "vurgu": [
+        "duyamıyordu"
+      ]
+    },
+    {
+      "id": "c15",
+      "metin": "Havle bint Sa'lebe daha oradan ayrılmadan şu ayet indi:",
+      "kaynak": "Ebû Dâvûd 2214",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 25.0
+    },
+    {
+      "id": "c16",
+      "metin": "Yani: Kocası hakkında seninle konuşan ve Allah'a yakınan kadının sözünü Allah işitti.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "Allah işitti"
+      ]
+    },
+    {
+      "id": "c17",
+      "metin": "Ayetler bir yol gösterdi: yaşlı ve yoksul Evs bin Sâmit, altmış yoksulu doyuracaktı.",
+      "kaynak": "Ebû Dâvûd 2214",
+      "vurgu": [
+        "altmış yoksulu"
+      ]
+    },
+    {
+      "id": "c18",
+      "metin": "Peygamberimiz buna yardım etti ve Havle bint Sa'lebe'ye “Eşine dön” buyurdu.",
+      "kaynak": "Ebû Dâvûd 2214",
+      "vurgu": [
+        "Eşine dön"
+      ]
+    },
+    {
+      "id": "c19",
+      "metin": "Yıllar sonra Hazreti Ömer'in yolda dinlediği yaşlı kadın, işte oydu.",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "işte oydu"
+      ]
+    },
+    {
+      "id": "c20",
+      "metin": "Hazreti Ömer dedi ki: “Onun sözünü Allah işitti; Ömer mi dinlemeyecek?”",
+      "kaynak": "Rûhu'l-Beyân, Mücâdele 1",
+      "vurgu": [
+        "Ömer mi dinlemeyecek"
+      ],
+      "arapca": "أيسمع رب العالمين قولها ولايسمعه عمر"
+    },
+    {
+      "id": "c21",
+      "metin": "Yanındaki duyamadı; ama âlemlerin Rabbi işitti.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "âlemlerin Rabbi işitti"
+      ]
+    },
+    {
+      "id": "c22",
+      "metin": "Peki sen, derdini en son ne zaman O'na anlattın?",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "O'na anlattın"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "c1"
+      ],
+      "istem": "A dusty road at the edge of old Medina in bright midday light, a grey donkey standing by a low mud-brick wall, date palms behind, heat haze, no people.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c2"
+      ],
+      "istem": "A dusty road at the edge of old Medina in bright midday light, a grey donkey standing by a low mud-brick wall, date palms behind, heat haze, no people.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c4"
+      ],
+      "istem": "Wide open sky above the flat mud-brick rooftops of early Medina, shafts of light breaking through high clouds, calm.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c5"
+      ],
+      "istem": "Interior of a humble mud-brick room in early Medina, a worn palm mat, a small clay oil lamp, two small folded children's blankets in a corner, dim light from a narrow doorway, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c6"
+      ],
+      "istem": "Interior of a humble mud-brick room in early Medina, a worn palm mat, a small clay oil lamp, two small folded children's blankets in a corner, dim light from a narrow doorway, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c7",
+        "c8"
+      ],
+      "istem": "Interior of a humble mud-brick room in early Medina, a worn palm mat, a small clay oil lamp, two small folded children's blankets in a corner, dim light from a narrow doorway, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c9"
+      ],
+      "istem": "A plain cloth curtain moving gently in the doorway of a small mud-brick room beside an early mosque in Medina, a clay water basin and ewer on the floor inside, soft daylight, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c10"
+      ],
+      "istem": "A plain cloth curtain moving gently in the doorway of a small mud-brick room beside an early mosque in Medina, a clay water basin and ewer on the floor inside, soft daylight, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c11"
+      ],
+      "istem": "A plain cloth curtain moving gently in the doorway of a small mud-brick room beside an early mosque in Medina, a clay water basin and ewer on the floor inside, soft daylight, empty.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c12"
+      ],
+      "istem": "Interior of a humble mud-brick room in early Medina, a worn palm mat, a small clay oil lamp, two small folded children's blankets in a corner, dim light from a narrow doorway, empty.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "c13"
+      ],
+      "istem": "Wide open sky above the flat mud-brick rooftops of early Medina, shafts of light breaking through high clouds, calm.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c14"
+      ],
+      "istem": "A plain cloth curtain moving gently in the doorway of a small mud-brick room beside an early mosque in Medina, a clay water basin and ewer on the floor inside, soft daylight, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "c15",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "c16"
+      ],
+      "istem": "Wide open sky above the flat mud-brick rooftops of early Medina, shafts of light breaking through high clouds, calm.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c17"
+      ],
+      "istem": "Two large woven palm-leaf baskets full of dates on a packed-earth floor beside a doorway in early Medina, warm afternoon light, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c18"
+      ],
+      "istem": "Two large woven palm-leaf baskets full of dates on a packed-earth floor beside a doorway in early Medina, warm afternoon light, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c19"
+      ],
+      "istem": "A dusty road at the edge of old Medina in bright midday light, a grey donkey standing by a low mud-brick wall, date palms behind, heat haze, no people.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "c20"
+      ],
+      "istem": "A dusty road at the edge of old Medina in bright midday light, a grey donkey standing by a low mud-brick wall, date palms behind, heat haze, no people.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c21"
+      ],
+      "istem": "Wide open sky above the flat mud-brick rooftops of early Medina, shafts of light breaking through high clouds, calm.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c22"
+      ],
+      "istem": "A dusty road at the edge of old Medina in bright midday light, a grey donkey standing by a low mud-brick wall, date palms behind, heat haze, no people.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 150,
+  "kaynak_satirlari": [
+    "Ebû Dâvûd 2214 (hasen) · İbn Mâce 188",
+    "Rûhu'l-Beyân, Mücâdele 1 (Hz. Ömer rivayeti)",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}

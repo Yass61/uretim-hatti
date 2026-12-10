@@ -10,15 +10,6 @@
    "durum": "yayinlandi"
   },
   {
-   "slug": "al-i-imran-169-abdullah-b-amr",
-   "durum": "bekliyor"
-  },
-  {
-   "slug": "tahrim-1-bal-serbeti",
-   "durum": "bekliyor",
-   "seri": "sahabe-ayet"
-  },
-  {
    "slug": "ahzab-23-enes-b-nadr",
    "durum": "uretiliyor",
    "seri": "sahabe-ayet",
@@ -29,10 +20,6 @@
    "slug": "abese-1-ibn-ummi-mektum",
    "durum": "yayinlandi",
    "uretim": "2026-11-29T18:37:54+00:00"
-  },
-  {
-   "slug": "mucadele-1-havle",
-   "durum": "bekliyor"
   },
   {
    "slug": "nisa-95-ibn-ummi-mektum",
@@ -105,6 +92,44 @@
    "gun": "Cumartesi",
    "not": "Yasin ile sohbette yazıldı (09.12.2026); jüri 2 tur",
    "uretim": "2026-12-09T18:50:59+00:00"
+  },
+  {
+   "slug": "al-i-imran-169-abdullah-b-amr",
+   "durum": "yazildi",
+   "seri": "sahabe-ayet",
+   "gun": "Pazartesi"
+  },
+  {
+   "slug": "tahrim-1-bal-serbeti",
+   "durum": "yazildi",
+   "seri": "sahabe-ayet",
+   "gun": "Sali"
+  },
+  {
+   "slug": "mucadele-1-havle",
+   "durum": "yazildi",
+   "seri": "sahabe-ayet",
+   "gun": "Carsamba"
+  },
+  {
+   "slug": "malik-b-dinar-ve-kizi",
+   "durum": "yazildi",
+   "seri": "veli-hikmet",
+   "gun": "Persembe"
+  },
+  {
+   "slug": "nafile-ile-yaklasmak",
+   "durum": "yazildi",
+   "seri": "nafile-zikir",
+   "gun": "Cumartesi",
+   "not": "jüri 2 tur: dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; onayda dikkat"
+  },
+  {
+   "slug": "fatiha-7-gazap-ve-sapma",
+   "durum": "yazildi",
+   "seri": "ayet-tefsir",
+   "gun": "Pazar",
+   "not": "jüri 2. tur dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; hassas konu, onayda dikkat"
   }
  ]
 }

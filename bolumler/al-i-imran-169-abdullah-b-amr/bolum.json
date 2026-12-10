@@ -1,0 +1,344 @@
+{
+  "baslik": "Bir sahabe, bir ayet: Şehit bir babanın tek dileği",
+  "seri": "Bir sahabe, bir ayet",
+  "stil": "klasik",
+  "alt_baslik": "Abdullah b. Amr · Âl-i İmrân 169",
+  "ayet": [
+    3,
+    169
+  ],
+  "ayet_etiketi": "Âl-i İmrân, 169",
+  "paylasim_metni": "Allah ona “Benden dile” dedi. O, cenneti değil bambaşka bir şeyi diledi.",
+  "cumleler": [
+    {
+      "id": "a1",
+      "metin": "Peygamberimiz (s.a.v.) haber verdi: Allah, şehit bir sahabeyle arada perde olmadan konuştu.",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "perde olmadan"
+      ]
+    },
+    {
+      "id": "a2",
+      "metin": "Ve ona şöyle buyurdu: “Kulum, benden dile; vereyim.”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "benden dile"
+      ],
+      "arapca": "يَا عَبْدِي تَمَنَّ عَلَىَّ أُعْطِكَ"
+    },
+    {
+      "id": "a3",
+      "metin": "Peki o sahabe efendimiz ne diledi? Önce yaslı oğlunu tanıyalım.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "ne diledi"
+      ]
+    },
+    {
+      "id": "a4",
+      "metin": "Oğlu, Medineli sahabe Câbir bin Abdullah'tı (r.a.).",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "Câbir bin Abdullah"
+      ]
+    },
+    {
+      "id": "a5",
+      "metin": "Babası Abdullah bin Amr (r.a.), Medine yakınındaki Uhud Savaşı'nda şehit olmuştu.",
+      "ses_metni": "Babası Abdullah bin Amr, Medine yakınındaki Uhud Savaşı'nda şehit olmuştu.",
+      "kaynak": "İbn Mâce 190",
+      "vurgu": [
+        "şehit"
+      ]
+    },
+    {
+      "id": "a6",
+      "metin": "Geride borç ve bakıma muhtaç bir aile bırakmıştı.",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "borç"
+      ]
+    },
+    {
+      "id": "a7",
+      "metin": "Câbir bin Abdullah bir gün Peygamberimizle karşılaştı.",
+      "kaynak": "Tirmizî 3010"
+    },
+    {
+      "id": "a8",
+      "metin": "Peygamberimiz sordu: “Câbir, seni neden böyle kederli görüyorum?”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "kederli"
+      ],
+      "arapca": "يَا جَابِرُ مَا لِي أَرَاكَ مُنْكَسِرًا"
+    },
+    {
+      "id": "a9",
+      "metin": "Câbir bin Abdullah dedi ki: “Babam şehit oldu; ardında aile ve borç bıraktı.”",
+      "kaynak": "Tirmizî 3010"
+    },
+    {
+      "id": "a10",
+      "metin": "Peygamberimiz buyurdu: “Allah'ın babanı nasıl karşıladığını sana müjdeleyeyim mi?”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "müjdeleyeyim"
+      ]
+    },
+    {
+      "id": "a11",
+      "metin": "Câbir bin Abdullah, “Evet, ey Allah'ın Elçisi” dedi.",
+      "kaynak": "Tirmizî 3010"
+    },
+    {
+      "id": "a12",
+      "metin": "Peygamberimiz anlattı: “Allah, kullarıyla hep perde arkasından konuşur.”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "perde arkasından"
+      ]
+    },
+    {
+      "id": "a13",
+      "metin": "“Ama babanı diriltti; onunla arada perde olmadan konuştu.”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "perde olmadan"
+      ],
+      "arapca": "وَأَحْيَا أَبَاكَ فَكَلَّمَهُ كِفَاحًا"
+    },
+    {
+      "id": "a14",
+      "metin": "“Ona, ‘Kulum, benden dile; vereyim’ buyurdu.”",
+      "kaynak": "Tirmizî 3010"
+    },
+    {
+      "id": "a15",
+      "metin": "“Baban dedi ki: ‘Rabbim, beni dirilt; senin yolunda bir kez daha şehit olayım.’”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "bir kez daha"
+      ],
+      "arapca": "يَا رَبِّ تُحْيِينِي فَأُقْتَلَ فِيكَ ثَانِيةً"
+    },
+    {
+      "id": "a16",
+      "metin": "“Allah buyurdu: ‘Ölenler dünyaya geri dönmez; hükmüm böyledir.’”",
+      "kaynak": "Tirmizî 3010",
+      "vurgu": [
+        "geri dönmez"
+      ]
+    },
+    {
+      "id": "a17",
+      "metin": "“Baban dedi ki: ‘Rabbim, öyleyse geride kalanlara haber ver.’”",
+      "kaynak": "İbn Mâce 2800",
+      "vurgu": [
+        "haber ver"
+      ],
+      "arapca": "يَا رَبِّ فَأَبْلِغْ مَنْ وَرَائِي"
+    },
+    {
+      "id": "a18",
+      "metin": "Câbir bin Abdullah'ın anlattığına göre Allah, o haberi şu ayetle bildirdi:",
+      "kaynak": "İbn Mâce 2800",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 13.0
+    },
+    {
+      "id": "a19",
+      "metin": "Yani: Allah yolunda can verenleri ölü sanma; onlar diridir, Rableri katında rızıklanırlar.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "diridir"
+      ]
+    },
+    {
+      "id": "a20",
+      "metin": "O, her şeyi dileyebilirdi; aynı yolda bir kez daha can vermeyi diledi.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "bir kez daha"
+      ]
+    },
+    {
+      "id": "a21",
+      "metin": "Biz gidenlere “öldü” deriz; Allah, kendi yolunda can verenlere “diri” diyor.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "diri"
+      ]
+    },
+    {
+      "id": "a22",
+      "metin": "Peki Allah sana “Benden dile” dese, sen ne dilerdin?",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "sen ne dilerdin"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "a1"
+      ],
+      "istem": "Wide evening sky above the dark ridge of Mount Uhud, soft golden shafts of light breaking through high clouds, fine dust glowing in the light, calm and vast.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "cumle": [
+        "a2"
+      ],
+      "istem": "Wide evening sky above the dark ridge of Mount Uhud, soft golden shafts of light breaking through high clouds, fine dust glowing in the light, calm and vast.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "a3"
+      ],
+      "istem": "The quiet plain at the foot of Mount Uhud at dusk, a single spear standing upright in the sand beside a plain round shield, long shadows, the reddish granite ridge behind, dust settling.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a4"
+      ],
+      "istem": "A narrow quiet lane in early Medina between low mud-brick walls and date palm trunks, morning light, packed-earth ground, a wooden door ajar, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a5"
+      ],
+      "istem": "The quiet plain at the foot of Mount Uhud at dusk, a single spear standing upright in the sand beside a plain round shield, long shadows, the reddish granite ridge behind, dust settling.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a6"
+      ],
+      "istem": "A small humble courtyard of a mud-brick house in early Medina, empty water skins hanging on a wall, a few worn palm mats, a single date palm, muted afternoon light, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a7",
+        "a8"
+      ],
+      "istem": "A narrow quiet lane in early Medina between low mud-brick walls and date palm trunks, morning light, packed-earth ground, a wooden door ajar, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a9"
+      ],
+      "istem": "A small humble courtyard of a mud-brick house in early Medina, empty water skins hanging on a wall, a few worn palm mats, a single date palm, muted afternoon light, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a10",
+        "a11"
+      ],
+      "istem": "A narrow quiet lane in early Medina between low mud-brick walls and date palm trunks, morning light, packed-earth ground, a wooden door ajar, empty.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "a12"
+      ],
+      "istem": "Wide evening sky above the dark ridge of Mount Uhud, soft golden shafts of light breaking through high clouds, fine dust glowing in the light, calm and vast.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a13",
+        "a14"
+      ],
+      "istem": "Wide evening sky above the dark ridge of Mount Uhud, soft golden shafts of light breaking through high clouds, fine dust glowing in the light, calm and vast.",
+      "hareket": "sola",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "cumle": [
+        "a15"
+      ],
+      "istem": "The quiet plain at the foot of Mount Uhud at dusk, a single spear standing upright in the sand beside a plain round shield, long shadows, the reddish granite ridge behind, dust settling.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a16"
+      ],
+      "istem": "A deep blue night sky full of stars above the dark silhouette of the Mount Uhud ridge along the bottom edge, a faint band of light on the horizon.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "a17"
+      ],
+      "istem": "A deep blue night sky full of stars above the dark silhouette of the Mount Uhud ridge along the bottom edge, a faint band of light on the horizon.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "a18",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "a19"
+      ],
+      "istem": "Wide evening sky above the dark ridge of Mount Uhud, soft golden shafts of light breaking through high clouds, fine dust glowing in the light, calm and vast.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "a20"
+      ],
+      "istem": "The quiet plain at the foot of Mount Uhud at dusk, a single spear standing upright in the sand beside a plain round shield, long shadows, the reddish granite ridge behind, dust settling.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "a21"
+      ],
+      "istem": "A deep blue night sky full of stars above the dark silhouette of the Mount Uhud ridge along the bottom edge, a faint band of light on the horizon.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a22"
+      ],
+      "istem": "Wide evening sky above the dark ridge of Mount Uhud, soft golden shafts of light breaking through high clouds, fine dust glowing in the light, calm and vast.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.25
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Tirmizî 3010 (Tirmizî: hasen garîb)",
+    "İbn Mâce 190 · İbn Mâce 2800 (aynı senet)",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}

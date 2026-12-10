@@ -1,0 +1,283 @@
+{
+  "baslik": "Bir ayet, bir tefsir: Fâtiha'nın son duası",
+  "seri": "Bir ayet, bir tefsir",
+  "stil": "klasik",
+  "alt_baslik": "Fâtiha 7 · Rûhu'l-Beyân",
+  "ayet": [
+    1,
+    7
+  ],
+  "ayet_etiketi": "Fâtiha, 7",
+  "paylasim_metni": "Her namazda “gazaba uğrayanların ve sapanların yoluna düşürme” diyoruz. Peki bu dua bize ne söylüyor?",
+  "cumleler": [
+    {
+      "id": "f1",
+      "metin": "Her namazda Fâtiha'yı okurken, Allah'tan aynı şeyi istiyoruz.",
+      "kaynaksiz": "kanca",
+      "vurgu": [
+        "aynı şeyi"
+      ]
+    },
+    {
+      "id": "f2",
+      "metin": "Bizi gazaba uğrayanların ve sapanların yoluna düşürme, diyoruz.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "gazaba uğrayanların",
+        "sapanların"
+      ]
+    },
+    {
+      "id": "f3",
+      "metin": "Peki kim bunlar? Ve bu dua, bize ne söylüyor?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bize ne söylüyor"
+      ]
+    },
+    {
+      "id": "f4",
+      "metin": "Fâtiha suresinin son ayeti şöyle:",
+      "kaynaksiz": "köprü",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 14.0
+    },
+    {
+      "id": "f5",
+      "metin": "Yani: Bizi, nimet verdiğin kimselerin yoluna ilet; gazaba uğrayanların ve sapanların yoluna değil.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "nimet verdiğin kimselerin"
+      ]
+    },
+    {
+      "id": "f6",
+      "metin": "Bir hadiste, Peygamberimiz (s.a.v.) şöyle buyurur:",
+      "kaynak": "Tirmizî 2954"
+    },
+    {
+      "id": "f7",
+      "metin": "“Yahudiler gazaba uğramış, Hristiyanlar sapmıştır.”",
+      "kaynak": "Tirmizî 2954",
+      "arapca": "الْيَهُودُ مَغْضُوبٌ عَلَيْهِمْ وَالنَّصَارَى ضُلاَّلٌ"
+    },
+    {
+      "id": "f8",
+      "metin": "Peki bu dua, yalnız geçmiş toplulukları mı anlatıyor?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "yalnız"
+      ]
+    },
+    {
+      "id": "f9",
+      "metin": "Osmanlı âlimi Bursevî'ye göre hayır; bu iki tehlike tek bir topluluğa özgü değildir.",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7",
+      "vurgu": [
+        "tek bir topluluğa özgü değildir"
+      ]
+    },
+    {
+      "id": "f9b",
+      "metin": "Kur'an'ı açıkladığı kitabında bu yolları şöyle anlatır:",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7"
+    },
+    {
+      "id": "f10",
+      "metin": "Nimet verilenler, doğruyu hem bilen hem yapanlardır.",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7",
+      "vurgu": [
+        "hem bilen hem yapanlardır"
+      ],
+      "arapca": "المنعم عليهم هم الجامعون بين العلم والعمل"
+    },
+    {
+      "id": "f11",
+      "metin": "Bildiği hâlde yapmayan: bu, gazaba uğrayanların yoludur.",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7",
+      "vurgu": [
+        "Bildiği hâlde yapmayan"
+      ]
+    },
+    {
+      "id": "f12",
+      "metin": "Bilmeden, öğrenmeden yapan: bu da sapanların yoludur.",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7",
+      "vurgu": [
+        "öğrenmeden yapan"
+      ]
+    },
+    {
+      "id": "f13",
+      "metin": "Bursevî'ye göre bu duada hem ümit hem korku vardır.",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7",
+      "vurgu": [
+        "hem ümit hem korku"
+      ]
+    },
+    {
+      "id": "f14",
+      "metin": "Nimet verilenleri anarken ümit ederiz; öteki iki yolu anarken korkarız.",
+      "kaynak": "Rûhu'l-Beyân, Fâtiha 7",
+      "vurgu": [
+        "ümit ederiz",
+        "korkarız"
+      ]
+    },
+    {
+      "id": "f15",
+      "metin": "Demek ki bu duada yalnız başkalarını değil, kendimizi de görmeliyiz.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "kendimizi de"
+      ]
+    },
+    {
+      "id": "f16",
+      "metin": "Bildiğim hâlde yapmadığım ne var? Öğrenmeden yaptığım ne var?",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "yapmadığım",
+        "Öğrenmeden"
+      ]
+    },
+    {
+      "id": "f17",
+      "metin": "Bir sonraki namazda Fâtiha'yı okurken, bu duayı kendin için de iste.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "kendin için de"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "f1",
+        "f2"
+      ],
+      "istem": "A wooden book stand holding a closed leather-bound book in a quiet old stone mosque, a shaft of morning light falling across it, dust in the air, no writing visible, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f3"
+      ],
+      "istem": "A fork in a desert trail at dusk, one branch disappearing into a dark rocky gorge, the other into drifting fog, a lone thorn tree at the fork, no people.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "f4",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "f5"
+      ],
+      "istem": "A single clear straight path through a rocky desert valley at sunrise, warm golden light ahead at the end of the path, long soft shadows, no people.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f6",
+        "f7"
+      ],
+      "istem": "A wooden book stand holding a closed leather-bound book in a quiet old stone mosque, a shaft of morning light falling across it, dust in the air, no writing visible, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "f8"
+      ],
+      "istem": "A fork in a desert trail at dusk, one branch disappearing into a dark rocky gorge, the other into drifting fog, a lone thorn tree at the fork, no people.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "f9"
+      ],
+      "istem": "An old oil lamp burning steadily on a stone ledge beside a wooden walking staff leaning on the wall, night, warm glow, deep shadows, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f9b"
+      ],
+      "istem": "An old oil lamp burning steadily on a stone ledge beside a wooden walking staff leaning on the wall, night, warm glow, deep shadows, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "f10"
+      ],
+      "istem": "A single clear straight path through a rocky desert valley at sunrise, warm golden light ahead at the end of the path, long soft shadows, no people.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f11"
+      ],
+      "istem": "A fork in a desert trail at dusk, one branch disappearing into a dark rocky gorge, the other into drifting fog, a lone thorn tree at the fork, no people.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "f12"
+      ],
+      "istem": "A fork in a desert trail at dusk, one branch disappearing into a dark rocky gorge, the other into drifting fog, a lone thorn tree at the fork, no people.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f13"
+      ],
+      "istem": "An antique brass balance scale standing perfectly level on a wooden table by a window, soft even daylight, simple stone room, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f14"
+      ],
+      "istem": "An antique brass balance scale standing perfectly level on a wooden table by a window, soft even daylight, simple stone room, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "f15"
+      ],
+      "istem": "An old oil lamp burning steadily on a stone ledge beside a wooden walking staff leaning on the wall, night, warm glow, deep shadows, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "f16"
+      ],
+      "istem": "An old oil lamp burning steadily on a stone ledge beside a wooden walking staff leaning on the wall, night, warm glow, deep shadows, empty.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "f17"
+      ],
+      "istem": "A wooden book stand holding a closed leather-bound book in a quiet old stone mosque, a shaft of morning light falling across it, dust in the air, no writing visible, empty.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Tirmizî 2954 (Tirmizî: hasen garîb)",
+    "Rûhu'l-Beyân, Fâtiha 7",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}
