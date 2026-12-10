@@ -1,0 +1,70 @@
+{
+ "tur": "karusel",
+ "slug": "uc-aylar-sahih-ibadet-zikir",
+ "seri": "Mübarek günler: Üç aylar",
+ "baslik": "Üç aylarda her gün ne yapabilirim?",
+ "alt_baslik": "Kaynağı sağlam beş kısa zikir",
+ "paylasim_metni": "Recep, Şaban ve Ramazan: üç aylar başladı. Regaib namazı tarifini ve Recep orucuna sayılı sevap vaat eden sözleri hadis âlimleri uydurma sayar; ama Peygamberimizin (s.a.v.) öğrettiği, kaynağı belli kısa zikirler var. Beşini kaynağıyla bir araya getirdik. Kaydır, kaydet; her gün birini söyle.",
+ "kaynak_satirlari": [
+  "Tevbe 36 · Buhârî 4662 · Buhârî 1969, 1970",
+  "Buhârî 6405 · Buhârî 6682 · Buhârî 6306",
+  "Buhârî 2311 · Bakara 255 · Müslim, Salât 408 · Buhârî 3370 · TDV İA «Receb», «Regaib Gecesi»"
+ ],
+ "etiketler": [
+  "ucaylar",
+  "recep",
+  "zikir",
+  "hadis",
+  "zaviye"
+ ],
+ "slaytlar": [
+  {
+   "tur": "metin",
+   "etiket": "Üç aylar",
+   "baslik": "Recep ve Şaban'ın değeri",
+   "govde": "Recep, Şaban ve Ramazan'a üç aylar denir. Kur'an yılın dört ayını saygın kılar; Peygamberimiz (s.a.v.) bu ayları sayar, biri Recep'tir. Hz. Âişe (r.anha) anlatır: Peygamberimiz, Ramazan dışında en çok Şaban ayında oruç tutardı. Bu aylarda her gün söyleyebileceğin beş kısa zikir, yani Allah'ı anma sözü var.",
+   "kaynak": "Tevbe 36 · Buhârî 4662 · Buhârî 1969"
+  },
+  {
+   "tur": "alinti",
+   "soz": "“Sübhânallâhi ve bihamdihî.” Anlamı: Allah her eksiklikten uzaktır, O'nu överim. Peygamberimiz (s.a.v.) buyurur: Kim bunu günde yüz kez söylerse, günahları deniz köpüğü kadar olsa bile silinir.",
+   "kaynak": "Buhârî, Deavât 6405"
+  },
+  {
+   "tur": "alinti",
+   "soz": "“Sübhânallâhi ve bihamdihî, sübhânallâhi'l-azîm.” Anlamı: Allah her eksiklikten uzaktır, O'nu överim; yüce Allah her eksiklikten uzaktır. Peygamberimiz (s.a.v.) buyurur: “Bu iki söz dile hafiftir, amellerin tartılacağı terazide ağırdır; Rahmân olan Allah bunları sever.” Hadiste sayı verilmez; dilediğin kadar söyle.",
+   "kaynak": "Buhârî, Eymân 6682"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Bağışlanma duası",
+   "baslik": "Peygamberimizin (s.a.v.) “bağışlanma dualarının en üstünü” dediği dua",
+   "govde": "“Allah'ım, Rabbim sensin; senden başka ilah yok. Beni sen yarattın, ben senin kulunum. Gücüm yettiğince sana verdiğim söze ve senin vaadine bağlıyım. Yaptıklarımın kötülüğünden sana sığınırım. Bana verdiğin nimeti de günahımı da itiraf ediyorum. Beni bağışla; günahları senden başka bağışlayan yok.”",
+   "kaynak": "Buhârî, Deavât 6306"
+  },
+  {
+   "tur": "alinti",
+   "soz": "Gündüz ve gece okunur. Arapça okunuşu: “Allâhümme ente Rabbî, lâ ilâhe illâ ente, halaktenî ve ene abdüke, ve ene alâ ahdike ve va'dike mesteta'tü. Eûzü bike min şerri mâ sana'tü. Ebû'u leke bi-ni'metike aleyye ve ebû'u leke bi-zenbî, fağfir lî; fe-innehû lâ yağfiru'z-zünûbe illâ ente.”",
+   "kaynak": "Buhârî, Deavât 6306"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Yatarken",
+   "baslik": "Âyetü'l-kürsî",
+   "govde": "Bakara suresinin 255. ayetidir. Ebû Hüreyre (r.a.) bir gece zekât malından çalan birini yakalar. Yakalanan kişi ona şunu öğretir: “Yatağına girince Âyetü'l-kürsî'yi oku; sabaha kadar Allah'tan bir koruyucu yanında olur, şeytan sana yaklaşmaz.” Ebû Hüreyre bunu anlatınca Peygamberimiz (s.a.v.) buyurur: “O çok yalancıdır ama sana doğru söylemiş. O, şeytandı.”",
+   "kaynak": "Buhârî, Vekâle 2311 · Bakara 255"
+  },
+  {
+   "tur": "alinti",
+   "soz": "“Allâhümme salli alâ Muhammedin ve alâ âli Muhammed.” Anlamı: Allah'ım, Muhammed'e ve ailesine rahmet et. Buna salavat denir; dilediğin vakit söyleyebilirsin. Peygamberimiz (s.a.v.) buyurur: Kim bana bir kez salavat getirirse, Allah ona on kez rahmet eder.",
+   "kaynak": "Müslim, Salât 408 · Buhârî 3370"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Uydurma tarifler yerine",
+   "baslik": "Az olsun, her gün olsun",
+   "govde": "Regaib namazı tarifini ve Recep orucuna sayılı sevap vaat eden sözleri hadis âlimleri uydurma saymıştır. Bu beş zikrin ise kaynağı belli, hepsi kısa. Otobüste, mutfakta, yatmadan önce söylenebilir. Peygamberimiz (s.a.v.) öğütler: “Gücünüzün yettiği kadarını yapın.” Birini seç, üç ay boyunca bırakma.",
+   "kaynak": "Buhârî, Savm 1970 · TDV İA «Receb», «Regaib Gecesi»"
+  }
+ ]
+}

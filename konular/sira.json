@@ -130,6 +130,12 @@
    "seri": "ayet-tefsir",
    "gun": "Pazar",
    "not": "jüri 2. tur dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; hassas konu, onayda dikkat"
+  },
+  {
+   "slug": "uc-aylar-sahih-ibadet-zikir",
+   "durum": "yazildi",
+   "seri": "karusel",
+   "gun": "Cuma"
   }
  ]
 }
