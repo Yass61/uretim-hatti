@@ -95,47 +95,54 @@
   },
   {
    "slug": "al-i-imran-169-abdullah-b-amr",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Pazartesi"
+   "gun": "Pazartesi",
+   "uretim": "2026-12-11T07:02:50+00:00"
   },
   {
    "slug": "tahrim-1-bal-serbeti",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Sali"
+   "gun": "Sali",
+   "uretim": "2026-12-11T07:02:52+00:00"
   },
   {
    "slug": "mucadele-1-havle",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Carsamba"
+   "gun": "Carsamba",
+   "uretim": "2026-12-11T07:02:53+00:00"
   },
   {
    "slug": "malik-b-dinar-ve-kizi",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "veli-hikmet",
-   "gun": "Persembe"
+   "gun": "Persembe",
+   "uretim": "2026-12-11T07:02:54+00:00"
   },
   {
    "slug": "nafile-ile-yaklasmak",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "nafile-zikir",
    "gun": "Cumartesi",
-   "not": "jüri 2 tur: dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; onayda dikkat"
+   "not": "jüri 2 tur: dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; onayda dikkat",
+   "uretim": "2026-12-11T07:02:56+00:00"
   },
   {
    "slug": "fatiha-7-gazap-ve-sapma",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "ayet-tefsir",
    "gun": "Pazar",
-   "not": "jüri 2. tur dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; hassas konu, onayda dikkat"
+   "not": "jüri 2. tur dinleyici ortalaması 6,7 (eşik 7); son sadeleştirme jürisiz, yazar kararı; hassas konu, onayda dikkat",
+   "uretim": "2026-12-11T07:02:57+00:00"
   },
   {
    "slug": "uc-aylar-sahih-ibadet-zikir",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "karusel",
-   "gun": "Cuma"
+   "gun": "Cuma",
+   "uretim": "2026-12-11T07:02:58+00:00"
   }
  ]
 }
