@@ -17,7 +17,7 @@ import subprocess
 from kapi import Kapi
 from okunus import okunus
 
-ACILIS_SN, ARA_SN, KAPANIS_SN = 0.9, 0.7, 0.8
+ACILIS_SN, ARA_SN, KAPANIS_SN = 0.9, 0.55, 0.8
 # Tahminî birim fiyatlar (USD / 1000 harf); ayar.json'daki "fiyatlar" ile ezilir.
 FIYAT = {"elevenlabs": 0.08, "google": 0.0, "azure": 0.016, "gemini": 0.02}
 
@@ -28,11 +28,12 @@ def _sure(yol: str) -> float:
     return float(c.stdout.strip())
 
 
-def _kirp(giris: str, cikis: str) -> None:
-    """Baştaki ve sondaki sessizliği atar; her cümle aynı biçimde (48 kHz mono wav) kaydedilir."""
+def _kirp(giris: str, cikis: str, tempo: float = 1.0) -> None:
+    """Baştaki ve sondaki sessizliği atar; her cümle aynı biçimde (48 kHz mono wav) kaydedilir.
+    tempo: konuşma hızı (ayar.ses.tempo; perdeyi değiştirmeden). Yasin 11.12.2026: anlatım biraz yavaş."""
     sus = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", giris,
-                    "-af", f"{sus},areverse,{sus},areverse,aresample=48000", "-ac", "1", cikis], check=True)
+                    "-af", f"{sus},areverse,{sus},areverse,atempo={tempo:.3f},aresample=48000", "-ac", "1", cikis], check=True)
 
 
 def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None = None) -> dict:
@@ -110,7 +111,7 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
         ham = hazir.get(c["id"]) or kapi.cagir("ses", girdi, "mp3", fiyat * len(metin) / 1000,
                                                lambda: islev(metin, aday))
         wav = os.path.join(klasor, f"{c['id']}.wav")
-        _kirp(ham, wav)
+        _kirp(ham, wav, float(s.get("tempo") or 1.0))
         sure = _sure(wav)
         zamanlar[c["id"]] = [round(t, 3), round(t + sure, 3)]
         # cümle içindeki duraklar (virgül nefesleri): altyazı öbekleri bunlara oturur
