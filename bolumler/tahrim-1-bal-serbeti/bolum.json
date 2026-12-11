@@ -174,10 +174,10 @@
     },
     {
       "id": "b21",
-      "metin": "Bir bardak şerbetin hikâyesi bu: Peygamberimiz (s.a.v.), eşlerinin gönlü kırılmasın diye helal bir şeyden vazgeçti.",
+      "metin": "Bir bardak şerbetin hikâyesi bu: Peygamberimiz (s.a.v.), eşlerinin gönlü kırılmasın diye helalden vazgeçti.",
       "kaynak": "Buhârî 4912 · Buhârî 5267",
       "vurgu": [
-        "helal bir şeyden vazgeçti"
+        "helalden vazgeçti"
       ]
     },
     {
@@ -190,10 +190,10 @@
     },
     {
       "id": "b23",
-      "metin": "Bir bardak şerbet bir ayete sebep oldu; çünkü Allah, sevdiği kulunun en küçük adımını bile düzeltmeden bırakmaz.",
+      "metin": "Bir bardak şerbet ayete sebep oldu; çünkü Allah, sevdiği kulunu küçük adımda bile düzeltir.",
       "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
       "vurgu": [
-        "en küçük adımını bile"
+        "küçük adımda bile"
       ]
     }
   ],
@@ -341,7 +341,7 @@
     }
   ],
   "genlik": 1.6,
-  "sure_ust": 140,
+  "sure_ust": 150,
   "kaynak_satirlari": [
     "Buhârî 4912 · Buhârî 5267",
     "Rûhu'l-Beyân, Tahrîm 1",
