@@ -12,80 +12,60 @@
   "cumleler": [
     {
       "id": "a1",
-      "metin": "Peygamberimiz (s.a.v.) haber verdi: Allah, şehit bir sahabeyle arada perde olmadan konuştu.",
-      "kaynak": "Tirmizî 3010",
+      "metin": "“Allah yolunda öldürülenleri ölü sanma; onlar diridir.” Bu ayeti hepimiz biliriz.",
+      "kaynak": "Âl-i İmrân 169",
       "vurgu": [
-        "perde olmadan"
+        "onlar diridir"
       ]
     },
     {
       "id": "a2",
-      "metin": "Ve ona şöyle buyurdu: “Kulum, benden dile; vereyim.”",
-      "kaynak": "Tirmizî 3010",
+      "metin": "Peki bu ayetin inmesine sebep olan olayı biliyor musunuz?",
+      "kaynaksiz": "köprü",
       "vurgu": [
-        "benden dile"
-      ],
-      "arapca": "يَا عَبْدِي تَمَنَّ عَلَىَّ أُعْطِكَ"
+        "sebep olan olayı"
+      ]
     },
     {
       "id": "a3",
-      "metin": "Peki o sahabe efendimiz ne diledi? Önce yaslı oğlunu tanıyalım.",
-      "kaynaksiz": "köprü",
-      "vurgu": [
-        "ne diledi"
-      ]
+      "metin": "Hikâye, Uhud Savaşı'ndan sonra kederli bir gençle başlıyor.",
+      "kaynak": "İbn Mâce 190"
     },
     {
       "id": "a4",
-      "metin": "Oğlu, Medineli sahabe Câbir bin Abdullah'tı (r.a.).",
-      "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "Câbir bin Abdullah"
-      ]
+      "metin": "Bu genç, Medineli sahabe Câbir bin Abdullah'tı (r.a.).",
+      "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a5",
-      "metin": "Babası Abdullah bin Amr (r.a.), Medine yakınındaki Uhud Savaşı'nda şehit olmuştu.",
-      "ses_metni": "Babası Abdullah bin Amr, Medine yakınındaki Uhud Savaşı'nda şehit olmuştu.",
-      "kaynak": "İbn Mâce 190",
-      "vurgu": [
-        "şehit"
-      ]
+      "metin": "Babası Abdullah bin Amr (r.a.), Uhud'da şehit olmuştu.",
+      "kaynak": "İbn Mâce 190"
     },
     {
       "id": "a6",
       "metin": "Geride borç ve bakıma muhtaç bir aile bırakmıştı.",
-      "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "borç"
-      ]
+      "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a7",
-      "metin": "Câbir bin Abdullah bir gün Peygamberimizle karşılaştı.",
+      "metin": "Peygamberimiz (s.a.v.) bir gün Câbir bin Abdullah'la karşılaştı.",
       "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a8",
-      "metin": "Peygamberimiz sordu: “Câbir, seni neden böyle kederli görüyorum?”",
+      "metin": "“Câbir, seni neden böyle kederli görüyorum?” diye sordu.",
       "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "kederli"
-      ],
       "arapca": "يَا جَابِرُ مَا لِي أَرَاكَ مُنْكَسِرًا"
     },
     {
       "id": "a9",
-      "metin": "Câbir bin Abdullah dedi ki: “Babam şehit oldu; ardında aile ve borç bıraktı.”",
+      "metin": "Câbir bin Abdullah, “Babam şehit oldu; ardında aile ve borç bıraktı” dedi.",
       "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a10",
       "metin": "Peygamberimiz buyurdu: “Allah'ın babanı nasıl karşıladığını sana müjdeleyeyim mi?”",
-      "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "müjdeleyeyim"
-      ]
+      "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a11",
@@ -94,57 +74,42 @@
     },
     {
       "id": "a12",
-      "metin": "Peygamberimiz anlattı: “Allah, kullarıyla hep perde arkasından konuşur.”",
-      "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "perde arkasından"
-      ]
+      "metin": "“Allah, kullarıyla hep perde arkasından konuşur.”",
+      "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a13",
       "metin": "“Ama babanı diriltti; onunla arada perde olmadan konuştu.”",
       "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "perde olmadan"
-      ],
       "arapca": "وَأَحْيَا أَبَاكَ فَكَلَّمَهُ كِفَاحًا"
     },
     {
       "id": "a14",
       "metin": "“Ona, ‘Kulum, benden dile; vereyim’ buyurdu.”",
-      "kaynak": "Tirmizî 3010"
+      "kaynak": "Tirmizî 3010",
+      "arapca": "يَا عَبْدِي تَمَنَّ عَلَىَّ أُعْطِكَ"
     },
     {
       "id": "a15",
       "metin": "“Baban dedi ki: ‘Rabbim, beni dirilt; senin yolunda bir kez daha şehit olayım.’”",
       "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "bir kez daha"
-      ],
       "arapca": "يَا رَبِّ تُحْيِينِي فَأُقْتَلَ فِيكَ ثَانِيةً"
     },
     {
       "id": "a16",
       "metin": "“Allah buyurdu: ‘Ölenler dünyaya geri dönmez; hükmüm böyledir.’”",
-      "kaynak": "Tirmizî 3010",
-      "vurgu": [
-        "geri dönmez"
-      ]
+      "kaynak": "Tirmizî 3010"
     },
     {
       "id": "a17",
       "metin": "“Baban dedi ki: ‘Rabbim, öyleyse geride kalanlara haber ver.’”",
       "kaynak": "İbn Mâce 2800",
-      "vurgu": [
-        "haber ver"
-      ],
       "arapca": "يَا رَبِّ فَأَبْلِغْ مَنْ وَرَائِي"
     },
     {
       "id": "a18",
-      "metin": "Câbir bin Abdullah'ın anlattığına göre Allah, o haberi şu ayetle bildirdi:",
-      "kaynak": "İbn Mâce 2800",
-      "altyazi": false
+      "metin": "İşte Allah, o haberi şu ayetle bildirdi:",
+      "kaynak": "İbn Mâce 2800"
     },
     {
       "id": "tilavet",
@@ -153,33 +118,30 @@
     {
       "id": "a19",
       "metin": "Yani: Allah yolunda can verenleri ölü sanma; onlar diridir, Rableri katında rızıklanırlar.",
-      "kaynak": "Meal: Elmalılı",
-      "vurgu": [
-        "diridir"
-      ]
+      "kaynak": "Meal: Elmalılı"
     },
     {
       "id": "a20",
-      "metin": "O, her şeyi dileyebilirdi; aynı yolda bir kez daha can vermeyi diledi.",
-      "kaynaksiz": "tefekkür",
+      "metin": "Abdullah bin Amr, Rabbinden her şeyi dileyebilirdi; yine O'nun yolunda can vermeyi diledi.",
+      "kaynak": "Tirmizî 3010",
       "vurgu": [
-        "bir kez daha"
+        "can vermeyi diledi"
       ]
     },
     {
       "id": "a21",
-      "metin": "Biz gidenlere “öldü” deriz; Allah, kendi yolunda can verenlere “diri” diyor.",
-      "kaynaksiz": "tefekkür",
+      "metin": "Ve geride kalanlara haber istedi; o haber, hepimizin bildiği bu ayet oldu.",
+      "kaynak": "İbn Mâce 2800",
       "vurgu": [
-        "diri"
+        "hepimizin bildiği"
       ]
     },
     {
       "id": "a22",
-      "metin": "Peki Allah sana “Benden dile” dese, sen ne dilerdin?",
-      "kaynaksiz": "tefekkür",
+      "metin": "Artık bu ayeti her duyduğunda, Câbir bin Abdullah'ın babasını hatırla.",
+      "kaynaksiz": "köprü",
       "vurgu": [
-        "sen ne dilerdin"
+        "babasını hatırla"
       ]
     }
   ],
