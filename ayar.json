@@ -6,7 +6,7 @@
     "model": "gemini-3.1-flash-tts-preview",
     "ses": "Enceladus",
     "blok": true,
-    "tempo": 1.08
+    "tempo": 1.04
   },
   "gorsel": {
     "saglayici": "gemini",
