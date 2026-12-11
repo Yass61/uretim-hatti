@@ -58,11 +58,12 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
                 cur.append(c)
         gruplar.append(cur)
         # uzun paragraf tek çağrıda sese dönmüyor (Gemini boş cevap, 09.12.2026): en çok 6 cümle / 600 harf
+        en_cok_cumle, en_cok_harf = (bolum.get("ses_grup_sinir") or [6, 600])   # bölüm isterse genişletir (ses tınısı tek parçada tutarlı kalır)
         kisa = []
         for g in gruplar:
             parca = []
             for c in g:
-                if parca and (len(parca) >= 6 or sum(len(x["metin"]) for x in parca) + len(c["metin"]) > 600):
+                if parca and (len(parca) >= en_cok_cumle or sum(len(x["metin"]) for x in parca) + len(c["metin"]) > en_cok_harf):
                     kisa.append(parca); parca = []
                 parca.append(c)
             kisa.append(parca)

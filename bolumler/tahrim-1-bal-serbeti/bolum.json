@@ -174,18 +174,26 @@
     },
     {
       "id": "b21",
-      "metin": "Biz de bazen birini memnun etmek için, helal bir şeyi kendimize yasak ederiz.",
-      "kaynaksiz": "tefekkür",
+      "metin": "Bir bardak şerbetin hikâyesi bu: Peygamberimiz (s.a.v.), eşlerinin gönlü kırılmasın diye helal bir şeyden vazgeçti.",
+      "kaynak": "Buhârî 4912 · Buhârî 5267",
       "vurgu": [
-        "kendimize yasak ederiz"
+        "helal bir şeyden vazgeçti"
       ]
     },
     {
       "id": "b22",
-      "metin": "Peki sen, Allah'ın sana helal kıldığı neyi kendine yasak ettin?",
-      "kaynaksiz": "tefekkür",
+      "metin": "Allah ise sitem ederken bile, O'nun çok bağışlayan ve çok merhamet eden olduğunu hatırlattı.",
+      "kaynak": "Meal: Elmalılı",
       "vurgu": [
-        "kendine yasak ettin"
+        "çok bağışlayan"
+      ]
+    },
+    {
+      "id": "b23",
+      "metin": "Bir bardak şerbet bir ayete sebep oldu; çünkü Allah, sevdiği kulunun en küçük adımını bile düzeltmeden bırakmaz.",
+      "kaynak": "Rûhu'l-Beyân, Tahrîm 1",
+      "vurgu": [
+        "en küçük adımını bile"
       ]
     }
   ],
@@ -321,6 +329,13 @@
       "hareket": "yaklas"
     },
     {
+      "cumle": [
+        "b23"
+      ],
+      "istem": "A small clay cup of golden honey drink beside a small earthen honey jar on a low wooden tray, on a woven palm mat in a simple palm-trunk room in early Medina, soft morning light through a narrow doorway, empty room.",
+      "hareket": "saga"
+    },
+    {
       "kart": "son",
       "sure": 3.5
     }
@@ -331,5 +346,9 @@
     "Buhârî 4912 · Buhârî 5267",
     "Rûhu'l-Beyân, Tahrîm 1",
     "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "ses_grup_sinir": [
+    18,
+    1200
   ]
 }
