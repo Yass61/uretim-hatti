@@ -40,7 +40,9 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
     """bolum["ses"] alanını döner: {"dosya", "zamanlar": {cumle_id: [bas, bit]}, "motor", "ses"}."""
     if motorlar is None:
         from ses_provasi import MOTORLAR as motorlar
-    s = ayar["ses"]
+    s = dict(ayar["ses"])
+    if bolum.get("ses_stil"):                       # bölüm kendi anlatım tonunu isteyebilir (dizi pilotu, 12.12.2026)
+        s["stil"] = bolum["ses_stil"]
     islev, sirlar = motorlar[s["motor"]]
     eksik = [x for x in sirlar if not os.environ.get(x)]
     if eksik:

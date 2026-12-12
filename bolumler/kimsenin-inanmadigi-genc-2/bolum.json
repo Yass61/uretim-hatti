@@ -1,0 +1,325 @@
+{
+  "baslik": "Kimsenin İnanmadığı Genç · 2. Bölüm: \"Çocuk yanlış duymuştur\"",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Zeyd bin Erkam · 2/3",
+  "paylasim_metni": "Doğruyu söyledi. Ama kimse ona inanmadı.",
+  "genlik": 1.5,
+  "sure_ust": 140,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "siyer",
+    "sahabe",
+    "zeyddbinerkam",
+    "asrisaadet",
+    "zaviye"
+  ],
+  "kaynak_satirlari": [
+    "Buhârî 4900 · Buhârî 4903 · Buhârî 4907",
+    "Tirmizî 3312 (hasen sahih) · İbn Hişâm, Benî Mustalik"
+  ],
+  "cumleler": [
+    {
+      "id": "c1",
+      "metin": "\"Zeyd yalan söyledi.\"",
+      "kaynak": "Buhârî 4903",
+      "vurgu": [
+        "yalan söyledi"
+      ]
+    },
+    {
+      "id": "c2",
+      "metin": "Bu söz, ordunun içinde dilden dile dolaşıyordu.",
+      "kaynak": "Buhârî 4903"
+    },
+    {
+      "id": "c3",
+      "metin": "Oysa genç Zeyd bin Erkam (r.a.), yalnızca duyduğunu anlatmıştı.",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "duyduğunu"
+      ]
+    },
+    {
+      "id": "c4",
+      "metin": "Duyduklarını önce amcasına söyledi.",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "c5",
+      "metin": "Amcası, sözü Peygamberimize (s.a.v.) iletti.",
+      "kaynak": "Buhârî 4900",
+      "ses_metni": "Amcası, sözü Peygamberimize sallallâhu aleyhi ve sellem iletti."
+    },
+    {
+      "id": "c6",
+      "metin": "Peygamberimiz Zeyd'i çağırdı. O da her şeyi tek tek anlattı.",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "c7",
+      "metin": "Hz. Ömer (r.a.) oradaydı. Öfkeyle ayağa kalktı:",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "ses_metni": "Hazreti Ömer radıyallâhu anh oradaydı. Öfkeyle ayağa kalktı:"
+    },
+    {
+      "id": "c8",
+      "metin": "\"Ey Allah'ın Resûlü, izin ver, şu münafığın boynunu vurayım!\"",
+      "kaynak": "Buhârî 4907"
+    },
+    {
+      "id": "c9",
+      "metin": "Peygamberimiz onu durdurdu: \"Bırak onu.\"",
+      "kaynak": "Buhârî 4907",
+      "vurgu": [
+        "Bırak onu"
+      ]
+    },
+    {
+      "id": "c10",
+      "metin": "\"İnsanlar, 'Muhammed kendi arkadaşlarını öldürüyor' demesin.\"",
+      "kaynak": "Buhârî 4907",
+      "vurgu": [
+        "demesin"
+      ],
+      "arapca": "لاَ يَتَحَدَّثُ النَّاسُ أَنَّ مُحَمَّدًا يَقْتُلُ أَصْحَابَهُ"
+    },
+    {
+      "id": "c11",
+      "metin": "Abdullah bin Übey haberi duyunca hemen geldi.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c12",
+      "metin": "Allah'a yemin etti: \"Ben böyle bir söz söylemedim.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "yemin etti"
+      ]
+    },
+    {
+      "id": "c13",
+      "metin": "Kavminin ileri gelenlerindendi. Yanındakiler de onu savundu:",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c14",
+      "metin": "\"Ey Allah'ın Resûlü, belki çocuk yanlış duymuştur.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "yanlış duymuştur"
+      ]
+    },
+    {
+      "id": "c15",
+      "metin": "Peygamberimiz, yemin edenlerin sözünü esas aldı.",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "c16",
+      "metin": "Sonra hiç beklenmedik bir saatte, yola çıkma emri verdi.",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "beklenmedik bir saatte"
+      ]
+    },
+    {
+      "id": "c17",
+      "metin": "Ordu bütün gün yürüdü. Gece de durmadı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c18",
+      "metin": "Ertesi gün güneş iyice yakana kadar yürüdüler.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c19",
+      "metin": "Mola verilince herkes yere uzanır uzanmaz uyudu.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c20",
+      "metin": "Peygamberimiz, insanlar o sözle uğraşmasın diye böyle yapmıştı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "uğraşmasın diye"
+      ]
+    },
+    {
+      "id": "c21",
+      "metin": "Ama Zeyd bin Erkam'ın yükü hafiflememişti.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "c22",
+      "metin": "Kendisi şöyle anlatır: \"Daha önce hiç yaşamadığım bir üzüntüye düştüm.\"",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "hiç yaşamadığım"
+      ]
+    },
+    {
+      "id": "c23",
+      "metin": "Medine'ye varınca evine kapandı.",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "evine kapandı"
+      ]
+    },
+    {
+      "id": "c24",
+      "metin": "Amcası bile ona sitem etti: \"Ne istedin bunu yaparak?\"",
+      "kaynak": "Tirmizî 3312"
+    },
+    {
+      "id": "c25",
+      "metin": "Zeyd doğruyu söylemişti. Ama şahidi yoktu.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "şahidi yoktu"
+      ]
+    },
+    {
+      "id": "c26",
+      "metin": "Kimse ona inanmıyordu. Peki onu kim doğrulayacaktı?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "kim doğrulayacaktı?"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "c1"
+      ],
+      "istem": "The same desert camp of dark goat-hair tents at night under a crescent moon, a single small campfire glowing between the tents, embers drifting, deep blue shadows, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c2",
+        "c3"
+      ],
+      "istem": "Embers of a dying campfire between dark tents at night, smoke curling up toward a starry sky, a crescent moon, deep blue shadows, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c4"
+      ],
+      "istem": "A cluster of dark goat-hair Bedouin tents at the edge of a desert camp in the late afternoon, one tent flap half open with deep shadow inside, a spear leaning against a tent pole, long shadows, tense still air, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c5",
+        "c6"
+      ],
+      "istem": "Close view of the dark entrance of a goat-hair Bedouin tent in late afternoon, a leather cushion and a brass cup inside in deep shadow, a thin line of sunlight on the sand, ominous quiet mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c7",
+        "c8"
+      ],
+      "istem": "A cluster of dark goat-hair Bedouin tents at the edge of a desert camp in the late afternoon, one tent flap half open with deep shadow inside, a spear leaning against a tent pole, long shadows, tense still air, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c9",
+        "c10"
+      ],
+      "istem": "Close view of the dark entrance of a goat-hair Bedouin tent in late afternoon, a leather cushion and a brass cup inside in deep shadow, a thin line of sunlight on the sand, ominous quiet mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c11",
+        "c12"
+      ],
+      "istem": "The same desert camp of dark goat-hair tents at night under a crescent moon, a single small campfire glowing between the tents, embers drifting, deep blue shadows, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "c13",
+        "c14"
+      ],
+      "istem": "Embers of a dying campfire between dark tents at night, smoke curling up toward a starry sky, a crescent moon, deep blue shadows, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c15"
+      ],
+      "istem": "The same desert camp of dark goat-hair tents at night under a crescent moon, a single small campfire glowing between the tents, embers drifting, deep blue shadows, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c16"
+      ],
+      "istem": "A long caravan of camels and horses marching across a vast desert plain under a blazing sun, a column of dust rising behind them, heat shimmer on the horizon, seen from far away, tiny distant silhouettes only, 7th century Arabia, no faces, no writing",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c17",
+        "c18"
+      ],
+      "istem": "Camel footprints and hoof marks stretching across rippled desert sand toward a blazing sun, heat shimmer, dust settling, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "c19",
+        "c20"
+      ],
+      "istem": "A long caravan of camels marching across moonlit desert dunes at night, a trail of footprints in the sand, stars filling the sky, seen from far away, tiny distant silhouettes only, 7th century Arabia, no faces, no writing",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c21"
+      ],
+      "istem": "A small mudbrick house in old Medina with a closed wooden door, a single oil lamp glowing through a small window at dusk, date palms behind, quiet lonely mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c22",
+        "c23"
+      ],
+      "istem": "The closed wooden door of a small mudbrick house in old Medina, worn iron ring handle, evening shadows creeping up the wall, a few dry palm leaves on the doorstep, lonely mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c24"
+      ],
+      "istem": "Inside a dim mudbrick room in old Medina, a woven palm mat on the floor, a small clay oil lamp flickering, a beam of light through a narrow window falling on the empty mat, quiet sorrowful mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c25",
+        "c26"
+      ],
+      "istem": "A clay oil lamp burning low beside a folded cloak on a palm mat in a dim mudbrick room, a narrow window with fading evening light, quiet sorrowful mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "yayin_zamani": "2026-12-14T19:00:00+03:00"
+}

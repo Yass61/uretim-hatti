@@ -1,0 +1,336 @@
+{
+  "baslik": "Kimsenin İnanmadığı Genç · 1. Bölüm: Kuyu başındaki söz",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Zeyd bin Erkam · 1/3",
+  "paylasim_metni": "Kuyu başında söylenen bir söz… ve onu duyan tek bir genç.",
+  "genlik": 1.5,
+  "sure_ust": 140,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "siyer",
+    "sahabe",
+    "zeyddbinerkam",
+    "asrisaadet",
+    "zaviye"
+  ],
+  "kaynak_satirlari": [
+    "Buhârî 4900 · Buhârî 4907 · Tirmizî 3315 (hasen sahih)",
+    "İbn Hişâm, Benî Mustalik"
+  ],
+  "cumleler": [
+    {
+      "id": "c1",
+      "metin": "Genç Zeyd bin Erkam (r.a.), duyduğu sözle olduğu yerde kaldı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "olduğu yerde kaldı"
+      ]
+    },
+    {
+      "id": "c2",
+      "metin": "Konuşan adam, Medine'nin en güçlü adamlarındandı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c3",
+      "metin": "Ve az önce, Peygamberimiz (s.a.v.) hakkında korkunç bir söz söylemişti.",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "korkunç bir söz"
+      ],
+      "ses_metni": "Ve az önce, Peygamberimiz sallallâhu aleyhi ve sellem hakkında korkunç bir söz söylemişti."
+    },
+    {
+      "id": "c4",
+      "metin": "Peki ne olmuştu? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "c5",
+      "metin": "Müslümanlar bir seferden dönüyordu.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c6",
+      "metin": "Ordu, Müreysî denen bir suyun başında konaklamıştı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "Müreysî"
+      ]
+    },
+    {
+      "id": "c7",
+      "metin": "Herkes su almak için kuyuya koşuyordu.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c8",
+      "metin": "Kalabalıkta iki adam itişti.",
+      "kaynak": "Buhârî 4907"
+    },
+    {
+      "id": "c9",
+      "metin": "Biri Mekke'den göç edenlerdendi, öteki Medineli ensardan.",
+      "kaynak": "Buhârî 4907"
+    },
+    {
+      "id": "c10",
+      "metin": "Biri bağırdı: \"Yetişin, ey ensar!\"",
+      "kaynak": "Buhârî 4907",
+      "vurgu": [
+        "ey ensar"
+      ],
+      "arapca": "يَا لَلأَنْصَارِ"
+    },
+    {
+      "id": "c11",
+      "metin": "Öteki bağırdı: \"Yetişin, ey muhacirler!\"",
+      "kaynak": "Buhârî 4907",
+      "vurgu": [
+        "ey muhacirler"
+      ],
+      "arapca": "يَا لَلْمُهَاجِرِينَ"
+    },
+    {
+      "id": "c12",
+      "metin": "Kardeş bilinen iki topluluk, bir anda karşı karşıya geldi.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "karşı karşıya"
+      ]
+    },
+    {
+      "id": "c13",
+      "metin": "Peygamberimiz sesleri duydu ve geldi:",
+      "kaynak": "Buhârî 4907"
+    },
+    {
+      "id": "c14",
+      "metin": "\"Bırakın bunu. Bu, cahiliye zamanından kalma kokuşmuş bir çağrıdır.\"",
+      "kaynak": "Buhârî 4907",
+      "vurgu": [
+        "kokuşmuş"
+      ],
+      "arapca": "دَعُوهَا فَإِنَّهَا مُنْتِنَةٌ"
+    },
+    {
+      "id": "c15",
+      "metin": "Kavga yatıştı. Ama biri bu anı bekliyordu.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bu anı bekliyordu"
+      ]
+    },
+    {
+      "id": "c16",
+      "metin": "Abdullah bin Übey. Dışı Müslüman, içi başka bir adam.",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "içi başka"
+      ]
+    },
+    {
+      "id": "c17",
+      "metin": "Kendi adamlarının arasında öfkeyle konuştu:",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c18",
+      "metin": "\"Demek bunu da yaptılar! Kendi şehrimizde bize kafa tutuyorlar.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c19",
+      "metin": "\"Onları yurdunuza aldınız, mallarınızı paylaştınız.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c20",
+      "metin": "\"Elinizi çekseydiniz, başka yere giderlerdi.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c21",
+      "metin": "Sonra o sözü söyledi:",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "c22",
+      "metin": "\"Medine'ye dönersek, güçlü olan, zayıf olanı oradan mutlaka çıkaracak.\"",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "mutlaka çıkaracak"
+      ],
+      "arapca": "لَيُخْرِجَنَّ الأَعَزُّ مِنْهَا الأَذَلَّ"
+    },
+    {
+      "id": "c23",
+      "metin": "Kimse karşı çıkmadı.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "c24",
+      "metin": "Ama aralarında, kimsenin önemsemediği bir genç vardı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "bir genç"
+      ]
+    },
+    {
+      "id": "c25",
+      "metin": "Zeyd bin Erkam, her kelimeyi duymuştu.",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "her kelimeyi"
+      ]
+    },
+    {
+      "id": "c26",
+      "metin": "Susacak mıydı? Yoksa bu sözü Peygamberimize mi götürecekti?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "Susacak mıydı?"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "c1"
+      ],
+      "istem": "A cluster of dark goat-hair Bedouin tents at the edge of a desert camp in the late afternoon, one tent flap half open with deep shadow inside, a spear leaning against a tent pole, long shadows, tense still air, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c2",
+        "c3"
+      ],
+      "istem": "Close view of the dark entrance of a goat-hair Bedouin tent in late afternoon, a leather cushion and a brass cup inside in deep shadow, a thin line of sunlight on the sand, ominous quiet mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c4"
+      ],
+      "istem": "A desert well at the oasis of al-Muraysi in 7th century Arabia at midday, a low stone rim, leather water buckets on ropes, dozens of clay jars and water skins crowded around, trampled wet sand, camels waiting nearby, harsh bright sun, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c5"
+      ],
+      "istem": "A desert well at the oasis of al-Muraysi in 7th century Arabia at midday, a low stone rim, leather water buckets on ropes, dozens of clay jars and water skins crowded around, trampled wet sand, camels waiting nearby, harsh bright sun, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c6",
+        "c7"
+      ],
+      "istem": "Leather water skins hanging from wooden poles beside a desert well at the oasis of al-Muraysi, water dripping into the sand, bright noon sun, camels drinking from a stone trough in the background, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "c8",
+        "c9"
+      ],
+      "istem": "Close view of a spilled leather water bucket on wet trampled sand beside a stone well rim, water darkening the dust, a rope lying loose, scattered footprints, harsh noon light, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c10",
+        "c11"
+      ],
+      "istem": "Dust kicked up in the air around a crowded desert well at noon, tangled ropes and overturned clay jars, sunbeams cutting through the dust, tense chaotic mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c12"
+      ],
+      "istem": "A desert well at the oasis of al-Muraysi in 7th century Arabia at midday, a low stone rim, leather water buckets on ropes, dozens of clay jars and water skins crowded around, trampled wet sand, camels waiting nearby, harsh bright sun, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "c13"
+      ],
+      "istem": "Close view of a spilled leather water bucket on wet trampled sand beside a stone well rim, water darkening the dust, a rope lying loose, scattered footprints, harsh noon light, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c14",
+        "c15"
+      ],
+      "istem": "Dust kicked up in the air around a crowded desert well at noon, tangled ropes and overturned clay jars, sunbeams cutting through the dust, tense chaotic mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c16"
+      ],
+      "istem": "A cluster of dark goat-hair Bedouin tents at the edge of a desert camp in the late afternoon, one tent flap half open with deep shadow inside, a spear leaning against a tent pole, long shadows, tense still air, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c17",
+        "c18"
+      ],
+      "istem": "Close view of the dark entrance of a goat-hair Bedouin tent in late afternoon, a leather cushion and a brass cup inside in deep shadow, a thin line of sunlight on the sand, ominous quiet mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c19"
+      ],
+      "istem": "A cluster of dark goat-hair Bedouin tents at the edge of a desert camp in the late afternoon, one tent flap half open with deep shadow inside, a spear leaning against a tent pole, long shadows, tense still air, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c20",
+        "c21"
+      ],
+      "istem": "Close view of the dark entrance of a goat-hair Bedouin tent in late afternoon, a leather cushion and a brass cup inside in deep shadow, a thin line of sunlight on the sand, ominous quiet mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c22",
+        "c23"
+      ],
+      "istem": "The same desert camp of dark goat-hair tents at night under a crescent moon, a single small campfire glowing between the tents, embers drifting, deep blue shadows, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c24"
+      ],
+      "istem": "A cluster of dark goat-hair Bedouin tents at the edge of a desert camp in the late afternoon, one tent flap half open with deep shadow inside, a spear leaning against a tent pole, long shadows, tense still air, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c25",
+        "c26"
+      ],
+      "istem": "Close view of the dark entrance of a goat-hair Bedouin tent in late afternoon, a leather cushion and a brass cup inside in deep shadow, a thin line of sunlight on the sand, ominous quiet mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "yayin_zamani": "2026-12-13T19:00:00+03:00"
+}

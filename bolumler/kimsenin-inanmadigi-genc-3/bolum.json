@@ -1,0 +1,349 @@
+{
+  "baslik": "Kimsenin İnanmadığı Genç · 3. Bölüm: \"Allah seni doğruladı\"",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Zeyd bin Erkam · Münâfikûn 8 · 3/3",
+  "paylasim_metni": "Kimsenin inanmadığı genci, Allah doğruladı.",
+  "genlik": 1.5,
+  "sure_ust": 150,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "siyer",
+    "sahabe",
+    "zeyddbinerkam",
+    "asrisaadet",
+    "zaviye"
+  ],
+  "kaynak_satirlari": [
+    "Buhârî 4900 · Buhârî 4906 · Tirmizî 3315 (hasen sahih)",
+    "İbn Hişâm, Benî Mustalik",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "cumleler": [
+    {
+      "id": "c1",
+      "metin": "Peygamberimiz (s.a.v.), genç bir sahabenin kulağını tuttu:",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "kulağını tuttu"
+      ],
+      "ses_metni": "Peygamberimiz sallallâhu aleyhi ve sellem, genç bir sahabenin kulağını tuttu:"
+    },
+    {
+      "id": "c2",
+      "metin": "\"İşte bu, kulağıyla duyduğunu Allah'ın doğruladığı kişidir.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "Allah'ın doğruladığı"
+      ],
+      "arapca": "هَذَا الَّذِي أَوْفَى اللَّهُ بِأُذُنِهِ"
+    },
+    {
+      "id": "c3",
+      "metin": "Evine kapanan Zeyd bin Erkam (r.a.), o gün nasıl temize çıkmıştı?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "temize çıkmıştı?"
+      ],
+      "ses_metni": "Evine kapanan Zeyd bin Erkam radıyallâhu anh, o gün nasıl temize çıkmıştı?"
+    },
+    {
+      "id": "c4",
+      "metin": "Günlerdir evinden çıkmıyordu.",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "c5",
+      "metin": "Derken kapısına bir haberci geldi: Allah'ın Resûlü seni çağırıyor.",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "seni çağırıyor"
+      ]
+    },
+    {
+      "id": "c6",
+      "metin": "Zeyd, Peygamberimizin huzuruna vardı.",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "c7",
+      "metin": "Peygamberimiz ona yeni inen ayetleri okudu:",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "c9",
+      "metin": "\"Diyorlar ki: Medine'ye dönersek, güçlü olan zayıf olanı oradan mutlaka çıkaracak.\"",
+      "kaynak": "Meal: Elmalılı"
+    },
+    {
+      "id": "c10",
+      "metin": "\"Oysa güç ve şeref Allah'ın, Resûlünün ve müminlerindir.\"",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "Allah'ın, Resûlünün ve müminlerindir"
+      ]
+    },
+    {
+      "id": "c11",
+      "metin": "Peygamberimiz buyurdu: \"Ey Zeyd, Allah seni doğruladı.\"",
+      "kaynak": "Buhârî 4900",
+      "vurgu": [
+        "Allah seni doğruladı"
+      ],
+      "arapca": "إِنَّ اللَّهَ قَدْ صَدَّقَكَ يَا زَيْدُ"
+    },
+    {
+      "id": "c12",
+      "metin": "Kuyu başında söylenen söz, artık Kur'an'daydı.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "Kur'an'daydı"
+      ]
+    },
+    {
+      "id": "c13",
+      "metin": "Ama hikâye burada bitmedi.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "c14",
+      "metin": "Abdullah bin Übey'in bir oğlu vardı. Onun adı da Abdullah'tı.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c15",
+      "metin": "Medineliler onu, babasına en iyi davranan evlat olarak bilirdi.",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c16",
+      "metin": "Peygamberimize geldi: \"Babamın öldürülmesini istiyorsan, bana emret.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "bana emret"
+      ]
+    },
+    {
+      "id": "c17",
+      "metin": "\"Başkası yaparsa, babamın katilini görmeye dayanamam diye korkuyorum.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik"
+    },
+    {
+      "id": "c18",
+      "metin": "Peygamberimiz buyurdu: \"Hayır. Ona yumuşak davranacağız.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "yumuşak davranacağız"
+      ],
+      "arapca": "بَلْ نَتَرَفَّقُ بِهِ"
+    },
+    {
+      "id": "c19",
+      "metin": "\"Aramızda kaldıkça ona iyi arkadaşlık edeceğiz.\"",
+      "kaynak": "İbn Hişâm, Benî Mustalik",
+      "vurgu": [
+        "iyi arkadaşlık"
+      ]
+    },
+    {
+      "id": "c20",
+      "metin": "Ordu Medine'ye vardığında, oğul Abdullah babasının önüne dikildi:",
+      "kaynak": "Tirmizî 3315"
+    },
+    {
+      "id": "c21",
+      "metin": "\"Vallahi, zelil olanın sen, aziz olanın Allah'ın Resûlü olduğunu söylemeden şehre giremezsin.\"",
+      "kaynak": "Tirmizî 3315",
+      "vurgu": [
+        "aziz olanın Allah'ın Resûlü"
+      ]
+    },
+    {
+      "id": "c22",
+      "metin": "Ve Abdullah bin Übey, bunu kendi ağzıyla söyledi.",
+      "kaynak": "Tirmizî 3315",
+      "vurgu": [
+        "kendi ağzıyla"
+      ]
+    },
+    {
+      "id": "c23",
+      "metin": "Kuyu başında \"Güçlü olan zayıfı çıkaracak\" demişti.",
+      "kaynak": "Buhârî 4900"
+    },
+    {
+      "id": "c24",
+      "metin": "Şehrin girişinde ise kimin güçlü olduğunu kendisi söylemek zorunda kaldı.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "kendisi söylemek"
+      ]
+    },
+    {
+      "id": "c25",
+      "metin": "Kimsenin inanmadığı genç Zeyd bin Erkam ise, yıllar sonra bile hep şöyle anıldı:",
+      "kaynak": "Buhârî 4906"
+    },
+    {
+      "id": "c26",
+      "metin": "\"Allah'ın, kulağını doğruladığı kişi.\"",
+      "kaynak": "Buhârî 4906",
+      "vurgu": [
+        "kulağını doğruladığı"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "c1",
+        "c2"
+      ],
+      "istem": "Soft golden morning light streaming between the palm trunks of a Medina grove, dust motes floating in the beams, peaceful and serene, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c3",
+        "c4"
+      ],
+      "istem": "Inside a dim mudbrick room in old Medina, a woven palm mat on the floor, a small clay oil lamp flickering, a beam of light through a narrow window falling on the empty mat, quiet sorrowful mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c5"
+      ],
+      "istem": "A small mudbrick house in old Medina with a closed wooden door, a single oil lamp glowing through a small window at dusk, date palms behind, quiet lonely mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c6",
+        "c7"
+      ],
+      "istem": "The closed wooden door of a small mudbrick house in old Medina, worn iron ring handle, evening shadows creeping up the wall, a few dry palm leaves on the doorstep, lonely mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "c9"
+      ],
+      "istem": "Soft golden morning light streaming between the palm trunks of a Medina grove, dust motes floating in the beams, peaceful and serene, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c10"
+      ],
+      "istem": "Soft golden morning light streaming between the palm trunks of a Medina grove, dust motes floating in the beams, peaceful and serene, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c11"
+      ],
+      "istem": "Soft golden morning light streaming between the palm trunks of a Medina grove, dust motes floating in the beams, peaceful and serene, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c12",
+        "c13"
+      ],
+      "istem": "Rays of golden light breaking through dark clouds over the palm groves of Medina, dust motes glowing, hopeful serene mood, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c14"
+      ],
+      "istem": "The edge of old Medina at sunrise, date palm groves, low mudbrick walls and a simple gateway opening between them, a dusty road leading in, golden light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c15"
+      ],
+      "istem": "The edge of old Medina at sunrise, date palm groves, low mudbrick walls and a simple gateway opening between them, a dusty road leading in, golden light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c16",
+        "c17"
+      ],
+      "istem": "Date palm groves around old Medina at sunrise seen from a low hill, mist between the trunks, mudbrick houses in the distance, golden light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "c18",
+        "c19"
+      ],
+      "istem": "The edge of old Medina at sunrise, date palm groves, low mudbrick walls and a simple gateway opening between them, a dusty road leading in, golden light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c20"
+      ],
+      "istem": "The dusty road leading into old Medina between low mudbrick walls and date palms at bright morning, a column of dust from an arriving caravan in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "c21"
+      ],
+      "istem": "The dusty road leading into old Medina between low mudbrick walls and date palms at bright morning, a column of dust from an arriving caravan in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "c22"
+      ],
+      "istem": "The dusty road leading into old Medina between low mudbrick walls and date palms at bright morning, a column of dust from an arriving caravan in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "c23",
+        "c24"
+      ],
+      "istem": "A desert well at the oasis of al-Muraysi in 7th century Arabia at midday, a low stone rim, leather water buckets on ropes, dozens of clay jars and water skins crowded around, trampled wet sand, camels waiting nearby, harsh bright sun, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "c25",
+        "c26"
+      ],
+      "istem": "Soft golden morning light streaming between the palm trunks of a Medina grove, dust motes floating in the beams, peaceful and serene, 7th century Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "ayet": [
+    63,
+    8
+  ],
+  "ayet_etiketi": "Münâfikûn, 8",
+  "yayin_zamani": "2026-12-15T19:00:00+03:00"
+}
