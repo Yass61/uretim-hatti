@@ -574,6 +574,10 @@ def hazirla(bolum: dict, klasor: str):
                     for c in cumleler if c.get("kaynak") and c["id"] not in kartli]
         rozetler += [(c["bas"], c["bit"] + 0.6, arapca_ust(c["arapca"]), Y_ARAPCA)
                      for c in cumleler if c.get("arapca")]
+        if bolum.get("bolum_rozeti"):                 # dizi bölümü: baştan sona üstte görünür (Yasin 12.12.2026)
+            r = rozet(bolum["bolum_rozeti"])
+            r = r.resize((int(r.width * 1.3), int(r.height * 1.3)), Image.LANCZOS)
+            rozetler.append((0.0, toplam + 60, r, Y_BOLUM))
         return cumleler, planlar, toplam, yazilar, rozetler
     yazilar = [(pr["bas"], pr["bit"], altyazi(pr["metin"]))
                for c in cumleler if c.get("altyazi", True) and c["id"] not in kartta for pr in c["parcalar"]]
@@ -609,6 +613,7 @@ BANT = (0.38 * np.cos(_y * np.pi / 2) ** 2).astype(np.float32)   # ortada %38, k
 
 
 Y_KAYNAK, Y_ARAPCA = 1215, 250                       # klasik üslupta kaynak satırı ve Arapça üst yazı
+Y_BOLUM = 160                                         # dizi bölüm rozeti (Arapça üst yazının üstünde)
 
 
 def kare(t: float, planlar, yazilar, rozetler) -> Image.Image:
