@@ -34,7 +34,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 8. "Ey Allah'ın Resulü, keşke bize kıssa anlatsan." [Vâhidî, Yûsuf 3; Sa'd b. Ebî Vakkâs'tan (r.a.)]
 9. Kıssa, yaşanmış ve ders veren hikâye demektir. [köprü]
 10. Cevap, Kur'an'dan bir ayetle geldi: [Vâhidî, Yûsuf 3]
-11. "Biz sana kıssaların en güzelini anlatıyoruz." [Yûsuf 12:3] ⟦ar: نَحۡنُ نَقُصُّ عَلَيۡكَ أَحۡسَنَ ٱلۡقَصَصِ | 12:3⟧
+11. "Biz sana kıssaların en güzelini anlatıyoruz." [Yûsuf 12:3] ⟦ar: نَحۡنُ نَقُصُّ عَلَيۡكَ أَحۡسَنَ ٱلۡقَصَصِ | 12:3⟧
 12. Ve o kıssa, bir çocuğun rüyasıyla başladı. [Yûsuf 12:4; «çocuk»: 12:19]
 13. Çocuğun adı Yûsuf'tu (a.s.). Babası Yâkub (a.s.) bir peygamberdi. [Yûsuf 12:4; bağlam]
 14. Yûsuf babasına geldi: [Yûsuf 12:4]
@@ -42,7 +42,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 15. "Babacığım! Rüyamda on bir yıldız, güneş ve ay bana secde ediyordu." [Yûsuf 12:4]
 16. Yâkub (a.s.) rüyayı anladı. Allah, oğlunu seçecekti. [Yûsuf 12:6]
 17. Ama önce onu uyardı: [Yûsuf 12:5]
-18. "Yavrum, rüyanı kardeşlerine anlatma. Sana tuzak kurarlar." [Yûsuf 12:5] ⟦ar: لَا تَقۡصُصۡ رُءۡيَاكَ عَلَىٰٓ إِخۡوَتِكَ | 12:5⟧
+18. "Yavrum, rüyanı kardeşlerine anlatma. Sana tuzak kurarlar." [Yûsuf 12:5] ⟦ar: لَا تَقۡصُصۡ رُءۡيَاكَ عَلَىٰٓ إِخۡوَتِكَ | 12:5⟧
 19. Tefsir âlimlerine göre o on bir yıldız, Yûsuf'un on bir kardeşiydi. [İbn Kesîr, Yûsuf 4]
 20. Kardeşleri onu kıskanıyordu. Kendi aralarında konuşuyorlardı: [Yûsuf 12:8; Kurtubî, Yûsuf 8]
 21. "Yûsuf ve öz kardeşi, babamıza bizden daha sevgili." [Yûsuf 12:8]
@@ -59,15 +59,15 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 ## Bölüm 2 · Kuyu ve gömlek
 
 - **Başlık:** En Güzel Kıssa · 2. Bölüm: Kuyu ve gömlek
-- **Paylaşım metni:** Kanlı bir gömlek, yırtılmamış bir yalan ve bir babanın tek cümlesi.
+- **Paylaşım metni:** Kanlı bir gömlek, yalandan bir kan ve bir babanın tek cümlesi.
 - **Ayet kartı (tilavetli):** Yûsuf 12:18
-- **Kaynak satırı:** Yûsuf 11-20 · Kurtubî, Yûsuf 18 (İbn Abbas'tan) · İbn Kesîr, Yûsuf 18
+- **Kaynak satırı:** Yûsuf 11-21 · Kurtubî, Yûsuf 18 (İbn Abbas'tan) · İbn Kesîr, Yûsuf 18 · Rûhu'l-Beyân, Yûsuf 18
 - **Görsel sahneler:**
   1. A simple linen shirt stained with dark red, lying on a rough woven mat at the entrance of a tent at dusk, an oil lamp beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy
   2. A wide dry pasture at sunrise with a flock of sheep, bundles and cloaks left on a rock, ancient Canaan, no people, no faces, no human figures, no writing, no letters, no calligraphy
   3. Looking down into a deep dark stone well in a lonely wilderness, a small circle of light far below on still water, no people, no faces, no human figures, no writing, no letters, no calligraphy
   4. View from the bottom of a deep stone well looking up at a small bright circle of sky, damp stones, a single shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy
-  5. Close view of an intact linen shirt with a dark red stain held by the lamplight on a wooden peg, the fabric whole and untorn, no people, no faces, no human figures, no writing, no letters, no calligraphy
+  5. Close view of an intact linen shirt with a dark red stain held by the lamplight on a wooden peg, no people, no faces, no human figures, no writing, no letters, no calligraphy
   6. A camel caravan resting beside an old stone well at midday, a leather bucket on a rope at the rim, bales of goods, dusty road leading to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy
 
 1. Akşam olmuştu. Kardeşler eve ağlayarak döndü. [Yûsuf 12:16]
@@ -78,7 +78,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 6. "Babacığım, Yûsuf'u bize neden emanet etmiyorsun?" [Yûsuf 12:11]
 7. "Yarın onu bizimle gönder. Gezsin, oynasın. Onu biz koruruz." [Yûsuf 12:12]
 8. Babaları Yâkub (a.s.) içindeki korkuyu söyledi: [Yûsuf 12:13]
-9. "Siz farkında değilken onu kurt yer diye korkuyorum." [Yûsuf 12:13] ⟦ar: وَأَخَافُ أَن يَأۡكُلَهُ ٱلذِّئۡبُ | 12:13⟧
+9. "Siz farkında değilken onu kurt yer diye korkuyorum." [Yûsuf 12:13] ⟦ar: وَأَخَافُ أَن يَأۡكُلَهُ ٱلذِّئۡبُ | 12:13⟧
 10. "Biz bu kadar güçlüyken onu kurt yerse, biz kaybetmiş oluruz" dediler. [Yûsuf 12:14]
 11. Ertesi gün Yûsuf'u alıp götürdüler. [Yûsuf 12:15]
 12. Onu bir kuyunun dibine bırakmaya karar vermişlerdi. [Yûsuf 12:15]
@@ -89,7 +89,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 17. Akşam, ağlayarak babalarına geldiler ve şöyle dediler: [Yûsuf 12:16]
 18. "Biz yarışıyorduk. Yûsuf'u eşyaların yanına bırakmıştık. Onu kurt yedi." [Yûsuf 12:17]
 19. Rivayet edilir ki Yâkub (a.s.) gömleğe baktı. Kanlıydı ama yırtılmamıştı. [Kurtubî, Yûsuf 18; Rûhu'l-Beyân, Yûsuf 18]
-20. Oğullarına dedi ki: "Bu kurt ne kadar akıllıymış! Yûsuf'u yemiş, gömleğini yırtmamış." [Kurtubî, Yûsuf 18; İbn Abbas'tan (r.a.)]
+20. Rivayete göre oğullarına şöyle dedi: "Bu kurt ne kadar akıllıymış! Yûsuf'u yemiş, gömleğini yırtmamış." [Kurtubî, Yûsuf 18; İbn Abbas'tan (r.a.)]
 21. Onlara inanmamıştı. Asıl cevabını Kur'an şöyle aktarır: [Yûsuf 12:18]
     - **AYET KARTI · Yûsuf 12:18 (tilavet)**
 22. "Hayır. Nefsiniz size kötü bir işi güzel gösterdi." [Yûsuf 12:18]
@@ -124,7 +124,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 4. Yûsuf, ucuz bir fiyata, birkaç gümüş paraya satılmıştı. [Yûsuf 12:20]
 5. Mısır'da onu, ülkenin veziri satın aldı. [Yûsuf 12:21, 12:30]
 6. Vezir, hanımına şöyle dedi: [Yûsuf 12:21]
-7. "Ona iyi bak. Belki bize faydası olur, belki evlat ediniriz." [Yûsuf 12:21] ⟦ar: أَكۡرِمِي مَثۡوَىٰهُ | 12:21⟧
+7. "Ona iyi bak. Belki bize faydası olur, belki evlat ediniriz." [Yûsuf 12:21] ⟦ar: أَكۡرِمِي مَثۡوَىٰهُ | 12:21⟧
 8. Yûsuf o evde büyüdü. Allah ona bilgi ve anlayış verdi. [Yûsuf 12:22]
 9. Yıllar geçti. Asıl imtihan o evde başladı. [köprü]
 10. Evin hanımı, Yûsuf'u günaha çağırdı. [Yûsuf 12:23]
@@ -135,7 +135,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 15. Yûsuf kapıya koştu. Hanım arkasından gömleğini çekti; gömlek yırtıldı. [Yûsuf 12:25]
 16. Kapıda vezirle karşılaştılar. Hanım onu suçladı; Yûsuf, "Beni o çağırdı" dedi. [Yûsuf 12:25-26]
 17. Hanımın ailesinden bir tanık konuştu: "Gömlek arkadan yırtıldıysa, Yûsuf doğru söylüyor." [Yûsuf 12:26-27]
-18. Baktılar. Gömlek arkadan yırtılmıştı. [Yûsuf 12:28]
+18. Vezir baktı. Gömlek arkadan yırtılmıştı. [Yûsuf 12:28]
 19. Yûsuf suçsuzdu. Ama olay şehirde duyuldu. [Yûsuf 12:28-30]
 20. Şehirde bazı kadınlar hanımı ayıpladı. [Yûsuf 12:30]
 21. Hanım onları evine çağırdı. Sofra kurdu, ellerine birer bıçak verdi. [Yûsuf 12:31]
@@ -143,7 +143,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 23. "Hâşâ! Bu bir insan değil. Bu ancak değerli bir melek!" [Yûsuf 12:31] ⟦ar: مَا هَٰذَا بَشَرًا | 12:31⟧
 24. Hanım itiraf etti: "Onu ben çağırdım, ama o kendini korudu." [Yûsuf 12:32]
 25. Sonra tehdit etti: "Dediğimi yapmazsa zindana atılacak." [Yûsuf 12:32]
-26. İşte baştaki o dua, o gün edildi: [köprü]
+26. İşte baştaki o dua, bu tehdidin ardından edildi: [köprü]
     - **AYET KARTI · Yûsuf 12:33 (tilavet)**
 27. "Rabbim! Zindan bana, bunların beni çağırdığı şeyden daha sevimli." [Yûsuf 12:33]
 28. Rabbi duasını kabul etti. Onu o tuzaktan kurtardı. [Yûsuf 12:34]
@@ -157,7 +157,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 - **Başlık:** En Güzel Kıssa · 4. Bölüm: Unutulan rica
 - **Paylaşım metni:** Bir rica unutuldu; bir kralın rüyası onu yıllar sonra hatırlattı.
 - **Ayet kartı (tilavetli):** Yûsuf 12:39
-- **Kaynak satırı:** Yûsuf 35-58 · İbn Kesîr, Yûsuf 36, 42, 46, 50
+- **Kaynak satırı:** Yûsuf 35-58 · İbn Kesîr, Yûsuf 36, 42, 46, 50, 51
 - **Görsel sahneler:**
   1. A royal bedchamber in ancient Egypt at night, an empty bed with linen sheets, moonlight through tall plain columns, uneasy mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs
   2. Seven thin cattle and seven fat cattle standing on the bank of the Nile at dawn, reeds and mist, dreamlike light, no people, no faces, no human figures, no writing, no letters
@@ -176,23 +176,23 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 7. Onunla birlikte iki genç de zindana girdi. İkisi de rüya görmüştü. [Yûsuf 12:36]
 8. Biri, "Rüyamda şaraplık üzüm sıkıyordum" dedi. [Yûsuf 12:36]
 9. Öteki, "Başımda ekmek taşıyordum; kuşlar ondan yiyordu" dedi. [Yûsuf 12:36]
-10. "Bize bunun yorumunu söyle. Seni iyi biri olarak görüyoruz." [Yûsuf 12:36]
+10. İkisi birden: "Bize bunun yorumunu söyle. Seni iyi biri olarak görüyoruz." [Yûsuf 12:36]
 11. Yûsuf (a.s.) yorumdan önce onlara Allah'ı anlattı: [Yûsuf 12:37-40]
     - **AYET KARTI · Yûsuf 12:39 (tilavet)**
 12. "Ey zindan arkadaşlarım! Ayrı ayrı tanrılar mı iyi, yoksa her şeye hâkim tek Allah mı?" [Yûsuf 12:39]
-13. Sonra yorumladı: "Biriniz efendisine içecek sunacak. Öteki ise asılacak." [Yûsuf 12:41]
+13. Sonra yorumladı: "Biriniz efendisine yine şarap sunacak. Öteki ise asılacak." [Yûsuf 12:41]
 14. Kurtulacak olan gence bir şey söyledi: "Efendinin yanında beni an." [Yûsuf 12:42] ⟦ar: ٱذۡكُرۡنِي عِندَ رَبِّكَ | 12:42⟧
 15. O genç kurtuldu, saraya döndü. Ama şeytan ona bu ricayı unutturdu. [Yûsuf 12:42; İbn Kesîr, Yûsuf 36 ve 42]
 16. Yûsuf (a.s.) yıllarca zindanda kaldı. Ta ki kral o rüyayı görene kadar. [Yûsuf 12:42-43]
-17. Kurtulan genç işte o an hatırladı. Zindana geldi: "Yûsuf! Ey doğru sözlü!" [Yûsuf 12:45-46] ⟦ar: يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ | 12:46⟧
+17. Kurtulan genç işte o an hatırladı. Zindana geldi: "Yûsuf! Ey doğru sözlü!" [Yûsuf 12:45-46] ⟦ar: يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ | 12:46⟧
 18. Yûsuf (a.s.) onu hiç azarlamadı. Rüyayı hemen yorumladı: [İbn Kesîr, Yûsuf 46; Yûsuf 12:47]
-19. "Yedi yıl ekin ekeceksiniz. Biçtiğinizi başağında bırakın, saklayın." [Yûsuf 12:47]
+19. "Yedi yıl ekin ekeceksiniz. Yiyeceğiniz azı dışında, biçtiğinizi başağında saklayın." [Yûsuf 12:47]
 20. "Çünkü ardından yedi zor yıl gelecek." [Yûsuf 12:48]
 21. Kral, "Onu bana getirin!" dedi. Elçi zindana geldi. [Yûsuf 12:50]
 22. Ama Yûsuf (a.s.) zindandan çıkmadı: [Yûsuf 12:50]
 23. "Efendine dön. Ellerini kesen o kadınların durumunu sor." [Yûsuf 12:50]
 24. Önce suçsuzluğu herkesçe bilinsin istiyordu. [İbn Kesîr, Yûsuf 50]
-25. Kral kadınları topladı. Vezirin hanımı gerçeği söyledi: [Yûsuf 12:51]
+25. Kral kadınları topladı. Vezirin hanımı gerçeği söyledi: [Yûsuf 12:51; İbn Kesîr, Yûsuf 51]
 26. "Şimdi gerçek ortaya çıktı. Onu kendime çağıran bendim. O doğru söylüyor." [Yûsuf 12:51] ⟦ar: ٱلۡـَٰٔنَ حَصۡحَصَ ٱلۡحَقُّ | 12:51⟧
 27. Yûsuf (a.s.) zindandan çıktı. Kral ona güvendi; hazinelerin başına geçti. [Yûsuf 12:54-56]
 28. Sonra kıtlık geldi. Yûsuf'un kardeşleri yiyecek için Mısır yoluna düştü. [Yûsuf 12:58]
@@ -218,7 +218,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 2. Onu tanımadılar. Ama o, onları hemen tanıdı. [Yûsuf 12:58]
 3. Çünkü o vezir, yıllar önce kuyuya attıkları Yûsuf'tu (a.s.). [Yûsuf 12:58]
 4. Buraya nasıl gelmişlerdi? Biraz geriye gidelim. [köprü]
-5. Kıtlık başlamıştı. Babaları Yâkub'un (a.s.) ailesi darda kalmıştı. [Yûsuf 12:88]
+5. Kıtlık başlamıştı. Babaları Yâkub'un (a.s.) ailesi darda kalmıştı. [Yûsuf 12:47-48; İbn Kesîr, Yûsuf 58]
 6. Yûsuf (a.s.) kendini tanıtmadı. Yalnızca şunu istedi: [Yûsuf 12:59]
 7. "Babanızdan olan öteki kardeşinizi de getirin. Getirmezseniz size yiyecek yok." [Yûsuf 12:59-60]
 8. O kardeş, Yûsuf'un öz kardeşiydi. Rivayetlerde adı Bünyamin'dir. [Yûsuf 12:8; İbn Kesîr, Yûsuf 69]
@@ -226,7 +226,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 10. Sonra ekledi: "Ama en iyi koruyan Allah'tır." [Yûsuf 12:64]
 11. Oğullarından Allah adına söz aldı ve Bünyamin'i gönderdi. [Yûsuf 12:66]
 12. Mısır'da Yûsuf (a.s.), kardeşini yanına aldı: [Yûsuf 12:69]
-13. "Ben senin kardeşinim. Onların yaptıklarına artık üzülme." [Yûsuf 12:69] ⟦ar: إِنِّيٓ أَنَا۠ أَخُوكَ | 12:69⟧
+13. "Ben senin kardeşinim. Onların yaptıklarına artık üzülme." [Yûsuf 12:69] ⟦ar: إِنِّيٓ أَنَا۠ أَخُوكَ | 12:69⟧
 14. Onu yanında tutmak istiyordu. Allah ona bir yol öğretti. [Yûsuf 12:76]
 15. Yûsuf, kralın su kabını kardeşinin yüküne koydurdu. [Yûsuf 12:70, 12:72]
 16. Kardeşler cezayı kendileri söylemişti: kap kimde çıkarsa o alıkonur. [Yûsuf 12:75]
@@ -234,8 +234,8 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 18. Kardeşler yalvardı: "Onun çok yaşlı bir babası var. Yerine birimizi al." [Yûsuf 12:78]
 19. Kabul edilmedi. En büyükleri, "Babam izin vermeden dönmem" dedi. [Yûsuf 12:79-80]
 20. Ötekiler eve iki kardeş eksik döndü. [Yûsuf 12:80-81]
-21. Yâkub (a.s.) yine aynı sözü söyledi: "Bana düşen güzel bir sabırdır. Umarım Allah hepsini bana getirir." [Yûsuf 12:83]
-22. Sonra yüzünü çevirdi: "Ah Yûsuf'um, ah!" [Yûsuf 12:84] ⟦ar: يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ | 12:84⟧
+21. Yâkub (a.s.) yine "Bana düşen güzel bir sabırdır" dedi ve ekledi: "Umarım Allah hepsini bana getirir." [Yûsuf 12:83]
+22. Sonra yüzünü çevirdi: "Ah Yûsuf'um, ah!" [Yûsuf 12:84] ⟦ar: يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ | 12:84⟧
 23. Üzüntüden gözlerine ak düştü; göremez oldu. Acısını içine gömüyordu. [Yûsuf 12:84, 12:96]
 24. Oğulları, "Yûsuf'u anmaktan kendini bitireceksin" dediler. [Yûsuf 12:85]
     - **AYET KARTI · Yûsuf 12:86 (tilavet)**
@@ -264,7 +264,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
   7. An open tent facing a vast calm sunset over the Nile, a prayer rug laid out, peaceful closing mood, no people, no faces, no human figures, no writing, no letters
 
 1. Yaşlı Yâkub (a.s.) bir gün şöyle dedi: [Yûsuf 12:94]
-2. "Ben Yûsuf'un kokusunu alıyorum." [Yûsuf 12:94] ⟦ar: إِنِّي لَأَجِدُ رِيحَ يُوسُفَ | 12:94⟧
+2. "Ben Yûsuf'un kokusunu alıyorum." [Yûsuf 12:94] ⟦ar: إِنِّي لَأَجِدُ رِيحَ يُوسُفَ | 12:94⟧
 3. Yanındakiler inanmadı: "Sen hâlâ o eski yanılgındasın." [Yûsuf 12:95]
 4. Oğlu Yûsuf (a.s.) kaybolalı uzun yıllar olmuştu. [Yûsuf 12:84-85; İbn Kesîr, Yûsuf 94]
 5. O koku nereden geliyordu? Biraz geriye gidelim. [köprü]
@@ -272,8 +272,8 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 7. Ona şöyle dediler: "Biz ve ailemiz darda kaldık. Bize iyilik et." [Yûsuf 12:88]
 8. Vezir onlara beklemedikleri bir soru sordu: [Yûsuf 12:89]
 9. "O bilgisiz günlerinizde Yûsuf'a ve kardeşine ne yaptınız, biliyor musunuz?" [Yûsuf 12:89]
-10. Kardeşler donakaldı: "Yoksa sen… Yûsuf musun?" [Yûsuf 12:90]
-11. "Ben Yûsuf'um. Bu da kardeşim. Allah bize lütfetti." [Yûsuf 12:90] ⟦ar: أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِي | 12:90⟧
+10. Kardeşler sordu: "Yoksa sen… Yûsuf musun?" [Yûsuf 12:90]
+11. "Ben Yûsuf'um. Bu da kardeşim. Allah bize lütfetti." [Yûsuf 12:90] ⟦ar: أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِي | 12:90⟧
 12. Kuyuya attıkları kardeş, şimdi karşılarındaydı. [köprü]
 13. Kardeşler şöyle dedi: "Allah seni bize üstün kıldı. Biz gerçekten suçluyduk." [Yûsuf 12:91]
 14. Yûsuf (a.s.) onları azarlayabilirdi. Ama şöyle dedi: [köprü; Kurtubî, Yûsuf 92]
@@ -283,7 +283,7 @@ Hazırlanış: 14.12.2026 (zamanlanmış koşu). **Üretim ve yayın başlatılm
 18. Müjdeyi getiren kişi, gömleği Yâkub'un (a.s.) yüzüne koydu. Gözleri açıldı. [Yûsuf 12:96]
 19. Acıyı bir gömlek başlatmıştı. Şifayı da bir gömlek getirdi. [Kuşeyrî, Letâif, Yûsuf 93; «denir ki» diye]
 20. Bütün aile Mısır'a geldi. Yûsuf, anne babasını bağrına bastı. [Yûsuf 12:99]
-21. Hepsi onun önünde eğildi. Bu, o zamanın selamlaşmasıydı; ibadet değildi. [Yûsuf 12:100; İbn Kesîr ve Kurtubî, Yûsuf 100]
+21. Hepsi onun için secdeye kapandı. Müfessirlere göre bu, o zamanın selamlaşmasıydı; ibadet değildi. [Yûsuf 12:100; İbn Kesîr ve Kurtubî, Yûsuf 100]
 22. "Babacığım! İşte bu, vaktiyle gördüğüm rüyanın gerçekleşmesi." [Yûsuf 12:100]
 23. On bir yıldız, güneş ve ay. [Yûsuf 12:4, 12:100]
 24. Yûsuf (a.s.) ailesine kavuşmuştu. Rabbine şöyle dua etti: [Yûsuf 12:101]
