@@ -230,7 +230,8 @@ def ayet_karti(bolum: dict) -> Image.Image:
         fq = yazi(F_KURAN, boyut)
         satirlar = satirla(d, arapca.split(), fq, 700, **kw)
         fm = yazi(F_SERIF, max(int(boyut * 0.78), 34))
-        meal = satirla(d, a["elmalili"].strip().split(), fm, 690)
+        # Elmalılı metninde «{*}» sonrası açıklamadır, meal değil (14.12.2026: Yûsuf 101 kartı taştı)
+        meal = satirla(d, (bolum.get("meal") or a["elmalili"].split("{*}")[0]).strip().split(), fm, 690)
         yuk = len(satirlar) * boyut * 1.92 + 180 + len(meal) * fm.size * 1.5 + 90
         if yuk <= 1250 or boyut <= 40:
             break
@@ -577,7 +578,14 @@ def hazirla(bolum: dict, klasor: str):
         if bolum.get("bolum_rozeti"):                 # dizi bölümü: baştan sona üstte görünür (Yasin 12.12.2026)
             r = rozet(bolum["bolum_rozeti"])
             r = r.resize((int(r.width * 1.3), int(r.height * 1.3)), Image.LANCZOS)
-            rozetler.append((0.0, toplam + 60, r, Y_BOLUM))
+            # ayet ve son kartında görünmez (14.12.2026: rozet ayet kartındaki Arapçanın üstüne biniyordu)
+            bas = 0.0
+            for p in sorted((p for p in planlar if p.get("kart")), key=lambda p: p["bas"]):
+                if p["bas"] > bas:
+                    rozetler.append((bas, p["bas"], r, Y_BOLUM))
+                bas = max(bas, p["bit"])
+            if bas < toplam:
+                rozetler.append((bas, toplam + 60, r, Y_BOLUM))
         return cumleler, planlar, toplam, yazilar, rozetler
     yazilar = [(pr["bas"], pr["bit"], altyazi(pr["metin"]))
                for c in cumleler if c.get("altyazi", True) and c["id"] not in kartta for pr in c["parcalar"]]

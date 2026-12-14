@@ -115,6 +115,22 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
         wav = os.path.join(klasor, f"{c['id']}.wav")
         _kirp(ham, wav, float(s.get("tempo") or 1.0))
         sure = _sure(wav)
+        # Bekçi (14.12.2026, En Güzel Kıssa 6: 290 sn): model bazen cümleyi uzatır, susar ya da tekrarlar.
+        # Harf sayısına göre beklenenden çok uzun çıkan cümle yeniden üretilir; en kısa olan alınır.
+        ust = max(4.0, len(metin) / 7.0 + 2.0)
+        deneme = 1
+        while sure > ust and deneme <= 2:
+            print(f"[ses] {c['id']} {sure:.1f} sn (üst {ust:.1f}); yeniden üretiliyor ({deneme}/2)")
+            ham2 = kapi.cagir("ses", {**girdi, "yeniden": deneme}, "mp3", fiyat * len(metin) / 1000,
+                              lambda: islev(metin, aday))
+            wav2 = os.path.join(klasor, f"{c['id']}_y{deneme}.wav")
+            _kirp(ham2, wav2, float(s.get("tempo") or 1.0))
+            if _sure(wav2) < sure:
+                os.replace(wav2, wav)
+                sure = _sure(wav)
+            deneme += 1
+        if sure > ust:
+            raise RuntimeError(f"Ses: {c['id']} cümlesi {sure:.1f} sn sürdü (beklenen en çok {ust:.1f}); video gönderilmedi")
         zamanlar[c["id"]] = [round(t, 3), round(t + sure, 3)]
         # cümle içindeki duraklar (virgül nefesleri): altyazı öbekleri bunlara oturur
         duraklar[c["id"]] = [round((a + b) / 2, 3) for a, b in _sessizlikler(wav, -38, 0.12) if 0.15 < a and b < sure - 0.15]
