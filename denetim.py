@@ -25,7 +25,7 @@ from PIL import Image, ImageDraw
 MADDELER = [
     ("yuz", "büyük", "İnsan yüzü ya da önden görünen insan figürü yok (en fazla arkadan, uzak siluet)."),
     ("hale", "büyük", "Hiçbir figürün çevresinde hale, nur ya da kutsallık işareti yok."),
-    ("uretilmis_yazi", "büyük", "Resmin kendi içinde harf, yazı, hat ya da tabela yok (sonradan bindirilen altyazı ve kaynak rozeti sayılmaz)."),
+    ("uretilmis_yazi", "büyük", "Resmin kendi içinde harf, yazı, hat ya da tabela yok (sonradan bindirilen altyazı, kaynak rozeti, üstteki «N. BÖLÜM» etiketi ve görüntünün ÜST kısmında ortalanmış, gölgeli, altın renkli tek satırlık Arapça üst yazı sayılmaz; bunlar bizim bindirmemizdir. Yalnız resmin dokusuna, duvara, kumaşa, gökyüzüne işlenmiş yazıyı say)."),
     ("donem", "büyük", "Modern nesne, kubbe, minare, hilal ya da 7. yüzyıl Hicaz'ına uymayan yapı yok."),
     ("anlatim", "küçük", "Görüntü, verilen cümlede anlatılanla ilgili; alakasız bir sahne değil."),
     ("altyazi", "büyük", "Altyazı varsa tam görünüyor: kesilmemiş, taşmamış, zeminden ayrışıyor."),
