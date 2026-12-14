@@ -1,0 +1,416 @@
+{
+  "baslik": "En Güzel Kıssa · 5. Bölüm: Yalnız Allah'a",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Yûsuf suresi · 5/6",
+  "paylasim_metni": "Oğulları birer birer gitti, gözlerine ak düştü; derdini yalnız Allah'a açtı.",
+  "genlik": 1.5,
+  "sure_ust": 160,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "5. BÖLÜM  ·  5/6",
+  "yayin_zamani": "2026-12-20T19:00:00+03:00",
+  "etiketler": [
+    "yusufsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    12,
+    86
+  ],
+  "ayet_etiketi": "Yûsuf, 86",
+  "kaynak_satirlari": [
+    "Yûsuf 58-87",
+    "İbn Kesîr, Yûsuf 69",
+    "Kuşeyrî, Letâifü'l-İşârât, Yûsuf 86",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "y1",
+      "metin": "Yûsuf'un kardeşleri, Mısır'ın veziriyle karşı karşıyaydı. Yiyecek almaya gelmişlerdi.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y2",
+      "metin": "Onu tanımadılar. Ama o, onları hemen tanıdı.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y3",
+      "metin": "Çünkü o vezir, yıllar önce kuyuya attıkları Yûsuf'tu (a.s.).",
+      "kaynak": "Yûsuf 58-87",
+      "ses_metni": "Çünkü o vezir, yıllar önce kuyuya attıkları Yûsuf'tu aleyhisselâm."
+    },
+    {
+      "id": "y4",
+      "metin": "Buraya nasıl gelmişlerdi? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y5",
+      "metin": "Kıtlık başlamıştı. Babaları Yâkub'un (a.s.) ailesi darda kalmıştı.",
+      "kaynak": "İbn Kesîr, Yûsuf 69",
+      "ses_metni": "Kıtlık başlamıştı. Babaları Yâkub aleyhisselâmın ailesi darda kalmıştı."
+    },
+    {
+      "id": "y6",
+      "metin": "Yûsuf (a.s.) kendini tanıtmadı. Yalnızca şunu istedi:",
+      "kaynak": "Yûsuf 58-87",
+      "ses_metni": "Yûsuf kendini tanıtmadı. Yalnızca şunu istedi:"
+    },
+    {
+      "id": "y7",
+      "metin": "\"Babanızdan olan öteki kardeşinizi de getirin. Getirmezseniz size yiyecek yok.\"",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y8",
+      "metin": "O kardeş, Yûsuf'un öz kardeşiydi. Rivayetlerde adı Bünyamin'dir.",
+      "kaynak": "İbn Kesîr, Yûsuf 69"
+    },
+    {
+      "id": "y9",
+      "metin": "Yâkub (a.s.) için bu çok ağırdı: \"Yûsuf'u size emanet ettiğim gibi mi?\"",
+      "kaynak": "Yûsuf 58-87",
+      "ses_metni": "Yâkub için bu çok ağırdı: \"Yûsuf'u size emanet ettiğim gibi mi?\""
+    },
+    {
+      "id": "y10",
+      "metin": "Sonra ekledi: \"Ama en iyi koruyan Allah'tır.\"",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y11",
+      "metin": "Oğullarından Allah adına söz aldı ve Bünyamin'i gönderdi.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y12",
+      "metin": "Mısır'da Yûsuf (a.s.), kardeşini yanına aldı:",
+      "kaynak": "Yûsuf 58-87",
+      "ses_metni": "Mısır'da Yûsuf, kardeşini yanına aldı:"
+    },
+    {
+      "id": "y13",
+      "metin": "\"Ben senin kardeşinim. Onların yaptıklarına artık üzülme.\"",
+      "kaynak": "Yûsuf 58-87",
+      "arapca": "إِنِّيٓ أَنَا۠ أَخُوكَ"
+    },
+    {
+      "id": "y14",
+      "metin": "Onu yanında tutmak istiyordu. Allah ona bir yol öğretti.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y15",
+      "metin": "Yûsuf, kralın su kabını kardeşinin yüküne koydurdu.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y16",
+      "metin": "Kardeşler cezayı kendileri söylemişti: kap kimde çıkarsa o alıkonur.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y17",
+      "metin": "Böylece Bünyamin, Yûsuf'un yanında kaldı.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y18",
+      "metin": "Kardeşler yalvardı: \"Onun çok yaşlı bir babası var. Yerine birimizi al.\"",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y19",
+      "metin": "Kabul edilmedi. En büyükleri, \"Babam izin vermeden dönmem\" dedi.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y20",
+      "metin": "Ötekiler eve iki kardeş eksik döndü.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y21",
+      "metin": "Yâkub (a.s.) yine \"Bana düşen güzel bir sabırdır\" dedi.",
+      "kaynak": "Yûsuf 58-87",
+      "ses_metni": "Yâkub yine \"Bana düşen güzel bir sabırdır\" dedi."
+    },
+    {
+      "id": "y21b",
+      "metin": "Ve ekledi: \"Umarım Allah hepsini bana getirir.\"",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y22",
+      "metin": "Sonra yüzünü çevirdi: \"Ah Yûsuf'um, ah!\"",
+      "kaynak": "Yûsuf 58-87",
+      "arapca": "يَٰٓأَسَفَىٰ عَلَىٰ يُوسُفَ"
+    },
+    {
+      "id": "y23",
+      "metin": "Üzüntüden gözlerine ak düştü; göremez oldu. Acısını içine gömüyordu.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y24",
+      "metin": "Oğulları, \"Yûsuf'u anmaktan kendini bitireceksin\" dediler.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "y25",
+      "metin": "Yâkub (a.s.) cevap verdi: \"Ben derdimi ve üzüntümü yalnız Allah'a açarım.\"",
+      "kaynak": "Yûsuf 58-87",
+      "ses_metni": "Yâkub cevap verdi: \"Ben derdimi ve üzüntümü yalnız Allah'a açarım.\""
+    },
+    {
+      "id": "y26",
+      "metin": "Allah'tan şikâyet etmiyordu. Derdini Allah'a söylüyordu.",
+      "kaynak": "Kuşeyrî, Letâifü'l-İşârât, Yûsuf 86"
+    },
+    {
+      "id": "y27",
+      "metin": "\"Oğullarım, gidin. Yûsuf'u ve kardeşini arayın.\"",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y28",
+      "metin": "\"Allah'ın rahmetinden umut kesmeyin.\"",
+      "kaynak": "Yûsuf 58-87",
+      "arapca": "وَلَا تَاْيۡـَٔسُواْ مِن رَّوۡحِ ٱللَّهِ"
+    },
+    {
+      "id": "y29",
+      "metin": "Kardeşler yeniden Mısır yoluna düştü.",
+      "kaynak": "Yûsuf 58-87"
+    },
+    {
+      "id": "y30",
+      "metin": "Vezir bu kez onlara kim olduğunu söyleyecek miydi?",
+      "kaynaksiz": "köprü"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "y1"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, sacks of grain stacked high, light from above, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y2"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, sacks of grain stacked high, light from above, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y3"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, sacks of grain stacked high, light from above, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y4"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, sacks of grain stacked high, light from above, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y5"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, sacks of grain stacked high, light from above, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y6"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, sacks of grain stacked high, light from above, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y7"
+      ],
+      "istem": "Cracked dry earth and withered crops under a harsh sun, an abandoned plough, drought in ancient Canaan, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y8"
+      ],
+      "istem": "Cracked dry earth and withered crops under a harsh sun, an abandoned plough, drought in ancient Canaan, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y9"
+      ],
+      "istem": "Cracked dry earth and withered crops under a harsh sun, an abandoned plough, drought in ancient Canaan, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y10"
+      ],
+      "istem": "Cracked dry earth and withered crops under a harsh sun, an abandoned plough, drought in ancient Canaan, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y11"
+      ],
+      "istem": "Cracked dry earth and withered crops under a harsh sun, an abandoned plough, drought in ancient Canaan, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y12"
+      ],
+      "istem": "Ten loaded donkeys and camels waiting at a city gate of ancient Egypt, sacks of grain tied on their backs, dust in the air, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y13"
+      ],
+      "istem": "Ten loaded donkeys and camels waiting at a city gate of ancient Egypt, sacks of grain tied on their backs, dust in the air, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y14"
+      ],
+      "istem": "Ten loaded donkeys and camels waiting at a city gate of ancient Egypt, sacks of grain tied on their backs, dust in the air, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y15"
+      ],
+      "istem": "Ten loaded donkeys and camels waiting at a city gate of ancient Egypt, sacks of grain tied on their backs, dust in the air, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y16"
+      ],
+      "istem": "Ten loaded donkeys and camels waiting at a city gate of ancient Egypt, sacks of grain tied on their backs, dust in the air, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y17"
+      ],
+      "istem": "A silver drinking cup half hidden inside an open sack of grain on the ground, other sacks around it, morning light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y18"
+      ],
+      "istem": "A silver drinking cup half hidden inside an open sack of grain on the ground, other sacks around it, morning light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y19"
+      ],
+      "istem": "A silver drinking cup half hidden inside an open sack of grain on the ground, other sacks around it, morning light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y20"
+      ],
+      "istem": "A silver drinking cup half hidden inside an open sack of grain on the ground, other sacks around it, morning light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y21",
+        "y21b"
+      ],
+      "istem": "A silver drinking cup half hidden inside an open sack of grain on the ground, other sacks around it, morning light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y22"
+      ],
+      "istem": "A small dim room in a shepherd's house, an empty prayer rug facing a window, an oil lamp burning low, night, sorrowful mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y23"
+      ],
+      "istem": "A small dim room in a shepherd's house, an empty prayer rug facing a window, an oil lamp burning low, night, sorrowful mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y24"
+      ],
+      "istem": "A small dim room in a shepherd's house, an empty prayer rug facing a window, an oil lamp burning low, night, sorrowful mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "y25"
+      ],
+      "istem": "A small dim room in a shepherd's house, an empty prayer rug facing a window, an oil lamp burning low, night, sorrowful mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y26"
+      ],
+      "istem": "A lonely road leading from desert hills toward a distant green river valley at dawn, fresh caravan tracks in the sand, hopeful light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y27",
+        "y28"
+      ],
+      "istem": "A lonely road leading from desert hills toward a distant green river valley at dawn, fresh caravan tracks in the sand, hopeful light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y29",
+        "y30"
+      ],
+      "istem": "A lonely road leading from desert hills toward a distant green river valley at dawn, fresh caravan tracks in the sand, hopeful light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "capraz"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

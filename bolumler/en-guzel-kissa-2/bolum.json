@@ -1,0 +1,365 @@
+{
+  "baslik": "En Güzel Kıssa · 2. Bölüm: Kuyu ve gömlek",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Yûsuf suresi · 2/6",
+  "paylasim_metni": "Kanlı bir gömlek, yalandan bir kan ve bir babanın tek cümlesi.",
+  "genlik": 1.5,
+  "sure_ust": 160,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "2. BÖLÜM  ·  2/6",
+  "yayin_zamani": "2026-12-17T19:00:00+03:00",
+  "etiketler": [
+    "yusufsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    12,
+    18
+  ],
+  "ayet_etiketi": "Yûsuf, 18",
+  "kaynak_satirlari": [
+    "Yûsuf 11-21",
+    "Kurtubî, Yûsuf 18 (İbn Abbas'tan)",
+    "İbn Kesîr, Yûsuf 18",
+    "Rûhu'l-Beyân, Yûsuf 18",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "y1",
+      "metin": "Akşam olmuştu. Kardeşler eve ağlayarak döndü.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y2",
+      "metin": "Ellerinde kanlı bir gömlek vardı.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y3",
+      "metin": "Ama Yûsuf (a.s.) yanlarında yoktu.",
+      "kaynak": "Yûsuf 11-21",
+      "ses_metni": "Ama Yûsuf aleyhisselâm yanlarında yoktu."
+    },
+    {
+      "id": "y4",
+      "metin": "O gün ne olmuştu? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y5",
+      "metin": "Kardeşler bir gün önce babalarına gelmişti:",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y6",
+      "metin": "\"Babacığım, Yûsuf'u bize neden emanet etmiyorsun?\"",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y7",
+      "metin": "\"Yarın onu bizimle gönder. Gezsin, oynasın. Onu biz koruruz.\"",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y8",
+      "metin": "Babaları Yâkub (a.s.) içindeki korkuyu söyledi:",
+      "kaynak": "Yûsuf 11-21",
+      "ses_metni": "Babaları Yâkub aleyhisselâm içindeki korkuyu söyledi:"
+    },
+    {
+      "id": "y9",
+      "metin": "\"Siz farkında değilken onu kurt yer diye korkuyorum.\"",
+      "kaynak": "Yûsuf 11-21",
+      "arapca": "وَأَخَافُ أَن يَأۡكُلَهُ ٱلذِّئۡبُ"
+    },
+    {
+      "id": "y10",
+      "metin": "\"Biz bu kadar güçlüyken onu kurt yerse, biz kaybetmiş oluruz\" dediler.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y11",
+      "metin": "Ertesi gün Yûsuf'u alıp götürdüler.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y12",
+      "metin": "Onu bir kuyunun dibine bırakmaya karar vermişlerdi.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y13",
+      "metin": "Ve Yûsuf'u o karanlık kuyuya bıraktılar.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y14",
+      "metin": "Ama Allah onu yalnız bırakmadı. Kuyuda ona şunu bildirdi:",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y15",
+      "metin": "\"Bir gün kardeşlerine bu yaptıklarını haber vereceksin.\"",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y16",
+      "metin": "Kardeşler, Yûsuf'un gömleğine sahte bir kan sürdü.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y17",
+      "metin": "Akşam, ağlayarak babalarına geldiler ve şöyle dediler:",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y18",
+      "metin": "\"Biz yarışıyorduk. Yûsuf'u eşyaların yanına bırakmıştık. Onu kurt yedi.\"",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y19",
+      "metin": "Rivayet edilir ki Yâkub (a.s.) gömleğe baktı. Kanlıydı ama yırtılmamıştı.",
+      "kaynak": "Kurtubî, Yûsuf 18 (İbn Abbas'tan)",
+      "ses_metni": "Rivayet edilir ki Yâkub gömleğe baktı. Kanlıydı ama yırtılmamıştı."
+    },
+    {
+      "id": "y20",
+      "metin": "Rivayete göre oğullarına şöyle dedi: \"Bu kurt ne kadar akıllıymış! Yûsuf'u yemiş, gömleğini yırtmamış.\"",
+      "kaynak": "Kurtubî, Yûsuf 18 (İbn Abbas'tan)"
+    },
+    {
+      "id": "y21",
+      "metin": "Onlara inanmamıştı. Asıl cevabını Kur'an şöyle aktarır:",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "y22",
+      "metin": "\"Hayır. Nefsiniz size kötü bir işi güzel gösterdi.\"",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y23",
+      "metin": "\"Artık bana düşen, güzel bir sabırdır.\"",
+      "kaynak": "Yûsuf 11-21",
+      "arapca": "فَصَبۡرࣱ جَمِيلࣱ"
+    },
+    {
+      "id": "y24",
+      "metin": "Güzel sabır, derdini insanlara şikâyet etmeden sabretmektir.",
+      "kaynak": "İbn Kesîr, Yûsuf 18"
+    },
+    {
+      "id": "y25",
+      "metin": "Derken kuyunun başına bir kervan geldi.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y26",
+      "metin": "Sucu kovasını kuyuya saldı. Sonra sevinçle bağırdı:",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y27",
+      "metin": "\"Müjde! Burada bir çocuk var!\"",
+      "kaynak": "Yûsuf 11-21",
+      "arapca": "يَٰبُشۡرَىٰ هَٰذَا غُلَٰمࣱ"
+    },
+    {
+      "id": "y28",
+      "metin": "Onu yanlarına aldılar. Böylece Yûsuf, Mısır'a götürüldü.",
+      "kaynak": "Yûsuf 11-21"
+    },
+    {
+      "id": "y29",
+      "metin": "Kuyudan çıkmıştı. Peki Mısır'da onu ne bekliyordu?",
+      "kaynaksiz": "köprü"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "y1",
+        "y2"
+      ],
+      "istem": "A simple linen shirt stained with dark red, lying on a rough woven mat at the entrance of a tent at dusk, an oil lamp beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y3",
+        "y4"
+      ],
+      "istem": "A simple linen shirt stained with dark red, lying on a rough woven mat at the entrance of a tent at dusk, an oil lamp beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y5",
+        "y6"
+      ],
+      "istem": "A wide dry pasture at sunrise with a flock of sheep, bundles and cloaks left on a rock, ancient Canaan, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y7"
+      ],
+      "istem": "A wide dry pasture at sunrise with a flock of sheep, bundles and cloaks left on a rock, ancient Canaan, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y8"
+      ],
+      "istem": "A wide dry pasture at sunrise with a flock of sheep, bundles and cloaks left on a rock, ancient Canaan, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y9"
+      ],
+      "istem": "A wide dry pasture at sunrise with a flock of sheep, bundles and cloaks left on a rock, ancient Canaan, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y10"
+      ],
+      "istem": "A wide dry pasture at sunrise with a flock of sheep, bundles and cloaks left on a rock, ancient Canaan, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y11",
+        "y12"
+      ],
+      "istem": "Looking down into a deep dark stone well in a lonely wilderness, a small circle of light far below on still water, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y13"
+      ],
+      "istem": "Looking down into a deep dark stone well in a lonely wilderness, a small circle of light far below on still water, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y14"
+      ],
+      "istem": "Looking down into a deep dark stone well in a lonely wilderness, a small circle of light far below on still water, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y15"
+      ],
+      "istem": "Looking down into a deep dark stone well in a lonely wilderness, a small circle of light far below on still water, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y16"
+      ],
+      "istem": "View from the bottom of a deep stone well looking up at a small bright circle of sky, damp stones, a single shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y17"
+      ],
+      "istem": "View from the bottom of a deep stone well looking up at a small bright circle of sky, damp stones, a single shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y18"
+      ],
+      "istem": "View from the bottom of a deep stone well looking up at a small bright circle of sky, damp stones, a single shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y19"
+      ],
+      "istem": "View from the bottom of a deep stone well looking up at a small bright circle of sky, damp stones, a single shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y20"
+      ],
+      "istem": "View from the bottom of a deep stone well looking up at a small bright circle of sky, damp stones, a single shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y21"
+      ],
+      "istem": "Close view of an intact linen shirt with a dark red stain held by the lamplight on a wooden peg, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "y22",
+        "y23"
+      ],
+      "istem": "Close view of an intact linen shirt with a dark red stain held by the lamplight on a wooden peg, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y24"
+      ],
+      "istem": "Close view of an intact linen shirt with a dark red stain held by the lamplight on a wooden peg, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y25",
+        "y26"
+      ],
+      "istem": "A camel caravan resting beside an old stone well at midday, a leather bucket on a rope at the rim, bales of goods, dusty road leading to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y27",
+        "y28"
+      ],
+      "istem": "A camel caravan resting beside an old stone well at midday, a leather bucket on a rope at the rim, bales of goods, dusty road leading to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y29"
+      ],
+      "istem": "A camel caravan resting beside an old stone well at midday, a leather bucket on a rope at the rim, bales of goods, dusty road leading to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

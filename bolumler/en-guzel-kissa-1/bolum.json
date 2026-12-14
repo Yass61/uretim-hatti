@@ -1,0 +1,347 @@
+{
+  "baslik": "En Güzel Kıssa · 1. Bölüm: On bir yıldız",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Yûsuf suresi · 1/6",
+  "paylasim_metni": "Sahabe bir kıssa istedi; gökten «kıssaların en güzeli» indi.",
+  "genlik": 1.5,
+  "sure_ust": 160,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "1. BÖLÜM  ·  1/6",
+  "yayin_zamani": "2026-12-16T19:00:00+03:00",
+  "etiketler": [
+    "yusufsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    12,
+    4
+  ],
+  "ayet_etiketi": "Yûsuf, 4",
+  "kaynak_satirlari": [
+    "Yûsuf 3-11",
+    "Vâhidî, Esbâbü'n-Nüzûl (Sa'd b. Ebî Vakkâs'tan)",
+    "İbn Kesîr, Yûsuf 4",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "y1",
+      "metin": "\"Yûsuf'u öldürün\" dediler.",
+      "kaynak": "Yûsuf 3-11",
+      "arapca": "ٱقۡتُلُواْ يُوسُفَ"
+    },
+    {
+      "id": "y2",
+      "metin": "Bunu konuşanlar, onun kendi kardeşleriydi.",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y3",
+      "metin": "Onlara göre tek kusuru şuydu: babası onu çok seviyordu.",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y4",
+      "metin": "Kur'an bu olayı tek bir surede anlatır: Yûsuf suresi.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y5",
+      "metin": "Peki o sure nasıl indi? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y6",
+      "metin": "Kur'an iniyor, Peygamberimiz (s.a.v.) onu arkadaşlarına okuyordu.",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl (Sa'd b. Ebî Vakkâs'tan)",
+      "ses_metni": "Kur'an iniyor, Peygamberimiz sallallâhu aleyhi ve sellem onu arkadaşlarına okuyordu."
+    },
+    {
+      "id": "y7",
+      "metin": "Bir süre sonra o arkadaşları, yani sahabe (r.anhüm), bir şey istedi:",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl (Sa'd b. Ebî Vakkâs'tan)",
+      "ses_metni": "Bir süre sonra o arkadaşları, yani sahabe radıyallâhu anhüm, bir şey istedi:"
+    },
+    {
+      "id": "y8",
+      "metin": "\"Ey Allah'ın Resulü, keşke bize kıssa anlatsan.\"",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl (Sa'd b. Ebî Vakkâs'tan)"
+    },
+    {
+      "id": "y9",
+      "metin": "Kıssa, yaşanmış ve ders veren hikâye demektir.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y10",
+      "metin": "Cevap, Kur'an'dan bir ayetle geldi:",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl (Sa'd b. Ebî Vakkâs'tan)"
+    },
+    {
+      "id": "y11",
+      "metin": "\"Biz sana kıssaların en güzelini anlatıyoruz.\"",
+      "kaynak": "Yûsuf 3-11",
+      "arapca": "نَحۡنُ نَقُصُّ عَلَيۡكَ أَحۡسَنَ ٱلۡقَصَصِ"
+    },
+    {
+      "id": "y12",
+      "metin": "Ve o kıssa, bir çocuğun rüyasıyla başladı.",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y13",
+      "metin": "Çocuğun adı Yûsuf'tu (a.s.). Babası Yâkub (a.s.) bir peygamberdi.",
+      "kaynak": "Yûsuf 3-11",
+      "ses_metni": "Çocuğun adı Yûsuf'tu aleyhisselâm. Babası Yâkub aleyhisselâm bir peygamberdi."
+    },
+    {
+      "id": "y14",
+      "metin": "Yûsuf babasına geldi:",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "y15",
+      "metin": "\"Babacığım! Rüyamda on bir yıldız, güneş ve ay bana secde ediyordu.\"",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y16",
+      "metin": "Yâkub (a.s.) rüyayı anladı. Allah, oğlunu seçecekti.",
+      "kaynak": "Yûsuf 3-11",
+      "ses_metni": "Yâkub rüyayı anladı. Allah, oğlunu seçecekti."
+    },
+    {
+      "id": "y17",
+      "metin": "Ama önce onu uyardı:",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y18",
+      "metin": "\"Yavrum, rüyanı kardeşlerine anlatma. Sana tuzak kurarlar.\"",
+      "kaynak": "Yûsuf 3-11",
+      "arapca": "لَا تَقۡصُصۡ رُءۡيَاكَ عَلَىٰٓ إِخۡوَتِكَ"
+    },
+    {
+      "id": "y19",
+      "metin": "Tefsir âlimlerine göre o on bir yıldız, Yûsuf'un on bir kardeşiydi.",
+      "kaynak": "İbn Kesîr, Yûsuf 4"
+    },
+    {
+      "id": "y20",
+      "metin": "Kardeşleri onu kıskanıyordu. Kendi aralarında konuşuyorlardı:",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y21",
+      "metin": "\"Yûsuf ve öz kardeşi, babamıza bizden daha sevgili.\"",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y22",
+      "metin": "\"Oysa biz güçlü bir topluluğuz.\"",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y23",
+      "metin": "Kıskançlık büyüdü. Sonunda baştaki o söz söylendi:",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y24",
+      "metin": "\"Yûsuf'u öldürün. Ya da uzak bir yere atın.\"",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y25",
+      "metin": "İçlerinden biri karşı çıktı: \"Yûsuf'u öldürmeyin.\"",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y26",
+      "metin": "\"Onu bir kuyunun dibine bırakın. Yoldan geçen biri alır.\"",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y27",
+      "metin": "Karar verildi. Geriye tek engel kalmıştı: babaları.",
+      "kaynak": "Yûsuf 3-11"
+    },
+    {
+      "id": "y28",
+      "metin": "Yûsuf'u onun yanından nasıl alacaklardı?",
+      "kaynaksiz": "köprü"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "y1",
+        "y2"
+      ],
+      "istem": "A circle of rough wool cloaks and shepherd staffs left on rocks around a dying campfire in a dry pasture at dusk, ancient Canaan, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y3"
+      ],
+      "istem": "A circle of rough wool cloaks and shepherd staffs left on rocks around a dying campfire in a dry pasture at dusk, ancient Canaan, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y4"
+      ],
+      "istem": "A circle of rough wool cloaks and shepherd staffs left on rocks around a dying campfire in a dry pasture at dusk, ancient Canaan, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y5"
+      ],
+      "istem": "A circle of rough wool cloaks and shepherd staffs left on rocks around a dying campfire in a dry pasture at dusk, ancient Canaan, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y6"
+      ],
+      "istem": "A narrow lane of mud-brick houses in 7th century Mecca at night, one oil lamp glowing in a small window, starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y7"
+      ],
+      "istem": "A narrow lane of mud-brick houses in 7th century Mecca at night, one oil lamp glowing in a small window, starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y8",
+        "y9"
+      ],
+      "istem": "A narrow lane of mud-brick houses in 7th century Mecca at night, one oil lamp glowing in a small window, starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y10",
+        "y11"
+      ],
+      "istem": "A vast night sky over desert hills with eleven bright stars, a crescent moon and a faint glow of dawn on the horizon, a small goat-hair tent below, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y12"
+      ],
+      "istem": "A vast night sky over desert hills with eleven bright stars, a crescent moon and a faint glow of dawn on the horizon, a small goat-hair tent below, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y13",
+        "y14"
+      ],
+      "istem": "A vast night sky over desert hills with eleven bright stars, a crescent moon and a faint glow of dawn on the horizon, a small goat-hair tent below, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "y15"
+      ],
+      "istem": "Interior of a simple goat-hair tent at dawn, a worn prayer rug, a clay lamp and a wooden staff, soft golden light through the flap, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y16",
+        "y17"
+      ],
+      "istem": "Interior of a simple goat-hair tent at dawn, a worn prayer rug, a clay lamp and a wooden staff, soft golden light through the flap, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y18"
+      ],
+      "istem": "Interior of a simple goat-hair tent at dawn, a worn prayer rug, a clay lamp and a wooden staff, soft golden light through the flap, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y19"
+      ],
+      "istem": "Interior of a simple goat-hair tent at dawn, a worn prayer rug, a clay lamp and a wooden staff, soft golden light through the flap, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y20"
+      ],
+      "istem": "Eleven shepherd staffs leaning together against a stone wall and one smaller staff set apart, long evening shadows, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y21",
+        "y22"
+      ],
+      "istem": "Eleven shepherd staffs leaning together against a stone wall and one smaller staff set apart, long evening shadows, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y23",
+        "y24"
+      ],
+      "istem": "Eleven shepherd staffs leaning together against a stone wall and one smaller staff set apart, long evening shadows, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y25"
+      ],
+      "istem": "An old stone well in an empty wilderness at twilight, a frayed rope on its rim, wind moving dry grass, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y26"
+      ],
+      "istem": "An old stone well in an empty wilderness at twilight, a frayed rope on its rim, wind moving dry grass, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y27",
+        "y28"
+      ],
+      "istem": "An old stone well in an empty wilderness at twilight, a frayed rope on its rim, wind moving dry grass, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "baslik": "En Güzel Kıssa · 6. Bölüm: Bugün size kınama yok",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Yûsuf suresi · 6/6",
+  "paylasim_metni": "Bir gömlek acıyı başlatmıştı; bir gömlek gözleri açtı.",
+  "genlik": 1.5,
+  "sure_ust": 160,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "6. BÖLÜM  ·  6/6",
+  "yayin_zamani": "2026-12-21T19:00:00+03:00",
+  "etiketler": [
+    "yusufsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    12,
+    101
+  ],
+  "ayet_etiketi": "Yûsuf, 101",
+  "kaynak_satirlari": [
+    "Yûsuf 88-101",
+    "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100",
+    "Kuşeyrî, Letâif, Yûsuf 93",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "y1",
+      "metin": "Yaşlı Yâkub (a.s.) bir gün şöyle dedi:",
+      "kaynak": "Yûsuf 88-101",
+      "ses_metni": "Yaşlı Yâkub aleyhisselâm bir gün şöyle dedi:"
+    },
+    {
+      "id": "y2",
+      "metin": "\"Ben Yûsuf'un kokusunu alıyorum.\"",
+      "kaynak": "Yûsuf 88-101",
+      "arapca": "إِنِّي لَأَجِدُ رِيحَ يُوسُفَ"
+    },
+    {
+      "id": "y3",
+      "metin": "Yanındakiler inanmadı: \"Sen hâlâ o eski yanılgındasın.\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y4",
+      "metin": "Oğlu Yûsuf (a.s.) kaybolalı uzun yıllar olmuştu.",
+      "kaynak": "Yûsuf 88-101",
+      "ses_metni": "Oğlu Yûsuf aleyhisselâm kaybolalı uzun yıllar olmuştu."
+    },
+    {
+      "id": "y5",
+      "metin": "O koku nereden geliyordu? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y6",
+      "metin": "Kardeşler yine Mısır'daydı. Karşılarındaki vezirin Yûsuf olduğunu bilmiyorlardı.",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y7",
+      "metin": "Ona şöyle dediler: \"Biz ve ailemiz darda kaldık. Bize iyilik et.\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y8",
+      "metin": "Vezir onlara beklemedikleri bir soru sordu:",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y9",
+      "metin": "\"O bilgisiz günlerinizde Yûsuf'a ve kardeşine ne yaptınız, biliyor musunuz?\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y10",
+      "metin": "Kardeşler sordu: \"Yoksa sen… Yûsuf musun?\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y11",
+      "metin": "\"Ben Yûsuf'um. Bu da kardeşim. Allah bize lütfetti.\"",
+      "kaynak": "Yûsuf 88-101",
+      "arapca": "أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِي"
+    },
+    {
+      "id": "y12",
+      "metin": "Kuyuya attıkları kardeş, şimdi karşılarındaydı.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y13",
+      "metin": "Kardeşler şöyle dedi: \"Allah seni bize üstün kıldı. Biz gerçekten suçluyduk.\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y14",
+      "metin": "Yûsuf (a.s.) onları azarlayabilirdi. Ama şöyle dedi:",
+      "kaynak": "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100",
+      "ses_metni": "Yûsuf onları azarlayabilirdi. Ama şöyle dedi:"
+    },
+    {
+      "id": "y15",
+      "metin": "\"Bugün size kınama yok. Allah sizi bağışlasın.\"",
+      "kaynak": "Yûsuf 88-101",
+      "arapca": "لَا تَثۡرِيبَ عَلَيۡكُمُ ٱلۡيَوۡمَ"
+    },
+    {
+      "id": "y16",
+      "metin": "Sonra gömleğini verdi: \"Bunu babamın yüzüne koyun. Gözleri açılır.\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y17",
+      "metin": "Kervan Mısır'dan ayrıldı. Yâkub (a.s.) kokuyu işte o an aldı.",
+      "kaynak": "Yûsuf 88-101",
+      "ses_metni": "Kervan Mısır'dan ayrıldı. Yâkub kokuyu işte o an aldı."
+    },
+    {
+      "id": "y18",
+      "metin": "Müjdeyi getiren kişi, gömleği Yâkub'un (a.s.) yüzüne koydu. Gözleri açıldı.",
+      "kaynak": "Yûsuf 88-101",
+      "ses_metni": "Müjdeyi getiren kişi, gömleği Yâkub'un yüzüne koydu. Gözleri açıldı."
+    },
+    {
+      "id": "y19",
+      "metin": "Acıyı bir gömlek başlatmıştı. Şifayı da bir gömlek getirdi.",
+      "kaynak": "Kuşeyrî, Letâif, Yûsuf 93"
+    },
+    {
+      "id": "y20",
+      "metin": "Bütün aile Mısır'a geldi. Yûsuf, anne babasını bağrına bastı.",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y21",
+      "metin": "Hepsi onun için secdeye kapandı. Müfessirlere göre bu, o zamanın selamlaşmasıydı; ibadet değildi.",
+      "kaynak": "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100"
+    },
+    {
+      "id": "y22",
+      "metin": "\"Babacığım! İşte bu, vaktiyle gördüğüm rüyanın gerçekleşmesi.\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y23",
+      "metin": "On bir yıldız, güneş ve ay.",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y24",
+      "metin": "Yûsuf (a.s.) ailesine kavuşmuştu. Rabbine şöyle dua etti:",
+      "kaynak": "Yûsuf 88-101",
+      "ses_metni": "Yûsuf ailesine kavuşmuştu. Rabbine şöyle dua etti:"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "y25",
+      "metin": "\"Rabbim! Canımı Müslüman olarak al. Beni iyi kullarının arasına kat.\"",
+      "kaynak": "Yûsuf 88-101"
+    },
+    {
+      "id": "y26",
+      "metin": "Yüzyıllar sonra Mekke fethedildi. Yûsuf'un o sözü bir kez daha duyuldu.",
+      "kaynak": "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100"
+    },
+    {
+      "id": "y27",
+      "metin": "Peygamberimiz (s.a.v.) Kâbe'nin kapısında duruyordu.",
+      "kaynak": "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100",
+      "ses_metni": "Peygamberimiz sallallâhu aleyhi ve sellem Kâbe'nin kapısında duruyordu."
+    },
+    {
+      "id": "y28",
+      "metin": "Karşısında, onu yurdundan çıkaran Mekkeliler vardı.",
+      "kaynak": "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100"
+    },
+    {
+      "id": "y29",
+      "metin": "Rivayete göre onlara şöyle buyurdu: \"Kardeşim Yûsuf'un dediği gibi diyorum: Bugün size kınama yok.\"",
+      "kaynak": "Kurtubî, Yûsuf 92 (İbn Abbas'tan) ve 100"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "y1",
+        "y2"
+      ],
+      "istem": "A small dim room in a shepherd's house at dawn, a curtain lifted by a sudden breeze, dust motes in a beam of light, an empty prayer rug, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y3"
+      ],
+      "istem": "A small dim room in a shepherd's house at dawn, a curtain lifted by a sudden breeze, dust motes in a beam of light, an empty prayer rug, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y4"
+      ],
+      "istem": "A small dim room in a shepherd's house at dawn, a curtain lifted by a sudden breeze, dust motes in a beam of light, an empty prayer rug, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y5"
+      ],
+      "istem": "A small dim room in a shepherd's house at dawn, a curtain lifted by a sudden breeze, dust motes in a beam of light, an empty prayer rug, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y6"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, a few poor sacks and worn goods laid on the floor before it, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y7"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, a few poor sacks and worn goods laid on the floor before it, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y8"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, a few poor sacks and worn goods laid on the floor before it, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y9"
+      ],
+      "istem": "A great hall of an ancient Egyptian storehouse, an empty wooden seat on a raised platform, a few poor sacks and worn goods laid on the floor before it, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y10",
+        "y11"
+      ],
+      "istem": "A clean white linen shirt folded carefully on a wooden chest in warm light, ancient Egypt, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y12"
+      ],
+      "istem": "A clean white linen shirt folded carefully on a wooden chest in warm light, ancient Egypt, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y13"
+      ],
+      "istem": "A clean white linen shirt folded carefully on a wooden chest in warm light, ancient Egypt, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y14"
+      ],
+      "istem": "A caravan of camels leaving the gates of an ancient Egyptian city at sunrise, wind blowing sand toward the far desert hills, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y15"
+      ],
+      "istem": "A caravan of camels leaving the gates of an ancient Egyptian city at sunrise, wind blowing sand toward the far desert hills, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y16"
+      ],
+      "istem": "A caravan of camels leaving the gates of an ancient Egyptian city at sunrise, wind blowing sand toward the far desert hills, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y17"
+      ],
+      "istem": "A caravan of camels leaving the gates of an ancient Egyptian city at sunrise, wind blowing sand toward the far desert hills, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y18"
+      ],
+      "istem": "A caravan of camels leaving the gates of an ancient Egyptian city at sunrise, wind blowing sand toward the far desert hills, no people, no faces, no human figures, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y19"
+      ],
+      "istem": "A night sky with eleven bright stars, the moon and the first light of the sun over the Nile valley, tents of a newly arrived family below, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y20"
+      ],
+      "istem": "A night sky with eleven bright stars, the moon and the first light of the sun over the Nile valley, tents of a newly arrived family below, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y21"
+      ],
+      "istem": "A night sky with eleven bright stars, the moon and the first light of the sun over the Nile valley, tents of a newly arrived family below, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y22",
+        "y23"
+      ],
+      "istem": "The door of the Kaaba in 7th century Mecca in soft morning light, plain dark cloth and stone, wide empty courtyard, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y24"
+      ],
+      "istem": "The door of the Kaaba in 7th century Mecca in soft morning light, plain dark cloth and stone, wide empty courtyard, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "y25"
+      ],
+      "istem": "The door of the Kaaba in 7th century Mecca in soft morning light, plain dark cloth and stone, wide empty courtyard, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y26"
+      ],
+      "istem": "An open tent facing a vast calm sunset over the Nile, a prayer rug laid out, peaceful closing mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y27"
+      ],
+      "istem": "An open tent facing a vast calm sunset over the Nile, a prayer rug laid out, peaceful closing mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y28"
+      ],
+      "istem": "An open tent facing a vast calm sunset over the Nile, a prayer rug laid out, peaceful closing mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y29"
+      ],
+      "istem": "An open tent facing a vast calm sunset over the Nile, a prayer rug laid out, peaceful closing mood, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

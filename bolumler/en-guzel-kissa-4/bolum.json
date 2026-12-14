@@ -1,0 +1,390 @@
+{
+  "baslik": "En Güzel Kıssa · 4. Bölüm: Unutulan rica",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Yûsuf suresi · 4/6",
+  "paylasim_metni": "Bir rica unutuldu; bir kralın rüyası onu yıllar sonra hatırlattı.",
+  "genlik": 1.5,
+  "sure_ust": 165,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "4. BÖLÜM  ·  4/6",
+  "yayin_zamani": "2026-12-19T19:00:00+03:00",
+  "etiketler": [
+    "yusufsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    12,
+    39
+  ],
+  "ayet_etiketi": "Yûsuf, 39",
+  "kaynak_satirlari": [
+    "Yûsuf 35-58",
+    "İbn Kesîr, Yûsuf 36, 42, 46, 50, 51",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "y1",
+      "metin": "Mısır kralı bir rüya gördü.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y2",
+      "metin": "Yedi zayıf inek, yedi semiz ineği yiyordu.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y3",
+      "metin": "Sarayın ileri gelenleri yorumlayamadı: \"Bunlar karmakarışık rüyalar.\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y4",
+      "metin": "O an sarayda bir genç, zindanda unuttuğu Yûsuf'u hatırladı.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y5",
+      "metin": "Yûsuf yıllardır zindandaydı. Biraz geriye gidelim.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y6",
+      "metin": "Yûsuf (a.s.) suçsuz yere zindana atılmıştı.",
+      "kaynak": "Yûsuf 35-58",
+      "ses_metni": "Yûsuf aleyhisselâm suçsuz yere zindana atılmıştı."
+    },
+    {
+      "id": "y7",
+      "metin": "Onunla birlikte iki genç de zindana girdi. İkisi de rüya görmüştü.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y8",
+      "metin": "Biri, \"Rüyamda şaraplık üzüm sıkıyordum\" dedi.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y9",
+      "metin": "Öteki, \"Başımda ekmek taşıyordum; kuşlar ondan yiyordu\" dedi.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y10",
+      "metin": "İkisi birden: \"Bize bunun yorumunu söyle. Seni iyi biri olarak görüyoruz.\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y11",
+      "metin": "Yûsuf (a.s.) yorumdan önce onlara Allah'ı anlattı:",
+      "kaynak": "Yûsuf 35-58",
+      "ses_metni": "Yûsuf yorumdan önce onlara Allah'ı anlattı:"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "y12",
+      "metin": "\"Ey zindan arkadaşlarım! Ayrı ayrı tanrılar mı daha iyi,",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y12b",
+      "metin": "yoksa her şeye hâkim tek Allah mı?\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y13",
+      "metin": "Sonra yorumladı: \"Biriniz efendisine yine şarap sunacak. Öteki ise asılacak.\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y14",
+      "metin": "Kurtulacak olan gence bir şey söyledi: \"Efendinin yanında beni an.\"",
+      "kaynak": "Yûsuf 35-58",
+      "arapca": "ٱذۡكُرۡنِي عِندَ رَبِّكَ"
+    },
+    {
+      "id": "y15",
+      "metin": "O genç kurtuldu, saraya döndü. Ama şeytan ona bu ricayı unutturdu.",
+      "kaynak": "İbn Kesîr, Yûsuf 36, 42, 46, 50, 51"
+    },
+    {
+      "id": "y16",
+      "metin": "Yûsuf (a.s.) yıllarca zindanda kaldı. Ta ki kral o rüyayı görene kadar.",
+      "kaynak": "Yûsuf 35-58",
+      "ses_metni": "Yûsuf yıllarca zindanda kaldı. Ta ki kral o rüyayı görene kadar."
+    },
+    {
+      "id": "y17",
+      "metin": "Kurtulan genç işte o an hatırladı. Zindana geldi: \"Yûsuf! Ey doğru sözlü!\"",
+      "kaynak": "Yûsuf 35-58",
+      "arapca": "يُوسُفُ أَيُّهَا ٱلصِّدِّيقُ"
+    },
+    {
+      "id": "y18",
+      "metin": "Yûsuf (a.s.) onu hiç azarlamadı. Rüyayı hemen yorumladı:",
+      "kaynak": "İbn Kesîr, Yûsuf 36, 42, 46, 50, 51",
+      "ses_metni": "Yûsuf onu hiç azarlamadı. Rüyayı hemen yorumladı:"
+    },
+    {
+      "id": "y19",
+      "metin": "\"Yedi yıl ekin ekeceksiniz. Yiyeceğiniz azı dışında, biçtiğinizi başağında saklayın.\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y20",
+      "metin": "\"Çünkü ardından yedi zor yıl gelecek.\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y21",
+      "metin": "Kral, \"Onu bana getirin!\" dedi. Elçi zindana geldi.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y22",
+      "metin": "Ama Yûsuf (a.s.) zindandan çıkmadı:",
+      "kaynak": "Yûsuf 35-58",
+      "ses_metni": "Ama Yûsuf zindandan çıkmadı:"
+    },
+    {
+      "id": "y23",
+      "metin": "\"Efendine dön. Ellerini kesen o kadınların durumunu sor.\"",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y24",
+      "metin": "Önce suçsuzluğu herkesçe bilinsin istiyordu.",
+      "kaynak": "İbn Kesîr, Yûsuf 36, 42, 46, 50, 51"
+    },
+    {
+      "id": "y25",
+      "metin": "Kral kadınları topladı. Vezirin hanımı gerçeği söyledi:",
+      "kaynak": "İbn Kesîr, Yûsuf 36, 42, 46, 50, 51"
+    },
+    {
+      "id": "y26",
+      "metin": "\"Şimdi gerçek ortaya çıktı. Onu kendime çağıran bendim. O doğru söylüyor.\"",
+      "kaynak": "Yûsuf 35-58",
+      "arapca": "ٱلۡـَٰٔنَ حَصۡحَصَ ٱلۡحَقُّ"
+    },
+    {
+      "id": "y27",
+      "metin": "Yûsuf (a.s.) zindandan çıktı. Kral ona güvendi; hazinelerin başına geçti.",
+      "kaynak": "Yûsuf 35-58",
+      "ses_metni": "Yûsuf zindandan çıktı. Kral ona güvendi; hazinelerin başına geçti."
+    },
+    {
+      "id": "y28",
+      "metin": "Sonra kıtlık geldi. Yûsuf'un kardeşleri yiyecek için Mısır yoluna düştü.",
+      "kaynak": "Yûsuf 35-58"
+    },
+    {
+      "id": "y29",
+      "metin": "Kuyuya attıkları kardeşlerini tanıyacaklar mıydı?",
+      "kaynaksiz": "köprü"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "y1",
+        "y2"
+      ],
+      "istem": "A royal bedchamber in ancient Egypt at night, an empty bed with linen sheets, moonlight through tall plain columns, uneasy mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y3"
+      ],
+      "istem": "A royal bedchamber in ancient Egypt at night, an empty bed with linen sheets, moonlight through tall plain columns, uneasy mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y4"
+      ],
+      "istem": "A royal bedchamber in ancient Egypt at night, an empty bed with linen sheets, moonlight through tall plain columns, uneasy mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y5",
+        "y6"
+      ],
+      "istem": "Seven thin cattle and seven fat cattle standing on the bank of the Nile at dawn, reeds and mist, dreamlike light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y7"
+      ],
+      "istem": "Seven thin cattle and seven fat cattle standing on the bank of the Nile at dawn, reeds and mist, dreamlike light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y8"
+      ],
+      "istem": "Seven thin cattle and seven fat cattle standing on the bank of the Nile at dawn, reeds and mist, dreamlike light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y9"
+      ],
+      "istem": "Seven thin cattle and seven fat cattle standing on the bank of the Nile at dawn, reeds and mist, dreamlike light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y10"
+      ],
+      "istem": "A dark stone prison cell in ancient Egypt, straw on the floor, a clay water jug, one beam of light from a small high window, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y11"
+      ],
+      "istem": "A dark stone prison cell in ancient Egypt, straw on the floor, a clay water jug, one beam of light from a small high window, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "y12",
+        "y12b"
+      ],
+      "istem": "A dark stone prison cell in ancient Egypt, straw on the floor, a clay water jug, one beam of light from a small high window, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y13"
+      ],
+      "istem": "A flat basket of bread on a stone ledge with birds pecking at it, and beside it a bunch of grapes and a cup, prison wall behind, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y14"
+      ],
+      "istem": "A flat basket of bread on a stone ledge with birds pecking at it, and beside it a bunch of grapes and a cup, prison wall behind, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y15"
+      ],
+      "istem": "A flat basket of bread on a stone ledge with birds pecking at it, and beside it a bunch of grapes and a cup, prison wall behind, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y16"
+      ],
+      "istem": "A flat basket of bread on a stone ledge with birds pecking at it, and beside it a bunch of grapes and a cup, prison wall behind, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y17"
+      ],
+      "istem": "A flat basket of bread on a stone ledge with birds pecking at it, and beside it a bunch of grapes and a cup, prison wall behind, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y18"
+      ],
+      "istem": "Seven green ears of wheat and seven dry withered ears side by side on a stone surface, soft light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y19"
+      ],
+      "istem": "Seven green ears of wheat and seven dry withered ears side by side on a stone surface, soft light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y20",
+        "y21"
+      ],
+      "istem": "Seven green ears of wheat and seven dry withered ears side by side on a stone surface, soft light, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y22",
+        "y23"
+      ],
+      "istem": "A heavy prison door standing open with bright daylight outside, the cell inside still in shadow, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y24"
+      ],
+      "istem": "A heavy prison door standing open with bright daylight outside, the cell inside still in shadow, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y25"
+      ],
+      "istem": "A heavy prison door standing open with bright daylight outside, the cell inside still in shadow, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y26"
+      ],
+      "istem": "Huge ancient Egyptian granaries filled with wheat, sacks and clay jars in long rows, golden light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y27"
+      ],
+      "istem": "Huge ancient Egyptian granaries filled with wheat, sacks and clay jars in long rows, golden light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y28"
+      ],
+      "istem": "Huge ancient Egyptian granaries filled with wheat, sacks and clay jars in long rows, golden light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y29"
+      ],
+      "istem": "Huge ancient Egyptian granaries filled with wheat, sacks and clay jars in long rows, golden light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "sola"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "baslik": "En Güzel Kıssa · 3. Bölüm: Kilitli kapılar",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Yûsuf suresi · 3/6",
+  "paylasim_metni": "Rahat bir evde yaşıyordu; «Zindan bana daha sevimli» dedi.",
+  "genlik": 1.5,
+  "sure_ust": 160,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "3. BÖLÜM  ·  3/6",
+  "yayin_zamani": "2026-12-18T19:00:00+03:00",
+  "etiketler": [
+    "yusufsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    12,
+    33
+  ],
+  "ayet_etiketi": "Yûsuf, 33",
+  "kaynak_satirlari": [
+    "Yûsuf 20-35",
+    "Kurtubî, Yûsuf 31",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "y1",
+      "metin": "Yûsuf (a.s.) Rabbine yalvarıyordu. Zindanı günaha tercih ediyordu.",
+      "kaynak": "Yûsuf 20-35",
+      "ses_metni": "Yûsuf aleyhisselâm Rabbine yalvarıyordu. Zindanı günaha tercih ediyordu."
+    },
+    {
+      "id": "y2",
+      "metin": "Oysa Mısır'ın en güçlü evlerinden birinde yaşıyordu.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y3",
+      "metin": "İnsan zindanı neden tercih eder? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y4",
+      "metin": "Yûsuf, ucuz bir fiyata, birkaç gümüş paraya satılmıştı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y5",
+      "metin": "Mısır'da onu, ülkenin veziri satın aldı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y6",
+      "metin": "Vezir, hanımına şöyle dedi:",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y7",
+      "metin": "\"Ona iyi bak. Belki bize faydası olur, belki evlat ediniriz.\"",
+      "kaynak": "Yûsuf 20-35",
+      "arapca": "أَكۡرِمِي مَثۡوَىٰهُ"
+    },
+    {
+      "id": "y8",
+      "metin": "Yûsuf o evde büyüdü. Allah ona bilgi ve anlayış verdi.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y9",
+      "metin": "Yıllar geçti. Asıl imtihan o evde başladı.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "y10",
+      "metin": "Evin hanımı, Yûsuf'u günaha çağırdı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y11",
+      "metin": "Kapıları sıkıca kilitledi. \"Haydi gel\" dedi.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y12",
+      "metin": "Yûsuf (a.s.) şöyle dedi: \"Allah'a sığınırım! Zalimler kurtuluşa eremez.\"",
+      "kaynak": "Yûsuf 20-35",
+      "arapca": "مَعَاذَ ٱللَّهِ",
+      "ses_metni": "Yûsuf şöyle dedi: \"Allah'a sığınırım! Zalimler kurtuluşa eremez.\""
+    },
+    {
+      "id": "y13",
+      "metin": "Rabbi ona bir işaret gösterdi. Kötülüğü ve çirkinliği ondan uzak tuttu.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y14",
+      "metin": "Çünkü o, Allah'ın seçkin kullarındandı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y15",
+      "metin": "Yûsuf kapıya koştu. Hanım arkasından gömleğini çekti; gömlek yırtıldı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y16",
+      "metin": "Kapıda vezirle karşılaştılar. Hanım onu suçladı; Yûsuf, \"Beni o çağırdı\" dedi.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y17",
+      "metin": "Hanımın ailesinden bir tanık konuştu: \"Gömlek arkadan yırtıldıysa, Yûsuf doğru söylüyor.\"",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y18",
+      "metin": "Vezir baktı. Gömlek arkadan yırtılmıştı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y19",
+      "metin": "Yûsuf suçsuzdu. Ama olay şehirde duyuldu.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y20",
+      "metin": "Şehirde bazı kadınlar hanımı ayıpladı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y21",
+      "metin": "Hanım onları evine çağırdı. Sofra kurdu, ellerine birer bıçak verdi.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y22",
+      "metin": "Kadınlar Yûsuf'u görünce şaşırdı; bıçaklar ellerini yaraladı. Dediler ki:",
+      "kaynak": "Kurtubî, Yûsuf 31"
+    },
+    {
+      "id": "y23",
+      "metin": "\"Hâşâ! Bu bir insan değil. Bu ancak değerli bir melek!\"",
+      "kaynak": "Yûsuf 20-35",
+      "arapca": "مَا هَٰذَا بَشَرًا"
+    },
+    {
+      "id": "y24",
+      "metin": "Hanım itiraf etti: \"Onu ben çağırdım, ama o kendini korudu.\"",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y25",
+      "metin": "Sonra tehdit etti: \"Dediğimi yapmazsa zindana atılacak.\"",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y26",
+      "metin": "İşte baştaki o dua, bu tehdidin ardından edildi:",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "y27",
+      "metin": "\"Rabbim! Zindan bana, bunların beni çağırdığı şeyden daha sevimli.\"",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y28",
+      "metin": "Rabbi duasını kabul etti. Onu o tuzaktan kurtardı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y29",
+      "metin": "Suçsuzluğu görülmüştü. Yine de bir süreliğine zindana atıldı.",
+      "kaynak": "Yûsuf 20-35"
+    },
+    {
+      "id": "y30",
+      "metin": "Peki o zindanda kiminle karşılaşacaktı?",
+      "kaynaksiz": "köprü"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "y1"
+      ],
+      "istem": "A high barred window in a thick stone wall with a single beam of light falling on an empty stone floor, ancient Egypt, quiet mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y2"
+      ],
+      "istem": "A high barred window in a thick stone wall with a single beam of light falling on an empty stone floor, ancient Egypt, quiet mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y3"
+      ],
+      "istem": "A high barred window in a thick stone wall with a single beam of light falling on an empty stone floor, ancient Egypt, quiet mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y4"
+      ],
+      "istem": "A high barred window in a thick stone wall with a single beam of light falling on an empty stone floor, ancient Egypt, quiet mood, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y5",
+        "y6"
+      ],
+      "istem": "A camel caravan entering an ancient Egyptian market town at midday, palm trees, mud-brick walls, bales and jars, no people, no faces, no human figures, no writing, no letters, no calligraphy, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y7"
+      ],
+      "istem": "A camel caravan entering an ancient Egyptian market town at midday, palm trees, mud-brick walls, bales and jars, no people, no faces, no human figures, no writing, no letters, no calligraphy, no hieroglyphs",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y8"
+      ],
+      "istem": "A camel caravan entering an ancient Egyptian market town at midday, palm trees, mud-brick walls, bales and jars, no people, no faces, no human figures, no writing, no letters, no calligraphy, no hieroglyphs",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y9",
+        "y10"
+      ],
+      "istem": "Courtyard of a wealthy ancient Egyptian house, plain stone columns, a pool with lotus flowers, linen curtains moving in the wind, warm afternoon light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y11"
+      ],
+      "istem": "Courtyard of a wealthy ancient Egyptian house, plain stone columns, a pool with lotus flowers, linen curtains moving in the wind, warm afternoon light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y12"
+      ],
+      "istem": "Courtyard of a wealthy ancient Egyptian house, plain stone columns, a pool with lotus flowers, linen curtains moving in the wind, warm afternoon light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y13"
+      ],
+      "istem": "Courtyard of a wealthy ancient Egyptian house, plain stone columns, a pool with lotus flowers, linen curtains moving in the wind, warm afternoon light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y14"
+      ],
+      "istem": "Courtyard of a wealthy ancient Egyptian house, plain stone columns, a pool with lotus flowers, linen curtains moving in the wind, warm afternoon light, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y15"
+      ],
+      "istem": "A row of heavy wooden doors with bronze bolts closed along a dim corridor of an ancient Egyptian house, one lamp burning, tense mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y16"
+      ],
+      "istem": "A row of heavy wooden doors with bronze bolts closed along a dim corridor of an ancient Egyptian house, one lamp burning, tense mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y17"
+      ],
+      "istem": "A row of heavy wooden doors with bronze bolts closed along a dim corridor of an ancient Egyptian house, one lamp burning, tense mood, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y18",
+        "y19"
+      ],
+      "istem": "A torn white linen garment lying on the stone floor near a heavy half-open wooden door, light pouring in from outside, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "y20"
+      ],
+      "istem": "A torn white linen garment lying on the stone floor near a heavy half-open wooden door, light pouring in from outside, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y21"
+      ],
+      "istem": "A torn white linen garment lying on the stone floor near a heavy half-open wooden door, light pouring in from outside, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y22"
+      ],
+      "istem": "A torn white linen garment lying on the stone floor near a heavy half-open wooden door, light pouring in from outside, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y23"
+      ],
+      "istem": "A torn white linen garment lying on the stone floor near a heavy half-open wooden door, light pouring in from outside, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "y24"
+      ],
+      "istem": "A low table in an ancient Egyptian hall set with fruit, cushions around it, small knives laid beside the plates, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "y25"
+      ],
+      "istem": "A low table in an ancient Egyptian hall set with fruit, cushions around it, small knives laid beside the plates, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y26"
+      ],
+      "istem": "A low table in an ancient Egyptian hall set with fruit, cushions around it, small knives laid beside the plates, no people, no faces, no human figures, no statues, no writing, no hieroglyphs",
+      "hareket": "saga"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "y27"
+      ],
+      "istem": "Stone steps descending into a dark prison under an ancient Egyptian building, an iron-bound door, a thin line of daylight, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "y28"
+      ],
+      "istem": "Stone steps descending into a dark prison under an ancient Egyptian building, an iron-bound door, a thin line of daylight, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "y29"
+      ],
+      "istem": "Stone steps descending into a dark prison under an ancient Egyptian building, an iron-bound door, a thin line of daylight, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "y30"
+      ],
+      "istem": "Stone steps descending into a dark prison under an ancient Egyptian building, an iron-bound door, a thin line of daylight, no people, no faces, no human figures, no writing, no letters",
+      "hareket": "yuksel"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}
