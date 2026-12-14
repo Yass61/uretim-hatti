@@ -117,7 +117,7 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
         sure = _sure(wav)
         # Bekçi (14.12.2026, En Güzel Kıssa 6: 290 sn): model bazen cümleyi uzatır, susar ya da tekrarlar.
         # Harf sayısına göre beklenenden çok uzun çıkan cümle yeniden üretilir; en kısa olan alınır.
-        ust = max(4.0, len(metin) / 7.0 + 2.0)
+        ust = max(4.0, len(metin) / 8.0 + 1.5)          # olağan hız 10-16 harf/sn (ölçüldü 14.12.2026)
         deneme = 1
         while sure > ust and deneme <= 2:
             print(f"[ses] {c['id']} {sure:.1f} sn (üst {ust:.1f}); yeniden üretiliyor ({deneme}/2)")
