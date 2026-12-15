@@ -26,20 +26,20 @@
   "kaynak_satirlari": [
     "Ahmed, Müsned (İbn Kesîr, Tebbet) · Beyhakî, Delâil",
     "İbn Sa'd, Tabakât · Tirmizî 3383 (hasen)",
-    "Rûhu'l-Beyân, Muhammed 19",
+    "Rûhu'l-Beyân, Muhammed 19 · Kurtubî, Muhammed 19 · Letâifü'l-İşârât",
     "Ayet metni: Tanzil · Meal: Elmalılı · Muhammed 19"
   ],
   "zikir_zemin": [
     {
       "bas": "s22",
       "bit": "son",
-      "seviye": 0.1
+      "seviye": 0.28
     }
   ],
   "cumleler": [
     {
       "id": "s1",
-      "metin": "Bir adam, panayırın kalabalığında yürüyordu.",
+      "metin": "Panayırın kalabalığında, genç ve mübarek bir zat yürüyordu.",
       "kaynak": "Beyhakî, Delâil"
     },
     {
@@ -66,12 +66,12 @@
     },
     {
       "id": "s5",
-      "metin": "Bu adam Peygamberimizdi (s.a.v.). Taş atan ise kendi amcası Ebû Leheb'di.",
+      "metin": "Bu zat, Peygamberimizdi (s.a.v.). Taş atan ise kendi amcası Ebû Leheb'di.",
       "kaynak": "İbn Sa'd, Tabakât",
       "vurgu": [
         "kendi amcası"
       ],
-      "ses_metni": "Bu adam Peygamberimizdi sallallâhu aleyhi ve sellem. Taş atan ise kendi amcası Ebû Leheb'di."
+      "ses_metni": "Bu zat, Peygamberimizdi sallallâhu aleyhi ve sellem. Taş atan ise kendi amcası Ebû Leheb'di."
     },
     {
       "id": "s6",
@@ -184,6 +184,23 @@
       "arapca": "فأثبت على ما أنت عليه"
     },
     {
+      "id": "s22a",
+      "metin": "Kurtubî de bir görüş aktarır: Buradaki \"bil\" emri, \"an, zikret\" demektir.",
+      "kaynak": "Kurtubî, Muhammed 19",
+      "vurgu": [
+        "an, zikret"
+      ],
+      "arapca": "فاذكر أن لا إله إلا الله"
+    },
+    {
+      "id": "s22b",
+      "metin": "Çünkü zikir, bilmekten doğar.",
+      "kaynak": "Kurtubî, Muhammed 19",
+      "vurgu": [
+        "bilmekten doğar"
+      ]
+    },
+    {
       "id": "s23",
       "metin": "Peygamberimiz de bu sözü \"zikrin en değerlisi\" diye anlattı.",
       "kaynak": "Tirmizî 3383 (hasen)",
@@ -198,6 +215,14 @@
       "kaynaksiz": "köprü",
       "vurgu": [
         "bu ayetle açılır"
+      ]
+    },
+    {
+      "id": "s24a",
+      "metin": "Yani: Bil ki Allah'tan başka ilah yoktur.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "Allah'tan başka ilah yoktur"
       ]
     },
     {
@@ -342,6 +367,14 @@
     },
     {
       "cumle": [
+        "s22a"
+      ],
+      "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s22b",
         "s23"
       ],
       "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
@@ -353,6 +386,13 @@
       ],
       "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
       "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s24a"
+      ],
+      "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
     },
     {
       "cumle": [
