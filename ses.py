@@ -229,6 +229,41 @@ def tilavet_ekle(anlatim: str, tilavet: str, bas: float, sure: float, cikti: str
     os.replace(gecici, cikti)
 
 
+ZIKIR_STIL = ("Alçak, derin ve sakin bir erkek sesiyle, bir zikir halkasındaymış gibi ağır ve ritmik tekrarla. "
+              "Şarkı söyleme, bağırma; her tekrarın arasında kısa bir nefes bırak. Arapçayı doğru telaffuz et.")
+
+
+def zikir_zemin_ekle(bolum: dict, ayar: dict, anlatim: str, zamanlar: dict, klasor: str, kapi: Kapi,
+                     motorlar: dict | None = None) -> None:
+    """bolum["zikir_zemin"] = [{"bas": <cümle id>, "bit": <cümle id | "son">, "metin": ..., "seviye": 0.1}]
+    Anlatımın altına, verilen aralıkta alçak sesle zikir döşer (Yasin 15.12.2026)."""
+    araliklar = bolum.get("zikir_zemin") or []
+    if not araliklar:
+        return
+    if motorlar is None:
+        from ses_provasi import MOTORLAR as motorlar
+    s = dict(ayar["ses"])
+    islev, _ = motorlar[s["motor"]]
+    toplam = _sure(anlatim)
+    for i, a in enumerate(araliklar):
+        metin = a.get("metin") or " ".join(["Lâ ilâhe illallah."] * 8)
+        aday = {**s, "stil": a.get("stil") or ZIKIR_STIL}
+        girdi = {"motor": s["motor"], "ses": s["ses"], "stil": aday["stil"], "metin": metin, "zikir": 1}
+        ham = kapi.cagir("ses", girdi, "mp3", 0.0, lambda: islev(metin, aday))
+        bas = zamanlar[a["bas"]][0] if a.get("bas") in zamanlar else float(a.get("bas_sn", 0))
+        bit = toplam if a.get("bit", "son") == "son" else zamanlar[a["bit"]][1]
+        sure = max(bit - bas, 1.0)
+        sev = float(a.get("seviye", 0.10))
+        f = (f"[1:a]aresample=48000,aloop=loop=-1:size=2e9,atrim=0:{sure:.3f},highpass=f=90,lowpass=f=3200,"
+             f"aecho=0.8:0.6:60:0.25,volume={sev},afade=t=in:d=2.0,afade=t=out:st={max(sure - 2.5, 0):.3f}:d=2.5,"
+             f"adelay={int(bas * 1000)}:all=1[z];[0:a][z]amix=inputs=2:normalize=0:duration=first[a]")
+        gecici = anlatim + f".z{i}.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", anlatim, "-i", ham,
+                        "-filter_complex", f, "-map", "[a]", gecici], check=True)
+        os.replace(gecici, anlatim)
+        print(f"[ses] zikir zemini {bas:.1f}-{bit:.1f} sn, seviye {sev}")
+
+
 if __name__ == "__main__":
     import sys
 

@@ -1,0 +1,369 @@
+{
+  "baslik": "Taşların arasında bir söz",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Zülmecâz panayırı · Muhammed 19",
+  "paylasim_metni": "Amcası arkasından taş atıyordu. O ise tek bir cümleyi söylemeyi hiç bırakmadı.",
+  "genlik": 1.5,
+  "sure_ust": 160,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "tevhid",
+    "zikir",
+    "siyer",
+    "laillaheillallah",
+    "zaviye"
+  ],
+  "ayet": [
+    47,
+    19
+  ],
+  "ayet_etiketi": "Muhammed, 19",
+  "kaynak_satirlari": [
+    "Ahmed, Müsned (İbn Kesîr, Tebbet) · Beyhakî, Delâil",
+    "İbn Sa'd, Tabakât · Tirmizî 3383 (hasen)",
+    "Rûhu'l-Beyân, Muhammed 19",
+    "Ayet metni: Tanzil · Meal: Elmalılı · Muhammed 19"
+  ],
+  "zikir_zemin": [
+    {
+      "bas": "s22",
+      "bit": "son",
+      "seviye": 0.1
+    }
+  ],
+  "cumleler": [
+    {
+      "id": "s1",
+      "metin": "Bir adam, panayırın kalabalığında yürüyordu.",
+      "kaynak": "Beyhakî, Delâil"
+    },
+    {
+      "id": "s2",
+      "metin": "Arkasından biri ona taş atıyordu; topukları kanamıştı.",
+      "kaynak": "İbn Sa'd, Tabakât",
+      "vurgu": [
+        "topukları kanamıştı"
+      ]
+    },
+    {
+      "id": "s3",
+      "metin": "Ama o durmadan aynı cümleyi söylüyordu:",
+      "kaynak": "Ahmed, Müsned"
+    },
+    {
+      "id": "s4",
+      "metin": "\"Ey insanlar! Lâ ilâhe illallah deyin, kurtuluşa erersiniz.\"",
+      "kaynak": "Ahmed, Müsned",
+      "vurgu": [
+        "kurtuluşa erersiniz"
+      ],
+      "arapca": "يَا أَيُّهَا النَّاسُ قُولُوا لَا إِلَهَ إِلَّا اللَّهُ تُفْلِحُوا"
+    },
+    {
+      "id": "s5",
+      "metin": "Bu adam Peygamberimizdi (s.a.v.). Taş atan ise kendi amcası Ebû Leheb'di.",
+      "kaynak": "İbn Sa'd, Tabakât",
+      "vurgu": [
+        "kendi amcası"
+      ],
+      "ses_metni": "Bu adam Peygamberimizdi sallallâhu aleyhi ve sellem. Taş atan ise kendi amcası Ebû Leheb'di."
+    },
+    {
+      "id": "s6",
+      "metin": "Peygamberimiz, Mekke'de üç yıl gizlice davet etmişti.",
+      "kaynak": "İbn Sa'd, Tabakât"
+    },
+    {
+      "id": "s7",
+      "metin": "Sonra on yıl boyunca her hac mevsiminde panayırları dolaştı.",
+      "kaynak": "İbn Sa'd, Tabakât",
+      "vurgu": [
+        "on yıl boyunca"
+      ]
+    },
+    {
+      "id": "s8",
+      "metin": "Ukâz'da, Mecenne'de, Zülmecâz'da kabileleri çadır çadır gezdi.",
+      "kaynak": "İbn Sa'd, Tabakât"
+    },
+    {
+      "id": "s9",
+      "metin": "Ona destek olacak kimseyi bulamıyordu.",
+      "kaynak": "İbn Sa'd, Tabakât"
+    },
+    {
+      "id": "s10",
+      "metin": "O gün Zülmecâz'da, ailesi için su taşıyan bir genç onu izliyordu.",
+      "kaynak": "Ahmed, Müsned"
+    },
+    {
+      "id": "s11",
+      "metin": "Adı Rebîa bin Abbâd'dı (r.a.). O gün henüz Müslüman değildi.",
+      "kaynak": "Ahmed, Müsned",
+      "ses_metni": "Adı Rebîa bin Abbâd'dı radıyallâhu anh. O gün henüz Müslüman değildi."
+    },
+    {
+      "id": "s12",
+      "metin": "Yıllar sonra o günü şöyle anlattı:",
+      "kaynak": "Ahmed, Müsned"
+    },
+    {
+      "id": "s13",
+      "metin": "\"İnsanlar etrafına toplanmıştı. Arkasından biri 'O yalancıdır' diyordu.\"",
+      "kaynak": "Ahmed, Müsned"
+    },
+    {
+      "id": "s14",
+      "metin": "\"O adamın kim olduğunu sordum. 'Amcası Ebû Leheb' dediler.\"",
+      "kaynak": "Ahmed, Müsned",
+      "vurgu": [
+        "Amcası Ebû Leheb"
+      ]
+    },
+    {
+      "id": "s15",
+      "metin": "Aynı sahneyi Târık bin Abdullah (r.a.) da görmüştü.",
+      "kaynak": "İbn Sa'd, Tabakât",
+      "ses_metni": "Aynı sahneyi Târık bin Abdullah radıyallâhu anh da görmüştü."
+    },
+    {
+      "id": "s16",
+      "metin": "O da kırmızı çizgili bir cübbeyi ve kanayan topukları hatırladı.",
+      "kaynak": "İbn Sa'd, Tabakât",
+      "vurgu": [
+        "kırmızı çizgili bir cübbe"
+      ]
+    },
+    {
+      "id": "s17",
+      "metin": "Peki taşlara rağmen bu cümleyi neden hiç bırakmadı?",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "neden hiç bırakmadı?"
+      ]
+    },
+    {
+      "id": "s18",
+      "metin": "Kur'an, bu sözü bir emirle anlatır:",
+      "kaynak": "Muhammed 19"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "s19",
+      "metin": "\"Bil ki Allah'tan başka ilah yoktur. Kendi günahın ve müminler için bağışlanma dile.\"",
+      "kaynak": "Meal: Elmalılı"
+    },
+    {
+      "id": "s20",
+      "metin": "Osmanlı âlimi Bursevî, bu ayette bir incelik görür:",
+      "kaynak": "Rûhu'l-Beyân, Muhammed 19"
+    },
+    {
+      "id": "s21",
+      "metin": "Peygamberimiz bunu zaten biliyordu. Ama Allah ona yine \"bil\" dedi.",
+      "kaynak": "Rûhu'l-Beyân, Muhammed 19",
+      "vurgu": [
+        "yine \"bil\" dedi"
+      ]
+    },
+    {
+      "id": "s22",
+      "metin": "Yani: Bu bilginin üzerinde sabit dur, gereğiyle yaşa.",
+      "kaynak": "Rûhu'l-Beyân, Muhammed 19",
+      "vurgu": [
+        "sabit dur"
+      ],
+      "arapca": "فأثبت على ما أنت عليه"
+    },
+    {
+      "id": "s23",
+      "metin": "Peygamberimiz de bu sözü \"zikrin en değerlisi\" diye anlattı.",
+      "kaynak": "Tirmizî 3383 (hasen)",
+      "vurgu": [
+        "zikrin en değerlisi"
+      ],
+      "arapca": "أَفْضَلُ الذِّكْرِ لَا إِلَهَ إِلَّا اللَّهُ"
+    },
+    {
+      "id": "s24",
+      "metin": "Bugün zikir meclisleri de çoğu zaman bu ayetle açılır: \"Fa'lem ennehû lâ ilâhe illallah.\"",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bu ayetle açılır"
+      ]
+    },
+    {
+      "id": "s25",
+      "metin": "Bir zamanlar taşların arasında söylenen söz, bugün bir halkanın ilk cümlesidir.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bir halkanın ilk cümlesi"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "s1"
+      ],
+      "istem": "A busy 7th century Arabian desert fair at Dhul-Majaz near Mecca, rows of goat-hair tents and canopies, camels and goods, dust in golden afternoon light, seen from a distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s2"
+      ],
+      "istem": "A few rough stones lying on trampled sand, a single dark drop beside them, low golden light, quiet heavy mood, ancient Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s3",
+        "s4"
+      ],
+      "istem": "Close view of a dusty path between market tents at an ancient Arabian fair, scattered small stones on the ground, footprints, long shadows, tense mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s5"
+      ],
+      "istem": "A busy 7th century Arabian desert fair at Dhul-Majaz near Mecca, rows of goat-hair tents and canopies, camels and goods, dust in golden afternoon light, seen from a distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s6"
+      ],
+      "istem": "The rocky valleys around ancient Mecca at dusk, a winding path through the hills, first stars appearing, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s7",
+        "s8"
+      ],
+      "istem": "A busy 7th century Arabian desert fair at Dhul-Majaz near Mecca, rows of goat-hair tents and canopies, camels and goods, dust in golden afternoon light, seen from a distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "s9"
+      ],
+      "istem": "The rocky valleys around ancient Mecca at dusk, a winding path through the hills, first stars appearing, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s10"
+      ],
+      "istem": "A leather water skin leaning against a stone well at an ancient Arabian fair, water dripping, morning light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s11"
+      ],
+      "istem": "A leather water skin leaning against a stone well at an ancient Arabian fair, water dripping, morning light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s12",
+        "s13"
+      ],
+      "istem": "Close view of a dusty path between market tents at an ancient Arabian fair, scattered small stones on the ground, footprints, long shadows, tense mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s14"
+      ],
+      "istem": "A busy 7th century Arabian desert fair at Dhul-Majaz near Mecca, rows of goat-hair tents and canopies, camels and goods, dust in golden afternoon light, seen from a distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s15",
+        "s16"
+      ],
+      "istem": "A red-striped woolen cloak of ancient Arabian style draped over a wooden tent pole in the wind, dust and soft afternoon light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s17"
+      ],
+      "istem": "A few rough stones lying on trampled sand, a single dark drop beside them, low golden light, quiet heavy mood, ancient Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s18"
+      ],
+      "istem": "A small oil lamp glowing on a low wooden reading stand in a quiet dark room, soft warm light, serene mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "s19"
+      ],
+      "istem": "A small oil lamp glowing on a low wooden reading stand in a quiet dark room, soft warm light, serene mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "s20",
+        "s21"
+      ],
+      "istem": "A small oil lamp glowing on a low wooden reading stand in a quiet dark room, soft warm light, serene mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s22"
+      ],
+      "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s23"
+      ],
+      "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s24"
+      ],
+      "istem": "A circle of sheepskin prayer rugs arranged in a quiet old dervish lodge at night, candles and oil lamps between them, warm light, wooden ceiling, serene and devotional mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s25"
+      ],
+      "istem": "A busy 7th century Arabian desert fair at Dhul-Majaz near Mecca, rows of goat-hair tents and canopies, camels and goods, dust in golden afternoon light, seen from a distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

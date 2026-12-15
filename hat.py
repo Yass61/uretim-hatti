@@ -137,6 +137,8 @@ class Hat:
         if tyol and os.path.exists(tyol) and "tilavet" in s["zamanlar"]:
             bas, bit = s["zamanlar"]["tilavet"]
             ses_uretimi.tilavet_ekle(s["dosya"], tyol, bas, bit - bas, s["dosya"])
+        ses_uretimi.zikir_zemin_ekle(self.bolum, self.ayar, s["dosya"], s["zamanlar"],
+                                     os.path.join(self.cikti, "ses"), self.kapi)
         self.bolum["ses"] = {**s, "dosya": os.path.relpath(s["dosya"], self.klasor)}
         self._adim("ses", "üretildi", motor=s["motor"], sure=round(max(b for _, b in s["zamanlar"].values()), 1))
 
