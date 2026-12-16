@@ -27,7 +27,7 @@
   "ayet_etiketi": "Kehf, 65",
   "kaynak_satirlari": [
     "Kehf 60-70",
-    "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+    "Buhârî 4725, 122, 3402",
     "Kuşeyrî, Letâif, Kehf 65-69",
     "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
   ],
@@ -35,18 +35,18 @@
     {
       "id": "k1",
       "metin": "Sepetteki balık çırpındı. Sepetten çıkıp denize düştü.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k2",
       "metin": "Mûsâ (a.s.) uyanınca, genç yardımcısı bunu ona söylemeyi unuttu.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Mûsâ aleyhisselâm uyanınca, genç yardımcısı bunu ona söylemeyi unuttu."
     },
     {
       "id": "k3",
       "metin": "Oysa balık bir işaretti. Aradıkları kişi tam oradaydı.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k4",
@@ -56,57 +56,57 @@
     {
       "id": "k5",
       "metin": "Mûsâ (a.s.), İsrâiloğulları'na gönderilmiş büyük bir peygamberdi.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Mûsâ, İsrâiloğulları'na gönderilmiş büyük bir peygamberdi."
     },
     {
       "id": "k6",
       "metin": "Peygamberimiz (s.a.v.) onun hikâyesini şöyle anlatır:",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Peygamberimiz sallallâhu aleyhi ve sellem onun hikâyesini şöyle anlatır:"
     },
     {
       "id": "k7",
       "metin": "Mûsâ (a.s.) bir gün halkına konuşuyordu. Ona şu soruldu:",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Mûsâ bir gün halkına konuşuyordu. Ona şu soruldu:"
     },
     {
       "id": "k8",
       "metin": "\"İnsanların en bilgilisi kim?\"",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k9",
       "metin": "Mûsâ (a.s.), \"Benim\" dedi. \"En iyisini Allah bilir\" dememişti.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Mûsâ, \"Benim\" dedi. \"En iyisini Allah bilir\" dememişti."
     },
     {
       "id": "k10",
       "metin": "Allah ona şunu bildirdi:",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k11",
       "metin": "\"İki denizin birleştiği yerde bir kulum var. O senden bilgili.\"",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k12",
       "metin": "Mûsâ (a.s.) sordu: \"Rabbim, ona nasıl ulaşırım?\"",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Mûsâ sordu: \"Rabbim, ona nasıl ulaşırım?\""
     },
     {
       "id": "k13",
       "metin": "Allah buyurdu: \"Yanına bir balık al. Balığı kaybettiğin yerde onu bulursun.\"",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k14",
       "metin": "Mûsâ (a.s.) genç yardımcısıyla yola çıktı. Kararlıydı:",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Mûsâ genç yardımcısıyla yola çıktı. Kararlıydı:"
     },
     {
@@ -117,12 +117,12 @@
     {
       "id": "k16",
       "metin": "Bir kayanın yanında uyudular. Balık işte orada denize gitti.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k17",
       "metin": "Yola devam ettiler. Ertesi gün Mûsâ (a.s.) yemek istedi.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Yola devam ettiler. Ertesi gün Mûsâ yemek istedi."
     },
     {
@@ -145,12 +145,12 @@
     {
       "id": "k21",
       "metin": "İzlerini takip ederek kayaya geri döndüler.",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k22",
       "metin": "Orada örtüsüne sarınmış biri vardı. Allah onu şöyle tanıtır:",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "tilavet",
@@ -164,7 +164,7 @@
     {
       "id": "k24",
       "metin": "Peygamberimiz bu kulun adını da bildirir: Hızır (a.s.).",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "kaynak": "Buhârî 4725, 122, 3402",
       "ses_metni": "Peygamberimiz bu kulun adını da bildirir: Hızır aleyhisselâm."
     },
     {
@@ -183,12 +183,12 @@
     {
       "id": "k27",
       "metin": "\"Bende, Allah'ın öğrettiği ve senin bilmediğin bir bilgi var.\"",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k28",
       "metin": "\"Sende de Allah'ın öğrettiği ve benim bilmediğim bir bilgi var.\"",
-      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+      "kaynak": "Buhârî 4725, 122, 3402"
     },
     {
       "id": "k29",
