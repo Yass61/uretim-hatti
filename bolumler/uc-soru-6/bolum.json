@@ -1,0 +1,416 @@
+{
+  "baslik": "Üç Soru · 6. Bölüm: Doğuya ve batıya ulaşan adam",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kehf suresi · 6/6",
+  "paylasim_metni": "Ona ücret teklif ettiler. Almadı; demirden bir set yaptı ve bitirince şunu söyledi.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "6. BÖLÜM  ·  6/6",
+  "yayin_zamani": "2026-12-27T19:00:00+03:00",
+  "etiketler": [
+    "kehfsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    18,
+    98
+  ],
+  "ayet_etiketi": "Kehf, 98",
+  "kaynak_satirlari": [
+    "Kehf 83-98, 109",
+    "İbn Kesîr, Kehf 84, 86, 90, 93, 95",
+    "Kuşeyrî, Letâif, Kehf 94",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "k1",
+      "metin": "\"Sana bir ücret verelim mi? Aramıza bir set yapar mısın?\" dediler.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k2",
+      "metin": "Karşılarındaki adam, yeryüzünün batısına ve doğusuna ulaşmıştı.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k3",
+      "metin": "Ücreti almadı. Seti yine de yaptı.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k4",
+      "metin": "Kimdi bu adam? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "k5",
+      "metin": "Rivayete göre Mekkeliler Peygamberimize (s.a.v.) üç soru sormuştu. Biri bu adamdı.",
+      "kaynak": "Kehf 83-98, 109",
+      "ses_metni": "Rivayete göre Mekkeliler Peygamberimize sallallâhu aleyhi ve sellem üç soru sormuştu. Biri bu adamdı."
+    },
+    {
+      "id": "k6",
+      "metin": "Allah, Peygamberine şöyle buyurur: \"Sana Zülkarneyn'i soruyorlar.\"",
+      "kaynak": "Kehf 83-98, 109",
+      "arapca": "وَيَسۡـَٔلُونَكَ عَن ذِي ٱلۡقَرۡنَيۡنِ"
+    },
+    {
+      "id": "k7",
+      "metin": "\"De ki: Size ondan bir haber okuyacağım.\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k8",
+      "metin": "Kur'an onun kim olduğunu söylemez. Ne yaptığını anlatır.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k9",
+      "metin": "Allah ona yeryüzünde güç vermiş, her işin yolunu öğretmişti.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k10",
+      "metin": "Önce batıya gitti; karanın bittiği yere kadar.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k11",
+      "metin": "Güneş, ona kara balçıklı bir suda batıyor gibi göründü.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k12",
+      "metin": "Orada bir halk buldu. Allah, kararı ona bıraktı: ceza ya da iyilik.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k13",
+      "metin": "Zülkarneyn, \"Zulmedeni cezalandıracağız\" dedi.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k14",
+      "metin": "\"Sonra Rabbine döndürülür. O da ona çetin bir azap eder.\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k15",
+      "metin": "\"İnanıp iyi iş yapana ise en güzel karşılık var.\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k16",
+      "metin": "Sonra doğuya, güneşin doğduğu en uç yere gitti.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k17",
+      "metin": "Oradaki halkın güneşe karşı hiçbir siperi yoktu.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k18",
+      "metin": "Üçüncü yolu onu iki dağın arasına götürdü.",
+      "kaynak": "İbn Kesîr, Kehf 84, 86, 90, 93, 95"
+    },
+    {
+      "id": "k19",
+      "metin": "Oradaki halk, söyleneni güçlükle anlıyordu. Yine de dertlerini anlattılar:",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k20",
+      "metin": "\"Ye'cûc ve Me'cûc bu yerde bozgunculuk yapıyor.\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k21",
+      "metin": "\"Sana bir ücret verelim mi? Onlarla aramıza bir set yapar mısın?\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k22",
+      "metin": "Zülkarneyn, \"Rabbimin bana verdiği daha hayırlı\" dedi.",
+      "kaynak": "Kehf 83-98, 109",
+      "arapca": "مَا مَكَّنِّي فِيهِ رَبِّي خَيۡرࣱ"
+    },
+    {
+      "id": "k23",
+      "metin": "\"Siz bana gücünüzle yardım edin. Bana demir kütleleri getirin.\"",
+      "kaynak": "Kehf 83-98, 109",
+      "arapca": "ءَاتُونِي زُبَرَ ٱلۡحَدِيدِ"
+    },
+    {
+      "id": "k24",
+      "metin": "Demir iki dağın arasını doldurunca \"Körükleyin\" dedi.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k25",
+      "metin": "Demir kor hâline gelince, \"Erimiş bakır getirin, üzerine dökeyim\" dedi.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k26",
+      "metin": "Ye'cûc ve Me'cûc artık o seti ne aşabildi ne delebildi.",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k27",
+      "metin": "Böyle bir işi bitiren Zülkarneyn ne dedi?",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "k28",
+      "metin": "\"Bu, Rabbimin bir rahmetidir. Rabbimin vaadi gelince onu yerle bir eder. O vaat gerçektir.\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k29",
+      "metin": "Gençleri de bu adamı da bildiren Allah'tı. Surenin sonunda Peygamberine şöyle buyurur:",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k30",
+      "metin": "\"De ki: Rabbimin sözlerini yazmak için denizler mürekkep olsa,\"",
+      "kaynak": "Kehf 83-98, 109"
+    },
+    {
+      "id": "k30b",
+      "metin": "\"sözler bitmeden denizler tükenirdi. Bir o kadarını daha katsak bile.\"",
+      "kaynak": "Kehf 83-98, 109"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "k1"
+      ],
+      "istem": "A narrow pass between two towering dark mountains at dawn, mist in the gap, a rough stony road leading into it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k2"
+      ],
+      "istem": "A narrow pass between two towering dark mountains at dawn, mist in the gap, a rough stony road leading into it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k3",
+        "k4"
+      ],
+      "istem": "A narrow pass between two towering dark mountains at dawn, mist in the gap, a rough stony road leading into it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k5"
+      ],
+      "istem": "A narrow pass between two towering dark mountains at dawn, mist in the gap, a rough stony road leading into it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k6"
+      ],
+      "istem": "A narrow pass between two towering dark mountains at dawn, mist in the gap, a rough stony road leading into it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k7"
+      ],
+      "istem": "A vast ocean shore at sunset, the sun sinking into dark muddy water on the horizon, heavy clouds, wet black sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k8"
+      ],
+      "istem": "A vast ocean shore at sunset, the sun sinking into dark muddy water on the horizon, heavy clouds, wet black sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k9"
+      ],
+      "istem": "A vast ocean shore at sunset, the sun sinking into dark muddy water on the horizon, heavy clouds, wet black sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k10"
+      ],
+      "istem": "A vast ocean shore at sunset, the sun sinking into dark muddy water on the horizon, heavy clouds, wet black sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k11"
+      ],
+      "istem": "A vast ocean shore at sunset, the sun sinking into dark muddy water on the horizon, heavy clouds, wet black sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k12"
+      ],
+      "istem": "A bare open plain at sunrise with no trees or buildings, harsh golden light flooding flat cracked earth to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k13"
+      ],
+      "istem": "A bare open plain at sunrise with no trees or buildings, harsh golden light flooding flat cracked earth to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k14"
+      ],
+      "istem": "A bare open plain at sunrise with no trees or buildings, harsh golden light flooding flat cracked earth to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k15"
+      ],
+      "istem": "A bare open plain at sunrise with no trees or buildings, harsh golden light flooding flat cracked earth to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k16"
+      ],
+      "istem": "A bare open plain at sunrise with no trees or buildings, harsh golden light flooding flat cracked earth to the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k17"
+      ],
+      "istem": "Great stacks of rough iron blocks piled between two mountain walls, large leather bellows and glowing forge fires at their base, sparks rising, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k18"
+      ],
+      "istem": "Great stacks of rough iron blocks piled between two mountain walls, large leather bellows and glowing forge fires at their base, sparks rising, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k19"
+      ],
+      "istem": "Great stacks of rough iron blocks piled between two mountain walls, large leather bellows and glowing forge fires at their base, sparks rising, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k20"
+      ],
+      "istem": "Great stacks of rough iron blocks piled between two mountain walls, large leather bellows and glowing forge fires at their base, sparks rising, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k21"
+      ],
+      "istem": "Great stacks of rough iron blocks piled between two mountain walls, large leather bellows and glowing forge fires at their base, sparks rising, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k22"
+      ],
+      "istem": "Molten copper pouring from a huge clay crucible over a red-hot iron barrier wedged between two cliffs, intense glow and smoke, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k23"
+      ],
+      "istem": "Molten copper pouring from a huge clay crucible over a red-hot iron barrier wedged between two cliffs, intense glow and smoke, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k24"
+      ],
+      "istem": "Molten copper pouring from a huge clay crucible over a red-hot iron barrier wedged between two cliffs, intense glow and smoke, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k25"
+      ],
+      "istem": "Molten copper pouring from a huge clay crucible over a red-hot iron barrier wedged between two cliffs, intense glow and smoke, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k26"
+      ],
+      "istem": "Molten copper pouring from a huge clay crucible over a red-hot iron barrier wedged between two cliffs, intense glow and smoke, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k27"
+      ],
+      "istem": "A calm wide sea at dawn with a reed pen resting on a smooth stone at the water's edge, endless horizon, serene mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "k28"
+      ],
+      "istem": "A calm wide sea at dawn with a reed pen resting on a smooth stone at the water's edge, endless horizon, serene mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k29"
+      ],
+      "istem": "A calm wide sea at dawn with a reed pen resting on a smooth stone at the water's edge, endless horizon, serene mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k30",
+        "k30b"
+      ],
+      "istem": "A narrow pass between two towering dark mountains at dawn, mist in the gap, a rough stony road leading into it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

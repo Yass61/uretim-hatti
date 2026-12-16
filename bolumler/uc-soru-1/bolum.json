@@ -1,0 +1,402 @@
+{
+  "baslik": "Üç Soru · 1. Bölüm: \"Yarın söylerim\"",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kehf suresi · 1/6",
+  "paylasim_metni": "Üç soru soruldu. Cevap «yarın» diye beklendi; günlerce gelmedi.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "1. BÖLÜM  ·  1/6",
+  "yayin_zamani": "2026-12-22T19:00:00+03:00",
+  "etiketler": [
+    "kehfsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    18,
+    24
+  ],
+  "ayet_etiketi": "Kehf, 24",
+  "kaynak_satirlari": [
+    "Kehf 23-24",
+    "İsrâ 85",
+    "Buhârî 125, 4721",
+    "İbn Hişâm, Sîre (İbn İshâk rivayeti)",
+    "İbn Kesîr, Kehf suresi girişi ve 18:23",
+    "Vâhidî, Esbâbü'n-Nüzûl",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "k1",
+      "metin": "Rivayete göre soruları Mekkeliler sordu. Ama soruları onlar bulmamıştı.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k2",
+      "metin": "Üç soruydu. Peygamberimiz (s.a.v.) cevap için \"yarın\" demişti.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23",
+      "ses_metni": "Üç soruydu. Peygamberimiz sallallâhu aleyhi ve sellem cevap için \"yarın\" demişti."
+    },
+    {
+      "id": "k3",
+      "metin": "Ama yarın cevap gelmedi. Ondan sonraki gün de.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k4",
+      "metin": "Neden mi? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "k5",
+      "metin": "Peygamberimiz Mekke'de insanları tek Allah'a çağırıyordu.",
+      "kaynak": "Kehf 23-24"
+    },
+    {
+      "id": "k6",
+      "metin": "Şehrin halkı Kureyş'in ileri gelenleri ona inanmıyordu.",
+      "kaynak": "Kehf 23-24"
+    },
+    {
+      "id": "k7",
+      "metin": "Rivayet edilir ki Kureyş, Medine'ye iki elçi gönderdi.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k8",
+      "metin": "Orada Yahudi âlimleri vardı. Kureyş'e göre peygamberleri en iyi onlar bilirdi.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k9",
+      "metin": "Elçiler bu âlimlere Peygamberimizi anlattı ve fikirlerini sordu.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k10",
+      "metin": "Âlimler şöyle dedi: \"Ona üç şey sorun.\"",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k11",
+      "metin": "\"Cevap verirse gerçek peygamberdir. Veremezse söz uyduran biridir.\"",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k12",
+      "metin": "\"Bir: Çok eski zamanda kaybolan gençlerin başına ne geldi?\"",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k13",
+      "metin": "\"İki: Dünyanın doğusuna ve batısına ulaşan adamın hikâyesi nedir?\"",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k14",
+      "metin": "\"Üç: Ruh nedir?\"",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k15",
+      "metin": "Elçiler Mekke'ye döndü. Kureyş bu üç soruyu Peygamberimize sordu.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k16",
+      "metin": "Rivayete göre Peygamberimiz, \"Size yarın haber veririm\" dedi.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k17",
+      "metin": "\"Allah dilerse\" kaydını o an eklememişti; Allah ona bunun edebini öğretecekti.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k18",
+      "metin": "Ertesi gün vahiy gelmedi. Vahiy, Allah'ın peygamberine bildirdiği sözdür.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k19",
+      "metin": "Rivayete göre on beş gece böyle geçti.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k20",
+      "metin": "Mekkeliler söylenmeye başladı: \"Bize yarın demişti. Bugün on beşinci gün.\"",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k21",
+      "metin": "Vahyin gecikmesi Peygamberimizi üzdü. Mekkelilerin sözleri ona ağır geldi.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k22",
+      "metin": "Sonra melek Cebrâil (a.s.) geldi. Kehf suresini getirdi.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23",
+      "ses_metni": "Sonra melek Cebrâil aleyhisselâm geldi. Kehf suresini getirdi."
+    },
+    {
+      "id": "k23",
+      "metin": "O surede Allah, Peygamberine şöyle buyurur:",
+      "kaynak": "Kehf 23-24",
+      "arapca": "وَلَا تَقُولَنَّ لِشَاْيۡءٍ إِنِّي فَاعِلࣱ ذَٰلِكَ غَدًا"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "k24",
+      "metin": "\"Hiçbir şey için 'Bunu yarın yapacağım' deme. 'Allah dilerse' de.\"",
+      "kaynak": "Kehf 23-24",
+      "arapca": "إِلَّآ أَن يَشَآءَ ٱللَّهُ"
+    },
+    {
+      "id": "k25",
+      "metin": "Âlimlere göre Allah, burada Peygamberine bir edep öğretiyordu.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k26",
+      "metin": "Sure, o gençleri ve o adamı da anlatıyordu.",
+      "kaynak": "İbn Kesîr, Kehf suresi girişi ve 18:23"
+    },
+    {
+      "id": "k27",
+      "metin": "Ruh sorusunun cevabı ise İsrâ suresindedir. Allah şöyle buyurur:",
+      "kaynak": "İsrâ 85"
+    },
+    {
+      "id": "k28",
+      "metin": "\"De ki: Ruh, Rabbimin emrindendir. Size pek az bilgi verildi.\"",
+      "kaynak": "İsrâ 85",
+      "arapca": "قُلِ ٱلرُّوحُ مِنۡ أَمۡرِ رَبِّي"
+    },
+    {
+      "id": "k30",
+      "metin": "İlk cevap, mağaraya sığınan gençlerle başlar. Onlar kimden kaçıyordu?",
+      "kaynak": "Kehf 23-24"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "k1"
+      ],
+      "istem": "A stone courtyard in 7th century Mecca at dusk, empty woven mats arranged in a circle, long shadows, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k2"
+      ],
+      "istem": "A stone courtyard in 7th century Mecca at dusk, empty woven mats arranged in a circle, long shadows, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k3",
+        "k4"
+      ],
+      "istem": "A stone courtyard in 7th century Mecca at dusk, empty woven mats arranged in a circle, long shadows, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k5"
+      ],
+      "istem": "A stone courtyard in 7th century Mecca at dusk, empty woven mats arranged in a circle, long shadows, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k6"
+      ],
+      "istem": "An empty desert road at dawn leading toward a distant palm oasis, long shadows on the sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k7"
+      ],
+      "istem": "An empty desert road at dawn leading toward a distant palm oasis, long shadows on the sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k8"
+      ],
+      "istem": "An empty desert road at dawn leading toward a distant palm oasis, long shadows on the sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k9"
+      ],
+      "istem": "An empty desert road at dawn leading toward a distant palm oasis, long shadows on the sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k10"
+      ],
+      "istem": "An empty desert road at dawn leading toward a distant palm oasis, long shadows on the sand, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k11"
+      ],
+      "istem": "Interior of an old study room in a date-palm oasis town, closed wooden chests and an oil lamp on a low table, dust in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k12"
+      ],
+      "istem": "Interior of an old study room in a date-palm oasis town, closed wooden chests and an oil lamp on a low table, dust in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k13"
+      ],
+      "istem": "Interior of an old study room in a date-palm oasis town, closed wooden chests and an oil lamp on a low table, dust in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k14"
+      ],
+      "istem": "Interior of an old study room in a date-palm oasis town, closed wooden chests and an oil lamp on a low table, dust in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k15"
+      ],
+      "istem": "Interior of an old study room in a date-palm oasis town, closed wooden chests and an oil lamp on a low table, dust in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k16"
+      ],
+      "istem": "A small mud-brick house in Mecca at night, one oil lamp burning low in the window, crescent moon moving across a starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k17"
+      ],
+      "istem": "A small mud-brick house in Mecca at night, one oil lamp burning low in the window, crescent moon moving across a starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k18"
+      ],
+      "istem": "A small mud-brick house in Mecca at night, one oil lamp burning low in the window, crescent moon moving across a starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k19"
+      ],
+      "istem": "A small mud-brick house in Mecca at night, one oil lamp burning low in the window, crescent moon moving across a starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k20"
+      ],
+      "istem": "A small mud-brick house in Mecca at night, one oil lamp burning low in the window, crescent moon moving across a starry sky, no people, no faces, no human figures, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k21"
+      ],
+      "istem": "Dawn light breaking over the dark hills around Mecca, a single bright beam falling on a quiet rooftop, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k22"
+      ],
+      "istem": "Dawn light breaking over the dark hills around Mecca, a single bright beam falling on a quiet rooftop, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k23"
+      ],
+      "istem": "Dawn light breaking over the dark hills around Mecca, a single bright beam falling on a quiet rooftop, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "k24"
+      ],
+      "istem": "Dawn light breaking over the dark hills around Mecca, a single bright beam falling on a quiet rooftop, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k25"
+      ],
+      "istem": "The dark mouth of a mountain cave seen from a rocky slope at twilight, wind moving dry grass, mysterious mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k26"
+      ],
+      "istem": "The dark mouth of a mountain cave seen from a rocky slope at twilight, wind moving dry grass, mysterious mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k27"
+      ],
+      "istem": "The dark mouth of a mountain cave seen from a rocky slope at twilight, wind moving dry grass, mysterious mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k28"
+      ],
+      "istem": "The dark mouth of a mountain cave seen from a rocky slope at twilight, wind moving dry grass, mysterious mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k30"
+      ],
+      "istem": "A stone courtyard in 7th century Mecca at dusk, empty woven mats arranged in a circle, long shadows, tense still air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "baslik": "Üç Soru · 5. Bölüm: \"Bunu kendiliğimden yapmadım\"",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kehf suresi · 5/6",
+  "paylasim_metni": "Delinen bir gemi, yıkılmak üzere bir duvar ve en sonda gelen açıklama.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "5. BÖLÜM  ·  5/6",
+  "yayin_zamani": "2026-12-26T19:00:00+03:00",
+  "etiketler": [
+    "kehfsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    18,
+    78
+  ],
+  "ayet_etiketi": "Kehf, 78",
+  "kaynak_satirlari": [
+    "Kehf 71-82",
+    "Buhârî 4725, 122",
+    "İbn Kesîr, Kehf 82",
+    "Kurtubî, Kehf 79-82",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "k1",
+      "metin": "Yıkılmak üzere bir duvar vardı. Hızır (a.s.) onu doğrulttu.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Yıkılmak üzere bir duvar vardı. Hızır aleyhisselâm onu doğrulttu."
+    },
+    {
+      "id": "k2",
+      "metin": "Oysa o köyün halkından yiyecek istemişler, köylüler onları ağırlamamıştı.",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k3",
+      "metin": "Yanındaki Mûsâ (a.s.) yine konuştu. Bu, üçüncü kezdi.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Yanındaki Mûsâ aleyhisselâm yine konuştu. Bu, üçüncü kezdi."
+    },
+    {
+      "id": "k4",
+      "metin": "İlk ikisi neydi? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "k5",
+      "metin": "Mûsâ (a.s.), Hızır'dan (a.s.) bilgi öğrenmek için yola çıkmıştı.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Mûsâ, Hızır'dan bilgi öğrenmek için yola çıkmıştı."
+    },
+    {
+      "id": "k6",
+      "metin": "Tek şart vardı: Hızır (a.s.) anlatana kadar soru sormayacaktı.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Tek şart vardı: Hızır anlatana kadar soru sormayacaktı."
+    },
+    {
+      "id": "k7",
+      "metin": "Bir gemiye bindiler. Gemiciler onlardan ücret almadı.",
+      "kaynak": "Buhârî 4725, 122"
+    },
+    {
+      "id": "k8",
+      "metin": "Hızır (a.s.) geminin tahtalarından birini söktü.",
+      "kaynak": "Buhârî 4725, 122",
+      "ses_metni": "Hızır geminin tahtalarından birini söktü."
+    },
+    {
+      "id": "k9",
+      "metin": "Mûsâ (a.s.), \"İçindekileri boğmak için mi deldin?\" dedi.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Mûsâ, \"İçindekileri boğmak için mi deldin?\" dedi."
+    },
+    {
+      "id": "k10",
+      "metin": "Hızır (a.s.), \"Sabredemezsin demedim mi?\" dedi.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Hızır, \"Sabredemezsin demedim mi?\" dedi."
+    },
+    {
+      "id": "k11",
+      "metin": "Mûsâ (a.s.), \"Unuttum, beni sorumlu tutma\" dedi.",
+      "kaynak": "Kehf 71-82",
+      "arapca": "لَا تُؤَاخِذۡنِي بِمَا نَسِيتُ",
+      "ses_metni": "Mûsâ, \"Unuttum, beni sorumlu tutma\" dedi."
+    },
+    {
+      "id": "k12",
+      "metin": "O sırada geminin kenarına bir serçe kondu. Gagasını denize bir kez daldırdı.",
+      "kaynak": "Buhârî 4725, 122"
+    },
+    {
+      "id": "k13",
+      "metin": "Hızır (a.s.) şöyle dedi: \"Benim ve senin bilgin,\"",
+      "kaynak": "Buhârî 4725, 122",
+      "ses_metni": "Hızır şöyle dedi: \"Benim ve senin bilgin,\""
+    },
+    {
+      "id": "k13b",
+      "metin": "\"Allah'ın bilgisi yanında bu serçenin denizden aldığı kadardır.\"",
+      "kaynak": "Buhârî 4725, 122"
+    },
+    {
+      "id": "k14",
+      "metin": "Gemiden indiler. Bir çocukla karşılaştılar. Hızır (a.s.) onu öldürdü.",
+      "kaynak": "Buhârî 4725, 122",
+      "ses_metni": "Gemiden indiler. Bir çocukla karşılaştılar. Hızır onu öldürdü."
+    },
+    {
+      "id": "k15",
+      "metin": "Mûsâ (a.s.), \"Kimseyi öldürmemiş suçsuz bir cana mı kıydın?\" dedi.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Mûsâ, \"Kimseyi öldürmemiş suçsuz bir cana mı kıydın?\" dedi."
+    },
+    {
+      "id": "k16",
+      "metin": "Sonra Mûsâ (a.s.) söz verdi: \"Bir daha sorarsam benimle arkadaşlık etme.\"",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Sonra Mûsâ söz verdi: \"Bir daha sorarsam benimle arkadaşlık etme.\""
+    },
+    {
+      "id": "k17",
+      "metin": "Sonunda o köye ve o duvara geldiler.",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k18",
+      "metin": "Mûsâ (a.s.), \"İsteseydin buna karşılık ücret alırdın\" dedi.",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Mûsâ, \"İsteseydin buna karşılık ücret alırdın\" dedi."
+    },
+    {
+      "id": "k19",
+      "metin": "Hızır (a.s.) şöyle cevap verdi:",
+      "kaynak": "Kehf 71-82",
+      "ses_metni": "Hızır şöyle cevap verdi:"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "k20",
+      "metin": "\"Bu, ayrılık vaktimizdir. Sabredemediğin işlerin içyüzünü sana anlatacağım.\"",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k21",
+      "metin": "\"Gemi, denizde çalışan yoksullarındı. Onu kusurlu yapmak istedim.\"",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k22",
+      "metin": "\"Çünkü ileride, her sağlam gemiye zorla el koyan bir kral vardı.\"",
+      "kaynak": "Buhârî 4725, 122"
+    },
+    {
+      "id": "k23",
+      "metin": "\"Çocuğun anne babası inanmış kimselerdi.\"",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k24",
+      "metin": "\"Onları azgınlığa ve inkâra sürüklemesinden korktuk.\"",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k25",
+      "metin": "\"Rablerinin onlara daha temiz, daha merhametli bir evlat vermesini istedik.\"",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k26",
+      "metin": "\"Duvar iki yetimindi. Altında hazineleri vardı. Babaları iyi bir insandı.\"",
+      "kaynak": "Kehf 71-82",
+      "arapca": "وَكَانَ أَبُوهُمَا صَٰلِحࣰا"
+    },
+    {
+      "id": "k27",
+      "metin": "\"Rabbin, bir rahmet olarak, büyüyüp hazinelerini çıkarmalarını diledi.\"",
+      "kaynak": "Kehf 71-82"
+    },
+    {
+      "id": "k28",
+      "metin": "Sonra şöyle dedi: \"Ben bunu kendiliğimden yapmadım.\"",
+      "kaynak": "Kehf 71-82",
+      "arapca": "وَمَا فَعَلۡتُهُۥ عَنۡ أَمۡرِي"
+    },
+    {
+      "id": "k29",
+      "metin": "Yani Hızır (a.s.) bunları Allah'ın emriyle yapmıştı. Bu, kimseye dinin dışına çıkma hakkı vermez.",
+      "kaynak": "İbn Kesîr, Kehf 82",
+      "ses_metni": "Yani Hızır bunları Allah'ın emriyle yapmıştı. Bu, kimseye dinin dışına çıkma hakkı vermez."
+    },
+    {
+      "id": "k30",
+      "metin": "Peygamberimiz (s.a.v.) şöyle buyurur: \"Allah Mûsâ'ya rahmet etsin.\"",
+      "kaynak": "Buhârî 4725, 122",
+      "ses_metni": "Peygamberimiz sallallâhu aleyhi ve sellem şöyle buyurur: \"Allah Mûsâ'ya rahmet etsin.\""
+    },
+    {
+      "id": "k30b",
+      "metin": "\"Keşke sabretseydi de başlarından geçenler bize anlatılsaydı.\"",
+      "kaynak": "Buhârî 4725, 122"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "k1"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k2"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k3"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k4"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k5"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k6"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k7"
+      ],
+      "istem": "A small wooden sailing boat moored at a simple stone pier in calm morning water, coiled ropes and fishing nets on deck, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k8"
+      ],
+      "istem": "A small wooden sailing boat moored at a simple stone pier in calm morning water, coiled ropes and fishing nets on deck, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k9"
+      ],
+      "istem": "A small wooden sailing boat moored at a simple stone pier in calm morning water, coiled ropes and fishing nets on deck, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k10"
+      ],
+      "istem": "A small wooden sailing boat moored at a simple stone pier in calm morning water, coiled ropes and fishing nets on deck, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k11"
+      ],
+      "istem": "A small wooden sailing boat moored at a simple stone pier in calm morning water, coiled ropes and fishing nets on deck, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k12"
+      ],
+      "istem": "Close view of the inside of a wooden boat hull with one plank removed and a hand adze lying beside it, water glinting below, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k13",
+        "k13b"
+      ],
+      "istem": "Close view of the inside of a wooden boat hull with one plank removed and a hand adze lying beside it, water glinting below, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k14"
+      ],
+      "istem": "Close view of the inside of a wooden boat hull with one plank removed and a hand adze lying beside it, water glinting below, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k15"
+      ],
+      "istem": "Close view of the inside of a wooden boat hull with one plank removed and a hand adze lying beside it, water glinting below, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k16"
+      ],
+      "istem": "Close view of the inside of a wooden boat hull with one plank removed and a hand adze lying beside it, water glinting below, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k17"
+      ],
+      "istem": "A small sparrow perched on the wooden rail of a boat with a wide open sea behind it, a tiny drop of water falling from its beak, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k18"
+      ],
+      "istem": "A small sparrow perched on the wooden rail of a boat with a wide open sea behind it, a tiny drop of water falling from its beak, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k19"
+      ],
+      "istem": "A small sparrow perched on the wooden rail of a boat with a wide open sea behind it, a tiny drop of water falling from its beak, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "k20"
+      ],
+      "istem": "A small sparrow perched on the wooden rail of a boat with a wide open sea behind it, a tiny drop of water falling from its beak, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k21"
+      ],
+      "istem": "The same mud-brick wall now standing straight in early morning light, fresh mud at its base, a quiet village lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k22"
+      ],
+      "istem": "The same mud-brick wall now standing straight in early morning light, fresh mud at its base, a quiet village lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k23"
+      ],
+      "istem": "The same mud-brick wall now standing straight in early morning light, fresh mud at its base, a quiet village lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k24"
+      ],
+      "istem": "The same mud-brick wall now standing straight in early morning light, fresh mud at its base, a quiet village lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k25"
+      ],
+      "istem": "The same mud-brick wall now standing straight in early morning light, fresh mud at its base, a quiet village lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k26"
+      ],
+      "istem": "A road dividing into two paths at the edge of a village at sunrise, a wooden staff leaning on a milestone, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k27"
+      ],
+      "istem": "A road dividing into two paths at the edge of a village at sunrise, a wooden staff leaning on a milestone, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k28"
+      ],
+      "istem": "A road dividing into two paths at the edge of a village at sunrise, a wooden staff leaning on a milestone, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k29"
+      ],
+      "istem": "A road dividing into two paths at the edge of a village at sunrise, a wooden staff leaning on a milestone, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k30",
+        "k30b"
+      ],
+      "istem": "An old leaning mud-brick wall at the edge of a quiet ancient village at dusk, closed wooden doors along the lane, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

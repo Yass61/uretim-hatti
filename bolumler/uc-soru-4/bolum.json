@@ -1,0 +1,435 @@
+{
+  "baslik": "Üç Soru · 4. Bölüm: En bilgili kim?",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kehf suresi · 4/6",
+  "paylasim_metni": "Bir peygamber, bir sepet, bir balık. Ve tek bir şart: soru sormamak.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "4. BÖLÜM  ·  4/6",
+  "yayin_zamani": "2026-12-25T19:00:00+03:00",
+  "etiketler": [
+    "kehfsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    18,
+    65
+  ],
+  "ayet_etiketi": "Kehf, 65",
+  "kaynak_satirlari": [
+    "Kehf 60-70",
+    "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+    "Kuşeyrî, Letâif, Kehf 65-69",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "k1",
+      "metin": "Sepetteki balık çırpındı. Sepetten çıkıp denize düştü.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k2",
+      "metin": "Mûsâ (a.s.) uyanınca, genç yardımcısı bunu ona söylemeyi unuttu.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Mûsâ aleyhisselâm uyanınca, genç yardımcısı bunu ona söylemeyi unuttu."
+    },
+    {
+      "id": "k3",
+      "metin": "Oysa balık bir işaretti. Aradıkları kişi tam oradaydı.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k4",
+      "metin": "Kimi arıyorlardı? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "k5",
+      "metin": "Mûsâ (a.s.), İsrâiloğulları'na gönderilmiş büyük bir peygamberdi.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Mûsâ, İsrâiloğulları'na gönderilmiş büyük bir peygamberdi."
+    },
+    {
+      "id": "k6",
+      "metin": "Peygamberimiz (s.a.v.) onun hikâyesini şöyle anlatır:",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Peygamberimiz sallallâhu aleyhi ve sellem onun hikâyesini şöyle anlatır:"
+    },
+    {
+      "id": "k7",
+      "metin": "Mûsâ (a.s.) bir gün halkına konuşuyordu. Ona şu soruldu:",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Mûsâ bir gün halkına konuşuyordu. Ona şu soruldu:"
+    },
+    {
+      "id": "k8",
+      "metin": "\"İnsanların en bilgilisi kim?\"",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k9",
+      "metin": "Mûsâ (a.s.), \"Benim\" dedi. \"En iyisini Allah bilir\" dememişti.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Mûsâ, \"Benim\" dedi. \"En iyisini Allah bilir\" dememişti."
+    },
+    {
+      "id": "k10",
+      "metin": "Allah ona şunu bildirdi:",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k11",
+      "metin": "\"İki denizin birleştiği yerde bir kulum var. O senden bilgili.\"",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k12",
+      "metin": "Mûsâ (a.s.) sordu: \"Rabbim, ona nasıl ulaşırım?\"",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Mûsâ sordu: \"Rabbim, ona nasıl ulaşırım?\""
+    },
+    {
+      "id": "k13",
+      "metin": "Allah buyurdu: \"Yanına bir balık al. Balığı kaybettiğin yerde onu bulursun.\"",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k14",
+      "metin": "Mûsâ (a.s.) genç yardımcısıyla yola çıktı. Kararlıydı:",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Mûsâ genç yardımcısıyla yola çıktı. Kararlıydı:"
+    },
+    {
+      "id": "k15",
+      "metin": "\"İki denizin birleştiği yere varana dek durmayacağım.\"",
+      "kaynak": "Kehf 60-70"
+    },
+    {
+      "id": "k16",
+      "metin": "Bir kayanın yanında uyudular. Balık işte orada denize gitti.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k17",
+      "metin": "Yola devam ettiler. Ertesi gün Mûsâ (a.s.) yemek istedi.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Yola devam ettiler. Ertesi gün Mûsâ yemek istedi."
+    },
+    {
+      "id": "k18",
+      "metin": "Genç o an hatırladı: \"Kayaya sığındığımızda balığı sana söylemeyi unuttum.\"",
+      "kaynak": "Kehf 60-70"
+    },
+    {
+      "id": "k19",
+      "metin": "\"Balık şaşılacak biçimde denize gitti.\"",
+      "kaynak": "Kehf 60-70"
+    },
+    {
+      "id": "k20",
+      "metin": "Mûsâ (a.s.), \"İşte aradığımız buydu\" dedi.",
+      "kaynak": "Kehf 60-70",
+      "arapca": "ذَٰلِكَ مَا كُنَّا نَبۡغِ",
+      "ses_metni": "Mûsâ, \"İşte aradığımız buydu\" dedi."
+    },
+    {
+      "id": "k21",
+      "metin": "İzlerini takip ederek kayaya geri döndüler.",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k22",
+      "metin": "Orada örtüsüne sarınmış biri vardı. Allah onu şöyle tanıtır:",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "k23",
+      "metin": "\"Katımızdan rahmet verdiğimiz, katımızdan ilim öğrettiğimiz bir kul.\"",
+      "kaynak": "Kehf 60-70"
+    },
+    {
+      "id": "k24",
+      "metin": "Peygamberimiz bu kulun adını da bildirir: Hızır (a.s.).",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)",
+      "ses_metni": "Peygamberimiz bu kulun adını da bildirir: Hızır aleyhisselâm."
+    },
+    {
+      "id": "k25",
+      "metin": "Mûsâ (a.s.) izin istedi: \"Sana öğretilen doğru bilgiden öğrenmek için peşinden gelebilir miyim?\"",
+      "kaynak": "Kuşeyrî, Letâif, Kehf 65-69",
+      "ses_metni": "Mûsâ izin istedi: \"Sana öğretilen doğru bilgiden öğrenmek için peşinden gelebilir miyim?\""
+    },
+    {
+      "id": "k26",
+      "metin": "Hızır (a.s.), \"Sen benimle sabredemezsin\" dedi.",
+      "kaynak": "Kehf 60-70",
+      "arapca": "إِنَّكَ لَن تَسۡتَطِيعَ مَعِيَ صَبۡرࣰا",
+      "ses_metni": "Hızır, \"Sen benimle sabredemezsin\" dedi."
+    },
+    {
+      "id": "k27",
+      "metin": "\"Bende, Allah'ın öğrettiği ve senin bilmediğin bir bilgi var.\"",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k28",
+      "metin": "\"Sende de Allah'ın öğrettiği ve benim bilmediğim bir bilgi var.\"",
+      "kaynak": "Buhârî 4725, 122, 3402 (Übey b. Kâ'b ve Ebû Hüreyre'den r.anhümâ)"
+    },
+    {
+      "id": "k29",
+      "metin": "Mûsâ (a.s.) söz verdi: \"İnşallah beni sabırlı bulacaksın.\"",
+      "kaynak": "Kehf 60-70",
+      "arapca": "سَتَجِدُنِيٓ إِن شَآءَ ٱللَّهُ صَابِرࣰا",
+      "ses_metni": "Mûsâ söz verdi: \"İnşallah beni sabırlı bulacaksın.\""
+    },
+    {
+      "id": "k30",
+      "metin": "Hızır (a.s.) tek şart koştu:",
+      "kaynak": "Kehf 60-70",
+      "ses_metni": "Hızır tek şart koştu:"
+    },
+    {
+      "id": "k30b",
+      "metin": "\"Ben anlatana kadar hiçbir şey sorma.\" Bu şart ne kadar sürecekti?",
+      "kaynak": "Kehf 60-70"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "k1"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k2"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k3"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k4"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k5"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k6"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k7"
+      ],
+      "istem": "An open plain with a simple wooden staff planted in the ground before rows of empty goat-hair tents, soft daylight, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k8"
+      ],
+      "istem": "An open plain with a simple wooden staff planted in the ground before rows of empty goat-hair tents, soft daylight, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k9"
+      ],
+      "istem": "An open plain with a simple wooden staff planted in the ground before rows of empty goat-hair tents, soft daylight, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k10"
+      ],
+      "istem": "An open plain with a simple wooden staff planted in the ground before rows of empty goat-hair tents, soft daylight, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k11"
+      ],
+      "istem": "An open plain with a simple wooden staff planted in the ground before rows of empty goat-hair tents, soft daylight, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k12"
+      ],
+      "istem": "A long empty shoreline path with two sets of footprints in wet sand leading toward a distant headland where two seas meet, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k13"
+      ],
+      "istem": "A long empty shoreline path with two sets of footprints in wet sand leading toward a distant headland where two seas meet, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k14"
+      ],
+      "istem": "A long empty shoreline path with two sets of footprints in wet sand leading toward a distant headland where two seas meet, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k15"
+      ],
+      "istem": "A long empty shoreline path with two sets of footprints in wet sand leading toward a distant headland where two seas meet, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k16"
+      ],
+      "istem": "A long empty shoreline path with two sets of footprints in wet sand leading toward a distant headland where two seas meet, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k17"
+      ],
+      "istem": "A large coastal rock at night with a small campfire burned down to embers beside it and a travel bundle, calm sea under stars, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k18"
+      ],
+      "istem": "A large coastal rock at night with a small campfire burned down to embers beside it and a travel bundle, calm sea under stars, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k19"
+      ],
+      "istem": "A large coastal rock at night with a small campfire burned down to embers beside it and a travel bundle, calm sea under stars, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k20"
+      ],
+      "istem": "A large coastal rock at night with a small campfire burned down to embers beside it and a travel bundle, calm sea under stars, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k21"
+      ],
+      "istem": "A large coastal rock at night with a small campfire burned down to embers beside it and a travel bundle, calm sea under stars, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k22"
+      ],
+      "istem": "Footprints in sand turning back on themselves along a rocky coast at midday, the same large rock visible in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "k23"
+      ],
+      "istem": "Footprints in sand turning back on themselves along a rocky coast at midday, the same large rock visible in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k24"
+      ],
+      "istem": "Footprints in sand turning back on themselves along a rocky coast at midday, the same large rock visible in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k25"
+      ],
+      "istem": "Footprints in sand turning back on themselves along a rocky coast at midday, the same large rock visible in the distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k26"
+      ],
+      "istem": "A patch of fresh green grass growing around a flat rock on an otherwise dry barren shore, a folded cloak resting on the rock, gentle light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k27"
+      ],
+      "istem": "A patch of fresh green grass growing around a flat rock on an otherwise dry barren shore, a folded cloak resting on the rock, gentle light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k28"
+      ],
+      "istem": "A patch of fresh green grass growing around a flat rock on an otherwise dry barren shore, a folded cloak resting on the rock, gentle light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k29"
+      ],
+      "istem": "A patch of fresh green grass growing around a flat rock on an otherwise dry barren shore, a folded cloak resting on the rock, gentle light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k30",
+        "k30b"
+      ],
+      "istem": "A woven palm-leaf basket lying open on a large flat rock at the edge of the sea at dawn, ripples spreading on the water beside it, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

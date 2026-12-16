@@ -1,0 +1,415 @@
+{
+  "baslik": "Üç Soru · 3. Bölüm: Bir gün mü, üç yüz yıl mı?",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kehf suresi · 3/6",
+  "paylasim_metni": "«Bir gün kaldık, belki daha az» dediler. Ellerindeki para başka bir çağdan kalmıştı.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "3. BÖLÜM  ·  3/6",
+  "yayin_zamani": "2026-12-24T19:00:00+03:00",
+  "etiketler": [
+    "kehfsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    18,
+    25
+  ],
+  "ayet_etiketi": "Kehf, 25",
+  "kaynak_satirlari": [
+    "Kehf 19-26",
+    "İbn Kesîr, Kehf 19, 21, 22, 25",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "k1",
+      "metin": "Mağarada uyanan gençlerden biri sordu: \"Ne kadar kaldınız?\"",
+      "kaynak": "Kehf 19-26",
+      "arapca": "كَمۡ لَبِثۡتُمۡ"
+    },
+    {
+      "id": "k2",
+      "metin": "Arkadaşları cevap verdi: \"Bir gün. Belki daha az.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k3",
+      "metin": "Oysa aradan bir gün değil, yüzyıllar geçmişti.",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k4",
+      "metin": "Nasıl mı? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "k5",
+      "metin": "Bu gençler, inançlarını korumak için bir mağaraya sığınmıştı.",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k6",
+      "metin": "Allah onları orada uyutmuş, yıllar sonra uyandırmıştı.",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k7",
+      "metin": "Bedenleri sapasağlamdı. Sabah uyuyup akşam uyanmış gibiydiler.",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k8",
+      "metin": "Sonra aynı gençler şöyle dedi: \"Ne kadar kaldığınızı Rabbiniz daha iyi bilir.\"",
+      "kaynak": "Kehf 19-26",
+      "arapca": "رَبُّكُمۡ أَعۡلَمُ بِمَا لَبِثۡتُمۡ"
+    },
+    {
+      "id": "k9",
+      "metin": "Yanlarında gümüş para vardı. Sözlerine şöyle devam ettiler:",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k10",
+      "metin": "\"Birinizi bu parayla şehre gönderin.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k11",
+      "metin": "\"Hangi yiyecek daha temizse ondan getirsin.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k12",
+      "metin": "\"Dikkatli davransın. Sizi kimseye sezdirmesin.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k13",
+      "metin": "\"Sizi ele geçirirlerse taşlarlar. Ya da kendi dinlerine döndürürler.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k14",
+      "metin": "Rivayet edilir ki içlerinden biri şehre gitti. Hiçbir şeyi tanıyamadı.",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k15",
+      "metin": "Anlatıldığına göre bir satıcıya parasını uzattı. Satıcı parayı yadırgadı.",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k16",
+      "metin": "Rivayete göre para elden ele dolaştı. \"Belki define bulmuştur\" dediler.",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k17",
+      "metin": "Kur'an ise şunu söyler: Allah onları insanlara buldurdu. Niçin?",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k18",
+      "metin": "\"Allah'ın sözünün gerçek olduğunu bilsinler diye.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k19",
+      "metin": "\"Kıyametin geleceğinde şüphe olmadığını bilsinler diye.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k20",
+      "metin": "Çünkü âlimlere göre o halk, öldükten sonra dirilmekten şüphe ediyordu.",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k21",
+      "metin": "Yıllarca uyuyup uyanan gençler, onlara bir delil oldu.",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k22",
+      "metin": "Peki mağarada ne kadar kalmışlardı? Allah bildirir:",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "k23",
+      "metin": "\"Mağaralarında üç yüz yıl kaldılar. Üstüne dokuz yıl daha eklendi.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k24",
+      "metin": "Süreyi bildiren Allah'tır. Ardından bilginin kendisine ait olduğunu hatırlatır:",
+      "kaynak": "İbn Kesîr, Kehf 19, 21, 22, 25"
+    },
+    {
+      "id": "k25",
+      "metin": "\"De ki: Ne kadar kaldıklarını Allah daha iyi bilir.\"",
+      "kaynak": "Kehf 19-26",
+      "arapca": "قُلِ ٱللَّهُ أَعۡلَمُ بِمَا لَبِثُواْ"
+    },
+    {
+      "id": "k26",
+      "metin": "Kaç kişiydiler? Kur'an, insanların bunu tartışacağını haber verir: üç, beş, yedi.",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k27",
+      "metin": "İlk iki tahmine \"karanlığa taş atmak\" der. Sonra şöyle buyurur:",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k28",
+      "metin": "\"De ki: Sayılarını Rabbim daha iyi bilir.\"",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k29",
+      "metin": "Rivayete göre ilk soru böyle cevaplandı.",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k29b",
+      "metin": "Surede, bu üç sorunun dışında bir hikâye de var.",
+      "kaynak": "Kehf 19-26"
+    },
+    {
+      "id": "k30",
+      "metin": "Peygamberimizin (s.a.v.) anlattığına göre o hikâye bir soruyla başlar: \"İnsanların en bilgilisi kim?\"",
+      "kaynak": "Kehf 19-26",
+      "ses_metni": "Peygamberimizin sallallâhu aleyhi ve sellem anlattığına göre o hikâye bir soruyla başlar: \"İnsanların en bilgilisi kim?\""
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "k1"
+      ],
+      "istem": "Interior of a wide cave at late afternoon, warm light entering from the mouth, simple cloaks lying on the rock floor as if just left, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k2"
+      ],
+      "istem": "Interior of a wide cave at late afternoon, warm light entering from the mouth, simple cloaks lying on the rock floor as if just left, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k3",
+        "k4"
+      ],
+      "istem": "Interior of a wide cave at late afternoon, warm light entering from the mouth, simple cloaks lying on the rock floor as if just left, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k5"
+      ],
+      "istem": "Interior of a wide cave at late afternoon, warm light entering from the mouth, simple cloaks lying on the rock floor as if just left, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k6"
+      ],
+      "istem": "Interior of a wide cave at late afternoon, warm light entering from the mouth, simple cloaks lying on the rock floor as if just left, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k7"
+      ],
+      "istem": "A few worn ancient silver coins with blank smooth faces lying on a rough cloth in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k8"
+      ],
+      "istem": "A few worn ancient silver coins with blank smooth faces lying on a rough cloth in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k9"
+      ],
+      "istem": "A few worn ancient silver coins with blank smooth faces lying on a rough cloth in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k10"
+      ],
+      "istem": "A few worn ancient silver coins with blank smooth faces lying on a rough cloth in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k11"
+      ],
+      "istem": "A few worn ancient silver coins with blank smooth faces lying on a rough cloth in a shaft of light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k12"
+      ],
+      "istem": "A footpath winding down from a mountain cave toward an ancient walled city in the valley, bright morning, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k13"
+      ],
+      "istem": "A footpath winding down from a mountain cave toward an ancient walled city in the valley, bright morning, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k14"
+      ],
+      "istem": "A footpath winding down from a mountain cave toward an ancient walled city in the valley, bright morning, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k15"
+      ],
+      "istem": "A footpath winding down from a mountain cave toward an ancient walled city in the valley, bright morning, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k16"
+      ],
+      "istem": "A footpath winding down from a mountain cave toward an ancient walled city in the valley, bright morning, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k17"
+      ],
+      "istem": "An ancient market stall with baskets of bread and fruit, a single old blank silver coin lying on the wooden counter, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k18"
+      ],
+      "istem": "An ancient market stall with baskets of bread and fruit, a single old blank silver coin lying on the wooden counter, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k19"
+      ],
+      "istem": "An ancient market stall with baskets of bread and fruit, a single old blank silver coin lying on the wooden counter, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k20"
+      ],
+      "istem": "An ancient market stall with baskets of bread and fruit, a single old blank silver coin lying on the wooden counter, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k21"
+      ],
+      "istem": "An ancient market stall with baskets of bread and fruit, a single old blank silver coin lying on the wooden counter, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k22"
+      ],
+      "istem": "A wide view of a mountain with a cave mouth high on its slope, seasons shown passing as snow on one side and green growth on the other, timeless mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "k23"
+      ],
+      "istem": "A wide view of a mountain with a cave mouth high on its slope, seasons shown passing as snow on one side and green growth on the other, timeless mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k24"
+      ],
+      "istem": "A wide view of a mountain with a cave mouth high on its slope, seasons shown passing as snow on one side and green growth on the other, timeless mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k25"
+      ],
+      "istem": "A wide view of a mountain with a cave mouth high on its slope, seasons shown passing as snow on one side and green growth on the other, timeless mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k26"
+      ],
+      "istem": "A calm seashore at dawn with a large flat rock by the water and a woven basket resting on it, two seas meeting on the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k27"
+      ],
+      "istem": "A calm seashore at dawn with a large flat rock by the water and a woven basket resting on it, two seas meeting on the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k28"
+      ],
+      "istem": "A calm seashore at dawn with a large flat rock by the water and a woven basket resting on it, two seas meeting on the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k29",
+        "k29b"
+      ],
+      "istem": "A calm seashore at dawn with a large flat rock by the water and a woven basket resting on it, two seas meeting on the horizon, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k30"
+      ],
+      "istem": "Interior of a wide cave at late afternoon, warm light entering from the mouth, simple cloaks lying on the rock floor as if just left, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}

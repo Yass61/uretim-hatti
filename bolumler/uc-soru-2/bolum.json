@@ -1,0 +1,405 @@
+{
+  "baslik": "Üç Soru · 2. Bölüm: Mağaraya sığınan gençler",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kehf suresi · 2/6",
+  "paylasim_metni": "Bir şehir, birkaç genç ve ellerinde kalan tek şey: bir dua.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "2. BÖLÜM  ·  2/6",
+  "yayin_zamani": "2026-12-23T19:00:00+03:00",
+  "etiketler": [
+    "kehfsuresi",
+    "kissa",
+    "kuran",
+    "tefsir",
+    "zaviye"
+  ],
+  "ayet": [
+    18,
+    10
+  ],
+  "ayet_etiketi": "Kehf, 10",
+  "kaynak_satirlari": [
+    "Kehf 9-18",
+    "İbn Kesîr, Kehf 13-14, 18",
+    "Kurtubî, Kehf 16",
+    "Kuşeyrî, Letâifü'l-İşârât, Kehf 18",
+    "Ayet metni: Tanzil · Meal: sadeleştirilmiş"
+  ],
+  "cumleler": [
+    {
+      "id": "k1",
+      "metin": "Bir mağaranın ağzında birkaç genç duruyordu.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k2",
+      "metin": "Arkalarında, inançları için ayrıldıkları bir şehir vardı.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k3",
+      "metin": "Ellerinde tek şey kalmıştı: bir dua.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k4",
+      "metin": "Onları buraya ne getirmişti? Biraz geriye gidelim.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "k5",
+      "metin": "Rivayete göre Mekkeliler, Peygamberimize (s.a.v.) önce bu gençleri sormuştu.",
+      "kaynak": "Kehf 9-18",
+      "ses_metni": "Rivayete göre Mekkeliler, Peygamberimize sallallâhu aleyhi ve sellem önce bu gençleri sormuştu."
+    },
+    {
+      "id": "k6",
+      "metin": "Cevap Kur'an'dadır. Allah onları şöyle anlatır:",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k7",
+      "metin": "\"Onlar Rablerine inanmış gençlerdi. Biz de onların doğruya bağlılığını artırdık.\"",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k8",
+      "metin": "Kendi halkları ise Allah'tan başka ilahlara tapıyordu.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k9",
+      "metin": "Rivayet edilir ki gençler önce birbirini tanımıyordu.",
+      "kaynak": "İbn Kesîr, Kehf 13-14, 18"
+    },
+    {
+      "id": "k10",
+      "metin": "Her biri inancını ötekilerden saklıyordu.",
+      "kaynak": "İbn Kesîr, Kehf 13-14, 18"
+    },
+    {
+      "id": "k11",
+      "metin": "Sonra inançlarını birbirine açtılar. Kalplerini imanda birleştiren Allah'tı.",
+      "kaynak": "İbn Kesîr, Kehf 13-14, 18"
+    },
+    {
+      "id": "k12",
+      "metin": "Rivayete göre haberleri o ülkenin hükümdarına ulaştı. Huzuruna çıkarıldılar.",
+      "kaynak": "İbn Kesîr, Kehf 13-14, 18"
+    },
+    {
+      "id": "k13",
+      "metin": "Gençler ayağa kalktı ve şunu söyledi:",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k14",
+      "metin": "\"Rabbimiz, göklerin ve yerin Rabbidir.\"",
+      "kaynak": "Kehf 9-18",
+      "arapca": "رَبُّنَا رَبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ"
+    },
+    {
+      "id": "k15",
+      "metin": "\"O'ndan başka hiçbir ilaha asla dua etmeyiz.\"",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k16",
+      "metin": "Kur'an'a göre o an kalplerini sağlamlaştıran Allah'tı.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k17",
+      "metin": "Artık halklarının arasında kalamazlardı. Ayet o anki sözü şöyle aktarır:",
+      "kaynak": "Kurtubî, Kehf 16"
+    },
+    {
+      "id": "k18",
+      "metin": "\"Mağaraya sığının. Rabbiniz size rahmetini yaysın.\"",
+      "kaynak": "Kehf 9-18",
+      "arapca": "فَأۡوُۥٓاْ إِلَى ٱلۡكَهۡفِ"
+    },
+    {
+      "id": "k19",
+      "metin": "Mağaraya sığındılar ve baştaki o duayı ettiler:",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "k20",
+      "metin": "\"Rabbimiz! Bize katından rahmet ver. İşimizde bize doğru bir çıkış hazırla.\"",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k21",
+      "metin": "Allah, onları o mağarada yıllarca sürecek bir uykuya daldırdı.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k22",
+      "metin": "Güneş doğarken mağaranın sağına kayıyor, batarken sollarından geçip gidiyordu.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k23",
+      "metin": "Gören onları uyanık sanırdı. Oysa uyuyorlardı.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k24",
+      "metin": "Allah onları bir sağa, bir sola çeviriyordu.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k25",
+      "metin": "Köpekleri de girişte, ön ayaklarını uzatmış yatıyordu.",
+      "kaynak": "Kehf 9-18",
+      "arapca": "وَكَلۡبُهُم بَٰسِطࣱ ذِرَاعَيۡهِ بِٱلۡوَصِيدِ"
+    },
+    {
+      "id": "k26",
+      "metin": "Kuşeyrî'nin tefsirinde bu ayet için şöyle denir:",
+      "kaynak": "Kuşeyrî, Letâifü'l-İşârât, Kehf 18"
+    },
+    {
+      "id": "k27",
+      "metin": "Dostlarıyla birkaç adım yürüyen köpeği bile Allah, Kur'an'da anıyor.",
+      "kaynak": "Kuşeyrî, Letâifü'l-İşârât, Kehf 18"
+    },
+    {
+      "id": "k28",
+      "metin": "Mağaranın dışında yıllar geçti. Sonra Allah onları uyandırdı.",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k29",
+      "metin": "İçlerinden biri sordu: \"Ne kadar kaldınız?\"",
+      "kaynak": "Kehf 9-18"
+    },
+    {
+      "id": "k30",
+      "metin": "Peki cevap neydi?",
+      "kaynaksiz": "köprü"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "k1"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k2"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k3"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k4"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k5"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k6"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k7"
+      ],
+      "istem": "An ancient walled city at night with torches burning along the ramparts and a great closed gate, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k8"
+      ],
+      "istem": "An ancient walled city at night with torches burning along the ramparts and a great closed gate, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k9"
+      ],
+      "istem": "An ancient walled city at night with torches burning along the ramparts and a great closed gate, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k10"
+      ],
+      "istem": "An ancient walled city at night with torches burning along the ramparts and a great closed gate, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k11"
+      ],
+      "istem": "An ancient walled city at night with torches burning along the ramparts and a great closed gate, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k12"
+      ],
+      "istem": "A single large old tree casting shade on a hillside outside an ancient city, several simple cloaks left on the grass beneath it, soft morning light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k13",
+        "k14"
+      ],
+      "istem": "A single large old tree casting shade on a hillside outside an ancient city, several simple cloaks left on the grass beneath it, soft morning light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k15"
+      ],
+      "istem": "A single large old tree casting shade on a hillside outside an ancient city, several simple cloaks left on the grass beneath it, soft morning light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k16"
+      ],
+      "istem": "A single large old tree casting shade on a hillside outside an ancient city, several simple cloaks left on the grass beneath it, soft morning light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k17"
+      ],
+      "istem": "An empty stone throne hall with tall columns and burning braziers, a long carpet leading to an empty raised seat, heavy silence, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k18"
+      ],
+      "istem": "An empty stone throne hall with tall columns and burning braziers, a long carpet leading to an empty raised seat, heavy silence, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k19"
+      ],
+      "istem": "An empty stone throne hall with tall columns and burning braziers, a long carpet leading to an empty raised seat, heavy silence, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "k20"
+      ],
+      "istem": "An empty stone throne hall with tall columns and burning braziers, a long carpet leading to an empty raised seat, heavy silence, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k21"
+      ],
+      "istem": "Interior of a wide dry cave, a beam of sunlight sliding across the rock wall without reaching the dark sheltered floor, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k22"
+      ],
+      "istem": "Interior of a wide dry cave, a beam of sunlight sliding across the rock wall without reaching the dark sheltered floor, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "k23"
+      ],
+      "istem": "Interior of a wide dry cave, a beam of sunlight sliding across the rock wall without reaching the dark sheltered floor, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k24"
+      ],
+      "istem": "Interior of a wide dry cave, a beam of sunlight sliding across the rock wall without reaching the dark sheltered floor, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "k25"
+      ],
+      "istem": "Interior of a wide dry cave, a beam of sunlight sliding across the rock wall without reaching the dark sheltered floor, dust in the air, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "k26"
+      ],
+      "istem": "A dog lying at the threshold of a cave with its forelegs stretched out, seen from behind looking outward at a bright valley, calm and watchful, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "k27"
+      ],
+      "istem": "A dog lying at the threshold of a cave with its forelegs stretched out, seen from behind looking outward at a bright valley, calm and watchful, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "k28"
+      ],
+      "istem": "A dog lying at the threshold of a cave with its forelegs stretched out, seen from behind looking outward at a bright valley, calm and watchful, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "k29",
+        "k30"
+      ],
+      "istem": "The mouth of a large mountain cave at dusk seen from outside, a narrow footpath leading up to it, an ancient walled city far below in the valley, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ]
+}
