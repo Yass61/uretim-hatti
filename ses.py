@@ -43,6 +43,8 @@ def uret(bolum: dict, ayar: dict, klasor: str, kapi: Kapi, motorlar: dict | None
     s = dict(ayar["ses"])
     if bolum.get("ses_stil"):                       # bölüm kendi anlatım tonunu isteyebilir (dizi pilotu, 12.12.2026)
         s["stil"] = bolum["ses_stil"]
+    if bolum.get("ses_tempo"):                      # bölüme özel hız (En Güzel Kıssa 3: 181 sn → Reels sınırı 180)
+        s["tempo"] = float(bolum["ses_tempo"])
     islev, sirlar = motorlar[s["motor"]]
     eksik = [x for x in sirlar if not os.environ.get(x)]
     if eksik:

@@ -50,12 +50,6 @@
       "kaynak": "Yûsuf 88-101"
     },
     {
-      "id": "y4",
-      "metin": "Oğlu Yûsuf (a.s.) kaybolalı uzun yıllar olmuştu.",
-      "kaynak": "Yûsuf 88-101",
-      "ses_metni": "Oğlu Yûsuf aleyhisselâm kaybolalı uzun yıllar olmuştu."
-    },
-    {
       "id": "y5",
       "metin": "O koku nereden geliyordu? Biraz geriye gidelim.",
       "kaynaksiz": "köprü"
@@ -90,11 +84,6 @@
       "metin": "\"Ben Yûsuf'um. Bu da kardeşim. Allah bize lütfetti.\"",
       "kaynak": "Yûsuf 88-101",
       "arapca": "أَنَا۠ يُوسُفُ وَهَٰذَآ أَخِي"
-    },
-    {
-      "id": "y12",
-      "metin": "Kuyuya attıkları kardeş, şimdi karşılarındaydı.",
-      "kaynaksiz": "köprü"
     },
     {
       "id": "y13",
@@ -148,11 +137,6 @@
     {
       "id": "y22",
       "metin": "\"Babacığım! İşte bu, vaktiyle gördüğüm rüyanın gerçekleşmesi.\"",
-      "kaynak": "Yûsuf 88-101"
-    },
-    {
-      "id": "y23",
-      "metin": "On bir yıldız, güneş ve ay.",
       "kaynak": "Yûsuf 88-101"
     },
     {
@@ -210,13 +194,6 @@
     },
     {
       "cumle": [
-        "y4"
-      ],
-      "istem": "A small dim room in a shepherd's house at dawn, a curtain lifted by a sudden breeze, dust motes in a beam of light, an empty prayer rug, no people, no faces, no human figures, no writing, no letters",
-      "hareket": "uzaklas"
-    },
-    {
-      "cumle": [
         "y5"
       ],
       "istem": "A small dim room in a shepherd's house at dawn, a curtain lifted by a sudden breeze, dust motes in a beam of light, an empty prayer rug, no people, no faces, no human figures, no writing, no letters",
@@ -257,13 +234,6 @@
       ],
       "istem": "A clean white linen shirt folded carefully on a wooden chest in warm light, ancient Egypt, no people, no faces, no human figures, no writing, no letters",
       "hareket": "saga"
-    },
-    {
-      "cumle": [
-        "y12"
-      ],
-      "istem": "A clean white linen shirt folded carefully on a wooden chest in warm light, ancient Egypt, no people, no faces, no human figures, no writing, no letters",
-      "hareket": "uzaklas"
     },
     {
       "cumle": [
@@ -330,8 +300,7 @@
     },
     {
       "cumle": [
-        "y22",
-        "y23"
+        "y22"
       ],
       "istem": "The door of the Kaaba in 7th century Mecca in soft morning light, plain dark cloth and stone, wide empty courtyard, no people, no faces, no human figures, no writing, no letters, no calligraphy",
       "hareket": "yuksel"
