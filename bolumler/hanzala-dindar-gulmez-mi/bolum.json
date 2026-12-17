@@ -1,0 +1,75 @@
+{
+ "tur": "karusel",
+ "slug": "hanzala-dindar-gulmez-mi",
+ "seri": "Yanlış bilinen",
+ "baslik": "Dindar insan hiç gülmez mi?",
+ "alt_baslik": "«Hanzala münafık oldu» diyen sahabe",
+ "paylasim_metni": "Hanzala bin Rebî' (r.a.) Peygamberimizin (s.a.v.) yanında cenneti ve cehennemi görür gibi olurdu. Eve gelip çocuklarla gülünce kendisi için «Hanzala münafık oldu» dedi. Peygamberimizin cevabı onu suçlamadı; günaha da kapı açmadı. Kaydır, sonuna kadar oku; evde gülmeye çekinen birine gönder.",
+ "kaynak_satirlari": [
+  "Müslim, Tevbe 2750 (iki rivayet)",
+  "Nevevî, Riyâzü's-Sâlihîn, «İbadette ölçülü olmak» bölümü, hadis 151",
+  "Tâhâ 2 (meal: Elmalılı)"
+ ],
+ "etiketler": [
+  "sahabe",
+  "hadis",
+  "aile",
+  "yanlisbilinen",
+  "zaviye"
+ ],
+ "slaytlar": [
+  {
+   "tur": "duzeltme",
+   "yanlis": "Dindar insan hep ciddi durur. Evde gülmek, çocukla oynamak, eşle şakalaşmak imanı zayıflatır.",
+   "dogru": "Bir sahabe, Peygamberimizin (s.a.v.) yanındaki hâli evde sürmüyor diye kendine «münafık oldu» dedi. Peygamberimiz onu suçlamadı.",
+   "kaynak": "Müslim, Tevbe 2750"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Önce",
+   "baslik": "Peygamberimizin kâtibi",
+   "govde": "Hanzala bin Rebî' (r.a.) bir sahabeydi; yani Peygamberimizi (s.a.v.) görüp ona inananlardandı. Onun kâtiplerindendi: yazı işlerini görürdü. Yanında bulunur, cenneti ve cehennemi ondan dinlerdi. O anları kendisi anlatır: «Sanki gözümüzle görüyormuş gibi olurduk.»",
+   "kaynak": "Müslim, Tevbe 2750"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Öğütten sonra",
+   "baslik": "Sonra evine geldi",
+   "govde": "Bir gün Peygamberimiz öğüt verdi, cehennemi hatırlattı. Hanzala sonra evine geldi. Çocuklarla gülüştü, eşiyle şakalaştı. Evden çıkınca Hz. Ebû Bekir (r.a.) ile karşılaştı. Hz. Ebû Bekir sordu: «Nasılsın Hanzala?» Cevabı şu oldu:",
+   "kaynak": "Müslim, Tevbe 2750"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Cevabı",
+   "baslik": "«Hanzala münafık oldu»",
+   "govde": "Münafık, inanmış görünüp içinden inanmayan ikiyüzlü kişidir. Hz. Ebû Bekir: «Sen ne diyorsun?» dedi. Hanzala anlattı: «Peygamberimizin yanında cenneti, cehennemi görür gibi oluyoruz. Yanından çıkınca eşlerle, çocuklarla, geçim işleriyle uğraşıyor, çok şeyi unutuyoruz.» Hz. Ebû Bekir: «Vallahi bunu biz de yaşıyoruz» dedi. Birlikte Peygamberimize gittiler.",
+   "kaynak": "Müslim, Tevbe 2750"
+  },
+  {
+   "tur": "alinti",
+   "soz": "“Canım elinde olan Allah'a yemin ederim: Benim yanımdaki hâlinizde ve Allah'ı anmakta hep kalsaydınız, melekler yataklarınızda ve yollarınızda sizinle tokalaşırdı. Fakat ey Hanzala: bir saat öyle, bir saat böyle.” Bunu üç kez tekrarladı.",
+   "kaynak": "Peygamberimiz (s.a.v.) · Müslim, Tevbe 2750"
+  },
+  {
+   "tur": "metin",
+   "etiket": "Ders",
+   "baslik": "Suçlama yok, yasak yok",
+   "govde": "Peygamberimiz (s.a.v.) «evde gülme» demedi. Hanzala'yı münafık da saymadı. Önce yanındaki hâlin değerini söyledi: hep sürseydi melekler sizinle tokalaşırdı. Sonra «bir saat öyle, bir saat böyle» dedi; yani bazen öyle, bazen böyle. Hadis âlimi Nevevî bu olayı kitabında «ibadette ölçülü olmak» bölümünde anlatır.",
+   "kaynak": "Müslim, Tevbe 2750 · Riyâzü's-Sâlihîn 151"
+  },
+  {
+   "tur": "ayet",
+   "ayet": [
+    20,
+    2
+   ],
+   "etiket": "Tâhâ 2",
+   "not": "Kur'an sıkıntı için inmedi. Nevevî o bölümü bu ayetle başlatır."
+  },
+  {
+   "tur": "ornek",
+   "baslik": "Cuma'da gözün dolar, akşam sofrada gülersin",
+   "govde": "Sabah Kur'an okursun; öğlen iş, fatura, pazar derdine düşersin. Hâlin değişti diye ikiyüzlü olmazsın. Ama bu söz günaha kapı açmaz: Hanzala'nın «öteki saati» günah değildi; çocuklarla gülmek, eşiyle şakalaşmak, geçimi için çalışmaktı. Peygamberimiz ona «münafık» demedi; «bir saat öyle, bir saat böyle» dedi."
+  }
+ ]
+}
