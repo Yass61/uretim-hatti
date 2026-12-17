@@ -172,16 +172,38 @@ def goz_anahtari() -> str | None:
     return os.environ.get("GEMINI_GORSEL_API_KEY") or os.environ.get("GEMINI_API_KEY") or None
 
 
+GOZ_DEFTERI = os.path.join("konular", "goz_harcama.jsonl")
+
+
+def _harcama_yaz(model: str, u: dict) -> None:
+    """Kare denetimi çağrılarının jetonlarını deftere yazar (önceden hiç kaydedilmiyordu)."""
+    try:
+        from datetime import datetime, timedelta, timezone
+        with open(GOZ_DEFTERI, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"zaman": datetime.now(timezone(timedelta(hours=3))).isoformat(timespec="seconds"),
+                                "bolum": os.environ.get("GIRDI_BOLUM", ""), "model": model,
+                                "girdi": u.get("promptTokenCount", 0), "cikti": u.get("candidatesTokenCount", 0),
+                                "dusunme": u.get("thoughtsTokenCount", 0)}, ensure_ascii=False) + "\n")
+    except OSError:
+        pass
+
+
 def _gemini(jpeg: bytes, istem: str, model: str) -> dict:
     import requests
 
     govde = {"contents": [{"parts": [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(jpeg).decode()}},
                                      {"text": istem}]}],
-             "generationConfig": {"temperature": 0, "maxOutputTokens": 4096, "responseMimeType": "application/json"}}
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      params={"key": goz_anahtari()}, json=govde, timeout=120)
+             "generationConfig": {"temperature": 0, "maxOutputTokens": 4096, "responseMimeType": "application/json",
+                                  # düşünme jetonları çıktı fiyatından ödenir; madde listesi için gerekmez
+                                  "thinkingConfig": {"thinkingLevel": "low"}}}
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    r = requests.post(url, params={"key": goz_anahtari()}, json=govde, timeout=120)
+    if r.status_code == 400 and "thinking" in r.text.lower():      # eski model: düşünme bütçesiyle kapat
+        govde["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
+        r = requests.post(url, params={"key": goz_anahtari()}, json=govde, timeout=120)
     if r.status_code >= 400:
         raise RuntimeError(f"{r.status_code}: {r.text[:200]}")
+    _harcama_yaz(model, r.json().get("usageMetadata") or {})
     parcalar = ((r.json().get("candidates") or [{}])[0].get("content") or {}).get("parts") or []
     return json.loads("".join(p.get("text", "") for p in parcalar))
 
