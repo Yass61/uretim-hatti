@@ -1,0 +1,321 @@
+{
+  "baslik": "Mezarları kim saydı?",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Tekâsür suresi · Bir sahabenin sofrası",
+  "paylasim_metni": "Önce yaşayanlarını saydılar, yetmedi; mezarlığa gittiler. Sorulacak olan ise bambaşka bir şeydi.",
+  "genlik": 1.5,
+  "sure_ust": 175,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "tekasur",
+    "nimet",
+    "şükür",
+    "sebebinüzul",
+    "zaviye"
+  ],
+  "ayet": [
+    102,
+    8
+  ],
+  "ayet_etiketi": "Tekâsür, 8",
+  "kaynak_satirlari": [
+    "Vâhidî, Esbâbü'n-Nüzûl (Mukâtil ve Kelbî'den) · Kurtubî, Tekâsür 1",
+    "Müslim, Eşribe (Ebû Hüreyre'den) · Tirmizî 2369",
+    "Müslim, Zühd · Tirmizî 3354 (hasen sahih)",
+    "Tekâsür 1-2 · Tekâsür 8",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "cumleler": [
+    {
+      "id": "s1",
+      "metin": "Mezarları kimin, neden saydığını biliyor musunuz?",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl",
+      "vurgu": [
+        "neden saydığını"
+      ]
+    },
+    {
+      "id": "s2",
+      "metin": "Cevap, hepimizin bildiği kısa bir surenin ardında duruyor.",
+      "kaynak": "Tekâsür 1-2"
+    },
+    {
+      "id": "s3",
+      "metin": "Rivayet edilir: Kureyş'in iki kolu, Abdümenâfoğulları ile Sehmoğulları, sayıca üstünlük yarışına girdi.",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl"
+    },
+    {
+      "id": "s4",
+      "metin": "Önce hayattaki ileri gelenlerini saydılar; ilk kol fazla çıktı.",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl"
+    },
+    {
+      "id": "s5",
+      "metin": "Sonra \"Ölülerimizi de sayalım\" dediler.",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl"
+    },
+    {
+      "id": "s6",
+      "metin": "Mezarlığa gidip ölülerini saydılar; bu sefer öteki kol fazla çıktı.",
+      "kaynak": "Vâhidî, Esbâbü'n-Nüzûl"
+    },
+    {
+      "id": "s7",
+      "metin": "Şu ayetlerin bunun üzerine indiği nakledilir: \"Çokluk yarışı sizi oyaladı; ta mezarlara varıncaya kadar.\"",
+      "kaynak": "Tekâsür 1-2"
+    },
+    {
+      "id": "s8",
+      "metin": "Tekâsür suresi şöyle biter: \"Sonra o gün nimetten mutlaka sorulacaksınız.\"",
+      "kaynak": "Tekâsür 8"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "s9",
+      "metin": "Peki hangi nimetten?",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "s10",
+      "metin": "Bir gün Peygamberimiz (s.a.v.) evinden çıktı; Ebû Bekir ve Ömer'i (r.anhümâ) gördü.",
+      "kaynak": "Müslim, Eşribe",
+      "ses_metni": "Bir gün Peygamberimiz sallallâhu aleyhi ve sellem evinden çıktı; Ebû Bekir ve Ömer'i radıyallâhu anhümâ gördü."
+    },
+    {
+      "id": "s11",
+      "metin": "\"Sizi bu saatte evinizden ne çıkardı?\" diye sordu. \"Açlık, ey Allah'ın Resûlü\" dediler.",
+      "kaynak": "Müslim, Eşribe"
+    },
+    {
+      "id": "s12",
+      "metin": "Buyurdu: \"Canım elinde olan Allah'a yemin olsun, beni de sizi çıkaran çıkardı. Kalkın.\"",
+      "kaynak": "Müslim, Eşribe"
+    },
+    {
+      "id": "s13",
+      "metin": "Birlikte Medineli sahabe Ebü'l-Heysem bin Teyyihân'ın (r.a.) evine gittiler.",
+      "kaynak": "Tirmizî 2369",
+      "ses_metni": "Birlikte Medineli sahabe Ebü'l-Heysem bin Teyyihân'ın, radıyallâhu anh, evine gittiler."
+    },
+    {
+      "id": "s14",
+      "metin": "Ev sahibi su getirmeye gitmişti. Dönünce dedi: \"Elhamdülillah! Bugün kimsenin misafiri benimkilerden değerli değil.\"",
+      "kaynak": "Müslim, Eşribe"
+    },
+    {
+      "id": "s15",
+      "metin": "Bir hurma salkımı getirdi; hamı, kurusu, tazesi üzerindeydi.",
+      "kaynak": "Müslim, Eşribe"
+    },
+    {
+      "id": "s16",
+      "metin": "Sonra bir koyun kesti. Hurmadan ve etten yediler, içtiler.",
+      "kaynak": "Müslim, Eşribe"
+    },
+    {
+      "id": "s17",
+      "metin": "Doyunca Peygamberimiz buyurdu: \"Canım elinde olan Allah'a yemin olsun, kıyamet günü bu nimetten sorulacaksınız.\"",
+      "kaynak": "Müslim, Eşribe",
+      "vurgu": [
+        "bu nimetten sorulacaksınız"
+      ]
+    },
+    {
+      "id": "s18",
+      "metin": "\"Evinizden sizi açlık çıkardı; bu nimete kavuşmadan dönmediniz.\"",
+      "kaynak": "Müslim, Eşribe"
+    },
+    {
+      "id": "s19",
+      "metin": "Peygamberimiz bu sureyi okurken de buyuruyordu: \"İnsanoğlu 'Malım, malım' der.\"",
+      "kaynak": "Müslim, Zühd"
+    },
+    {
+      "id": "s19b",
+      "metin": "\"Ey Âdemoğlu, yiyip tükettiğin, giyip eskittiğin ve sadaka verip önden gönderdiğinden başka neyin var?\"",
+      "kaynak": "Müslim, Zühd"
+    },
+    {
+      "id": "s20",
+      "metin": "Kureyş'in o iki kolu, üstün çıkmak için mezarlara kadar saymıştı.",
+      "kaynaksiz": "tefekkür"
+    },
+    {
+      "id": "s21",
+      "metin": "Oysa sorulacak nimetlerin arasında bir salkım hurma ile su bile vardı.",
+      "vurgu": [
+        "hurma ile su"
+      ],
+      "kaynaksiz": "tefekkür"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "s1"
+      ],
+      "istem": "An old desert graveyard at dusk in 7th century Arabia, rows of simple low stone grave markers half buried in sand, long shadows, quiet eerie mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s2"
+      ],
+      "istem": "An old open wooden reading stand with a closed leather-bound book on a woven palm mat, single oil lamp, warm dim light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s3"
+      ],
+      "istem": "Two separate encampments of goat-hair tents facing each other across a dusty valley near Mecca, 7th century Arabia, golden afternoon light, seen from a distance, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s4"
+      ],
+      "istem": "Many small pebbles laid out in rows on a flat stone in the sand, being counted, warm side light, ancient Arabia, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s5"
+      ],
+      "istem": "A narrow dusty path leading out of a mud-brick settlement toward low hills at sunset, wind blowing sand, ominous mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s6"
+      ],
+      "istem": "A wide old desert cemetery with countless simple stone grave markers stretching to the horizon, dust in the air, low red sun, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s7"
+      ],
+      "istem": "A single grave marker in the sand with a long shadow, the sun setting behind distant hills, solemn and quiet, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s8"
+      ],
+      "istem": "A night sky full of stars over silent desert dunes, faint glow on the horizon, awe and stillness, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "s9"
+      ],
+      "istem": "A simple clay bowl with a few dates and a clay water jug on a woven palm mat, soft warm light, humble mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s10"
+      ],
+      "istem": "A quiet narrow street of 7th century Medina at midday, mud-brick houses, palm trunks, a closed wooden door, harsh bright sun, empty, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s11"
+      ],
+      "istem": "An empty clay bowl and an empty water jug in the shade of a mud-brick doorway, midday heat, sense of hunger, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s12"
+      ],
+      "istem": "Three long shadows on a dusty path between mud-brick walls and palm trees in Medina, walking forward, figures out of frame, bright sun, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s13"
+      ],
+      "istem": "A modest mud-brick house with a palm-frond roof inside a small walled date-palm garden in Medina, wooden gate slightly open, warm light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s14"
+      ],
+      "istem": "A clay water skin and a clay jar of fresh water set down beside a well in a palm garden, droplets on the clay, cool shade, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s15"
+      ],
+      "istem": "A large bunch of dates on its stalk with unripe green, half-ripe and ripe brown dates together, on a woven palm mat, rich warm light, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s16"
+      ],
+      "istem": "A humble shared meal on a palm mat in the shade of date palms: dates, roasted meat on a wooden platter, clay cups of water, warm afternoon light, no people, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s17"
+      ],
+      "istem": "The remains of a modest meal on a palm mat in a garden shade, date stones, an empty wooden platter, a half-full clay cup, peaceful mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s18"
+      ],
+      "istem": "Late afternoon light through date palm leaves falling on a palm mat, calm, gratitude, quiet garden, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s19",
+        "s19b"
+      ],
+      "istem": "A worn leather purse spilling a few old coins on sand beside a single piece of folded cloth and a clay bowl, warm dim light, transience, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s20"
+      ],
+      "istem": "The old desert cemetery again at dusk, rows of stone grave markers, dust settling, the sun almost gone, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s21"
+      ],
+      "istem": "A single bunch of dates and a clay cup of water on a palm mat, lit by a warm beam of light, everything else in darkness, reverent mood, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "yayin_zamani": "2026-12-19T12:30:00+03:00"
+}
