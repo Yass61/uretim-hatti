@@ -1,0 +1,316 @@
+{
+  "baslik": "Nafile ve zikir: Az ama devamlı",
+  "seri": "Nafile ve zikir",
+  "stil": "klasik",
+  "alt_baslik": "Sahih hadis · Hz. Âişe anlatıyor",
+  "paylasim_metni": "Arkasında namaza duran bir kalabalığa Peygamberimiz “Gücünüz kadarını yapın” buyurdu. Neden?",
+  "cumleler": [
+    {
+      "id": "z1",
+      "metin": "Peygamberimiz (s.a.v.), arkasında namaza duran bir kalabalığa “Gücünüz kadarını yapın” buyurdu.",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "Gücünüz kadarını yapın"
+      ]
+    },
+    {
+      "id": "z2",
+      "metin": "Neden? Cevap, bir hasırın hikâyesinde.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bir hasırın"
+      ]
+    },
+    {
+      "id": "z3",
+      "metin": "Olayı Hazreti Âişe annemiz (r.anhâ) anlatır; Buhârî'deki sahih, yani sağlam bir hadistir.",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "sağlam bir hadistir"
+      ]
+    },
+    {
+      "id": "z5",
+      "metin": "Peygamberimizin bir hasırı vardı. Gündüz onu yere serer, üstünde otururdu.",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "bir hasırı"
+      ]
+    },
+    {
+      "id": "z6",
+      "metin": "Gece olunca o hasırla kendine küçük bir bölme yapar, namaz kılardı.",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "küçük bir bölme"
+      ]
+    },
+    {
+      "id": "z7",
+      "metin": "İnsanlar bunu fark etti; gelip onun arkasında namaza durdular.",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "arkasında namaza durdular"
+      ]
+    },
+    {
+      "id": "z8",
+      "metin": "Bir gece iyice kalabalıklaştılar.",
+      "kaynak": "Buhârî 5861 · Müslim, Müsâfirîn 782",
+      "vurgu": [
+        "iyice kalabalıklaştılar"
+      ]
+    },
+    {
+      "id": "z9",
+      "metin": "Peygamberimiz onlara döndü ve şöyle buyurdu:",
+      "kaynak": "Buhârî 5861"
+    },
+    {
+      "id": "z10",
+      "metin": "“Ey insanlar! İbadetlerden, gücünüzün yettiği kadarını yapın.”",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "gücünüzün yettiği kadarını"
+      ],
+      "arapca": "خُذُوا مِنَ الأَعْمَالِ مَا تُطِيقُونَ"
+    },
+    {
+      "id": "z11",
+      "metin": "“Çünkü siz usanmadıkça Allah usanmaz.”",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "usanmadıkça"
+      ],
+      "arapca": "فَإِنَّ اللَّهَ لاَ يَمَلُّ حَتَّى تَمَلُّوا"
+    },
+    {
+      "id": "z11b",
+      "metin": "Yani siz bırakmadıkça, Allah da sevabını kesmez.",
+      "kaynak": "Buhârî 5861",
+      "vurgu": [
+        "sevabını kesmez"
+      ]
+    },
+    {
+      "id": "z12",
+      "metin": "“Allah'ın en sevdiği iş, az da olsa devamlı olanıdır.”",
+      "kaynak": "Buhârî 5861 · Müslim, Müsâfirîn 782",
+      "vurgu": [
+        "az da olsa"
+      ],
+      "arapca": "مَا دُووِمَ عَلَيْهِ وَإِنْ قَلَّ"
+    },
+    {
+      "id": "z13",
+      "metin": "Yani bir gece coşup sonra bırakmak değil; küçük ama kesilmeyen bir adım.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "kesilmeyen"
+      ]
+    },
+    {
+      "id": "z14",
+      "metin": "Hazreti Âişe, Peygamberimizin kendi ibadetini de anlatır:",
+      "kaynak": "Buhârî 6466",
+      "vurgu": [
+        "kendi ibadetini"
+      ]
+    },
+    {
+      "id": "z15",
+      "metin": "“Onun ibadeti devamlıydı. Onun yaptığına hanginizin gücü yeter?”",
+      "kaynak": "Buhârî 6466",
+      "vurgu": [
+        "devamlıydı"
+      ],
+      "arapca": "كَانَ عَمَلُهُ دِيمَةً"
+    },
+    {
+      "id": "z16",
+      "metin": "Hazreti Âişe bunu kendisi de uygulardı: başladığı ibadeti bırakmazdı.",
+      "kaynak": "Müslim, Müsâfirîn 783",
+      "vurgu": [
+        "bırakmazdı"
+      ]
+    },
+    {
+      "id": "z17",
+      "metin": "Bugün nasıl yapılır? Kendine, bırakmayacağın kadar küçük bir ibadet seç.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "bırakmayacağın kadar küçük"
+      ]
+    },
+    {
+      "id": "z18",
+      "metin": "Her gün fazladan iki rekât namaz; ya da her gün bir sayfa Kur'an.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "Her gün"
+      ]
+    },
+    {
+      "id": "z19",
+      "metin": "O gece o kalabalığa öğrettiği buydu: gücün yettiği kadar, ama hep.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "ama hep"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "z1"
+      ],
+      "istem": "Rows of simple woven prayer mats laid on the earth floor of the early mosque of Medina at night, many pairs of leather sandals left at the edge, warm lamp glow. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z2"
+      ],
+      "istem": "Inside the early mosque of Medina in daylight, a woven reed mat spread flat on the packed-earth floor in a patch of sunlight, palm-trunk pillars around it, quiet. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "z3"
+      ],
+      "istem": "A single small clay oil lamp burning steadily in a wall niche at dawn, soft warm light on a mud-brick wall, a folded prayer mat below it. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z5"
+      ],
+      "istem": "Inside the early mosque of Medina in daylight, a woven reed mat spread flat on the packed-earth floor in a patch of sunlight, palm-trunk pillars around it, quiet. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z6"
+      ],
+      "istem": "Inside the early mosque of Medina at night, palm-trunk pillars and a palm-frond roof, a woven reed mat set upright as a small screen in one corner, a single clay oil lamp glowing, deep blue darkness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z7"
+      ],
+      "istem": "Rows of simple woven prayer mats laid on the earth floor of the early mosque of Medina at night, many pairs of leather sandals left at the edge, warm lamp glow. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z8"
+      ],
+      "istem": "Rows of simple woven prayer mats laid on the earth floor of the early mosque of Medina at night, many pairs of leather sandals left at the edge, warm lamp glow. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "z9"
+      ],
+      "istem": "Inside the early mosque of Medina at night, palm-trunk pillars and a palm-frond roof, a woven reed mat set upright as a small screen in one corner, a single clay oil lamp glowing, deep blue darkness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "z10"
+      ],
+      "istem": "Inside the early mosque of Medina at night, palm-trunk pillars and a palm-frond roof, a woven reed mat set upright as a small screen in one corner, a single clay oil lamp glowing, deep blue darkness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "z11"
+      ],
+      "istem": "A single small clay oil lamp burning steadily in a wall niche at dawn, soft warm light on a mud-brick wall, a folded prayer mat below it. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "z11b"
+      ],
+      "istem": "A single small clay oil lamp burning steadily in a wall niche at dawn, soft warm light on a mud-brick wall, a folded prayer mat below it. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z12"
+      ],
+      "istem": "A single small clay oil lamp burning steadily in a wall niche at dawn, soft warm light on a mud-brick wall, a folded prayer mat below it. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "z13"
+      ],
+      "istem": "A gentle steady rain falling on palm trees and a mud-brick courtyard in early Medina, soft grey light, small ripples in a clay basin. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z14"
+      ],
+      "istem": "Inside the early mosque of Medina in daylight, a woven reed mat spread flat on the packed-earth floor in a patch of sunlight, palm-trunk pillars around it, quiet. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "z15"
+      ],
+      "istem": "A gentle steady rain falling on palm trees and a mud-brick courtyard in early Medina, soft grey light, small ripples in a clay basin. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z16"
+      ],
+      "istem": "A single small clay oil lamp burning steadily in a wall niche at dawn, soft warm light on a mud-brick wall, a folded prayer mat below it. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "z17"
+      ],
+      "istem": "Inside the early mosque of Medina in daylight, a woven reed mat spread flat on the packed-earth floor in a patch of sunlight, palm-trunk pillars around it, quiet. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "z18"
+      ],
+      "istem": "A single small clay oil lamp burning steadily in a wall niche at dawn, soft warm light on a mud-brick wall, a folded prayer mat below it. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "z19"
+      ],
+      "istem": "Rows of simple woven prayer mats laid on the earth floor of the early mosque of Medina at night, many pairs of leather sandals left at the edge, warm lamp glow. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 5861 · Buhârî 6466 (sahih)",
+    "Müslim, Müsâfirîn 782 · Müslim, Müsâfirîn 783 (sahih)"
+  ]
+}

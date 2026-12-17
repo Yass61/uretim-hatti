@@ -1,0 +1,325 @@
+{
+  "baslik": "Bir sahabe, bir ayet: Âmâ sahabenin sözü, Allah'ın cevabı",
+  "seri": "Bir sahabe, bir ayet",
+  "stil": "klasik",
+  "alt_baslik": "İbn Ümmi Mektûm · Nisâ 95",
+  "ayet": [
+    4,
+    95
+  ],
+  "ayet_etiketi": "Nisâ, 95",
+  "paylasim_metni": "Gözleri görmeyen bir sahabe tek bir cümle söyledi; Allah o an ayet indirdi. O cümle neydi?",
+  "cumleler": [
+    {
+      "id": "m1",
+      "metin": "Gözleri görmeyen bir sahabe efendimiz tek bir cümle söyledi; Allah o an ayet indirdi.",
+      "kaynak": "Buhârî 4592 · Buhârî 4594",
+      "vurgu": [
+        "Gözleri görmeyen",
+        "o an"
+      ]
+    },
+    {
+      "id": "m2",
+      "metin": "O cümle neydi? Olayı, orada bulunan sahabeler anlatıyor.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "orada bulunan"
+      ]
+    },
+    {
+      "id": "m3",
+      "metin": "Medine'de bir gün Peygamberimize (s.a.v.) yeni bir ayet inmişti. Yazdırmak için kâtibini çağırdı.",
+      "kaynak": "Buhârî 4594 · Rûhu'l-Beyân, Nisâ 95",
+      "vurgu": [
+        "yeni bir ayet"
+      ]
+    },
+    {
+      "id": "m5",
+      "metin": "Kâtip, Zeyd bin Sâbit'ti (r.a.). Mürekkebini ve yazı takımını alıp geldi.",
+      "kaynak": "Buhârî 4592 · Buhârî 4593 · Buhârî 4594",
+      "vurgu": [
+        "Zeyd bin Sâbit"
+      ]
+    },
+    {
+      "id": "m6",
+      "metin": "Peygamberimiz ayeti yazdırmaya başladı:",
+      "kaynak": "Buhârî 4592"
+    },
+    {
+      "id": "m7",
+      "metin": "“Müminlerden oturanlarla, Allah yolunda cihada çıkanlar bir olmaz.”",
+      "kaynak": "Buhârî 4592",
+      "vurgu": [
+        "bir olmaz"
+      ],
+      "arapca": "لاَ يَسْتَوِي الْقَاعِدُونَ مِنَ الْمُؤْمِنِينَ"
+    },
+    {
+      "id": "m8",
+      "metin": "Yani savaşa gidenle evinde kalan aynı derecede değildir.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "aynı derecede değildir"
+      ]
+    },
+    {
+      "id": "m9",
+      "metin": "Peygamberimizin arkasında bir sahabe daha vardı: İbn Ümmi Mektûm (r.a.).",
+      "kaynak": "Buhârî 4594",
+      "vurgu": [
+        "İbn Ümmi Mektûm"
+      ]
+    },
+    {
+      "id": "m10",
+      "metin": "Gözleri görmüyordu. Ayeti duyunca dedi ki:",
+      "kaynak": "Buhârî 4592",
+      "vurgu": [
+        "görmüyordu"
+      ]
+    },
+    {
+      "id": "m11",
+      "metin": "“Ey Allah'ın Resûlü! Vallahi gücüm yetseydi, ben de cihada çıkardım.”",
+      "kaynak": "Buhârî 4592",
+      "vurgu": [
+        "gücüm yetseydi"
+      ],
+      "arapca": "وَاللَّهِ لَوْ أَسْتَطِيعُ الْجِهَادَ لَجَاهَدْتُ"
+    },
+    {
+      "id": "m12",
+      "metin": "Zeyd bin Sâbit anlatıyor: Tam o anda Peygamberimize yeniden ayet inmeye başladı.",
+      "kaynak": "Buhârî 4592",
+      "vurgu": [
+        "yeniden ayet"
+      ]
+    },
+    {
+      "id": "m12b",
+      "metin": "O an Peygamberimizin üzerine vahyin ağırlığı çöktü.",
+      "kaynak": "Rûhu'l-Beyân, Nisâ 95",
+      "vurgu": [
+        "vahyin ağırlığı"
+      ]
+    },
+    {
+      "id": "m13",
+      "metin": "Zeyd diyor ki: “Bacağı bacağımın üstündeydi. Öyle ağırlaştı ki bacağım ezilecek sandım.”",
+      "kaynak": "Buhârî 4592",
+      "vurgu": [
+        "ağırlaştı"
+      ],
+      "arapca": "فَثَقُلَتْ عَلَىَّ حَتَّى خِفْتُ أَنْ تُرَضَّ فَخِذِي"
+    },
+    {
+      "id": "m14",
+      "metin": "Sonra vahyin ağırlığı Peygamberimizden kalktı. Ayete şu söz inmişti:",
+      "kaynak": "Buhârî 4592",
+      "vurgu": [
+        "şu söz"
+      ]
+    },
+    {
+      "id": "m15",
+      "metin": "“Özür sahipleri dışında.”",
+      "kaynak": "Buhârî 4592 · Buhârî 4594",
+      "vurgu": [
+        "Özür sahipleri"
+      ],
+      "arapca": "غَيْرُ أُولِي الضَّرَرِ"
+    },
+    {
+      "id": "m16",
+      "metin": "Ayetin tamamı şöyle:",
+      "kaynaksiz": "köprü",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 30.0
+    },
+    {
+      "id": "m17",
+      "metin": "Yani: Özrü olmadan oturanla, Allah yolunda cihad eden bir değildir.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "Özrü olmadan"
+      ]
+    },
+    {
+      "id": "m18",
+      "metin": "Kur'an'ı açıklayan bir kitapta bu özür şöyle sayılır: hastalık, körlük, topallık, felç gibi.",
+      "kaynak": "Rûhu'l-Beyân, Nisâ 95",
+      "vurgu": [
+        "hastalık, körlük"
+      ]
+    },
+    {
+      "id": "m20",
+      "metin": "Gözleri görmeyen bir sahabe efendimiz konuştu. Cevabını Allah verdi.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "Cevabını Allah verdi"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "m1"
+      ],
+      "istem": "Inside the early mosque of Medina built of palm trunks with a palm-frond roof, morning light slanting onto a packed-earth floor, a reed pen, a small clay inkpot and a blank flat bone writing tablet resting on a woven palm mat, quiet and empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "m2"
+      ],
+      "istem": "Close view of a reed pen resting beside a small clay inkpot on a woven palm mat, a blank pale bone writing tablet next to it, soft warm side light, fine dust in the air. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "m3"
+      ],
+      "istem": "Inside the early mosque of Medina built of palm trunks with a palm-frond roof, morning light slanting onto a packed-earth floor, a reed pen, a small clay inkpot and a blank flat bone writing tablet resting on a woven palm mat, quiet and empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "m5"
+      ],
+      "istem": "Close view of a reed pen resting beside a small clay inkpot on a woven palm mat, a blank pale bone writing tablet next to it, soft warm side light, fine dust in the air. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "m6"
+      ],
+      "istem": "Close view of a reed pen resting beside a small clay inkpot on a woven palm mat, a blank pale bone writing tablet next to it, soft warm side light, fine dust in the air. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "m7"
+      ],
+      "istem": "A caravan track leading out of the palm groves of early Medina toward rocky desert hills at dawn, a few spears and round leather shields stacked by the roadside, pale gold light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "m8"
+      ],
+      "istem": "A caravan track leading out of the palm groves of early Medina toward rocky desert hills at dawn, a few spears and round leather shields stacked by the roadside, pale gold light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "m9"
+      ],
+      "istem": "A wooden walking staff leaning against a palm-trunk pillar inside the early mosque of Medina, a pair of simple leather sandals beside it on the earth floor, a soft shaft of light falling on them. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "m10"
+      ],
+      "istem": "A wooden walking staff leaning against a palm-trunk pillar inside the early mosque of Medina, a pair of simple leather sandals beside it on the earth floor, a soft shaft of light falling on them. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "m11"
+      ],
+      "istem": "A caravan track leading out of the palm groves of early Medina toward rocky desert hills at dawn, a few spears and round leather shields stacked by the roadside, pale gold light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "m12"
+      ],
+      "istem": "Shafts of bright light breaking through the gaps of a palm-frond roof into a dim earthen room, dust motes glowing in the beams, deep stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "m12b"
+      ],
+      "istem": "Shafts of bright light breaking through the gaps of a palm-frond roof into a dim earthen room, dust motes glowing in the beams, deep stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "m13"
+      ],
+      "istem": "Shafts of bright light breaking through the gaps of a palm-frond roof into a dim earthen room, dust motes glowing in the beams, deep stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "m14"
+      ],
+      "istem": "Close view of a reed pen resting beside a small clay inkpot on a woven palm mat, a blank pale bone writing tablet next to it, soft warm side light, fine dust in the air. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "m15"
+      ],
+      "istem": "Close view of a reed pen resting beside a small clay inkpot on a woven palm mat, a blank pale bone writing tablet next to it, soft warm side light, fine dust in the air. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "m16",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "m17"
+      ],
+      "istem": "A caravan track leading out of the palm groves of early Medina toward rocky desert hills at dawn, a few spears and round leather shields stacked by the roadside, pale gold light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "m18"
+      ],
+      "istem": "A wooden walking staff leaning against a palm-trunk pillar inside the early mosque of Medina, a pair of simple leather sandals beside it on the earth floor, a soft shaft of light falling on them. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "m20"
+      ],
+      "istem": "Inside the early mosque of Medina built of palm trunks with a palm-frond roof, morning light slanting onto a packed-earth floor, a reed pen, a small clay inkpot and a blank flat bone writing tablet resting on a woven palm mat, quiet and empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 4592 · Buhârî 4593 · Buhârî 4594",
+    "Rûhu'l-Beyân, Nisâ 95",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}

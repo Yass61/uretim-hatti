@@ -1,0 +1,344 @@
+{
+  "baslik": "Bir sahabe, bir ayet: Hz. Âişe'nin düzelttiği yanlış",
+  "seri": "Bir sahabe, bir ayet",
+  "stil": "klasik",
+  "alt_baslik": "Hz. Âişe · Bakara 158",
+  "ayet": [
+    2,
+    158
+  ],
+  "ayet_etiketi": "Bakara, 158",
+  "paylasim_metni": "Bir ayette “günah yoktur” yazıyor. Biri bundan yanlış bir sonuç çıkardı; onu Hz. Âişe annemiz düzeltti.",
+  "cumleler": [
+    {
+      "id": "s1",
+      "metin": "Bir ayette “günah yoktur” yazıyor. Biri bundan yanlış bir sonuç çıkardı.",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "yanlış bir sonuç"
+      ]
+    },
+    {
+      "id": "s2",
+      "metin": "Onu düzelten, Hazreti Âişe annemiz (r.anhâ) oldu.",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "Hazreti Âişe"
+      ]
+    },
+    {
+      "id": "s3",
+      "metin": "Yanlış neydi? Hazreti Âişe onu nasıl düzeltti?",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "s4",
+      "metin": "Safâ ile Merve, Mekke'de iki tepedir.",
+      "kaynak": "Rûhu'l-Beyân, Bakara 158",
+      "vurgu": [
+        "Safâ ile Merve"
+      ]
+    },
+    {
+      "id": "s5",
+      "metin": "Hacca ve umreye gidenler, bu iki tepe arasında gidip gelir.",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "gidip gelir"
+      ]
+    },
+    {
+      "id": "s6",
+      "metin": "Ayet, bu yürüyüşü yapan için “ona bir günah yoktur” der.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "günah yoktur"
+      ],
+      "arapca": "فَلاَ جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا"
+    },
+    {
+      "id": "s7",
+      "metin": "Hazreti Âişe'nin yeğeni Urve bin Zübeyr, bu sözden şunu anladı:",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "Urve bin Zübeyr"
+      ]
+    },
+    {
+      "id": "s8",
+      "metin": "“Demek ki bu yürüyüşü yapmayan da günaha girmez.”",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "yapmayan da"
+      ]
+    },
+    {
+      "id": "s9",
+      "metin": "Hazreti Âişe ona dedi ki: “Ne yanlış söyledin, kız kardeşimin oğlu!”",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "Ne yanlış söyledin"
+      ],
+      "arapca": "بِئْسَ مَا قُلْتَ يَا ابْنَ أُخْتِي"
+    },
+    {
+      "id": "s10",
+      "metin": "“Öyle olsaydı ayet, ‘yürümemesinde günah yoktur’ derdi.”",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "yürümemesinde"
+      ]
+    },
+    {
+      "id": "s10b",
+      "metin": "Yani ayet, yürüyenin içini rahatlatıyordu; yürümeyenden söz etmiyordu.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "yürüyenin"
+      ]
+    },
+    {
+      "id": "s11",
+      "metin": "Hazreti Âişe'ye göre ayet şunlar için inmişti:",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "şunlar için"
+      ]
+    },
+    {
+      "id": "s12",
+      "metin": "“Ensar, yani Medineli Müslümanlar, önceleri Menât adlı bir puta taparlardı.”",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "Menât"
+      ]
+    },
+    {
+      "id": "s13",
+      "metin": "“O put adına hacca çıkan, bu iki tepe arasında yürümeyi günah sayardı.”",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "günah sayardı"
+      ]
+    },
+    {
+      "id": "s14",
+      "metin": "“Müslüman olunca bu yürüyüşü Peygamberimize (s.a.v.) sordular.”",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "sordular"
+      ]
+    },
+    {
+      "id": "s15",
+      "metin": "“Bunun üzerine Allah şu ayeti indirdi.”",
+      "kaynak": "Buhârî 1643",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 22.0
+    },
+    {
+      "id": "s16",
+      "metin": "Yani: Safâ ile Merve, Allah'a kulluğun işaretlerindendir; aralarında yürümekte günah yoktur.",
+      "kaynak": "Meal: Elmalılı · Rûhu'l-Beyân, Bakara 158",
+      "vurgu": [
+        "işaretlerindendir"
+      ]
+    },
+    {
+      "id": "s17",
+      "metin": "Demek ki “günah yok” sözü, çekinenlerin içini rahatlatmak içindi.",
+      "kaynak": "Rûhu'l-Beyân, Bakara 158",
+      "vurgu": [
+        "çekinenlerin"
+      ]
+    },
+    {
+      "id": "s18",
+      "metin": "Hazreti Âişe şunu da ekledi: Bu yürüyüşü hacca Peygamberimiz yerleştirmişti.",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "Peygamberimiz yerleştirmişti"
+      ]
+    },
+    {
+      "id": "s19",
+      "metin": "“Kimsenin onu bırakma hakkı yok” dedi.",
+      "kaynak": "Buhârî 1643",
+      "vurgu": [
+        "bırakma hakkı yok"
+      ],
+      "arapca": "فَلَيْسَ لأَحَدٍ أَنْ يَتْرُكَ الطَّوَافَ بَيْنَهُمَا"
+    },
+    {
+      "id": "s20",
+      "metin": "Urve de teyzesi de aynı ayeti okumuştu. Hazreti Âişe, sorulan soruyu da biliyordu.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "sorulan soruyu"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "s1"
+      ],
+      "istem": "The two low bare rocky hills of Safa and Marwa in early Mecca seen from the valley floor at dawn, a worn footpath in the sand between them, pale gold light, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s2"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s3"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s4"
+      ],
+      "istem": "The two low bare rocky hills of Safa and Marwa in early Mecca seen from the valley floor at dawn, a worn footpath in the sand between them, pale gold light, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s5"
+      ],
+      "istem": "A worn sandy footpath between two rocky hills under bright midday sun, many footprints in the sand, heat haze. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s6"
+      ],
+      "istem": "A worn sandy footpath between two rocky hills under bright midday sun, many footprints in the sand, heat haze. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "s7"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "s8"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s9"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "s10"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s10b"
+      ],
+      "istem": "A worn sandy footpath between two rocky hills under bright midday sun, many footprints in the sand, heat haze. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s11"
+      ],
+      "istem": "A rough weathered standing stone abandoned on a rocky hill beside a desert coast road at dusk, dark clouds behind, desolate. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s12"
+      ],
+      "istem": "A rough weathered standing stone abandoned on a rocky hill beside a desert coast road at dusk, dark clouds behind, desolate. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s13"
+      ],
+      "istem": "A worn sandy footpath between two rocky hills under bright midday sun, many footprints in the sand, heat haze. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s14"
+      ],
+      "istem": "The two low bare rocky hills of Safa and Marwa in early Mecca seen from the valley floor at dawn, a worn footpath in the sand between them, pale gold light, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "s15",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "s16"
+      ],
+      "istem": "The two low bare rocky hills of Safa and Marwa in early Mecca at sunset, warm golden light on the stone, a worn footpath between them, calm sky. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s17"
+      ],
+      "istem": "The two low bare rocky hills of Safa and Marwa in early Mecca at sunset, warm golden light on the stone, a worn footpath between them, calm sky. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s18"
+      ],
+      "istem": "A simple room in early Medina with mud-brick walls, a plain woven curtain hanging in a doorway, a clay oil lamp on a low wooden shelf, soft afternoon light through a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s19"
+      ],
+      "istem": "A worn sandy footpath between two rocky hills under bright midday sun, many footprints in the sand, heat haze. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "s20"
+      ],
+      "istem": "The two low bare rocky hills of Safa and Marwa in early Mecca seen from the valley floor at dawn, a worn footpath in the sand between them, pale gold light, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 1643",
+    "Rûhu'l-Beyân, Bakara 158",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}

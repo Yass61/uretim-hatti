@@ -1,0 +1,334 @@
+{
+  "baslik": "Bir veli, bir hikmet: Hz. Hasan ve dökülen yemek",
+  "seri": "Bir veli, bir hikmet",
+  "stil": "klasik",
+  "alt_baslik": "Hz. Hasan · öfke ve af",
+  "paylasim_metni": "Bir hizmetçinin elinden, efendisinin üstüne yemek döküldü. Az sonra özgür bir insandı. Arada yalnızca bir ayet okudu.",
+  "cumleler": [
+    {
+      "id": "h1",
+      "metin": "Bir hizmetçinin elinden, efendisinin üstüne yemek döküldü. Az sonra özgür bir insandı.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "özgür bir insandı"
+      ]
+    },
+    {
+      "id": "h2",
+      "metin": "Hizmetçi, arada yalnızca bir ayetten iki cümle okudu.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "iki cümle"
+      ]
+    },
+    {
+      "id": "h3",
+      "metin": "Kimdi o ev sahibi? O gün sofrada ne oldu?",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "h4",
+      "metin": "Anlatıldığına göre ev sahibi Hazreti Hasan'dı (r.a.): Peygamberimizin (s.a.v.) omzunda taşıdığı torunu.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134 · Buhârî 3749",
+      "vurgu": [
+        "Hazreti Hasan"
+      ]
+    },
+    {
+      "id": "h5",
+      "metin": "O gün misafirleriyle sofradaydı; hizmetçisi başında ayakta bekliyordu.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "misafirleriyle"
+      ]
+    },
+    {
+      "id": "h6",
+      "metin": "Derken hizmetçinin elindeki kap eğildi; içinden bir şeyler Hazreti Hasan'ın üstüne döküldü.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "döküldü"
+      ]
+    },
+    {
+      "id": "h7",
+      "metin": "Hizmetçi o an, Kur'an'da Allah'tan sakınanları anlatan bir ayetten okudu:",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "bir ayetten"
+      ]
+    },
+    {
+      "id": "h8",
+      "metin": "“Onlar öfkelerini yutarlar, insanları affederler.”",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134 · Meal: Elmalılı",
+      "vurgu": [
+        "öfkelerini yutarlar"
+      ],
+      "arapca": "وَٱلۡكَٰظِمِينَ ٱلۡغَيۡظَ وَٱلۡعَافِينَ عَنِ ٱلنَّاسِ"
+    },
+    {
+      "id": "h9",
+      "metin": "Hazreti Hasan dedi ki: “Seni affettim.”",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "Seni affettim"
+      ]
+    },
+    {
+      "id": "h10",
+      "metin": "Hizmetçi ayetin devamını okudu:",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "devamını"
+      ]
+    },
+    {
+      "id": "h11",
+      "metin": "“Allah iyilik edenleri sever.”",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134 · Meal: Elmalılı",
+      "vurgu": [
+        "iyilik edenleri"
+      ],
+      "arapca": "وَٱللَّهُ يُحِبُّ ٱلۡمُحۡسِنِينَ"
+    },
+    {
+      "id": "h11b",
+      "metin": "Hazreti Hasan bu kez affın üstüne bir iyilik ekledi:",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "bir iyilik"
+      ]
+    },
+    {
+      "id": "h12",
+      "metin": "“Allah rızası için özgürsün.”",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "özgürsün"
+      ],
+      "arapca": "أنت حر لوجه الله"
+    },
+    {
+      "id": "h13",
+      "metin": "O hizmetçi bir köleydi; bu söz, artık özgür olduğu demekti.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "köleydi"
+      ]
+    },
+    {
+      "id": "h14",
+      "metin": "Onu kendi hizmetindeki bir kadınla evlendirdi; ikisinin geçimini de üstüne aldı.",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "evlendirdi"
+      ]
+    },
+    {
+      "id": "h15",
+      "metin": "Bir kap eğilmişti. Önce af geldi; sonra özgürlük, sonra bir yuva.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "af",
+        "özgürlük"
+      ]
+    },
+    {
+      "id": "h16",
+      "metin": "Büyük Allah dostu Fudayl bin İyâz'ın, iyilik üzerine genel bir sözü vardır:",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "Fudayl bin İyâz"
+      ]
+    },
+    {
+      "id": "h17",
+      "metin": "“İyiliğe iyilik, karşılık vermektir. Kötülüğe kötülük, cezalandırmaktır.”",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "karşılık",
+        "cezalandırmaktır"
+      ]
+    },
+    {
+      "id": "h18",
+      "metin": "“Kötülüğe iyilik ise cömertliktir.”",
+      "kaynak": "Rûhu'l-Beyân, Âl-i İmrân 134",
+      "vurgu": [
+        "cömertliktir"
+      ],
+      "arapca": "والاحسان بعد الاساءة كرم وجود"
+    },
+    {
+      "id": "h19",
+      "metin": "O gün o sofrada bir kap eğildi. O sofradan, özgür bir insan kalktı.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "özgür bir insan"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "h1"
+      ],
+      "istem": "A low round wooden dining tray set on a woven mat in the courtyard of an early Medina house, clay bowls of food, flat bread, dates, a brass water jug, cushions around it, warm evening lamplight. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h2"
+      ],
+      "istem": "Close view of an overturned clay bowl on a woven mat, broth spilled across the mat and onto a fold of plain cloth, warm lamplight, stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h3"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "h4"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h5"
+      ],
+      "istem": "A low round wooden dining tray set on a woven mat in the courtyard of an early Medina house, clay bowls of food, flat bread, dates, a brass water jug, cushions around it, warm evening lamplight. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h6"
+      ],
+      "istem": "Close view of an overturned clay bowl on a woven mat, broth spilled across the mat and onto a fold of plain cloth, warm lamplight, stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h7"
+      ],
+      "istem": "Close view of an overturned clay bowl on a woven mat, broth spilled across the mat and onto a fold of plain cloth, warm lamplight, stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "h8"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "h9"
+      ],
+      "istem": "A low round wooden dining tray set on a woven mat in the courtyard of an early Medina house, clay bowls of food, flat bread, dates, a brass water jug, cushions around it, warm evening lamplight. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "h10"
+      ],
+      "istem": "A low round wooden dining tray set on a woven mat in the courtyard of an early Medina house, clay bowls of food, flat bread, dates, a brass water jug, cushions around it, warm evening lamplight. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h11"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "h11b"
+      ],
+      "istem": "An open wooden door of a mud-brick courtyard house in early Medina at dawn, light pouring in from the street, palm trees beyond. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "h12"
+      ],
+      "istem": "An open wooden door of a mud-brick courtyard house in early Medina at dawn, light pouring in from the street, palm trees beyond. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h13"
+      ],
+      "istem": "An open wooden door of a mud-brick courtyard house in early Medina at dawn, light pouring in from the street, palm trees beyond. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "h14"
+      ],
+      "istem": "An open wooden door of a mud-brick courtyard house in early Medina at dawn, light pouring in from the street, palm trees beyond. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "h15"
+      ],
+      "istem": "Close view of an overturned clay bowl on a woven mat, broth spilled across the mat and onto a fold of plain cloth, warm lamplight, stillness. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "h16"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "h17"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "h18"
+      ],
+      "istem": "A quiet courtyard of an early Medina house at night, a single clay oil lamp glowing in a wall niche, a palm tree, stars above. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "h19"
+      ],
+      "istem": "A low round wooden dining tray set on a woven mat in the courtyard of an early Medina house, clay bowls of food, flat bread, dates, a brass water jug, cushions around it, warm evening lamplight. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Rûhu'l-Beyân, Âl-i İmrân 134 (menkıbe)",
+    "Buhârî 3749 · Âl-i İmrân 134 · Meal: Elmalılı",
+    "Benzeri: Beyhakî'de Ali b. Hüseyin (Rûhu'l-Meânî)"
+  ]
+}

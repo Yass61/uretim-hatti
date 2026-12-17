@@ -1,0 +1,274 @@
+{
+  "baslik": "Bir ayet, bir tefsir: Kur'an'da Allah neden “Yâ Muhammed” demez?",
+  "seri": "Bir ayet, bir tefsir",
+  "stil": "klasik",
+  "alt_baslik": "Ahzâb 1 · Rûhu'l-Beyân",
+  "ayet": [
+    33,
+    1
+  ],
+  "ayet_etiketi": "Ahzâb, 1",
+  "paylasim_metni": "Kur'an'da Allah birçok peygamberine adıyla seslenir: Ey Âdem, ey Nûh, ey Mûsâ. Son peygamberine ise bir kez bile adıyla seslenmez.",
+  "cumleler": [
+    {
+      "id": "a1",
+      "metin": "Kur'an'da Allah, birçok peygamberine adıyla seslenir: Ey Âdem, ey Nûh, ey Mûsâ, ey Îsâ.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1 · Sayım: Kur'an metni",
+      "vurgu": [
+        "adıyla"
+      ]
+    },
+    {
+      "id": "a2",
+      "metin": "Ama son peygamberine bir kez bile adıyla seslenmez.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1 · Sayım: Kur'an metni",
+      "vurgu": [
+        "bir kez bile"
+      ]
+    },
+    {
+      "id": "a3",
+      "metin": "Peki ona nasıl seslenir? Ve neden?",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "a4",
+      "metin": "Ahzâb suresi şu ayetle başlar:",
+      "kaynaksiz": "köprü",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 13.0
+    },
+    {
+      "id": "a5",
+      "metin": "Yani: Ey Peygamber! Allah'tan kork; kâfirlere ve münafıklara itaat etme.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "Ey Peygamber"
+      ]
+    },
+    {
+      "id": "a6",
+      "metin": "Bu, Peygamberimize (s.a.v.) “bulunduğun doğru yolda devam et” demektir.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1",
+      "vurgu": [
+        "devam et"
+      ]
+    },
+    {
+      "id": "a7",
+      "metin": "Kur'an'ı açıklayan büyük Osmanlı âlimi Bursevî, ayetin ilk sözüne dikkat çeker.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1",
+      "vurgu": [
+        "ilk sözüne"
+      ]
+    },
+    {
+      "id": "a8",
+      "metin": "Allah ona adıyla değil, “Peygamber” diye seslenmiştir.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1",
+      "vurgu": [
+        "adıyla değil"
+      ],
+      "arapca": "ناداه تعالى بالنبى لا باسمه"
+    },
+    {
+      "id": "a10",
+      "metin": "Bursevî'ye göre bunun sebebi, onu şereflendirmektir.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1",
+      "vurgu": [
+        "şereflendirmektir"
+      ]
+    },
+    {
+      "id": "a11",
+      "metin": "“Peygamber” sözü burada, onun yüksek yerini gösteren bir saygı sözüdür.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1",
+      "vurgu": [
+        "saygı sözüdür"
+      ]
+    },
+    {
+      "id": "a12",
+      "metin": "Kur'an boyunca da böyledir: “Ey Peygamber”, “Ey Elçi” denir; adıyla seslenilmez.",
+      "kaynak": "Sayım: Kur'an metni",
+      "vurgu": [
+        "adıyla seslenilmez"
+      ]
+    },
+    {
+      "id": "a13",
+      "metin": "Peki adı Kur'an'da hiç geçmez mi? “Muhammed” adı dört ayette geçer; hiçbiri sesleniş değildir.",
+      "kaynak": "Sayım: Kur'an metni",
+      "vurgu": [
+        "dört ayette"
+      ]
+    },
+    {
+      "id": "a14",
+      "metin": "Örneğin şöyle buyrulur: “Muhammed, Allah'ın elçisidir.”",
+      "kaynak": "Fetih 29",
+      "vurgu": [
+        "Allah'ın elçisidir"
+      ],
+      "arapca": "مُّحَمَّدࣱ رَّسُولُ ٱللَّهِ"
+    },
+    {
+      "id": "a15",
+      "metin": "Bursevî'ye göre bu ayette adının söylenmesi, onun Allah'ın elçisi olduğunu öğretmek içindir.",
+      "kaynak": "Rûhu'l-Beyân, Ahzâb 1",
+      "vurgu": [
+        "öğretmek"
+      ]
+    },
+    {
+      "id": "a17",
+      "metin": "Ahzâb suresinde Allah müminlere de emreder: Ona dua ve selam gönderin.",
+      "kaynak": "Ahzâb 56",
+      "vurgu": [
+        "dua ve selam"
+      ]
+    },
+    {
+      "id": "a18",
+      "metin": "Kur'an'da Âlemlerin Rabbi ona adıyla seslenmedi. “Ey Peygamber” dedi.",
+      "kaynaksiz": "tefekkür",
+      "vurgu": [
+        "Ey Peygamber"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "a1"
+      ],
+      "istem": "A night sky full of stars over the dark silhouette of the flat rooftops and palm trees of early Medina, a soft band of light on the horizon, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a2"
+      ],
+      "istem": "A night sky full of stars over the dark silhouette of the flat rooftops and palm trees of early Medina, a soft band of light on the horizon, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "a3"
+      ],
+      "istem": "First light of dawn breaking over desert mountains, golden rays spreading across a wide empty valley. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "a4",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "a5"
+      ],
+      "istem": "The green palm groves of early Medina at sunrise seen from a rocky hill, light mist, warm golden light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a6"
+      ],
+      "istem": "The green palm groves of early Medina at sunrise seen from a rocky hill, light mist, warm golden light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a7"
+      ],
+      "istem": "A very old closed book with a plain worn leather cover resting on a wooden book stand beside a clay oil lamp, warm light, a quiet study room. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "a8"
+      ],
+      "istem": "A very old closed book with a plain worn leather cover resting on a wooden book stand beside a clay oil lamp, warm light, a quiet study room. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a10"
+      ],
+      "istem": "First light of dawn breaking over desert mountains, golden rays spreading across a wide empty valley. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "a11"
+      ],
+      "istem": "First light of dawn breaking over desert mountains, golden rays spreading across a wide empty valley. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "a12"
+      ],
+      "istem": "A night sky full of stars over the dark silhouette of the flat rooftops and palm trees of early Medina, a soft band of light on the horizon, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "a13"
+      ],
+      "istem": "A very old closed book with a plain worn leather cover resting on a wooden book stand beside a clay oil lamp, warm light, a quiet study room. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "a14"
+      ],
+      "istem": "The green palm groves of early Medina at sunrise seen from a rocky hill, light mist, warm golden light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "a15"
+      ],
+      "istem": "A very old closed book with a plain worn leather cover resting on a wooden book stand beside a clay oil lamp, warm light, a quiet study room. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a17"
+      ],
+      "istem": "First light of dawn breaking over desert mountains, golden rays spreading across a wide empty valley. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "a18"
+      ],
+      "istem": "A night sky full of stars over the dark silhouette of the flat rooftops and palm trees of early Medina, a soft band of light on the horizon, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Rûhu'l-Beyân, Ahzâb 1",
+    "Fetih 29 · Ahzâb 56 · Sayım: Kur'an metni",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}

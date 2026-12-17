@@ -1,0 +1,368 @@
+{
+  "baslik": "Bir sahabe, bir ayet: Hz. Ömer'in şaştığı cüret",
+  "seri": "Bir sahabe, bir ayet",
+  "stil": "klasik",
+  "alt_baslik": "Hz. Ömer · Tevbe 84",
+  "ayet": [
+    9,
+    84
+  ],
+  "ayet_etiketi": "Tevbe, 84",
+  "paylasim_metni": "Hz. Ömer bir gün Peygamberimizi elbisesinden tutup durdurmak istedi. Sonradan kendi cüretine kendisi şaştı.",
+  "cumleler": [
+    {
+      "id": "o1",
+      "metin": "Hazreti Ömer (r.a.) bir gün Peygamberimizin (s.a.v.) elbisesinden tutup onu durdurmak istedi.",
+      "kaynak": "Buhârî 4670",
+      "vurgu": [
+        "elbisesinden tutup"
+      ]
+    },
+    {
+      "id": "o2",
+      "metin": "Sonradan şöyle dedi: “Peygamberimize karşı o günkü cüretime, o atılganlığıma şaştım.”",
+      "kaynak": "Buhârî 4671",
+      "vurgu": [
+        "cüretime"
+      ],
+      "arapca": "فَعَجِبْتُ بَعْدُ مِنْ جُرْأَتِي"
+    },
+    {
+      "id": "o3",
+      "metin": "Ne olmuştu o gün? Bir cenaze vardı.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "Bir cenaze"
+      ]
+    },
+    {
+      "id": "o4",
+      "metin": "Ölen, Abdullah bin Übey'di: Medine'deki münafıkların başı.",
+      "kaynak": "Rûhu'l-Beyân, Tevbe 84",
+      "vurgu": [
+        "münafıkların başı"
+      ]
+    },
+    {
+      "id": "o5",
+      "metin": "Münafık, Müslüman görünüp içinden inanmayan kişidir.",
+      "kaynaksiz": "köprü",
+      "vurgu": [
+        "içinden inanmayan"
+      ]
+    },
+    {
+      "id": "o6",
+      "metin": "Oğlu ise içten inanmış, iyi bir Müslümandı.",
+      "kaynak": "Rûhu'l-Beyân, Tevbe 84",
+      "vurgu": [
+        "iyi bir Müslümandı"
+      ]
+    },
+    {
+      "id": "o7",
+      "metin": "Oğul, babasına kefen yapmak için Peygamberimizin gömleğini istedi; Peygamberimiz verdi.",
+      "kaynak": "Buhârî 4670",
+      "vurgu": [
+        "gömleğini"
+      ]
+    },
+    {
+      "id": "o8",
+      "metin": "Oğul, babasının cenaze namazını kıldırmasını da istedi.",
+      "kaynak": "Buhârî 4670",
+      "vurgu": [
+        "cenaze namazını"
+      ]
+    },
+    {
+      "id": "o10",
+      "metin": "Peygamberimiz namaz için ayağa kalktı. İşte o an Hazreti Ömer öne atıldı.",
+      "kaynak": "Buhârî 4670 · Buhârî 4671",
+      "vurgu": [
+        "öne atıldı"
+      ]
+    },
+    {
+      "id": "o11",
+      "metin": "Hazreti Ömer dedi ki: “Ey Allah'ın Resûlü! Onun namazını mı kılacaksın?”",
+      "kaynak": "Buhârî 4671",
+      "vurgu": [
+        "namazını mı kılacaksın"
+      ]
+    },
+    {
+      "id": "o12",
+      "metin": "Ve o kişinin eski sözlerini bir bir saydı.",
+      "kaynak": "Buhârî 4671",
+      "vurgu": [
+        "bir bir"
+      ]
+    },
+    {
+      "id": "o13",
+      "metin": "Peygamberimiz gülümsedi: “Geri çekil, Ömer” buyurdu.",
+      "kaynak": "Buhârî 4671",
+      "vurgu": [
+        "gülümsedi"
+      ],
+      "arapca": "أَخِّرْ عَنِّي يَا عُمَرُ"
+    },
+    {
+      "id": "o14",
+      "metin": "Hazreti Ömer ısrar edince buyurdu ki: “Allah seçimi bana bıraktı; ben de seçtim.”",
+      "kaynak": "Buhârî 4670 · Buhârî 4671",
+      "vurgu": [
+        "seçimi bana bıraktı"
+      ],
+      "arapca": "إِنِّي خُيِّرْتُ فَاخْتَرْتُ"
+    },
+    {
+      "id": "o14b",
+      "metin": "Bir ayeti hatırlattı: “İster af dile ister dileme; yetmiş kez dilesen de Allah affetmeyecek.”",
+      "kaynak": "Buhârî 4670 · Tevbe 80",
+      "vurgu": [
+        "İster af dile ister dileme"
+      ]
+    },
+    {
+      "id": "o15",
+      "metin": "Ve ekledi: “Yetmişten fazlasıyla bağışlanacağını bilseydim, fazlasını dilerdim.”",
+      "kaynak": "Buhârî 4671",
+      "vurgu": [
+        "fazlasını dilerdim"
+      ]
+    },
+    {
+      "id": "o16",
+      "metin": "Ve cenaze namazını kıldırdı.",
+      "kaynak": "Buhârî 4670",
+      "vurgu": [
+        "kıldırdı"
+      ]
+    },
+    {
+      "id": "o17",
+      "metin": "Çok geçmeden Allah şu ayeti indirdi:",
+      "kaynak": "Buhârî 4671",
+      "altyazi": false
+    },
+    {
+      "id": "tilavet",
+      "bekle": 20.0
+    },
+    {
+      "id": "o18",
+      "metin": "Yani: Onlardan biri ölürse asla namazını kılma; kabrinin başına gidip durma.",
+      "kaynak": "Meal: Elmalılı",
+      "vurgu": [
+        "asla namazını kılma"
+      ]
+    },
+    {
+      "id": "o18b",
+      "metin": "Rivayete göre Peygamberimiz bundan sonra hiçbir münafığın namazını kılmadı.",
+      "kaynak": "Rûhu'l-Beyân, Tevbe 84",
+      "vurgu": [
+        "hiçbir münafığın"
+      ]
+    },
+    {
+      "id": "o19a",
+      "metin": "Yasak gelene kadar, kendisine bırakılan seçimi merhametle af dilemekten yana kullanmıştı.",
+      "kaynak": "Buhârî 4670 · Buhârî 4671",
+      "vurgu": [
+        "af dilemekten yana"
+      ]
+    },
+    {
+      "id": "o19",
+      "metin": "İnen ayet, Hazreti Ömer'in sözüne de uygun düşmüştü.",
+      "kaynak": "Rûhu'l-Beyân, Tevbe 84",
+      "vurgu": [
+        "uygun düşmüştü"
+      ]
+    },
+    {
+      "id": "o20",
+      "metin": "Hazreti Ömer ise sonradan, o günkü cüretine şaştığını söyledi.",
+      "kaynak": "Buhârî 4671",
+      "vurgu": [
+        "cüretine şaştığını"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "o1"
+      ],
+      "istem": "An open sandy prayer ground at the edge of early Medina in morning light, palm groves and low hills behind, long shadows, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o2"
+      ],
+      "istem": "A wide sky over the flat mud-brick rooftops of early Medina, rays of sunlight breaking through high clouds, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "o3"
+      ],
+      "istem": "A narrow lane in early Medina at grey dawn, mud-brick walls, an empty simple wooden bier leaning against a wall beside a doorway, palm trees behind, somber quiet light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o4"
+      ],
+      "istem": "A narrow lane in early Medina at grey dawn, mud-brick walls, an empty simple wooden bier leaning against a wall beside a doorway, palm trees behind, somber quiet light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o5"
+      ],
+      "istem": "A narrow lane in early Medina at grey dawn, mud-brick walls, an empty simple wooden bier leaning against a wall beside a doorway, palm trees behind, somber quiet light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "o6"
+      ],
+      "istem": "A plain folded white linen shirt resting on a woven palm mat inside a mud-brick room, soft light from a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o7"
+      ],
+      "istem": "A plain folded white linen shirt resting on a woven palm mat inside a mud-brick room, soft light from a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o8"
+      ],
+      "istem": "A plain folded white linen shirt resting on a woven palm mat inside a mud-brick room, soft light from a small window. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "o10"
+      ],
+      "istem": "An open sandy prayer ground at the edge of early Medina in morning light, palm groves and low hills behind, long shadows, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o11"
+      ],
+      "istem": "An open sandy prayer ground at the edge of early Medina in morning light, palm groves and low hills behind, long shadows, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "o12"
+      ],
+      "istem": "A narrow lane in early Medina at grey dawn, mud-brick walls, an empty simple wooden bier leaning against a wall beside a doorway, palm trees behind, somber quiet light. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "o13"
+      ],
+      "istem": "A wide sky over the flat mud-brick rooftops of early Medina, rays of sunlight breaking through high clouds, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "o14"
+      ],
+      "istem": "A wide sky over the flat mud-brick rooftops of early Medina, rays of sunlight breaking through high clouds, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga",
+      "huzme": 0.22,
+      "isik_x": 0.5,
+      "isik_y": 0.2
+    },
+    {
+      "cumle": [
+        "o14b"
+      ],
+      "istem": "A wide sky over the flat mud-brick rooftops of early Medina, rays of sunlight breaking through high clouds, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "o15"
+      ],
+      "istem": "A wide sky over the flat mud-brick rooftops of early Medina, rays of sunlight breaking through high clouds, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "o16"
+      ],
+      "istem": "An open sandy prayer ground at the edge of early Medina in morning light, palm groves and low hills behind, long shadows, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "o17",
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "o18"
+      ],
+      "istem": "An old burial ground at the edge of early Medina with simple unmarked earth mounds and scattered stones, thorn bushes, late afternoon light, quiet. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o18b"
+      ],
+      "istem": "An old burial ground at the edge of early Medina with simple unmarked earth mounds and scattered stones, thorn bushes, late afternoon light, quiet. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o19a"
+      ],
+      "istem": "A wide sky over the flat mud-brick rooftops of early Medina, rays of sunlight breaking through high clouds, calm. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o19"
+      ],
+      "istem": "An open sandy prayer ground at the edge of early Medina in morning light, palm groves and low hills behind, long shadows, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o20"
+      ],
+      "istem": "An open sandy prayer ground at the edge of early Medina in morning light, palm groves and low hills behind, long shadows, empty. No people, no faces, no figures, no writing, no letters, no calligraphy in the sky.",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "genlik": 1.6,
+  "sure_ust": 140,
+  "kaynak_satirlari": [
+    "Buhârî 4670 · Buhârî 4671 · Tevbe 80",
+    "Rûhu'l-Beyân, Tevbe 84",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ]
+}
