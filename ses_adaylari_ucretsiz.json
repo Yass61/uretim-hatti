@@ -1,0 +1,23 @@
+{
+ "tohum": 7,
+ "metin": "Panayırın kalabalığında, genç ve mübarek bir zat yürüyordu. Arkasından biri ona taş atıyordu; topukları kanamıştı. Ama o durmadan aynı cümleyi söylüyordu: \"Ey insanlar! Lâ ilâhe illallah deyin, kurtuluşa erersiniz.\" Bu zat, Peygamberimizdi (s.a.v.). Taş atan ise kendi amcası Ebû Leheb'di. Peygamberimiz, Mekke'de üç yıl gizlice davet etmişti. Sonra on yıl boyunca her hac mevsiminde panayırları dolaştı.",
+ "adaylar": [
+  {
+   "motor": "gemini",
+   "ses": "Enceladus",
+   "model": "gemini-3.1-flash-tts-preview"
+  },
+  {
+   "motor": "edge",
+   "ses": "tr-TR-AhmetNeural"
+  },
+  {
+   "motor": "edge",
+   "ses": "tr-TR-EmelNeural"
+  },
+  {
+   "motor": "chatterbox",
+   "ses": "varsayilan"
+  }
+ ]
+}

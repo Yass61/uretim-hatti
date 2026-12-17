@@ -101,7 +101,52 @@ def azure(metin: str, aday: dict) -> bytes:
     return r.content
 
 
+def edge(metin: str, aday: dict) -> bytes:
+    """Microsoft Edge'in sesli okuma servisi (edge-tts). Ücretsiz, anahtarsız, resmî olmayan yol."""
+    import asyncio
+    import tempfile
+
+    import edge_tts
+
+    with tempfile.TemporaryDirectory() as d:
+        yol = os.path.join(d, "a.mp3")
+        asyncio.run(edge_tts.Communicate(metin, aday["ses"], rate=aday.get("hiz", "-6%")).save(yol))
+        return open(yol, "rb").read()
+
+
+_CB = None
+
+
+def chatterbox(metin: str, aday: dict) -> bytes:
+    """Chatterbox Multilingual (açık kaynak, Türkçe). Ücretsiz; CPU'da yavaş. Cümle cümle üretip birleştirir."""
+    import re
+    import subprocess
+    import tempfile
+
+    import torchaudio as ta
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+
+    global _CB
+    if _CB is None:
+        _CB = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    cumleler = [c for c in re.split(r"(?<=[.!?…])\s+", metin) if c.strip()]
+    with tempfile.TemporaryDirectory() as d:
+        liste = []
+        for i, c in enumerate(cumleler):
+            w = _CB.generate(c, language_id="tr", exaggeration=aday.get("abarti", 0.5),
+                             cfg_weight=aday.get("cfg", 0.5), **({"audio_prompt_path": aday["ornek"]} if aday.get("ornek") else {}))
+            y = os.path.join(d, f"{i:03d}.wav")
+            ta.save(y, w, _CB.sr)
+            liste.append(y)
+        open(os.path.join(d, "l.txt"), "w").write("".join(f"file '{y}'\n" for y in liste))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(d, "l.txt"),
+                        "-b:a", "128k", os.path.join(d, "a.mp3")], check=True)
+        return open(os.path.join(d, "a.mp3"), "rb").read()
+
+
 MOTORLAR = {
+    "edge": (edge, []),
+    "chatterbox": (chatterbox, []),
     "elevenlabs": (elevenlabs, ["ELEVENLABS_API_KEY"]),
     "google": (google, ["GOOGLE_TTS_API_KEY"]),
     "azure": (azure, ["AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION"]),

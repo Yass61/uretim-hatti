@@ -1,0 +1,55 @@
+name: Ücretsiz sağlayıcı denemesi
+
+# Ses: Gemini (bugünkü) · Edge Ahmet · Edge Emel · Chatterbox (açık kaynak), kör numaralı Telegram'a.
+# Görsel: aynı sahneler Gemini ve Pollinations (ücretsiz FLUX) ile, yan yana Telegram'a.
+on:
+  workflow_dispatch:
+    inputs:
+      bolum:
+        description: "Görsel karşılaştırma için bölüm klasörü"
+        required: true
+        default: "taslarin-arasinda-bir-soz"
+
+permissions:
+  contents: read
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q -r requirements.txt edge-tts
+      - name: Chatterbox kurulumu (CPU)
+        continue-on-error: true
+        run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu chatterbox-tts
+      - name: Sesleri üret ve Telegram'a gönder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_GORSEL_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 -u ses_provasi.py ses_adaylari_ucretsiz.json prova | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ucretsiz-ses-anahtar, path: prova/anahtar.json, retention-days: 30 }
+
+  gorsel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_GORSEL_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GIRDI_BOLUM: ${{ github.event.inputs.bolum }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - name: Karşılaştır
+        run: |
+          echo "$GIRDI_BOLUM" | grep -Eq '^[a-z0-9][a-z0-9-]{0,60}$' || { echo "geçersiz bölüm adı"; exit 1; }
+          python3 -u karsilastir.py "bolumler/$GIRDI_BOLUM/bolum.json" | tee -a "$GITHUB_STEP_SUMMARY"

@@ -34,6 +34,8 @@ SAGLAYICILAR = {
     "gemini":  ("gemini-nano-banana-2.1",           0.0504,           ("GEMINI_GORSEL_API_KEY", "GEMINI_API_KEY")),
     "recraft": ("recraftv4_1",                      0.035,            ("RECRAFT_API_KEY",)),
     "fal":     ("fal-ai/recraft/v4/text-to-image",  0.04,             ("FAL_KEY",)),
+    # Pollinations: ücretsiz, anahtarsız (deneme). POLLINATIONS_TOKEN varsa hız sınırı gevşer.
+    "pollinations": ("flux",                        0.0,              ()),
 }
 
 
@@ -42,6 +44,8 @@ def tam_istem(istem: str) -> str:
 
 
 def anahtar(saglayici: str) -> str | None:
+    if not SAGLAYICILAR[saglayici][2]:                         # anahtarsız sağlayıcı
+        return os.environ.get("POLLINATIONS_TOKEN") or "-"
     return next((os.environ[a] for a in SAGLAYICILAR[saglayici][2] if os.environ.get(a)), None)
 
 
@@ -201,7 +205,25 @@ def _gemini_toplu(model: str, ogeler: list[tuple[str, int]], bekleme_dk: int = 3
     return sonuc
 
 
-CAGRILAR = {"gemini": _gemini, "recraft": _recraft, "fal": _fal}
+def _pollinations(model: str, istem: str, tohum: int) -> bytes:
+    """Ücretsiz deneme sağlayıcısı. Anonim kullanımda istekler arasında ~15 sn beklenir."""
+    import urllib.parse
+
+    import requests
+
+    url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(istem[:1800], safe="")
+    p = {"model": model, "width": 1080, "height": 1920, "seed": tohum, "nologo": "true", "private": "true"}
+    b = {"Authorization": f"Bearer {os.environ['POLLINATIONS_TOKEN']}"} if os.environ.get("POLLINATIONS_TOKEN") else {}
+    for deneme in range(4):
+        r = requests.get(url, params=p, headers=b, timeout=240)
+        if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
+            time.sleep(16)
+            return r.content
+        time.sleep(20 * (deneme + 1))
+    raise RuntimeError(f"Pollinations {r.status_code}: {r.text[:200]}")
+
+
+CAGRILAR = {"gemini": _gemini, "recraft": _recraft, "fal": _fal, "pollinations": _pollinations}
 
 
 # ---------------------------------------------------------------------- hat
