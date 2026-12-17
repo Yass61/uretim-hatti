@@ -214,6 +214,22 @@ def _tam_boy(veri: bytes, hedef=(1080, 1920)) -> bytes:
     im = Image.open(io.BytesIO(veri)).convert("RGB")
     if im.size[1] >= hedef[1]:
         return veri
+    if os.environ.get("BUYUTME_MODELI"):                       # Real-ESRGAN (ücretsiz, CPU)
+        try:
+            import numpy as np
+            import torch
+            from spandrel import ModelLoader
+
+            global _SR
+            if "_SR" not in globals():
+                _SR = ModelLoader().load_from_file(os.environ["BUYUTME_MODELI"]).eval()
+            x = torch.from_numpy(np.asarray(im)).permute(2, 0, 1).float().div(255).unsqueeze(0)
+            with torch.no_grad():
+                y = _SR(x).clamp(0, 1)[0].permute(1, 2, 0).mul(255).byte().numpy()
+            im = Image.fromarray(y)
+            print(f"[gorsel] Real-ESRGAN ile büyütüldü: {im.size[0]}x{im.size[1]}")
+        except Exception as hata:                            # büyütücü düşerse Lanczos'a dön
+            print("[gorsel] Real-ESRGAN çalışmadı:", str(hata)[:200])
     print(f"[gorsel] pollinations {im.size[0]}x{im.size[1]} verdi; {hedef[0]}x{hedef[1]}'e büyütüldü")
     b = io.BytesIO()
     im.resize(hedef, Image.LANCZOS).save(b, "PNG")
