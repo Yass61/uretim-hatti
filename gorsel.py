@@ -205,6 +205,21 @@ def _gemini_toplu(model: str, ogeler: list[tuple[str, int]], bekleme_dk: int = 3
     return sonuc
 
 
+def _tam_boy(veri: bytes, hedef=(1080, 1920)) -> bytes:
+    """Küçük gelen görseli dikey 1080x1920'ye büyütür (Lanczos); karşılaştırma adil olsun."""
+    import io
+
+    from PIL import Image
+
+    im = Image.open(io.BytesIO(veri)).convert("RGB")
+    if im.size[1] >= hedef[1]:
+        return veri
+    print(f"[gorsel] pollinations {im.size[0]}x{im.size[1]} verdi; {hedef[0]}x{hedef[1]}'e büyütüldü")
+    b = io.BytesIO()
+    im.resize(hedef, Image.LANCZOS).save(b, "PNG")
+    return b.getvalue()
+
+
 def _pollinations(model: str, istem: str, tohum: int) -> bytes:
     """Ücretsiz deneme sağlayıcısı. Anonim kullanımda istekler arasında ~15 sn beklenir."""
     import urllib.parse
@@ -218,7 +233,7 @@ def _pollinations(model: str, istem: str, tohum: int) -> bytes:
         r = requests.get(url, params=p, headers=b, timeout=240)
         if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
             time.sleep(16)
-            return r.content
+            return _tam_boy(r.content)
         time.sleep(20 * (deneme + 1))
     raise RuntimeError(f"Pollinations {r.status_code}: {r.text[:200]}")
 

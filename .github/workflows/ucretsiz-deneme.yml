@@ -5,6 +5,11 @@ name: Ücretsiz sağlayıcı denemesi
 on:
   workflow_dispatch:
     inputs:
+      ses:
+        description: "Ses denemesi de yapılsın mı (evet/hayir)"
+        required: false
+        default: "hayir"
+
       bolum:
         description: "Görsel karşılaştırma için bölüm klasörü"
         required: true
@@ -15,6 +20,7 @@ permissions:
 
 jobs:
   ses:
+    if: github.event.inputs.ses == 'evet'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -30,7 +36,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GEMINI_GORSEL_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_GORSEL_API_KEY: ${{ secrets.GEMINI_GORSEL_API_KEY }}
         run: python3 -u ses_provasi.py ses_adaylari_ucretsiz.json prova | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -42,7 +48,8 @@ jobs:
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      GEMINI_GORSEL_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_GORSEL_API_KEY: ${{ secrets.GEMINI_GORSEL_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GIRDI_BOLUM: ${{ github.event.inputs.bolum }}
     steps:
       - uses: actions/checkout@v4
