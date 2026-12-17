@@ -36,6 +36,8 @@ SAGLAYICILAR = {
     "fal":     ("fal-ai/recraft/v4/text-to-image",  0.04,             ("FAL_KEY",)),
     # Pollinations: ücretsiz, anahtarsız (deneme). POLLINATIONS_TOKEN varsa hız sınırı gevşer.
     "pollinations": ("flux",                        0.0,              ()),
+    # Deneme: Gemini 1K + Real-ESRGAN büyütme (2K'dan ~%33 ucuz)
+    "gemini1k": ("gemini-nano-banana-2.1",          0.0336,           ("GEMINI_GORSEL_API_KEY", "GEMINI_API_KEY")),
 }
 
 
@@ -44,6 +46,8 @@ def tam_istem(istem: str) -> str:
 
 
 def anahtar(saglayici: str) -> str | None:
+    if saglayici == "gemini1k":
+        saglayici = "gemini"
     if not SAGLAYICILAR[saglayici][2]:                         # anahtarsız sağlayıcı
         return os.environ.get("POLLINATIONS_TOKEN") or "-"
     return next((os.environ[a] for a in SAGLAYICILAR[saglayici][2] if os.environ.get(a)), None)
@@ -254,7 +258,12 @@ def _pollinations(model: str, istem: str, tohum: int) -> bytes:
     raise RuntimeError(f"Pollinations {r.status_code}: {r.text[:200]}")
 
 
-CAGRILAR = {"gemini": _gemini, "recraft": _recraft, "fal": _fal, "pollinations": _pollinations}
+def _gemini1k(model: str, istem: str, tohum: int) -> bytes:
+    return _tam_boy(_gemini(model, istem, tohum, boyut="1K"))
+
+
+CAGRILAR = {"gemini": _gemini, "recraft": _recraft, "fal": _fal, "pollinations": _pollinations,
+            "gemini1k": _gemini1k}
 
 
 # ---------------------------------------------------------------------- hat
