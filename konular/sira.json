@@ -23,23 +23,26 @@
   },
   {
    "slug": "nisa-95-ibn-ummi-mektum",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
-   "gun": "Pazartesi"
+   "gun": "Pazartesi",
+   "uretim": "2026-12-18T07:05:21+00:00"
   },
   {
    "slug": "bakara-158-safa-merve",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
    "gun": "Sali",
-   "not": "jüri 2. tur dinleyici ortalaması 6,3 (eşik 7); son sadeleştirme jürisiz, yazar kararı; onayda dikkat"
+   "not": "jüri 2. tur dinleyici ortalaması 6,3 (eşik 7); son sadeleştirme jürisiz, yazar kararı; onayda dikkat",
+   "uretim": "2026-12-18T07:05:22+00:00"
   },
   {
    "slug": "tevbe-84-omer",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "sahabe-ayet",
    "gun": "Carsamba",
-   "not": "jüri 2. tur dinleyici ortalaması 6,7 (eşik 7); son düzeltme jürisiz, yazar kararı; hassas konu, onayda dikkat"
+   "not": "jüri 2. tur dinleyici ortalaması 6,7 (eşik 7); son düzeltme jürisiz, yazar kararı; hassas konu, onayda dikkat",
+   "uretim": "2026-12-18T07:05:23+00:00"
   },
   {
    "slug": "bakara-187-kays-b-sirme",
@@ -154,27 +157,31 @@
   },
   {
    "slug": "hasan-b-ali-ve-hizmetci",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "veli-hikmet",
-   "gun": "Persembe"
+   "gun": "Persembe",
+   "uretim": "2026-12-18T07:05:24+00:00"
   },
   {
    "slug": "az-ama-devamli",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "nafile-zikir",
-   "gun": "Cumartesi"
+   "gun": "Cumartesi",
+   "uretim": "2026-12-18T07:05:25+00:00"
   },
   {
    "slug": "ahzab-1-ey-peygamber",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "ayet-tefsir",
-   "gun": "Pazar"
+   "gun": "Pazar",
+   "uretim": "2026-12-18T07:05:27+00:00"
   },
   {
    "slug": "hanzala-dindar-gulmez-mi",
-   "durum": "yazildi",
+   "durum": "uretiliyor",
    "seri": "karusel",
-   "gun": "Cuma"
+   "gun": "Cuma",
+   "uretim": "2026-12-18T07:05:28+00:00"
   }
  ]
 }
