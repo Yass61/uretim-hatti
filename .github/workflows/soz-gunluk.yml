@@ -49,10 +49,10 @@ jobs:
           import json, sys, telegram
           ad = sys.argv[1]; b = json.load(open(f"bolumler/{ad}/bolum.json", encoding="utf-8"))
           z = json.loads(open(f"bolumler/{ad}/yayin.jsonl", encoding="utf-8").readlines()[-1]).get("zaman", "?")[:16].replace("T", " ")
-          telegram.video(f"bolumler/{ad}/uretim/video.mp4", f"🕊 Söz kartı otomatik takvimde: {z}\n{b['soyleyen']} · {b['kaynak_ekran']}\n(İptal için Claude'a yaz: \"{ad} sil\")")
+          telegram.video(f"bolumler/{ad}/uretim/video.mp4", f"🕊 {'Ayet' if b.get('ayet') else 'Söz'} kartı otomatik takvimde: {z}\n{b['soyleyen']} · {b['kaynak_ekran']}\n(İptal için Claude'a yaz: \"{ad} sil\")")
           PY
             git add "bolumler/$AD"
-            git commit -qm "Söz kartı takvimde: $AD [skip ci]"
+            git commit -qm "Kart takvimde: $AD [skip ci]"
           done
           git pull --rebase --autostash
           git push

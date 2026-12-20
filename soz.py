@@ -1,8 +1,10 @@
-"""Söz kartı: sıcak ışıklı arka plan + kaynaklı kısa söz + tefekkür satırı + ezgi (12-25 sn dikey video).
+"""Söz kartı ve ayet kartı: sıcak ışıklı arka plan + kaynaklı kısa söz + tefekkür satırı + ezgi (12-25 sn dikey video).
 
 bolum.json (tur = "soz"):
   soyleyen, soz, kaynak, tefekkur, arkaplan (varliklar/arkaplan/NN.jpg), ezgi (varliklar/ezgi/NN.mp3),
   baslik, paylasim_metni, etiketler, [yayin_zamani]
+Ayet kartı (bolum["ayet"] = [sure, ilk, son]): Arapça + meal + nüzul/tefsir notu; ses yalnız tilavet
+  (müzik yok), okuma süresini dolduracak kadar tam tekrar. Alanlar: sure_adi, meal, not_turu, not, kaynak.
 Maliyet 0: arka plan ve ezgi kütüphanesi bir kez üretildi (varliklar.py), burada yalnız çizim ve kurgu var.
 """
 from __future__ import annotations
@@ -39,13 +41,32 @@ def _sar(metin: str, font, genislik: int) -> list[str]:
     return satirlar
 
 
+def okuma(b: dict) -> float:
+    kelime = len((b.get("meal", "") + " " + b.get("not", "")).split())
+    return float(max(14, min(40, round(kelime / 2.4 + 6))))
+
+
 def sure(b: dict) -> float:
+    if b.get("ayet"):
+        return float(b.get("_sure") or okuma(b))
     kelime = len((b["soz"] + " " + b.get("tefekkur", "")).split())
     return float(max(12, min(25, round(kelime / 2.3 + 6))))
 
 
 def denetle(b: dict) -> list[str]:
     s = []
+    if b.get("ayet"):
+        for alan in ("sure_adi", "meal", "not", "kaynak", "arkaplan", "baslik"):
+            if not b.get(alan):
+                s.append(f"{alan} eksik")
+        sr, bas, son = b["ayet"]
+        if son < bas or son - bas > 4:
+            s.append("ayet aralığı hatalı (en çok 5 ayet)")
+        if len(b.get("not", "").split()) > 50:
+            s.append("not 50 kelimeden uzun")
+        if b.get("arkaplan") and not os.path.exists(b["arkaplan"]):
+            s.append(f"arkaplan dosyası yok: {b['arkaplan']}")
+        return s
     for alan in ("soyleyen", "soz", "kaynak", "arkaplan", "ezgi", "baslik"):
         if not b.get(alan):
             s.append(f"{alan} eksik")
@@ -109,12 +130,113 @@ def yazi_katmani(b: dict, yol: str) -> None:
     Image.alpha_composite(perde, im).save(yol)
 
 
+def ayet_katmani(b: dict, yol: str) -> None:
+    import kurgu
+    sr, bas, son = b["ayet"]
+    rakam = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+    arapca = " ".join(kurgu.ayet_oku(sr, i)["arapca"].replace("\u200f", "").strip() + f"\u00A0\u06DD{str(i).translate(rakam)}"
+                      for i in range(bas, son + 1))
+    kw = dict(direction="rtl", language="ar")
+    olcek = 1.0
+    while True:
+        im = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        gen = 860
+        f_ust = _font("Lora_500Medium_Italic.ttf", int(40 * olcek))
+        f_ar = ImageFont.truetype(kurgu.F_KURAN, int(64 * olcek))
+        f_meal = _font("Lora_600SemiBold.ttf", int(48 * olcek))
+        f_etk = _font("Lora_500Medium_Italic.ttf", int(36 * olcek))
+        f_not = _font("Lora_500Medium_Italic.ttf", int(41 * olcek))
+        ar = kurgu.satirla(d, arapca.split(" "), f_ar, gen, **kw)
+        bloklar = [("ust", [f"{b['sure_adi']}, {bas}{'-' + str(son) if son > bas else ''}. ayet"], f_ust, 1.3, 14),
+                   ("ar", ar, f_ar, 1.85, 34),
+                   ("yazi", _sar("“" + b["meal"].strip().strip('"“”') + "”", f_meal, gen), f_meal, 1.28, 20),
+                   ("sus", ["<<SUS>>"], f_meal, 1.0, 22),
+                   ("etk", ["Nüzul sebebi" if b.get("not_turu") == "nüzul" else "Tefsir"], f_etk, 1.3, 8),
+                   ("yazi", _sar(b["not"], f_not, gen), f_not, 1.3, 14)]
+        toplam = sum(len(sat) * f.size * a + ara * 2 for _, sat, f, a, ara in bloklar)
+        if toplam <= 1380 or olcek <= 0.7:
+            break
+        olcek -= 0.05
+    perde = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    y = (Y - toplam) / 2 - 50
+    from PIL import ImageFilter
+    ImageDraw.Draw(perde).rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 130], 40,
+                                            fill=(250, 238, 214, 182))
+    perde = perde.filter(ImageFilter.GaussianBlur(28))
+    for tur, sat, f, a, ara in bloklar:
+        y += ara
+        h = f.size * a
+        if tur == "sus":
+            orta, yy = G / 2, y + h / 2
+            for x1, x2 in ((orta - 170, orta - 30), (orta + 30, orta + 170)):
+                d.line([(x1, yy), (x2, yy)], fill=KOYU + (200,), width=3)
+            d.polygon([(orta, yy - 14), (orta + 14, yy), (orta, yy + 14), (orta - 14, yy)], fill=KOYU + (230,))
+            y += h + ara
+            continue
+        for satir in sat:
+            if tur == "ar":
+                d.text((G / 2 + 1, y + 2), satir, font=f, fill=GOLGE + (120,), anchor="ma", **kw)
+                d.text((G / 2, y), satir, font=f, fill=KOYU + (255,), anchor="ma", **kw)
+            else:
+                renk = (110, 70, 35, 255) if tur in ("ust", "etk") else KOYU + (255,)
+                w = f.getlength(satir)
+                d.text(((G - w) / 2 + 1, y + 2), satir, font=f, fill=GOLGE + (120,))
+                d.text(((G - w) / 2, y), satir, font=f, fill=renk)
+            y += h
+        y += ara
+    kay = _font("Lora_500Medium_Italic.ttf", 32)
+    for i, satir in enumerate(_sar(b.get("kaynak_ekran") or b["kaynak"], kay, 900)):
+        w = kay.getlength(satir)
+        d.text(((G - w) / 2, y + 44 + i * 42), satir, font=kay, fill=(70, 45, 25, 230))
+    Image.alpha_composite(perde, im).save(yol)
+
+
+def tilavet_sesi(b: dict, cikti: str) -> tuple[str, float]:
+    """Ayetleri indirip birleştirir; okuma süresini dolduracak kadar TAM tekrar (ayet ortasında kesilmez)."""
+    import tilavet
+    sr, bas, son = b["ayet"]
+    okuyucu = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ayar.json"),
+                             encoding="utf-8"))["tilavet"]["okuyucu"]
+    parcalar = [tilavet.indir(okuyucu, sr, i, os.path.join(cikti, f"t_{sr:03d}{i:03d}.mp3")) for i in range(bas, son + 1)]
+    liste = os.path.join(cikti, "t_liste.txt")
+    sessiz = os.path.join(cikti, "t_ara.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+                    "-t", "0.9", sessiz], check=True)
+    tek = os.path.join(cikti, "t_tek.wav")
+    with open(liste, "w") as f:
+        for p in parcalar:
+            f.write(f"file '{os.path.abspath(p)}'\nfile '{os.path.abspath(sessiz)}'\n")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste,
+                    "-ar", "44100", "-ac", "2", tek], check=True)
+    uzun = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", tek],
+                                capture_output=True, text=True, check=True).stdout)
+    hedef = okuma(b)
+    tekrar = max(1, -(-int(hedef * 10) // int(uzun * 10)))
+    if tekrar > 1 and uzun * (tekrar - 1) >= hedef - 3:     # son tekrar yalnız 3 sn için eklenmez
+        tekrar -= 1
+    tekrar = min(tekrar, 4)
+    tum = os.path.join(cikti, "tilavet.wav")
+    with open(liste, "w") as f:
+        f.write(f"file '{os.path.abspath(tek)}'\n" * tekrar)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste, tum], check=True)
+    return tum, round(uzun * tekrar + 0.8, 2)
+
+
 def uret(bolum_yolu: str, cikti: str) -> str:
     b = json.load(open(bolum_yolu, encoding="utf-8"))
     os.makedirs(cikti, exist_ok=True)
     katman = os.path.join(cikti, "yazi.png")
-    yazi_katmani(b, katman)
-    t = sure(b)
+    if b.get("ayet"):
+        ayet_katmani(b, katman)
+        ses, t = tilavet_sesi(b, cikti)
+        b["_sure"] = t
+        ses_girdi, ses_filtre = ["-i", ses], f"[2:a]apad,atrim=0:{t},asetpts=PTS-STARTPTS,afade=out:st={t - 0.6}:d=0.6[s]"
+    else:
+        yazi_katmani(b, katman)
+        t = sure(b)
+        ses_girdi = ["-stream_loop", "-1", "-i", b["ezgi"]]
+        ses_filtre = f"[2:a]atrim=0:{t},asetpts=PTS-STARTPTS,afade=in:d=1.5,afade=out:st={t - 2.5}:d=2.5,volume=0.85[s]"
     video = os.path.join(cikti, "video.mp4")
     gecici = video[:-4] + "_yapim.mp4"
     n = int(t * 30)
@@ -122,12 +244,11 @@ def uret(bolum_yolu: str, cikti: str) -> str:
     filtre = (f"[0:v]scale=1188:2112,crop=w='1188-108*n/{n}':h='2112-192*n/{n}':x='(in_w-out_w)/2':y='(in_h-out_h)/2',"
               f"scale={G}:{Y},setsar=1,format=yuv420p[a];"
               f"[1:v]format=rgba,fade=in:st=0.8:d=1.4:alpha=1[y];"
-              f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];"
-              f"[2:a]atrim=0:{t},asetpts=PTS-STARTPTS,afade=in:d=1.5,afade=out:st={t - 2.5}:d=2.5,volume=0.85[s]")
+              f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];" + ses_filtre)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
                     "-loop", "1", "-framerate", "30", "-t", str(t), "-i", b["arkaplan"],
                     "-loop", "1", "-framerate", "30", "-t", str(t), "-i", katman,
-                    "-stream_loop", "-1", "-i", b["ezgi"],
+                    *ses_girdi,
                     "-filter_complex", filtre, "-map", "[v]", "-map", "[s]", "-t", str(t),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", gecici], check=True)
@@ -144,12 +265,13 @@ def akis(yol: str, gonder: bool) -> int:
         print("Söz kartı denetimi kaldı:\n- " + "\n- ".join(sorun))
         return 1
     video = uret(yol, os.path.join(klasor, "uretim"))
-    print(f"söz kartı hazır: {video} · {sure(b):.0f} sn · maliyet 0 USD")
+    print(f"kart hazır: {video} · maliyet 0 USD")
     if not (gonder and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
         return 0
     import bekleyen
     import telegram
-    aciklama = f"Söz kartı: {b['baslik']}\n{sure(b):.0f} sn · maliyet 0 USD\nKaynak: {b['kaynak']}\n\n{b.get('paylasim_metni', '')}"
+    tur = "Ayet kartı" if b.get("ayet") else "Söz kartı"
+    aciklama = f"{tur}: {b['baslik']}\nmaliyet 0 USD\nKaynak: {b['kaynak']}\n\n{b.get('paylasim_metni', '')}"
     g = telegram.video(video, aciklama, f"v:{ad}") or {}
     mid = (g.get("result") or g).get("message_id") if isinstance(g, dict) else None
     onceki = bekleyen.son_video_mesaji(klasor)

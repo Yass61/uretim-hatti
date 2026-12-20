@@ -1,6 +1,8 @@
 """konular/soz-kartlari.json'dan sıradaki söz kartı bölümlerini açar.
 
 python3 soz_hazirla.py 3   → kullanılmamış en yüksek puanlı 3 söz (aynı kişi art arda gelmez)
+Günde 3 kart açılıyorsa ortadaki (2.) yer ayet kartıdır (konular/ayet-kartlari.json, denetlenmiş, sırayla);
+ayet havuzu biterse o yer de söz kartı olur.
 Arka plan ve ezgi kütüphanede sırayla döner. Kullanılan sözler bolumler/soz-NNN klasörlerinden anlaşılır.
 """
 from __future__ import annotations
@@ -11,6 +13,27 @@ import os
 import sys
 
 KAYNAK = "konular/soz-kartlari.json"
+AYET = "konular/ayet-kartlari.json"
+
+
+def ayet_sec(adet: int) -> list[dict]:
+    if not os.path.exists(AYET):
+        return []
+    eski = {json.load(open(p, encoding="utf-8")).get("ayet_no") for p in glob.glob("bolumler/ayet-*/bolum.json")}
+    havuz = [a for a in json.load(open(AYET, encoding="utf-8")) if a.get("denetlendi") and not a.get("cikar")
+             and a["no"] not in eski]
+    return sorted(havuz, key=lambda a: (a.get("sira", 999), a["no"]))[:adet]
+
+
+def ayet_bolumu(a: dict, arka: str) -> dict:
+    etiket = "Nüzul sebebi" if a.get("not_turu") == "nüzul" else "Tefsir"
+    ayet_yazi = f"{a['ayet_bas']}" + (f"-{a['ayet_son']}" if a["ayet_son"] > a["ayet_bas"] else "")
+    return {"tur": "soz", "ayet_no": a["no"], "ayet": [a["sure_no"], a["ayet_bas"], a["ayet_son"]],
+            "sure_adi": a["sure_adi"], "meal": a["meal"], "not_turu": a.get("not_turu", "tefsir"), "not": a["not"],
+            "kaynak": a["kaynak"], "kaynak_ekran": a.get("kaynak_ekran") or a["kaynak"], "arkaplan": arka,
+            "baslik": a.get("baslik") or a["sure_adi"], "soyleyen": f"{a['sure_adi']}, {ayet_yazi}. ayet",
+            "paylasim_metni": f"{a['sure_adi']}, {ayet_yazi}. ayet\n\n“{a['meal']}”\n\n{etiket}: {a['not']}\n\nKaynak: {a.get('kaynak_ekran') or a['kaynak']}",
+            "etiketler": ["kuran", "tefsir", "zaviye", a["sure_adi"].split()[0].lower()]}
 
 
 def kullanilan() -> set[int]:
@@ -48,8 +71,23 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
             continue
         secilen.append(s)
         onceki = s["soyleyen"]
+    ayetler = ayet_sec(1) if adet >= 3 else []
+    if ayetler:
+        secilen.insert(1, {"_ayet": ayetler[0]})
+        secilen = secilen[:adet]
     yollar = []
     for s in secilen:
+        if "_ayet" in s:
+            n = len(glob.glob("bolumler/ayet-*")) + 1
+            ad = f"ayet-{n:03d}"
+            b = ayet_bolumu(s["_ayet"], arka[(sayac + n) % len(arka)])
+            if saatler:
+                b["yayin_zamani"] = bos_saat(saatler[len(yollar) % len(saatler)])
+            os.makedirs(f"bolumler/{ad}", exist_ok=True)
+            json.dump(b, open(f"bolumler/{ad}/bolum.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            yollar.append(ad)
+            print(ad, "·", b["soyleyen"])
+            continue
         sayac += 1
         ad = f"soz-{sayac:03d}"
         b = {"tur": "soz", "soz_no": s["no"], "baslik": f"{s['soyleyen']}: {s['konu']}",
