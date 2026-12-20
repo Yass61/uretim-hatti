@@ -89,7 +89,7 @@ def yazi_katmani(b: dict, yol: str) -> None:
     tef = _font("Lora_600SemiBold.ttf", 50)
     kay = _font("Lora_500Medium_Italic.ttf", 34)
 
-    bloklar = [(f"{b['soyleyen']} şöyle der:", giris, 18),
+    bloklar = [(b.get("giris") or f"{b['soyleyen']} şöyle der:", giris, 18),
                ("“" + b["soz"].strip().strip('"“”') + "”", ana, 22)]
     if b.get("tefekkur"):
         bloklar += [("<<SUS>>", tef, 26), (b["tefekkur"], tef, 18)]

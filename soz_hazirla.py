@@ -14,6 +14,25 @@ import sys
 
 KAYNAK = "konular/soz-kartlari.json"
 AYET = "konular/ayet-kartlari.json"
+HADIS = "konular/hadis-kartlari.json"
+
+
+def hadis_sec() -> dict | None:
+    if not os.path.exists(HADIS):
+        return None
+    eski = {json.load(open(p, encoding="utf-8")).get("hadis_no") for p in glob.glob("bolumler/hadis-*/bolum.json")}
+    havuz = [h for h in json.load(open(HADIS, encoding="utf-8")) if h.get("denetlendi") and not h.get("cikar")
+             and h["no"] not in eski]
+    return sorted(havuz, key=lambda h: (h.get("sira", 999), -h.get("puan", 0), h["no"]))[0] if havuz else None
+
+
+def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
+    return {"tur": "soz", "hadis_no": h["no"], "giris": "Peygamberimiz (s.a.v.) buyurdu:",
+            "soyleyen": "Peygamberimiz (s.a.v.)", "soz": h["metin"], "tefekkur": h.get("tefekkur", ""),
+            "kaynak": h["kaynak"], "kaynak_ekran": h.get("kaynak_ekran") or h["kaynak"], "arapca": h.get("arapca", ""),
+            "arkaplan": arka, "ezgi": ezgi, "baslik": f"Hadis: {h['konu']}",
+            "paylasim_metni": f"Peygamberimiz (s.a.v.) buyurdu:\n\n“{h['metin']}”\n\n{h.get('tefekkur', '')}\n\nKaynak: {h.get('kaynak_ekran') or h['kaynak']}",
+            "etiketler": ["hadis", "sünnet", "zaviye", h["konu"].replace(" ", "").lower()]}
 
 
 def ayet_sec(adet: int) -> list[dict]:
@@ -71,12 +90,28 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
             continue
         secilen.append(s)
         onceki = s["soyleyen"]
-    ayetler = ayet_sec(1) if adet >= 3 else []
-    if ayetler:
-        secilen.insert(1, {"_ayet": ayetler[0]})
-        secilen = secilen[:adet]
+    if adet >= 3:                                        # orta yer: günler arasında ayet / hadis dönüşümlü
+        from datetime import date
+        ayetler, hadis = ayet_sec(1), hadis_sec()
+        sira_ = [{"_ayet": ayetler[0]}] if ayetler else []
+        if hadis:
+            sira_.insert(0 if date.today().toordinal() % 2 else len(sira_), {"_hadis": hadis})
+        if sira_:
+            secilen.insert(1, sira_[0])
+            secilen = secilen[:adet]
     yollar = []
     for s in secilen:
+        if "_hadis" in s:
+            n = len(glob.glob("bolumler/hadis-*")) + 1
+            ad = f"hadis-{n:03d}"
+            b = hadis_bolumu(s["_hadis"], arka[(sayac + n + 3) % len(arka)], ezgi[(sayac + n) % len(ezgi)])
+            if saatler:
+                b["yayin_zamani"] = bos_saat(saatler[len(yollar) % len(saatler)])
+            os.makedirs(f"bolumler/{ad}", exist_ok=True)
+            json.dump(b, open(f"bolumler/{ad}/bolum.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+            yollar.append(ad)
+            print(ad, "·", b["soz"][:60])
+            continue
         if "_ayet" in s:
             n = len(glob.glob("bolumler/ayet-*")) + 1
             ad = f"ayet-{n:03d}"
