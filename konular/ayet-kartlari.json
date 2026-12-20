@@ -9,7 +9,7 @@
   "not_turu": "nüzul",
   "not": "\"Ebter\" (soyu kesik) diyen kimdi? İbn Abbas'tan (r.a.) gelen rivayete göre Peygamberimiz'in (s.a.v.) oğlu Abdullah vefat edince Âs b. Vâil. Suyûtî'nin sahih senedle aktardığı rivayete göre ise Kureyşliler onu Ka'b b. Eşref'e \"kavminden kopmuş\" diye anmıştı. Ayet, iki durumda da o sözü söyleyenlere cevaptır.",
   "kaynak": "Vâhidî, Esbâbü'n-Nüzûl, Kevser Sûresi, s. 466 (Şâmile 11314 baskı sayfalaması, OpenITI); Suyûtî, Lübâbü'n-Nukûl, Kevser Sûresi, s. 217 (Şâmile 2247 baskı sayfalaması, OpenITI)",
-  "kaynak_ekran": "Vâhidî, s. 466 · Suyûtî, Lübâb, s. 217",
+  "kaynak_ekran": "İbn Kesîr, VIII, 501-504 · Müslim 400",
   "derece": "zayıf/mürsel — ebter diyenin kimliği ihtilaflı: Âs b. Vâil rivayetleri senetsiz ya da mürsel (İbn İshak, Mücâhid, Süddî); Ka'b b. Eşref rivayetine Suyûtî 'sahih sened' der. Not iki görüşü de 'diye anar / rivayette' diye verir.",
   "arapca_dayanak": "قال ابن عباس: نزلت في العاص بن وائل ... قال: ذاك الأبتر | أخرج البزار وغيره بسند صحيح عن ابن عباس قال قدم كعب ابن الأشرف مكة فقالت له قريش أنت سيدهم ألا ترى إلى هذا المنصبر المنبتر من قومه",
   "baslik": "\"Ebter\" diyen kimdi?",
@@ -17,7 +17,10 @@
   "neden": "Sûrenin hedef aldığı sözü ve onu söyleyenler hakkındaki ihtilafı somut isimlerle gösteriyor; ayetin 'asıl ebter odur' cevabını tarihî bağlamına oturtuyor.",
   "sira": 10,
   "denetlendi": true,
-  "denetim_notu": "Not netleştirildi: Ka'b rivayetinde Ka'b'ın Kureyş'i onayladığı eklendi (Lübâb s. 217), Vâhidî rivayetinin İbn Abbas'a nispeti ve oğlun adı (Abdullah, Vâhidî s. 466) yazıldı; iki görüş eşit ağırlıkta, dengeli. | 20.12 kart sığsın diye kısaltıldı (anlam korunarak)."
+  "denetim_notu": "Not netleştirildi: Ka'b rivayetinde Ka'b'ın Kureyş'i onayladığı eklendi (Lübâb s. 217), Vâhidî rivayetinin İbn Abbas'a nispeti ve oğlun adı (Abdullah, Vâhidî s. 466) yazıldı; iki görüş eşit ağırlıkta, dengeli. | 20.12 kart sığsın diye kısaltıldı (anlam korunarak). | aciklama denetimi 20.12: 'cennette vaat edilen nehir' Müslim 400 lafzında yok ('nehrun ve'adenîhi rabbî, aleyhi hayrun kesîr'); lafza uyduruldu.",
+  "aciklama": "\"Ebter\" ardı kesik, soyu süremeyen demektir. İbn İshak'ın rivayetine göre Âs b. Vâil, Peygamberimiz (s.a.v.) için \"Bırakın onu, soyu yok; ölünce adı unutulur\" derdi. Suyûtî'nin sahih dediği rivayette ise Kureyşliler onu \"kavminden kopmuş\" diye anmıştı. Sûre cevaba Kevser'le başlar: İbn Abbas'a (r.a.) göre \"pek çok hayır\", Peygamberimiz'in anlattığına göre Rabbinin ona vaat ettiği, hayrı bol bir nehir. İbn Kesîr'e göre asıl ebter, ona buğzeden ve adı unutulup gidendir.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Kevser 1-3, VIII, 501 (İbn Abbas: 'el-Kevser: el-hayru'l-kesîr') ve VIII, 504 (İbn İshak'tan Yezîd b. Rûmân: Âs b. Vâil'in 'da'ûhu fe-innehû racülün ebter, lâ akibe leh, fe-izâ heleke inkata'a zikruh' sözü; 'el-ebter: el-akallü'l-ezellü'l-munkatı'u zikruh'); Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Tefsîr, Sûretü'l-Kevser, 4966 (İbn Abbas: 'el-hayrü'llezî a'tâhullâhu iyyâh'); Müslim, el-Câmiu's-Sahîh, Kitâbü's-Salât, 400 ('nehrun ve'adenîhi rabbî azze ve celle, aleyhi hayrun kesîr'); Suyûtî, Lübâbü'n-Nukûl, s. 217 (Ka'b b. Eşref rivayeti, 'el-münbetir min kavmih').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 2,
@@ -29,7 +32,7 @@
   "not_turu": "nüzul",
   "not": "Rivayete göre Kureyş ileri gelenleri Peygamberimiz'e (s.a.v.) bir teklif getirdi: \"Bir yıl sen bizim ilâhlarımıza tap, bir yıl biz seninkine.\" Vâhidî'ye göre sûre inince Peygamberimiz Harem'e gidip onlara okudu; ümitlerini kestiler.",
   "kaynak": "Vâhidî, Esbâbü'n-Nüzûl, Kâfirûn Sûresi, s. 467 (Şâmile 11314); Suyûtî, Lübâbü'n-Nukûl, Kâfirûn Sûresi, s. 218 (Saîd b. Mînâ rivayeti, İbn Ebî Hâtim tahrici)",
-  "kaynak_ekran": "Vâhidî, s. 467 · Suyûtî, Lübâb, s. 218",
+  "kaynak_ekran": "Vâhidî, s. 467 · İbn Kesîr, VIII, 507",
   "derece": "zayıf/mürsel — Vâhidî senetsiz nakleder; Suyûtî'deki isimli rivayet Saîd b. Mînâ'dan (tâbiî) mürseldir. Bu yüzden 'rivayete göre' denir.",
   "arapca_dayanak": "تعبد آلهتنا سنة ونعبد إلهك سنة ... فغدا رسول الله - صلى الله عليه وسلم - إلى المسجد الحرام وفيه الملأ من قريش، فقرأها عليهم حتى فرغ من السورة، فأيسوا منه عند ذلك | لقي الوليد بن المغيرة والعاصي ابن وائل والأسود بن المطلب وأمية بن خلف",
   "baslik": "Bir yıl sen, bir yıl biz",
@@ -37,7 +40,10 @@
   "neden": "Sûrenin tekrarlı yapısının neye cevap olduğunu, teklifin kendisi ve teklifi getirenlerle somutlaştırıyor.",
   "sira": 13,
   "denetlendi": true,
-  "denetim_notu": "Eski not iki rivayeti birleştiriyordu ('bir yıl' sözü Vâhidî'nin isimsiz rivayetinde, isimler Saîd b. Mînâ rivayetinde); ayrıldı, eksik isim (Esved b. Muttalib) eklendi. | 20.12 kart sığsın diye kısaltıldı (anlam korunarak)."
+  "denetim_notu": "Eski not iki rivayeti birleştiriyordu ('bir yıl' sözü Vâhidî'nin isimsiz rivayetinde, isimler Saîd b. Mînâ rivayetinde); ayrıldı, eksik isim (Esved b. Muttalib) eklendi. | 20.12 kart sığsın diye kısaltıldı (anlam korunarak).",
+  "aciklama": "Rivayete göre Kureyş ileri gelenleri bir uzlaşma teklif etti: \"Bir yıl sen bizim ilâhlarımıza tap, bir yıl biz seninkine.\" Vâhidî'ye göre sûre inince Peygamberimiz (s.a.v.) Harem'e gidip onlara okudu; ümitlerini kestiler. İbn Kesîr sûreyi \"müşriklerin amelinden berâet sûresi\" diye anar: Reddedilen yalnız putlar değil, onlara ibadet yoludur; Allah'a ancak O'nun razı olduğu biçimde ibadet edilir. Tekrarlanan cümleleri bazı dilciler pekiştirme sayar.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Kâfirûn 1-6, VIII, 507 ('hâzihi's-sûre sûretü'l-berâeti mine'l-amel ellezî ya'meluhü'l-müşrikûn, ve hiye âmiratün bi'l-ihlâs'; 've innemâ a'budullâhe ale'l-vechi'llezî yuhibbuhû ve yerdâh') ve VIII, 508 (İbn Cerîr'in bazı Arap dilcilerinden naklettiği 'min bâbi't-te'kîd' görüşü).",
+  "aciklama_denetlendi": true
  },
  {
   "no": 3,
@@ -49,7 +55,7 @@
   "not_turu": "nüzul",
   "not": "Peygamberimiz (s.a.v.) Safâ tepesine çıkıp Kureyş'i çağırdı: \"Şu dağın eteğinden atlılar çıkacak desem, inanır mısınız?\" \"Senden hiç yalan duymadık\" dediler. O da azaba karşı uyardı. Ebû Leheb \"Bunun için mi topladın?\" dedi; sûre indi.",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Tefsîr, Sûretü Tebbet, hadis 4971 (ayrıca 4972, 4973)",
-  "kaynak_ekran": "Buhârî, Tefsîr, 4971",
+  "kaynak_ekran": "Buhârî 4971 · İbn Kesîr, VIII, 514-517",
   "derece": "sahih — Buhârî'de İbn Abbas'tan muttasıl senedle; Vâhidî (s. 469) de Buhârî'ye nispet eder.",
   "arapca_dayanak": "أرأيتم إن أخبرتكم أن خيلا تخرج من سفح هذا الجبل، أكنتم مصدقي؟» قالوا: ما جربنا عليك كذبا ... قال أبو لهب: تبا لك، ما جمعتنا إلا لهذا؟ ثم قام، فنزلت: {تبت يدا أبي لهب وتب}",
   "baslik": "Safâ tepesindeki çağrı",
@@ -57,7 +63,10 @@
   "neden": "Sahih, sahnesi canlı ve ayetin lafzına bağlı: Ebû Leheb'in 'tebben lek' sözüne 'tebbet' ile cevap veriliyor.",
   "sira": 2,
   "denetlendi": true,
-  "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi."
+  "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi.",
+  "aciklama": "Ebû Leheb, Peygamberimiz'in (s.a.v.) amcasıydı. İbn Kesîr'in naklettiği rivayetlere göre panayırlarda yeğeninin ardından yürür, \"Bu, dininden dönmüş bir yalancıdır\" derdi. Safâ'daki çağrıya verdiği cevap üzerine sûre indi. İbn Kesîr \"elleri kurusun\"u \"hüsrana uğrasın, emeği boşa gitsin\" diye açıklar; \"kurudu da\" bunun gerçekleştiğini bildirir. Âlimler sûrede açık bir mucize görür: Ebû Leheb ve karısı, sonlarını haber veren ayetlerden sonra gizlice ya da görünüşte bile iman etmedi.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Tebbet 1-5, VIII, 514 (Rebîa b. Abbâd rivayeti: 'innehû sâbiun kâzib', 'hâzâ ammuhû Ebû Leheb'), VIII, 515 ('tebbet: hasirat ve hâbet ve dalle amelühû ve sa'yuh'; 've tebbe: tehakkaka hasâratuhû'), VIII, 517 ('kâle'l-ulemâ: ve fî hâzihi's-sûre mu'cizetün zâhira ... lem yukayyad lehümâ en yü'minâ ... lâ bâtınan ve lâ zâhiran').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 4,
@@ -69,7 +78,7 @@
   "not_turu": "nüzul",
   "not": "Rivayete göre müşrikler \"Bize Rabbinin soyunu anlat\" dedi; İhlâs bunun üzerine indi (Übey b. Kâ'b, r.a.). Başka rivayette soranlar Yahudilerdir. Suyûtî, bu farkın sûrenin Mekkî mi Medenî mi olduğu tartışmasına dayanak yapıldığını kaydeder.",
   "kaynak": "Vâhidî, Esbâbü'n-Nüzûl, İhlâs Sûresi, s. 471-472 (Şâmile 11314); Suyûtî, Lübâbü'n-Nukûl, İhlâs Sûresi, s. 219 (Tirmizî, Hâkim, İbn Huzeyme tahrici)",
-  "kaynak_ekran": "Vâhidî, s. 471 · Suyûtî, Lübâb, s. 219",
+  "kaynak_ekran": "Vâhidî, s. 471 · İbn Kesîr, VIII, 528",
   "derece": "zayıf/mürsel — Übey rivayeti Ebû'l-Âliye yoluyla gelir (Tirmizî, Hâkim, İbn Huzeyme tahrici), senedi tartışmalı; Yahudiler rivayeti İbn Ebî Hâtim'de İbn Abbas'tan, ayrıca Katâde ve Saîd b. Cübeyr'den mürsel. Suyûtî, Übey rivayetindeki 'müşrikler'i Ahzâb'a yorumlayıp çelişkiyi giderir. Kütüphanede Tirmizî yok, hükmü doğrulanmadı; bu yüzden 'rivayete göre'.",
   "arapca_dayanak": "عن أبي بن كعب: أن المشركين قالوا لرسول الله صلي اله عليه وسلم انسب لنا ربك، فأنزل الله تعالى: {قل هو الله أحد الله الصمد} | فاستدل بها على أن السورة مكية ... فاستدل بهذا على أنها مدنية",
   "baslik": "\"Rabbinin soyunu anlat\"",
@@ -77,7 +86,10 @@
   "neden": "'Neseb' sorusu ile 'lem yelid ve lem yûled' cevabı arasındaki bağı ve nüzul farkının sûrenin yerini nasıl tartışmalı kıldığını gösteriyor.",
   "sira": 14,
   "denetlendi": true,
-  "denetim_notu": "Meal: 'Samed' izahı ayetin lafzı olmadığı için paranteze alındı. Übey'e (r.a.) eklendi. Derece alanındaki tarik bilgisi Lübâb s. 219'a göre düzeltildi."
+  "denetim_notu": "Meal: 'Samed' izahı ayetin lafzı olmadığı için paranteze alındı. Übey'e (r.a.) eklendi. Derece alanındaki tarik bilgisi Lübâb s. 219'a göre düzeltildi. | aciklama denetimi 20.12: 'soy sorusunun cevabı Samed kelimesindedir' yazar çıkarımıydı; yerine Tirmizî/Taberî rivayetindeki Samed izahı (İbn Kesîr VIII, 518) kondu, soru-cevap bağı artık kaynaklı. Açıklama rivayette Peygamber'e değil rivayete nispet edildi (Tirmizî mürseli daha sahih sayar).",
+  "aciklama": "Rivayete göre müşrikler \"Bize Rabbinin soyunu anlat\" dedi (Übey b. Kâ'b, r.a.); başka rivayette soranlar Yahudilerdir. Sûre bu soruya cevaptır. Tirmizî ve Taberî'nin rivayetinde \"Samed\" de bu soruya göre açıklanır: Samed, doğurmayan ve doğurulmayandır; çünkü doğan her şey ölür, ölene mirasçı olunur; Allah ise ölmez, O'na mirasçı olunmaz. İbn Abbas'a (r.a.) göre Samed, bütün yaratılmışların ihtiyaçlarında yöneldiği, efendiliği kemâle ermiş olandır.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), İhlâs, VIII, 518 (Ahmed, Tirmizî ve İbn Cerîr'den Übey b. Kâ'b: 'yâ Muhammed, insib lenâ rabbek'; Tirmizî ve İbn Cerîr'in ziyadesi: 'es-Samed ellezî lem yelid ve lem yûled, li-ennehû leyse şey'un yûledu illâ se-yemût ve leyse şey'un yemûtu illâ se-yûres, ve inna'llâhe celle celâlühû lâ yemûtu ve lâ yûres'; Tirmizî mürsel tarikini 'daha sahih' sayar) ve İhlâs 2, VIII, 528 (İkrime'nin İbn Abbas'tan 'ellezî yasmudu ileyhi'l-halâiku fî havâicihim ve mesâilihim'; Ali b. Ebî Talha'nın İbn Abbas'tan 'es-seyyidü'llezî kad kemüle fî su'dedih').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 5,
@@ -89,7 +101,7 @@
   "not_turu": "nüzul",
   "not": "Peygamberimiz (s.a.v.) rahatsızlanıp iki üç gece, gece namazına kalkamadı. Kureyşli bir kadın alay ederek \"Şeytanın seni bırakmış olsa gerek\" dedi; bu ayetler indi. Meşhur \"ölü köpek yavrusu\" rivayetini ise İbn Hacer \"garip, hatta şâz\" sayar.",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Tefsîr, Sûretü'd-Duhâ, hadis 4950 (ayrıca 4951, 4983; 'Kureyşli kadın' ifadesi: Kitâbü't-Teheccüd, 1125); İbn Hacer'in değerlendirmesi: Suyûtî, Lübâbü'n-Nukûl, Duhâ Sûresi, s. 213",
-  "kaynak_ekran": "Buhârî, Tefsîr, 4950",
+  "kaynak_ekran": "Buhârî 4950, 1125 · Âlûsî, XV, 373",
   "derece": "sahih — Cündeb b. Süfyân rivayeti Buhârî ve Müslim'de. Köpek yavrusu rivayeti zayıf: Suyûtî 'senedinde tanınmayan kimse var' der, İbn Hacer şâz sayar.",
   "arapca_dayanak": "اشتكى رسول الله صلى الله عليه وسلم فلم يقم ليلتين - أو ثلاثا -»، فجاءت امرأة فقالت: يا محمد، إني لأرجو أن يكون شيطانك قد تركك | قال الحافظ ابن حجر قصة إبطاء جبريل بسبب الجرو مشهورة ولكن كونها سبب نزول الآية غريب بل شاذ مردود بما في الصحيح",
   "baslik": "\"Rabbin seni terk etmedi\"",
@@ -97,7 +109,10 @@
   "neden": "Sahih sebebi verip yaygın ama zayıf rivayeti açıkça ayıklıyor; dinleyicinin bildiğini sanıp yanlış bildiği yeri düzeltiyor.",
   "sira": 3,
   "denetlendi": true,
-  "denetim_notu": "Tek kartta yanlış anlaşılmasın diye sözün alaycı bir Kureyşli kadından geldiği eklendi (Buhârî 1125: 'imraatün min Kureyş'); 'kalkamadı' gece namazı olarak netleştirildi."
+  "denetim_notu": "Tek kartta yanlış anlaşılmasın diye sözün alaycı bir Kureyşli kadından geldiği eklendi (Buhârî 1125: 'imraatün min Kureyş'); 'kalkamadı' gece namazı olarak netleştirildi.",
+  "aciklama": "Peygamberimiz (s.a.v.) rahatsızlanıp iki üç gece teheccüde kalkamadı; Buhârî'nin başka bir rivayetine göre Cebrâil'in gelişi de gecikmişti. Kureyşli bir kadın \"Şeytanın seni bırakmış olsa gerek\" diye alay etti. Neden kuşluk ve geceye yemin? Âlûsî'nin naklettiği bir izaha göre gün, gece ile gündüz arasında nöbetleşir; birinin uzaması sevgiden, kısalması küskünlükten değildir. Vahiy de böyledir: bazen iner, bazen bekler; ikisi de bir hikmetledir, terk değildir.",
+  "aciklama_kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Teheccüd, 1125 ('ihtebese Cibrîlü ale'n-Nebiyyi ... fe-kâleti'mraetün min Kureyş: ebta'e aleyhi şeytânuh'); Âlûsî, Rûhu'l-Meânî (Şâmile 22835 baskı sayfalaması, OpenITI), Duhâ 2, XV, 373 ('kîle': 'ez-zamânu sâatün fe-sâah ... felâ'z-ziyâdetü li-hevâ ve le'n-nuksânu li-kılâ bel küllün li-hikmeh, ve kezâ emru'l-vahyi marraten inzâlün ve uhrâ habsün').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 6,
@@ -109,7 +124,7 @@
   "not_turu": "tefsir",
   "not": "Hasan-ı Basrî'nin mürsel rivayetine göre Peygamberimiz (s.a.v.) bir gün sevinçle çıkıp \"Bir zorluk iki kolaylığa asla galip gelemez\" dedi. İbn Kesîr'in izahı: \"el-usr\" belirli geldiği için iki ayette aynı zorluktur; \"yüsr\" belirsiz, yani iki ayrı kolaylıktır.",
   "kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm, İnşirâh 5-6, VIII, 432 (Şâmile 8473 baskı sayfalaması, OpenITI); Buhârî, Tefsîr, Sûretü Elem Neşrah (İbn Uyeyne'den ta'lîk)",
-  "kaynak_ekran": "İbn Kesîr, Tefsîr, VIII, 432",
+  "kaynak_ekran": "Âlûsî, XV, 389 · İbn Kesîr, VIII, 432",
   "derece": "zayıf/mürsel — hadis Hasan-ı Basrî ve Katâde'den mürsel; dilbilgisi izahı tefsir görüşü (Buhârî'de İbn Uyeyne de aynı manayı verir).",
   "arapca_dayanak": "خرج النبي صلى الله عليه وسلم يوما مسرورا فرحا وهو يضحك، وهو يقول: \"لن يغلب عسر يسرين ... ومعنى هذا: أن العسر معرف في الحالين، فهو مفرد، واليسر منكر فتعدد",
   "baslik": "Bir zorluk, iki kolaylık",
@@ -117,7 +132,10 @@
   "neden": "Tekrar gibi görünen iki ayetin aslında iki ayrı kolaylık müjdelediğini Arapçanın belirlilik inceliğiyle gösteriyor.",
   "sira": 6,
   "denetlendi": true,
-  "denetim_notu": "Meal: 2. ayetteki 'bir kolaylık daha' ifadesindeki 'daha' Arapçada yok (tefsir yorumu, notta zaten izah ediliyor); lafza sadık hâle getirildi."
+  "denetim_notu": "Meal: 2. ayetteki 'bir kolaylık daha' ifadesindeki 'daha' Arapçada yok (tefsir yorumu, notta zaten izah ediliyor); lafza sadık hâle getirildi.",
+  "aciklama": "Âlûsî'nin Zemahşerî'den naklettiğine göre müşrikler Peygamberimiz'i (s.a.v.) ve müminleri yoksulluk ve darlıkla ayıplıyordu. Sûre önce ona verilen nimetleri sayar: göğsünü açmak, yükünü kaldırmak, şanını yüceltmek. Ardından vaadi verir: İçinde bulunduğunuz darlığın yanında bir kolaylık vardır. İbn Kesîr'in izahı: \"el-usr\" belirli geldiği için iki ayette aynı zorluktur; \"yüsr\" belirsiz, yani iki ayrı kolaylık. Hasan-ı Basrî'nin mürsel rivayetinde Peygamberimiz \"Bir zorluk iki kolaylığa galip gelemez\" buyurdu.",
+  "aciklama_kaynak": "Âlûsî, Rûhu'l-Meânî (Şâmile 22835 baskı sayfalaması, OpenITI), İnşirâh 5, XV, 389 (Keşşâf'tan: 'kâne'l-müşrikûne yu'ayyirûne Resûlallâhi ve'l-mü'minîne bi'l-fakri ve'd-dîka ... fe-inne mea'l-usri'llezî entüm fîhi yüsrâ').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 7,
@@ -137,7 +155,10 @@
   "neden": "Bilinen nüzul hikâyesine sahabenin sonraki hayatından az bilinen, sarsıcı bir ayrıntı ekliyor: geri çevrilen âmâ, sancak taşıyan mücahit oluyor.",
   "sira": 5,
   "denetlendi": true,
-  "denetim_notu": "'Israrla soru sordu' kaynakta yok; Âişe rivayetindeki 'Bana yol göster' (ersidnî) sözü kondu (İbn Kesîr VIII, 319)."
+  "denetim_notu": "'Israrla soru sordu' kaynakta yok; Âişe rivayetindeki 'Bana yol göster' (ersidnî) sözü kondu (İbn Kesîr VIII, 319).",
+  "aciklama": "Peygamberimiz (s.a.v.) Kureyş'in ileri gelenlerinden birine İslâm'ı anlatıyor, onun hidayetini umuyordu (Enes'in rivayetinde bu kişi Übey b. Halef). O sırada çoktan Müslüman olmuş âmâ İbn Ümm-i Mektûm (r.a.) gelip \"Bana yol göster\" dedi. Peygamberimiz yüzünü ekşitip öbürüne döndü. İbn Kesîr'e göre ayetlerle uyarıda şerefli ile zayıf, zengin ile fakir arasında ayrım yapılmaması emredildi. Peygamberimiz ona hep ikram etti; Enes onu Kadisiye'de zırhlı, elinde siyah sancakla gördü.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Abese 1-10, VIII, 319 ('kâne yevmen yuhâtıbu ba'da uzamâi Kureyş ve kad tamia fî islâmih'; 'emerallâhu teâlâ Resûlehû en lâ yahussa bi'l-inzâri ehaden bel yüsâviye fîhi beyne'ş-şerîfi ve'd-daîf ve'l-fakîri ve'l-ganiyy'; Ebû Ya'lâ'dan Enes: 've huve yükellimu Ubeyye bne Halef').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 8,
@@ -157,7 +178,10 @@
   "neden": "Sûrenin ilk harfinin nereye bağlandığını sorarak Fîl ile Kureyş'i tek bir hikâye gibi okumayı açıyor.",
   "sira": 9,
   "denetlendi": true,
-  "denetim_notu": "İbn İshak 'aynı sûre' demiyor, lâmın öncekine bağlı olduğunu söylüyor: 'devamıdır' → 'anlamca bağlıdır'. Taberî kısmı s. 492'de; sayfa aralığı düzeltildi."
+  "denetim_notu": "İbn İshak 'aynı sûre' demiyor, lâmın öncekine bağlı olduğunu söylüyor: 'devamıdır' → 'anlamca bağlıdır'. Taberî kısmı s. 492'de; sayfa aralığı düzeltildi.",
+  "aciklama": "Kureyş kışın Yemen'e, yazın Şam'a ticaret kervanı götürürdü. İbn Kesîr'e göre Harem'in sakinleri oldukları için gittikleri yerde saygı görür, yollarda güven içinde dönerlerdi. İbn İshak bu yüzden sûreyi anlamca Fîl'e bağlar: \"Fili Mekke'den Kureyş'in ülfeti için durdurduk.\" Taberî ise ikisinin ayrı sûre olduğunda icmâa dayanıp baştaki \"li\"yi hayret lâmı sayar: \"Kureyş'in ülfetine şaşın!\" Sûre sonunda bu nimetin karşılığını ister: \"Bu Evin Rabbine ibadet etsinler.\"",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Kureyş 1-4, VIII, 491 ('er-rihletü fi'ş-şitâi ile'l-Yemen ve fi's-sayfi ile'ş-Şâm ... yerci'ûne ilâ beledihim âminîne ... li-kevnihim sükkâne haremi'llâh') ve VIII, 492 ('sümme erşedehüm ilâ şükri hâzihi'n-ni'meti'l-azîme: fe'l-ya'büdû rabbe hâze'l-beyt').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 9,
@@ -169,7 +193,7 @@
   "not_turu": "tefsir",
   "not": "İbn Abbas'a (r.a.) göre \"siccîl\", Farsça \"seng\" (taş) ile \"gil\" (çamur) sözlerinden gelir: çamurdan sertleşmiş taş. Mücâhid'e göre \"ebâbîl\" bir kuş türünün adı değildir; art arda gelen, bölük bölük toplanmış sürüler demektir.",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Tefsîr, Sûretü Elem tera (Fîl) bâbı, ta'lîk, VI, 177 (Sultâniyye sayfalaması)",
-  "kaynak_ekran": "Buhârî, Tefsîr, Fîl bâbı, VI, 177",
+  "kaynak_ekran": "İbn Kesîr, VIII, 483 · Buhârî, Tefsîr",
   "derece": "tefsir görüşü — İbn Abbas ve Mücâhid'in lügat açıklamaları, Buhârî'de senetsiz ta'lîk olarak.",
   "arapca_dayanak": "قال مجاهد: {أبابيل} [الفيل: 3]: «متتابعة مجتمعة» وقال ابن عباس: {من سجيل} [هود: 82]: «هي سنك وكل»",
   "baslik": "Siccîl: taş ve çamur",
@@ -177,7 +201,10 @@
   "neden": "Herkesin ezberindeki iki kelimenin kökünü ve gerçek anlamını gösteriyor; az bilinen ama somut bir lügat bilgisi.",
   "sira": 11,
   "denetlendi": true,
-  "denetim_notu": "Meal 'pişmiş çamur' → 'çamurdan sertleşmiş' (notla ve İbn Abbas izahıyla tutarlı). İbn Abbas'a (r.a.) eklendi."
+  "denetim_notu": "Meal 'pişmiş çamur' → 'çamurdan sertleşmiş' (notla ve İbn Abbas izahıyla tutarlı). İbn Abbas'a (r.a.) eklendi.",
+  "aciklama": "Habeş ordusu Kâbe'yi yıkmak için fillerle Mekke'ye yürüdü; Allah onları kuş sürüleriyle helak etti. İbn Kesîr dikkat çeker: Saldıranlar Hristiyandı ve dinleri Kureyş'in putperestliğinden daha yakındı; korunan Kureyş değil Beytullah'tı. Ona göre olay Peygamberimiz'in (s.a.v.) gönderilişine bir hazırlıktı; en meşhur görüşe göre o, aynı yıl doğdu. İbn Abbas'a (r.a.) göre \"siccîl\" Farsça \"seng\" (taş) ile \"gil\"den (çamur) gelir; Mücâhid'e göre \"ebâbîl\" bölük bölük sürüler demektir.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Fîl 1, VIII, 483 ('ve kânû kavmen nasârâ ve kâne dînühüm iz zâke akrabe hâlen mimmâ kâne aleyhi Kureyşün min ibâdeti'l-evsân, ve lâkin kâne hâzâ min bâbi'l-irhâsi ve't-tevtieti li-mebasi Resûlillâh, fe-innehû fî zâlike'l-âmi vülide alâ eşheri'l-akvâl ... sıyâneten li'l-beyti'l-atîk').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 10,
@@ -197,7 +224,10 @@
   "neden": "Tek bir edatın (fî yerine an) ayetin kimi kınadığını nasıl değiştirdiğini gösteriyor; okuyanı ayete geri döndüren bir incelik.",
   "sira": 4,
   "denetlendi": true,
-  "denetim_notu": "'derdi' (âdet bildiren) kaynakta yok → 'der'."
+  "denetim_notu": "'derdi' (âdet bildiren) kaynakta yok → 'der'.",
+  "aciklama": "Atâ b. Dînâr şöyle der: \"Hamd olsun Allah'a ki 'namazlarında yanılanlar' demedi, 'namazlarından gafil olanlar' dedi.\" Namazda yanılmak herkese olur. Peki namazdan gaflet nedir? İbn Kesîr müfessirlerin görüşlerini sayar: namazı hiç kılmamak, vaktini geçirmek, hep son vakte bırakmak, rükün ve şartlarını gözetmemek, huşû ve anlamını düşünmeden kılmak. Ona göre lafız hepsini kapsar; bunlardan hangisi kimdeyse, ayette onun da o kadar payı vardır.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Mâûn 4-5, VIII, 493 ('immâ an fi'lihâ bi'l-külliyye ... ve immâ an fi'lihâ fi'l-vakti'l-mukadder ... ve immâ an vaktihe'l-evvel ... ve immâ an edâihâ bi-erkânihâ ve şurûtıhâ ... ve immâ ani'l-huşûi fîhâ ve't-tedebbüri li-meânîhâ, fe'l-lafzu yeşmelü zâlike küllehû ve li-külli men ittasafe bi-şey'in min zâlike kıstun min hâzihi'l-âye').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 11,
@@ -209,7 +239,7 @@
   "not_turu": "tefsir",
   "not": "Hz. Ömer (r.a.) Bedir ehlinden yaşlılara bu sûreyi sordu; bazısı \"Zafer gelince hamd ve istiğfar emredildi\" dedi, bazısı sustu. Genç İbn Abbas (r.a.) ise \"Bu, Peygamberimiz'in (s.a.v.) ecelidir; ona bildirildi\" dedi. Ömer: \"Ben de ondan ancak senin söylediğini biliyorum.\"",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Tefsîr, Sûretü'n-Nasr, hadis 4970 (ayrıca 4969)",
-  "kaynak_ekran": "Buhârî, Tefsîr, 4970",
+  "kaynak_ekran": "Buhârî 4970, 4968 · Âlûsî, XV, 493",
   "derece": "sahih — Buhârî'de İbn Abbas'tan muttasıl senedle.",
   "arapca_dayanak": "قلت: «هو أجل رسول الله صلى الله عليه وسلم أعلمه له»، قال: {إذا جاء نصر الله والفتح} [النصر: 1] «وذلك علامة أجلك» ... فقال عمر: «ما أعلم منها إلا ما تقول»",
   "baslik": "Zafer sûresinde veda haberi",
@@ -217,7 +247,10 @@
   "neden": "Bir zafer müjdesinin içinde vefat haberini okuyan sahih bir sahne; sûreyi tamamen başka bir ışıkta gösteriyor.",
   "sira": 1,
   "denetlendi": true,
-  "denetim_notu": "Buhârî 4970: 'çoğu' değil 'bazısı ... bazısı sustu'; Ömer'in sözü lafza göre ('mâ a'lemu minhâ illâ mâ tekûl') düzeltildi."
+  "denetim_notu": "Buhârî 4970: 'çoğu' değil 'bazısı ... bazısı sustu'; Ömer'in sözü lafza göre ('mâ a'lemu minhâ illâ mâ tekûl') düzeltildi. | aciklama: 'Bana vefatım haber verildi' rivayeti Ahmed b. Hanbel'de (İbn Kesîr VIII, 510: 'teferrede bihî Ahmed'); 'rivayete göre' diye verildi. Âişe hadisinde (Buhârî 4968) 'sûre indikten sonra' kaydı yok, 'yeteevvelü'l-Kur'ân' var; açıklama 'çoğalttığını anlatır' der, zaman kaydı koymaz. | aciklama denetimi 20.12: Bağ güçlendirildi: İbn Abbas'ın kendi gerekçesi ('fetih ecelinin alametidir') ve istiğfar emrinin işaret yönü (Âlûsî, 'alâ mâ kîle' diye) eklendi; tek kaynaklı 'nu'iyet ileyye nefsî' (teferrede bihî Ahmed) çıkarıldı. Âlûsî sayfası (Şâmile 22835 baskısı) 493 değil 494, düzeltildi.",
+  "aciklama": "Hz. Ömer (r.a.) Bedir ehline bu sûreyi sorduğunda genç İbn Abbas (r.a.) \"Bu, Peygamberimiz'in (s.a.v.) ecelidir; fetih onun alametidir\" dedi. Neden? Âlûsî'ye göre fetih ve insanların akın akın dine girişi, davet vazifesinin tamamlanmak, dinin kemâle ermek üzere olduğunu gösterir. İstiğfar, namaz ve hac gibi ibadetlerin sonunda yapılır; Âlûsî'nin naklettiği bir görüşe göre bu emirde işin sona erdiğine bir işaret vardır. Âişe (r.a.), Peygamberimiz'in rükû ve secdede \"Sübhânekellâhümme rabbenâ ve bi-hamdik, Allâhümmağfir lî\" demeyi çoğalttığını anlatır.",
+  "aciklama_kaynak": "Âlûsî, Rûhu'l-Meânî (Şâmile 22835 baskı sayfalaması, OpenITI), Nasr 3, XV, 494 ('ve'l-meşhûr enne zâlike li'd-delâleti alâ müşârefeti temâmi emri'd-da've ve tekâmüli emri'd-dîn'; aynı yerde istiğfarın namaz, hac ve meclis sonunda meşru oluşundan hareketle 'ramzun ... ilâ mâ fühime mine'n-na'y' görüşü 'alâ mâ kîle' diye anılır); Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Tefsîr, Sûretü'n-Nasr, 4968 (Âişe: 'kâne Resûlullâhi yüksiru en yekûle fî rükûihî ve sücûdihî: Sübhânekellâhümme rabbenâ ve bi-hamdik, Allâhümmağfir lî, yeteevvelü'l-Kur'ân'; ayrıca Ezân, 817); İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Nasr, VIII, 510 (Ahmed b. Hanbel'den İbn Abbas: 'lemmâ nezelet ... kâle Resûlullâh: nu'iyet ileyye nefsî', İbn Kesîr: 'teferrede bihî Ahmed'; Mücâhid, Ebü'l-Âliye, Dahhâk: 'ecelü Resûlillâh nu'iye ileyh'). İbn Abbas'ın sözü: Buhârî, Kitâbü't-Tefsîr, 4970 / İbn Kesîr VIII, 510 ('fe-zâlike alâmetü ecelik').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 12,
@@ -229,7 +262,7 @@
   "not_turu": "tefsir",
   "not": "Taberânî'nin rivayetine göre iki sahabi karşılaştığında, biri ötekine Asr Sûresi'ni sonuna kadar okumadan ayrılmaz, sonra selam verip ayrılırdı. İmam Şâfiî de \"İnsanlar bu sûreyi gereğince düşünseydi, onlara yeterdi\" der.",
   "kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm, Asr Sûresi girişi, VIII, 479 (Şâmile 8473; Taberânî'den Ebû Medîne Abdullah b. Hısn rivayeti, Şâfiî'nin sözü)",
-  "kaynak_ekran": "İbn Kesîr, Tefsîr, VIII, 479",
+  "kaynak_ekran": "İbn Kesîr, Tefsîr, VIII, 479-480",
   "derece": "tefsir görüşü — Şâfiî'nin sözü; Taberânî rivayeti İbn Kesîr'de senediyle anılır ama hüküm verilmez, bu yüzden 'rivayete göre'.",
   "arapca_dayanak": "كان الرجلان من أصحاب رسول الله صلى الله عليه وسلم إذا التقيا، لم يتفرقا إلا على أن يقرأ أحدهما على الآخر \"سورة العصر\" إلى آخرها، ثم يسلم أحدهما على الآخر ... وقال الشافعي، رحمه الله: لو تدبر الناس هذه السورة، لوسعتهم",
   "baslik": "Ayrılırken okunan sûre",
@@ -237,7 +270,10 @@
   "neden": "Sûrenin 'birbirine tavsiye' emrini sahabenin gündelik vedalaşma âdetinde somut olarak gösteriyor.",
   "sira": 8,
   "denetlendi": true,
-  "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi."
+  "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi.",
+  "aciklama": "\"Asr\", İbn Kesîr'e göre insanların iyi ve kötü bütün işlerinin içinde geçtiği zamandır (Zeyd b. Eslem'e göre ikindi vakti). Allah bu zamana yemin ederek insanın ziyanda olduğunu bildirir ve dört vasfı taşıyanı ayırır: kalbiyle iman eden, organlarıyla salih amel işleyen, birbirine hakkı, yani taatleri yapıp haramları bırakmayı ve musibetlere sabrı tavsiye eden. İmam Şâfiî: \"İnsanlar bu sûreyi gereğince düşünseydi, onlara yeterdi.\"",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Asr 1-3, VIII, 480 ('el-asr: ez-zamânü'llezî yekau fîhi harakâtu benî Âdem min hayrin ve şerr; ve kâle Mâlik an Zeyd b. Eslem: hüve'l-aşiyy, ve'l-meşhûru'l-evvel'; 'âmenû bi-kulûbihim ve amilü's-sâlihâti bi-cevârihihim'; 've tevâsav bi'l-hakk: ve hüve edâü't-tâât ve terkü'l-muharremât'; 've tevâsav bi's-sabr: ale'l-mesâibi ve'l-akdâr').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 13,
@@ -249,7 +285,7 @@
   "not_turu": "nüzul",
   "not": "Kime indi? Rivayetler dört ayrı isim verir: Übey b. Halef, Ümeyye b. Halef, Ahnes b. Şerîk, Cemîl b. Âmir. Mücâhid ise isim aramaz: \"Bu sûre geneldir\" der. Ayet de \"her\" diye başlar.",
   "kaynak": "Suyûtî, Lübâbü'n-Nukûl, Hümeze Sûresi, s. 216 (Şâmile 2247); İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm, Hümeze 1, VIII, 481 (Mücâhid'in görüşü)",
-  "kaynak_ekran": "Suyûtî, Lübâb, s. 216",
+  "kaynak_ekran": "Suyûtî, s. 216 · İbn Kesîr, VIII, 481",
   "derece": "zayıf/mürsel — isim veren rivayetler birbiriyle çelişir: Übey b. Halef için Osman ve İbn Ömer 'hep duyardık' der (duyum), ötekiler tâbiîlerden (Süddî, İbn İshak) ya da adı bilinmeyen raviden; Mücâhid'in 'genel' görüşü tefsir görüşü.",
   "arapca_dayanak": "ما زلنا نسمع أن ويل لكل همزة نزلت في أبي بن خلف ... نزلت في الأخنس بن شريق ... نزلت في جميل بن عامر الجمحي ... كان أمية بن خلف إذا رأى رسول الله صلى الله عليه وسلم همزه ولمزه | وقال مجاهد: هي عامة",
   "baslik": "Dört isim, bir ayet",
@@ -257,7 +293,10 @@
   "neden": "Nüzul ihtilafını saklamadan gösterip ayetin 'küllü' (her) lafzıyla herkese açılan kapısını gösteriyor.",
   "sira": 15,
   "denetlendi": true,
-  "denetim_notu": "Meal: hümeze/lümeze'nin hangisinin 'arkadan', hangisinin 'yüze karşı' olduğu müfessirler arasında ihtilaflı (İbn Kesîr VIII, 481: Rebî' ile Mukâtil ters); taraf tutmayan karşılık kondu."
+  "denetim_notu": "Meal: hümeze/lümeze'nin hangisinin 'arkadan', hangisinin 'yüze karşı' olduğu müfessirler arasında ihtilaflı (İbn Kesîr VIII, 481: Rebî' ile Mukâtil ters); taraf tutmayan karşılık kondu.",
+  "aciklama": "Kime indi? Rivayetler dört ayrı isim verir: Übey b. Halef, Ümeyye b. Halef, Ahnes b. Şerîk, Cemîl b. Âmir. Mücâhid ise isim aramaz: \"Bu sûre geneldir\" der; ayet de \"her\" diye başlar. İbn Abbas'a (r.a.) göre hümeze ve lümeze, insanları kınayan, ayıplayan kimsedir. Sûre aynı kişiyi ikinci ayette \"mal toplayıp onu sayan\" diye tarif eder; İbn Kesîr'e göre o, biriktirdiği malın kendisini bu dünyada ebedî kılacağını sanır.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Hümeze 1-3, VIII, 481 (İbn Abbas: 'hümezetin lümezeh: ta''ânun mi'yâb'; Mücâhid: 'hiye âmme'; 'yahsebü enne mâlehû ahledeh: ey yezunnu enne cem'ahü'l-mâle yuhalliduhû fî hâzihi'd-dâr').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 14,
@@ -269,7 +308,7 @@
   "not_turu": "tefsir",
   "not": "Ukbe b. Âmir'in (r.a.) naklettiğine göre Peygamberimiz (s.a.v.) buyurdu: \"Bu gece indirilen ayetleri görmedin mi? Benzerleri asla görülmemiştir: Kul eûzü bi-rabbi'l-felak ve Kul eûzü bi-rabbi'n-nâs.\" Felak ve Nâs, \"Muavvizeteyn\", yani iki sığınma sûresi diye anılır.",
   "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü Salâti'l-Müsâfirîn, 46. Bâbu fazli kırâeti'l-muavvizeteyn, hadis 814 (264, 265), I, 558 (Şâmile 1727 baskı sayfalaması, OpenITI)",
-  "kaynak_ekran": "Müslim, Salâtü'l-Müsâfirîn, 814",
+  "kaynak_ekran": "Müslim 814 · Buhârî 5016",
   "derece": "sahih — Müslim'de Ukbe b. Âmir'den iki muttasıl tarikle (Kays b. Ebî Hâzim yoluyla). Önceki not (Lebîd b. A'sam'ın on bir düğümü, her ayetle bir düğümün çözülmesi) Kelbî/'kâle'l-müfessirûn' yoluyla zayıf geldiği için bırakıldı.",
   "arapca_dayanak": "عن عقبة بن عامر، قال: قال رسول الله صلى الله عليه وسلم: «ألم تر آيات أنزلت الليلة لم ير مثلهن قط، قل أعوذ برب الفلق، وقل أعوذ برب الناس» | «أنزل، أو أنزلت علي آيات لم ير مثلهن قط، المعوذتين»",
   "baslik": "Benzeri görülmemiş ayetler",
@@ -277,7 +316,10 @@
   "neden": "Sahih hadisle iki sûrenin aynı gece indiğini ve Peygamberimiz'in (s.a.v.) onları eşsiz saydığını gösteriyor; zayıf düğüm rivayetine yaslanmıyor.",
   "sira": 7,
   "denetlendi": true,
-  "denetim_notu": "Zayıf düğüm rivayeti yerine Müslim 814'teki Ukbe b. Âmir hadisi (kütüphanede doğrulandı: muslim, görüntü 2048-2049, bâb başlığı I, 558). Ayet aralığı 4 → 1-2 (hadis sûrenin başını anıyor), meal, not_turu, kaynak, derece, başlık güncellendi."
+  "denetim_notu": "Zayıf düğüm rivayeti yerine Müslim 814'teki Ukbe b. Âmir hadisi (kütüphanede doğrulandı: muslim, görüntü 2048-2049, bâb başlığı I, 558). Ayet aralığı 4 → 1-2 (hadis sûrenin başını anıyor), meal, not_turu, kaynak, derece, başlık güncellendi.",
+  "aciklama": "Ukbe b. Âmir'in (r.a.) naklettiğine göre Peygamberimiz (s.a.v.) bu iki sûre için \"Benzerleri asla görülmemiştir\" buyurdu. Felak ve Nâs \"Muavvizeteyn\", yani iki sığınma sûresi diye anılır. Câbir ve İbn Abbas'a (r.a.) göre \"felak\" sabahtır: Karanlığı yaran sabahın Rabbine sığınılır. Âişe'nin (r.a.) anlattığına göre Peygamberimiz hastalandığında Muavvizeleri kendine okuyup üflerdi; hastalığı ağırlaşınca bunu Âişe onun yerine yaptı ve bereketini umarak onun eliyle onu sıvazladı.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Felak 1, VIII, 535 (Câbir: 'el-felak: es-subh'; Avfî'nin İbn Abbas'tan aynı tefsiri); Buhârî, el-Câmiu's-Sahîh, Kitâbü Fezâili'l-Kur'ân, 5016 (Âişe: 'kâne izeşteka yakraü alâ nefsihî bi'l-muavvizât ve yenfisu, fe-lemmeştedde vecauhû kuntü akraü aleyhi ve emsahu bi-yedihî recâe berakatihâ').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 15,
@@ -289,7 +331,7 @@
   "not_turu": "nüzul",
   "not": "Mücâhid'in mürsel rivayetine göre Peygamberimiz (s.a.v.), İsrâiloğullarından bin ay boyunca Allah yolunda silah kuşanmış bir adamı anlattı; sahabe buna hayran kaldı. Sûre indi: Kadir gecesi, o adamın silah taşıdığı bin aydan hayırlıdır.",
   "kaynak": "Vâhidî, Esbâbü'n-Nüzûl, Kadr Sûresi, s. 461 (Şâmile 11314); Suyûtî, Lübâbü'n-Nukûl, Kadr Sûresi, s. 214-215",
-  "kaynak_ekran": "Vâhidî, s. 461 · Suyûtî, Lübâb, s. 215",
+  "kaynak_ekran": "İbn Kesîr, VIII, 441-443 · Vâhidî",
   "derece": "zayıf/mürsel — Mücâhid (tâbiî) Peygamberimiz'den senetsiz aktarır. Rakip rivayet ('bin ay = Ümeyyeoğulları saltanatı', Tirmizî) daha zayıftır: Suyûtî'nin aktardığına göre Mizzî ve İbn Kesîr 'çok münker' der.",
   "arapca_dayanak": "عن مجاهد قال: ذكر النبي - صلى الله عليه وسلم - رجلا من بني إسرائيل لبس السلاح في سبيل الله ألف شهر، فتعجب المسلمون من ذلك، فأنزل الله تعالى ... قال: خير من التي لبس فيها السلاح ذلك الرجل",
   "baslik": "Bin ay silah taşıyan adam",
@@ -297,6 +339,9 @@
   "neden": "'Bin ay' ölçüsünün neden seçildiğine dair somut bir sebep veriyor ve rakip, daha zayıf rivayeti de dürüstçe ayıklıyor.",
   "sira": 12,
   "denetlendi": true,
-  "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi."
+  "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi.",
+  "aciklama": "\"Onu indirdik\": İbn Abbas'a (r.a.) göre Kur'ân bu gecede Levh-i Mahfûz'dan dünya semasına toptan indirildi, sonra yirmi üç yılda olaylara göre parça parça indi. \"Bin aydan hayırlı\" ne demek? Mücâhid'e göre o gecedeki amel, oruç ve ibadet, içinde Kadir gecesi bulunmayan bin aydan hayırlıdır; İbn Kesîr bunu doğru görüş sayar. Mücâhid'in mürsel rivayetine göre sûre, bin ay Allah yolunda silah taşıyan bir İsrâiloğlu'nun kıssasına hayran kalan sahabeye müjde olarak indi.",
+  "aciklama_kaynak": "İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm (Şâmile 8473 baskı sayfalaması, OpenITI), Kadr 1-3, VIII, 441 (İbn Abbas ve başkaları: 'enzelallâhu'l-Kur'âne cümleten vâhideten mine'l-Levhi'l-Mahfûz ilâ Beyti'l-İzzeti mine's-semâi'd-dünyâ, sümme nezele mufassalan bi-hasebi'l-vekâi' fî selâsin ve işrîne sene'), VIII, 443 (Mücâhid: 'ameluhâ ve sıyâmühâ ve kıyâmühâ hayrun min elfi şehr'; 'elfi şehrin leyse fîhâ Leyletü'l-Kadr ... hüve ihtiyâru İbn Cerîr ve hüve's-savâb lâ mâ adâh').",
+  "aciklama_denetlendi": true
  }
 ]

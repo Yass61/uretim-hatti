@@ -5,7 +5,7 @@
   "arapca": "فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ لَهُ عِنْدَهُ حَسَنَةً كَامِلَةً ... وَمَنْ هَمَّ بِسَيِّئَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ لَهُ عِنْدَهُ حَسَنَةً كَامِلَةً",
   "ravi": "İbn Abbâs (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'r-Rikâk, Bâbu men hemme bi-hasenetin ev bi-seyyietin, no. 6491 (kudsî hadis; Peygamberimiz Rabbinden rivayet eder). Ayrıca Müslim, Îmân, 131.",
-  "kaynak_ekran": "Buhârî, Rikâk, 6491",
+  "kaynak_ekran": "Buhârî 6491 · Müslim 129",
   "derece": "sahih (Buhârî ve Müslim; müttefekun aleyh)",
   "tefekkur": "Defter yalnız yapılanı değil, Allah için vazgeçileni de yazar.",
   "konu": "niyet",
@@ -14,7 +14,10 @@
   "baglam": "Rabbinden rivayet ettiği bir hadiste",
   "denetim_notu": "Kudsî; bu rivayette Allah üçüncü şahısla anıldığı için 'Allah Teâlâ buyurur' kalıbı yerine bağlam satırı 'Rabbinden rivayet ettiği bir hadiste' eklendi ve hadisin açılış cümlesi metne alındı. 'yapamazsa' → 'yapmazsa' (fe lem ya'melhâ). Vazgeçilen kötülüğün iyilik yazılması şerhlerde Allah için terk şartına bağlanır (Buhârî, Tevhîd, 7501: 'benim için terk ederse'); tefekkür bunu ek iddia kurmadan karşılıyor.",
   "sira": 3,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Hadisin devamında, niyet edilen iyilik yapılırsa on katından yedi yüz katına, hatta daha fazlasına kadar; kötülük yapılırsa yalnız bir kötülük olarak yazıldığı bildirilir. Vazgeçilen kötülüğün neden iyilik yazıldığını başka bir rivayet açıklar: Allah meleklere \"Onu gözetin; terk ederse bir iyilik yazın, çünkü onu benim için terk etti\" buyurur. Ödüllenen, kötülüğü yapamamak değil, Allah için bırakmaktır. Nevevî hadisi \"İhlâs ve niyet\" bâbına alır.",
+  "aciklama_kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'r-Rikâk, 6491 (hadisin tamamı: 'aşra hasenâtin ilâ seb'i mieti dı'fin ilâ ad'âfin kesîra ... seyyieten vâhide'); Müslim, el-Câmiu's-Sahîh, Kitâbü'l-Îmân, 129 ('irkubûhu fe-in amilehâ fektübûhâ lehû bi-mislihâ, ve in terakehâ fektübûhâ lehû hasene, innemâ terakehâ min cerrâî'); Buhârî, Kitâbü't-Tevhîd, 7501 ('ve in terakehâ min eclî fektübûhâ lehû hasene'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 1 (el-İhlâs ve ihdâru'n-niyye), no. 11, s. 32.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 2,
@@ -22,7 +25,7 @@
   "arapca": "إِنَّ قُلُوبَ بَنِي آدَمَ كُلَّهَا بَيْنَ إِصْبَعَيْنِ مِنْ أَصَابِعِ الرَّحْمَنِ كَقَلْبٍ وَاحِدٍ يُصَرِّفُهُ حَيْثُ يَشَاءُ ... اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
   "ravi": "Abdullah b. Amr b. Âs (r.a.)",
   "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'l-Kader, Bâbu tasrîfillâhi teâlâ'l-kulûbe keyfe şâe, no. 2654 (Abdülbâkî numarası).",
-  "kaynak_ekran": "Müslim, Kader, 2654",
+  "kaynak_ekran": "Müslim 2654 · İhyâ, III, 27-48",
   "derece": "sahih (Müslim)",
   "tefekkur": "Sebat sahip olunan değil, her an istenen bir şeydir.",
   "konu": "kalp",
@@ -30,7 +33,10 @@
   "neden": "Kalbin kulun mülkü olmadığını söyleyip hemen ardından duayı öğreten, okuyanı kendi kalbine bakmaya zorlayan bir hadis.",
   "denetim_notu": "Duanın hadisten sonra ayrıca söylendiği belirtildi. 'Parmak' ifadesi müteşabih; Müslim lafzı olduğu gibi bırakıldı, tefekkür tecsîme kapı açmıyor.",
   "sira": 5,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "\"Parmak\" kelimesi bildiğimiz anlamıyla anlaşılmaz. Gazâlî İhyâ'da Allah'ın etten, kandan, sinirden oluşan bir parmaktan münezzeh olduğunu hatırlatır: Parmağın özü, hızla çevirme ve değiştirme gücüdür. Ona göre \"iki parmak arası\", kalbin bir yanda melek ilhamı, öbür yanda şeytan vesvesesi arasında çekişmesidir. Gazâlî'nin naklettiğine göre Peygamberimiz (s.a.v.) sık sık \"Ey kalpleri çeviren, kalbimi dinin üzere sabit kıl\" diye dua eder, \"Korkar mısın?\" diye sorulunca bu hadisi hatırlatırdı.",
+  "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbu şerhi acâibi'l-kalb, III, 27 ('fallâhu yeteâlâ an en yekûne lehû asbaun mürekkebetün min lahmin ve demin ve asabin ... ve lâkin rûhu'l-isbai sur'atü't-taklîb ve'l-kudretü ale't-tahrîk ve't-tağyîr'), III, 46 ('ve kâne kesîran mâ yekûlü: yâ mukallibe'l-kulûb sebbit kalbî alâ dînik; kâlû ev tehâfü yâ Resûlallâh? kâle: ve mâ yü'minünî ve'l-kalbü beyne isba'ayni min esâbii'r-Rahmân'), III, 48 ('ey beyne tecâzübi hâzeyni'l-cündeyn' — melek ve şeytan ordusu).",
+  "aciklama_denetlendi": true
  },
  {
   "no": 3,
@@ -38,14 +44,17 @@
   "arapca": "إِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ رِضْوَانِ اللَّهِ لاَ يُلْقِي لَهَا بَالاً يَرْفَعُ اللَّهُ بِهَا دَرَجَاتٍ، وَإِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مِنْ سَخَطِ اللَّهِ لاَ يُلْقِي لَهَا بَالاً يَهْوِي بِهَا فِي جَهَنَّمَ",
   "ravi": "Ebû Hüreyre (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'r-Rikâk, Bâbu hıfzi'l-lisân, no. 6478.",
-  "kaynak_ekran": "Buhârî, Rikâk, 6478",
+  "kaynak_ekran": "Buhârî 6478 · Riyâz, s. 427-428",
   "derece": "sahih (Buhârî)",
   "tefekkur": "En ağır sözler, tartmadan söylediklerimiz olabilir.",
   "konu": "dil",
   "puan": 9,
   "neden": "Dilin tehlikesini 'çok konuşma'da değil, önemsenmeden söylenen tek kelimede gösteren ince bir uyarı.",
   "sira": 7,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "\"Aldırış etmez\", sözü önemsemeden, sonucunu tartmadan söylemektir. Nevevî aynı bâbta benzer bir hadis nakleder: \"Kul, ne olduğunu iyice düşünmeden bir söz söyler; o söz yüzünden ateşe, doğu ile batı arasından daha uzağa kayar.\" Nevevî \"düşünmeden\"i \"hayır mı değil mi diye tefekkür etmeden\" diye açıklar. Hadis iki yönlüdür: Üzerinde durulmadan söylenen hayırlı bir söz de derecelerce yükseltir. Nevevî ikisini \"Gıybetin haramlığı ve dili korumak\" bâbına alır.",
+  "aciklama_kaynak": "Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 254 (Tahrîmü'l-gıybe ve'l-emr bi-hıfzı'l-lisân), no. 1514 (müttefekun aleyh: 'inne'l-abde le-yetekellemu bi'l-kelimeti mâ yetebeyyenü fîhâ yezillü bihâ ile'n-nâri eb'ade mimmâ beyne'l-meşrıki ve'l-mağrib') ve Nevevî'nin şerhi: 've ma'nâ yetebeyyenu: yetefekkeru ennehâ hayrun em lâ', s. 427; no. 1515 (bu hadis), s. 428.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 4,
@@ -61,7 +70,10 @@
   "neden": "Merhameti soyut bir öğüt değil, kendi acısını hatırlayıp eğilen bir adamın somut ameli olarak anlatır; adam köpeği görünce 'bu da benim gibi susamış' der.",
   "denetim_notu": "Tefekkürün dayandığı 'bu köpek de benim gibi susamış' cümlesi metinde yoktu, Buhârî 6009 lafzından eklendi; 'fe şekerallâhu lehû' karşılığı düzeltildi. | 20.12 kart sığsın diye kısaltıldı (lafız özü korunarak: kuyuya iniş, köpeğin hâli, 'benim çektiğimi çekiyor', mestle su, şekera'llahu lehû fe-ğafera leh).",
   "sira": 15,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Hadisin sonunda sahabe sordu: \"Ey Allah'ın Resûlü, hayvanlar için de bize ecir var mı?\" Peygamberimiz (s.a.v.): \"Evet, her yaş ciğer sahibinde ecir vardır\" buyurdu; yani yaşayan her canlıda. Adamın yaptığı küçük görünür ama zahmetlidir: Kuyuya yeniden inmiş, mestini suyla doldurmuş, onu ağzıyla tutarak çıkmıştır. Buhârî hadisi \"İnsanlara ve hayvanlara merhamet\" bâbında verir.",
+  "aciklama_kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Edeb, Bâbu rahmeti'n-nâsi ve'l-behâim, 6009 ('fe-nezele'l-bi'ra fe-melee huffehû sümme emsekehû bi-fîh ... kâlû: yâ Resûlallâh ve inne lenâ fi'l-behâimi ecran? fe-kâle: neam, fî külli zâti kebidin ratbetin ecr').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 5,
@@ -70,7 +82,7 @@
   "arapca": "أَتَرَوْنَ هَذِهِ طَارِحَةً وَلَدَهَا فِي النَّارِ ... لَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا",
   "ravi": "Ömer b. Hattâb (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Edeb, Bâbu rahmeti'l-veledi ve takbîlihî ve muânakatihî, no. 5999. Ayrıca Müslim, Tevbe, 2754.",
-  "kaynak_ekran": "Buhârî, Edeb, 5999",
+  "kaynak_ekran": "Buhârî 5999 · Riyâz, s. 160",
   "derece": "sahih (Buhârî ve Müslim; müttefekun aleyh)",
   "tefekkur": "Dünyanın bildiği en güçlü merhamet, burada yalnızca bir ölçü olarak kullanıldı.",
   "konu": "Allah'ın rahmeti",
@@ -78,7 +90,10 @@
   "neden": "Allah'ın rahmetini, sahabenin gözü önünde yaşanan bir sahneyle ölçüye vuran, kalbe doğrudan dokunan hadis.",
   "denetim_notu": "Bağlam cümlesi öznesiz kalıyordu ('...anneyi gösterdi. Peygamberimiz buyurdu'); yeniden kuruldu. Sahabenin cevabı eklendi. Tefekkür süs cümlesinden çıkarıldı.",
   "sira": 12,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Peygamberimiz'e (s.a.v.) esirler getirilmişti. Aralarında göğsü sütle dolmuş bir kadın vardı; esirler arasında bir çocuk bulunca onu alıp bağrına bastı ve emzirdi. Peygamberimiz sahabeye sordu: \"Bu kadın çocuğunu ateşe atar mı?\" \"Hayır, elinden geldikçe atmaz\" dediler. Ölçü, gözlerinin önündeki bu sahneydi. Nevevî hadisi Riyâzü's-Sâlihîn'de \"Recâ\" (ümit) bâbına alır ve hemen ardından \"Rahmetim gazabımı geçer\" hadisini getirir.",
+  "aciklama_kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Edeb, 5999 ('kad tehallebe sedyühâ teskî, izâ vecedet sabiyyen fi's-sebyi ehazethü fe-elsakathü bi-batnihâ ve erdaathü ... kulnâ: lâ, ve hiye takdiru alâ en lâ tatrahahû'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 51 (er-Recâ), no. 418 ve ardından no. 419 ('inne rahmetî tağlibu ğadabî'), s. 160.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 6,
@@ -86,15 +101,18 @@
   "arapca": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يَبْسُطُ يَدَهُ بِاللَّيْلِ لِيَتُوبَ مُسِيءُ النَّهَارِ، وَيَبْسُطُ يَدَهُ بِالنَّهَارِ لِيَتُوبَ مُسِيءُ اللَّيْلِ، حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
   "ravi": "Ebû Mûsâ el-Eş'arî (r.a.)",
   "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü't-Tevbe, Bâbu kabûli't-tevbeti mine'z-zünûb ve in tekerrarati'z-zünûbu ve't-tevbe, no. 2759 (Abdülbâkî numarası).",
-  "kaynak_ekran": "Müslim, Tevbe, 2759",
+  "kaynak_ekran": "Müslim 2759, 2703 · Buhârî 6506",
   "derece": "sahih (Müslim)",
   "tefekkur": "Günahın saati ne olursa olsun, ardından gelen saat tevbeye açıktır; ama bu süre sınırsız değildir.",
   "konu": "tevbe",
   "puan": 8,
   "neden": "Tevbe kapısının günün her saatine göre açık tutulduğunu anlatan, umutsuzluğu kıran bir tasvir.",
-  "denetim_notu": "Eski tefekkür ('dönüşün saati hep var') hadisteki 'güneş batıdan doğana kadar' sınırıyla çelişiyordu.",
+  "denetim_notu": "Eski tefekkür ('dönüşün saati hep var') hadisteki 'güneş batıdan doğana kadar' sınırıyla çelişiyordu. | aciklama denetimi 20.12: 'Bir sonraki hadis' kartta neyi kastettiği anlaşılmıyordu; Nevevî'nin no. 18'deki Tirmizî hadisi diye açıklandı.",
   "sira": 8,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Gece ve gündüz ifadesi, tevbe kapısının günün her saatinde açık olduğunu anlatır. Ama süre sınırsız değildir: Nevevî bu hadisin hemen ardından şunu nakleder: \"Güneş batıdan doğmadan önce tevbe edenin tevbesini Allah kabul eder\" (Müslim). Güneşin batıdan doğuşu, Buhârî'deki hadise göre kıyametten önceki alamettir; o gün görenler iman eder, ama daha önce iman etmemiş birine imanı fayda vermez. Nevevî'nin ardından getirdiği Tirmizî hadisi de kişinin kendi süresini bildirir: can boğaza gelmedikçe.",
+  "aciklama_kaynak": "Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 2 (et-Tevbe), no. 16-18, s. 35 (no. 17, Müslim: 'men tâbe kable en tatlua'ş-şemsü min mağribihâ tâballâhu aleyh'; no. 18, Tirmizî, hasen: 'inna'llâhe yakbelu tevbete'l-abdi mâ lem yuğargır'); Müslim, el-Câmiu's-Sahîh, Kitâbü'z-Zikr ve'd-Duâ, 2703; Buhârî, el-Câmiu's-Sahîh, Kitâbü'r-Rikâk, 6506 ('lâ tekûmu's-sâatu hattâ tatlua'ş-şemsü min mağribihâ, fe-izâ tala'at fe-raâhe'n-nâsu âmenû ecma'ûn, fe-zâlike hîne lâ yenfau nefsen îmânühâ lem tekün âmenet min kabl'; ayrıca Tefsîr, 4635).",
+  "aciklama_denetlendi": true
  },
  {
   "no": 7,
@@ -102,14 +120,18 @@
   "arapca": "يَتْبَعُ الْمَيِّتَ ثَلاَثَةٌ، فَيَرْجِعُ اثْنَانِ وَيَبْقَى مَعَهُ وَاحِدٌ، يَتْبَعُهُ أَهْلُهُ وَمَالُهُ وَعَمَلُهُ، فَيَرْجِعُ أَهْلُهُ وَمَالُهُ، وَيَبْقَى عَمَلُهُ",
   "ravi": "Enes b. Mâlik (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'r-Rikâk, Bâbu sekerâti'l-mevt, no. 6514. Ayrıca Müslim, Zühd, 2960.",
-  "kaynak_ekran": "Buhârî, Rikâk, 6514",
+  "kaynak_ekran": "Buhârî 6514 · İhyâ, II, 210",
   "derece": "sahih (Buhârî ve Müslim; müttefekun aleyh)",
   "tefekkur": "Mezara kadar gelen çok; yanında kalan tek.",
   "konu": "ölüm/dünya",
   "puan": 9,
   "neden": "Hayatı neye harcadığımızı cenaze yolunun tek bir sahnesiyle tartan, sade ama sarsıcı bir hadis.",
   "sira": 9,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Hadis bir cenaze sahnesini anlatır: Aile ve mal kişiyi kabre kadar uğurlar, sonra geri döner; kabirde onunla yalnız ameli kalır. Gazâlî İhyâ'da hadisi cenazeye katılma âdabı içinde anar ve hemen öncesinde, cenazede kendi hâlini düşünenlerin sözlerini nakleder. İbrâhîm ez-Zeyyât, ölüye acıyanlara şöyle demiştir: \"Kendinize acısanız daha iyi olurdu. O üç dehşetten kurtuldu: ölüm meleğinin yüzünü gördü, ölümün acısını tattı, kötü son korkusundan da emin oldu.\"",
+  "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbu âdâbi'l-ülfe ve'l-uhuvve, II, 210 ('ve minhâ en yüşeyyia cenâizehüm' başlığı altında Mâlik b. Dînâr, A'meş ve İbrâhîm ez-Zeyyât'ın sözlerinden sonra hadis; ez-Zeyyât: 'lev terahhamtum enfüsekum le-kâne evlâ, innehû necâ min ehvâlin selâse: vechü meleki'l-mevti kad raâ, ve merâratü'l-mevti kad zâk, ve havfü'l-hâtimeti kad emin'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 11 (el-Mücâhede), no. 104, s. 68 ve bâb 55 (Fazlü'z-zühdi fi'd-dünyâ), no. 461, s. 173.",
+  "denetim_notu": "aciklama denetimi 20.12: Eski metin hadisin nerelerde geçtiğini sayıyordu, 'ne demek' sorusuna bağ kurmuyordu; Gazâlî'nin hadisi bağladığı İbrâhîm ez-Zeyyât sözü (İhyâ, Dâru'l-Minhâc baskısında da aynı yer) eklendi, bâb listesi çıkarıldı.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 8,
@@ -118,7 +140,7 @@
   "arapca": "إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى",
   "ravi": "Enes b. Mâlik (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Cenâiz, Bâbu ziyâreti'l-kubûr, no. 1283. Ayrıca Müslim, Cenâiz, 926.",
-  "kaynak_ekran": "Buhârî, Cenâiz, 1283",
+  "kaynak_ekran": "Buhârî 1283 · İhyâ, IV, 72",
   "derece": "sahih (Buhârî ve Müslim; müttefekun aleyh)",
   "tefekkur": "Sonradan gelen sükûneti zaman da getirebilir.",
   "konu": "sabır",
@@ -126,23 +148,29 @@
   "neden": "Sabrın yerini ve anını tanımlayan; üstelik Peygamberimizin kendisini kıran bir kadına kapıcısız evinde gösterdiği yumuşaklıkla gelen bir söz.",
   "denetim_notu": "Bağlam 'buyurdu. Peygamberimiz buyurdu:' diye çift fiille okunuyordu; Buhârî 1283 lafzına göre yeniden yazıldı.",
   "sira": 10,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Kadın, Müslim'in rivayetine göre küçük çocuğunun kabri başında ağlıyordu ve kendisine sabır tavsiye edeni tanımamıştı. Peygamberimiz (s.a.v.) ölçüyü söyledi: Sabır, musibetin ilk çarptığı andadır. Gazâlî İhyâ'da İbn Abbas'ın (r.a.), ilk sarsıntıdaki sabrı farzları yerine getirmedeki ve haramlardan kaçınmadaki sabırdan daha yüksek derecede saydığını nakleder. Sebebini şöyle açıklar: Haramdan sabrı her mümin gösterebilir; belâya sabır ise nefse çok ağır gelir.",
+  "aciklama_kaynak": "Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 3 (es-Sabr), no. 31, s. 45 (Müslim rivayeti: 'tebkî alâ sabiyyin lehâ'); Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbü's-sabr ve'ş-şükr, IV, 72 (İbn Abbas: 've sabrun ale'l-musîbeti inde's-sadmeti'l-ûlâ fe-lehû tis'u mieti derece'; Gazâlî: 'li-enne külle mü'minin yakdiru ale's-sabri ani'l-mehârim, fe-emme's-sabru alâ belâillâhi teâlâ ... fe-inne zâlike şedîdün ale'n-nefs'); Buhârî, Kitâbü'l-Cenâiz, bâbu's-sabri inde's-sadmeti'l-ûlâ, 1302.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 9,
-  "metin": "Allah, kulun bir lokma yiyip bunun için kendisine hamd etmesinden, bir yudum içip bunun için kendisine hamd etmesinden razı olur.",
+  "metin": "Allah, kulun bir öğün yemek yiyip bunun için kendisine hamd etmesinden, bir yudum içip bunun için kendisine hamd etmesinden razı olur.",
   "arapca": "إِنَّ اللَّهَ لَيَرْضَى عَنِ الْعَبْدِ أَنْ يَأْكُلَ الأَكْلَةَ فَيَحْمَدَهُ عَلَيْهَا أَوْ يَشْرَبَ الشَّرْبَةَ فَيَحْمَدَهُ عَلَيْهَا",
   "ravi": "Enes b. Mâlik (r.a.)",
   "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'z-Zikr ve'd-Duâ ve't-Tevbe ve'l-İstiğfâr, Bâbu istihbâbi hamdillâhi teâlâ ba'de'l-ekli ve'ş-şürb, no. 2734 (Abdülbâkî numarası).",
-  "kaynak_ekran": "Müslim, Zikir, 2734",
+  "kaynak_ekran": "Müslim 2734 · Riyâz, s. 78",
   "derece": "sahih (Müslim)",
   "tefekkur": "Rıza için büyük bir nimet beklemek gerekmiyor; bir yudumun ardındaki hamd yetiyor.",
   "konu": "şükür",
   "puan": 7,
   "neden": "Şükrü büyük nimetlerden alıp gündelik bir yudum suya bağlayan, az bilinen ve hemen amele dönüşen bir hadis.",
-  "denetim_notu": "'ona hamd etmesi' yemeğe hamd gibi okunabiliyordu; 'yahmedehû aleyhâ' karşılığı düzeltildi. Tefekkürdeki 'sofranın başında bekliyor' klişesi çıkarıldı.",
+  "denetim_notu": "'ona hamd etmesi' yemeğe hamd gibi okunabiliyordu; 'yahmedehû aleyhâ' karşılığı düzeltildi. Tefekkürdeki 'sofranın başında bekliyor' klişesi çıkarıldı. | aciklama: Nevevî (Riyâz s. 78) 'ekle'yi 'öğün (sabah ya da akşam yemeği)' diye açıklar; metindeki 'bir lokma' karşılığı bu açıklamayla örtüşmüyor (lokma 'ukle' olurdu).  | aciklama denetimi 20.12: Metindeki 'bir lokma' Nevevî'nin 'ekle = sabah ya da akşam yemeği' (Riyâz s. 78, kütüphanede doğrulandı) açıklamasıyla çelişiyordu; metin 'bir öğün yemek' yapıldı, açıklama metinle uyumlu kılındı.",
   "sira": 4,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "\"Bir öğün yemek\" diye çevrilen kelime (ekle), Nevevî'nin açıklamasına göre sabah ya da akşam yemeğidir. Yani hadis, sıradan bir sofranın ve bir yudum suyun ardından edilen hamdı anlatır; Allah'ın rızası bu kadar gündelik bir şükre bağlanır. Nevevî hadisi Riyâzü's-Sâlihîn'de iki yerde anar: \"Hayır yollarının çokluğu\" bâbında ve \"Hamd ve şükrün fazileti\" bâbında.",
+  "aciklama_kaynak": "Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 13 (Fî beyâni kesreti turuki'l-hayr), no. 140 ve Nevevî'nin şerhi: 've'l-ekletü bi-fethi'l-hemze: ve hiye'l-ğadvetü evi'l-aşve', s. 78; bâb 242 (Fazlü'l-hamdi ve'ş-şükr), no. 1396, s. 393.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 10,
@@ -150,7 +178,7 @@
   "arapca": "إِذَا قَالَ الرَّجُلُ: هَلَكَ النَّاسُ، فَهُوَ أَهْلَكُهُمْ",
   "ravi": "Ebû Hüreyre (r.a.)",
   "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'l-Birr ve's-Sıla ve'l-Âdâb, Bâbu'n-nehy an kavli helake'n-nâs, no. 2623 (Abdülbâkî numarası). Râvi Ebû İshâk 'ehlekuhum'un ötreli mi üstünlü mü okunduğunu bilmediğini not eder; üstünlü okunuşta anlam 'onları helak eden odur' olur.",
-  "kaynak_ekran": "Müslim, Birr, 2623",
+  "kaynak_ekran": "Müslim 2623 · Riyâz, s. 451",
   "derece": "sahih (Müslim)",
   "tefekkur": "Herkesi batmış ilan eden, çoğu zaman kendini kurtulmuşlardan sayar.",
   "konu": "kibir",
@@ -158,7 +186,10 @@
   "neden": "Kibrin en gizli biçimini, insanları toptan küçümseyen 'herkes bozuldu' cümlesinde yakalayan az bilinen bir hadis; kibir dizisindeki hadislerle çakışmaz.",
   "denetim_notu": "Şârihler (Hattâbî, Nevevî) yergiyi, insanları küçümseyip kendini beğenerek söylemeye bağlar; dinin zayıflamasına hüzünle yakınmak kapsam dışıdır. 'çoğu zaman' bu ayrımı korumak için eklendi.",
   "sira": 2,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Bu söz her söyleyende aynı değildir. Nevevî'nin açıklamasına göre yasak, onu kendini beğenerek, insanları küçük görüp onlardan üstün olduğunu ima ederek söyleyen içindir. İnsanların dinindeki eksikliği görüp onlar ve din adına üzülerek söyleyene ise bir sakınca yoktur; Nevevî bu ayrımı Mâlik, Hattâbî ve Humeydî'ye dayandırır. Kelime iki türlü okunmuştur: \"onların en helak olanı\" ve \"onları helak eden\". Gazâlî de bu sözü, kendini kurtulmuş görenin kibrine örnek verir.",
+  "aciklama_kaynak": "Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 279 (en-Nehy ani'l-iftihâr ve'l-bağy), no. 1590 ve Nevevî'nin şerhi: 'ehlekuhüm bi-ref'i'l-kâf ve ruviye bi-nasbihâ ... ve hâze'n-nehyü li-men kâle zâlike ucben bi-nefsihî ve tesâğuran li'n-nâsi ve irtifâan aleyhim ... ve emmâ men kâlehû limâ yerâ fi'n-nâsi min naksın fî emri dînihim ve kâlehû tehazzünen aleyhim ve ale'd-dîn fe-lâ be'se bih ... Mâlik b. Enes ve'l-Hattâbî ve'l-Humeydî', s. 451; Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbu zemmi'l-kibr ve'l-ucb, III, 349 ('en yerâ'n-nâse hâlikîne ve yerâ nefsehû nâciyen ve hüve'l-hâliku tahkîkan').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 11,
@@ -166,15 +197,18 @@
   "arapca": "إِنَّ مِمَّا أَدْرَكَ النَّاسُ مِنْ كَلاَمِ النُّبُوَّةِ الأُولَى: إِذَا لَمْ تَسْتَحِي فَاصْنَعْ مَا شِئْتَ",
   "ravi": "Ebû Mes'ûd el-Ensârî (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Edeb, Bâbu izâ lem testahyi fasna' mâ şi'te, no. 6120. (Ayrıca Buhârî, Ehâdîsü'l-enbiyâ, 3483-3484.)",
-  "kaynak_ekran": "Buhârî, Edeb, 6120",
+  "kaynak_ekran": "Buhârî, Edeb, 6117-6120",
   "derece": "sahih (Buhârî)",
   "tefekkur": "Kalıbı emir, anlamı uyarı: Hayâ kalkınca insanı durduracak bir şey kalmaz.",
   "konu": "hayâ",
   "puan": 8,
   "neden": "Hayânın bütün peygamberlerin ortak mirası olduğunu söyleyen ve emir kalıbında bir tehdit taşıyan, okuyanı durduran bir ifade.",
-  "denetim_notu": "'ilk peygamberlik sözleri' → 'önceki peygamberlerin sözleri' (kelâmü'n-nübüvveti'l-ûlâ). Tefekkür tek yorumu 'aslında' diye kesinleştiriyordu; tehdit ve haber yorumlarını birlikte taşıyacak biçimde yumuşatıldı. ÇAKIŞMA RİSKİ: tesettür araştırmasında aday; aynı hafta tesettür/hayâ içeriğiyle yayımlanmasın, karttan çıkarılmadı.",
+  "denetim_notu": "'ilk peygamberlik sözleri' → 'önceki peygamberlerin sözleri' (kelâmü'n-nübüvveti'l-ûlâ). Tefekkür tek yorumu 'aslında' diye kesinleştiriyordu; tehdit ve haber yorumlarını birlikte taşıyacak biçimde yumuşatıldı. ÇAKIŞMA RİSKİ: tesettür araştırmasında aday; aynı hafta tesettür/hayâ içeriğiyle yayımlanmasın, karttan çıkarılmadı. | aciklama denetimi 20.12: 'İnsanı kötülükten alıkoyan hayâdır' yazar çıkarımıydı; yerine Nevevî'nin naklettiği âlimlerin hayâ tarifi (Riyâz bâb 84, s. 229) kondu, sonuç cümlesi bu tarife bağlandı. 'Önceki nübüvvet sözü ... insanlar arasında yaşadı' cümlesi kelime sınırı için çıkarıldı.",
   "sira": 14,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Söz emir kalıbındadır; ne anlattığını Buhârî'deki yeri gösterir: Buhârî onu Kitâbü'l-Edeb'de hayâ hadislerinin hemen ardından verir: \"Hayâ ancak hayır getirir\" ve \"Bırak onu, hayâ imandandır.\" Nevevî âlimlerin hayâ tarifini nakleder: \"Çirkin olanı terk ettiren, hak sahibinin hakkında kusur etmekten alıkoyan bir huy.\" Bu tarife göre hayâ kalkınca, insanı çirkinden alıkoyan engel de kalkar. Buhârî hadisi peygamber kıssaları bölümünde de nakleder.",
+  "aciklama_kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Edeb, 6117 ('el-hayâu lâ ye'tî illâ bi-hayr'), 6118 ('da'hu fe-inne'l-hayâe mine'l-îmân'), 6120 (bu hadis); Kitâbü Ehâdîsi'l-enbiyâ, 3483-3484.; Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 84 (el-Hayâ ve fazluh), no. 684'ten sonra, s. 229 ('kâle'l-ulemâ: hakîkatü'l-hayâi hulukun yeb'asu alâ terki'l-kabîh ve yemne'u mine't-taksîri fî hakkı zi'l-hakk').",
+  "aciklama_denetlendi": true
  },
  {
   "no": 12,
@@ -182,14 +216,17 @@
   "arapca": "يُسْتَجَابُ لأَحَدِكُمْ مَا لَمْ يَعْجَلْ، يَقُولُ: دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي",
   "ravi": "Ebû Hüreyre (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'd-Deavât, Bâbu yüstecâbu li'l-abdi mâ lem ya'cel, no. 6340. Ayrıca Müslim, Zikir, 2735.",
-  "kaynak_ekran": "Buhârî, Deavât, 6340",
+  "kaynak_ekran": "Buhârî 6340 · Müslim 2735",
   "derece": "sahih (Buhârî ve Müslim; müttefekun aleyh)",
   "tefekkur": "Duayı bitiren çoğu zaman cevap değil, sabırsızlıktır.",
   "konu": "dua",
   "puan": 8,
   "neden": "Duanın neden 'kabul olmadığını' soran kalbe, engelin dışarıda değil kişinin kendi aceleciliğinde olduğunu gösterir.",
   "sira": 11,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Acelenin ne olduğunu hadisin Müslim'deki rivayeti açıklar. Sahabe \"Acele etmek nedir?\" diye sordu. Peygamberimiz (s.a.v.): \"Dua ettim, dua ettim de kabul edildiğini görmedim der; bunun üzerine bezginliğe düşer ve duayı bırakır.\" Aynı rivayet bir şart daha koyar: Dua bir günah ya da akrabayla bağı koparmak için olmamalıdır. Yani kaybettiren, cevabın gecikmesi değil, duanın terk edilmesidir. Nevevî hadisi \"Duaya dair meseleler\" bâbına alır.",
+  "aciklama_kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'z-Zikr ve'd-Duâ, 2735 (Ebû İdrîs el-Havlânî tariki: 'lâ yezâlü yüstecâbu li'l-abdi mâ lem yed'u bi-ismin ev katîati rahim mâ lem yesta'cil; kîle: yâ Resûlallâh, me'l-isti'câl? kâle: yekûlü kad deavtü ve kad deavtü fe-lem era yestecîbu lî fe-yestahsiru inde zâlike ve yeda'u'd-duâ'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 252 (Fî mesâile mine'd-duâ), no. 1499, s. 419.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 13,
@@ -197,15 +234,18 @@
   "arapca": "وَاللَّهِ لاَ يُؤْمِنُ، وَاللَّهِ لاَ يُؤْمِنُ، وَاللَّهِ لاَ يُؤْمِنُ ... الَّذِي لاَ يَأْمَنُ جَارُهُ بَوَايِقَهُ",
   "ravi": "Ebû Şüreyh el-Huzâî (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'l-Edeb, Bâbu ismi men lâ ye'menu câruhû bevâikah, no. 6016.",
-  "kaynak_ekran": "Buhârî, Edeb, 6016",
+  "kaynak_ekran": "Buhârî 6016 · Riyâz, s. 127",
   "derece": "sahih (Buhârî)",
   "tefekkur": "İmanın bir ölçüsü, duvarın öbür yanındaki komşunun kendini güvende hissetmesidir.",
   "konu": "komşu/insan ilişkisi",
   "puan": 8,
   "neden": "Peygamberimizin üç kez yeminle söylediği nadir sözlerden; imanı komşunun güvenliğine bağlayarak ibadeti insan ilişkisiyle sınar.",
-  "denetim_notu": "Sorunun sahabeden geldiği belirtildi. Şârihlere göre olumsuzlanan kâmil imandır; tefekkür 'bir ölçüsü' diyerek tekfir okumasına kapı açmıyor.",
+  "denetim_notu": "Sorunun sahabeden geldiği belirtildi. Şârihlere göre olumsuzlanan kâmil imandır; tefekkür 'bir ölçüsü' diyerek tekfir okumasına kapı açmıyor. | aciklama: Kartta râvi Ebû Şüreyh (Buhârî 6016 lafzı); Riyâz no. 305 aynı hadisi Ebû Hüreyre'den müttefekun aleyh verir — Buhârî 6016'nın mütâbaatında Ebû Hüreyre tariki de geçiyor, çelişki yok.",
   "sira": 13,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "\"Kötülükler\" diye çevrilen \"bevâik\", Nevevî'nin açıklamasıyla insanın başına sinsice gelen tuzaklar ve şerlerdir. Uyarı Müslim'in rivayetinde daha da ağırdır: \"Komşusu, kötülüklerinden emin olmayan cennete giremez.\" Nevevî hadisi \"Komşu hakkı ve komşuya iyilik tavsiyesi\" bâbına alır; aynı bâbın ilk hadisinde Peygamberimiz (s.a.v.), Cebrâil'in komşuyu o kadar çok tavsiye ettiğini anlatır ki onu mirasçı kılacağını sanmıştır.",
+  "aciklama_kaynak": "Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 39 (Hakku'l-câr ve'l-vasiyyetü bih), no. 303 ('mâ zâle Cibrîlü yûsînî bi'l-câri hattâ zanentü ennehû se-yüverrisuh', müttefekun aleyh) ve no. 305 (Müslim rivayeti: 'lâ yedhulü'l-cennete men lâ ye'menu câruhû bevâikah'; Nevevî: 'el-bevâik: el-ğavâilü ve'ş-şurûr'), s. 127.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 14,
@@ -213,7 +253,7 @@
   "arapca": "قَالَ اللَّهُ تَبَارَكَ وَتَعَالَى: أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ، مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ",
   "ravi": "Ebû Hüreyre (r.a.)",
   "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'z-Zühd ve'r-Rekâik, Bâbu men eşreke fî amelihî gayrallâh, no. 2985 (Abdülbâkî numarası; kudsî hadis).",
-  "kaynak_ekran": "Müslim, Zühd, 2985",
+  "kaynak_ekran": "Müslim 2985 · İhyâ, III, 302",
   "derece": "sahih (Müslim)",
   "tefekkur": "Allah payını almaz; amelin tamamını bırakır.",
   "konu": "ihlâs/gizli amel",
@@ -221,7 +261,10 @@
   "neden": "Gösterişin amelin bir kısmını değil tamamını götürdüğünü Allah'ın diliyle söyleyen, ihlâsın neden pazarlıksız olduğunu gösteren kudsî hadis.",
   "denetim_notu": "Kudsî; giriş ile metin arasındaki bağ 'Allah Teâlâ buyurur:' ile kuruldu, 'ortaklar içinde ortaklığa hiç ihtiyacı olmayanım' cümlesi düzeltildi.",
   "sira": 1,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "Hadis, içine biraz gösteriş karışan her amelin bütünüyle boşa gittiği şeklinde de anlaşılabilir. Gazâlî İhyâ'da bir ayrım yapar: Hadis, Allah rızası ile gösteriş niyetinin eşit olduğu ya da gösterişin ağır bastığı amel içindir. Kişi o ibadeti zaten yapacakken insanların görmesi yalnız gayretini artırıyorsa, Gazâlî'ye göre bu, sevabın aslını yok etmez; gösteriş kadarını eksiltir. Gazâlî bunu \"Zannımız budur, doğrusunu Allah bilir\" diye ihtiyatla söyler.",
+  "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbu zemmi'l-câh ve'r-riyâ, III, 302 ('er-râbia: en yekûne ıttılâu'n-nâsi müraccihan ve mukaviyen li-neşâtihî ve lev lem yekün le-kâne lâ yetrukü'l-ibâde ... fe'llezî nezunnuhû ve'l-ilmu indallâh ennehû lâ yuhbitu asle's-sevâb ve lâkinnehû yenkusu minhü ... ve emmâ kavlühû: enâ ağne'l-ağniyâi ani'ş-şirk fe-hüve mahmûlün alâ mâ izâ tesâve'l-kasdân ev kâne kasdü'r-riyâi erjah'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 288 (Tahrîmü'r-riyâ), no. 1616, s. 457.",
+  "aciklama_denetlendi": true
  },
  {
   "no": 15,
@@ -229,13 +272,16 @@
   "arapca": "حُجِبَتِ النَّارُ بِالشَّهَوَاتِ، وَحُجِبَتِ الْجَنَّةُ بِالْمَكَارِهِ",
   "ravi": "Ebû Hüreyre (r.a.)",
   "kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü'r-Rikâk, Bâb: Hucibeti'n-nâru bi'ş-şehevât, no. 6487. Müslim'de 'huffet' lafzıyla: Cennet, 2822 (Enes) ve 2823 (Ebû Hüreyre).",
-  "kaynak_ekran": "Buhârî, Rikâk, 6487",
+  "kaynak_ekran": "Buhârî 6487 · İhyâ, IV, 57",
   "derece": "sahih (Buhârî ve Müslim; müttefekun aleyh)",
   "tefekkur": "Perdenin görüntüsü, ardındakini haber vermiyor.",
   "konu": "nefs",
   "puan": 9,
   "neden": "Nefsin yanılgısını tek cümlelik bir perde benzetmesiyle açan, mücahedenin neden zor geldiğini anlatan hadis.",
   "sira": 6,
-  "denetlendi": true
+  "denetlendi": true,
+  "aciklama": "\"Örtülmüş\" diye çevrilen kelime, Müslim'deki rivayette \"kuşatılmış\" (huffet) diye geçer: Cennetin etrafı nefsin hoşlanmadığı şeylerle, cehennemin etrafı arzularla çevrilidir. Gazâlî İhyâ'da bunu nefsin yapısıyla açıklar: Günaha çeken arzu şimdi ve elde hazırdır, vaat edilen ise sonraya kalmıştır; nefis hazır olandan daha çok etkilenir, alışkanlıkla bu daha da güçlenir. Ona göre bu hadis, işin bu güçlüğünü dile getirir.",
+  "aciklama_kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'l-Cenne, 2822 ('huffeti'l-cennetü bi'l-mekârih ve huffeti'n-nâru bi'ş-şehevât'); Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbü't-tevbe, IV, 57 ('enne'ş-şehevâti'l-bâiseti ale'z-zünûbi lezzâtühâ nâcize ... ve'l-âdetü tabîatün hâmise ... ve kad abbera an şiddeti'l-emri kavlü Resûlillâh: huffeti'l-cennetü bi'l-mekârih ve huffeti'n-nâru bi'ş-şehevât').",
+  "aciklama_denetlendi": true
  }
 ]
