@@ -16,8 +16,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 G, Y = 1080, 1920
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
-KOYU = (244, 230, 205)          # sıcak fildişi yazı
-GOLGE = (25, 15, 8)
+KOYU = (48, 29, 16)            # koyu kahve yazı (örnek sayfadaki gibi, açık duvar üstünde)
+GOLGE = (255, 238, 210)
 
 
 def _font(ad: str, boy: int) -> ImageFont.FreeTypeFont:
@@ -81,7 +81,7 @@ def yazi_katmani(b: dict, yol: str) -> None:
     y = (Y - toplam) / 2 - 60
 
     pd = ImageDraw.Draw(perde)
-    pd.rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 60], 40, fill=(10, 6, 3, 110))
+    pd.rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 140], 40, fill=(255, 240, 215, 70))
     from PIL import ImageFilter
     perde = perde.filter(ImageFilter.GaussianBlur(40))
 
@@ -97,15 +97,15 @@ def yazi_katmani(b: dict, yol: str) -> None:
         for s in satirlar:
             w = f.getlength(s)
             x = (G - w) / 2
-            d.text((x + 2, y + 3), s, font=f, fill=GOLGE + (170,))
+            d.text((x + 1, y + 2), s, font=f, fill=GOLGE + (120,))
             d.text((x, y), s, font=f, fill=KOYU + (255,))
             y += h
         y += ara
     kaynak = b.get("kaynak_ekran") or b["kaynak"]
     for i, s in enumerate(_sar(kaynak, kay, 900)):
         w = kay.getlength(s)
-        d.text(((G - w) / 2 + 2, 1640 + i * 44 + 2), s, font=kay, fill=GOLGE + (170,))
-        d.text(((G - w) / 2, 1640 + i * 44), s, font=kay, fill=(225, 205, 170, 235))
+        d.text(((G - w) / 2 + 1, y + 50 + i * 44 + 2), s, font=kay, fill=GOLGE + (120,))
+        d.text(((G - w) / 2, y + 50 + i * 44), s, font=kay, fill=(70, 45, 25, 230))
     Image.alpha_composite(perde, im).save(yol)
 
 
