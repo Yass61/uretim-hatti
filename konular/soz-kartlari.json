@@ -8,7 +8,8 @@
   "tefekkur": "Geriye tek bir muhatap kalıyor.",
   "konu": "ihlâs",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 41"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 41",
+  "sira": 0
  },
  {
   "no": 2,
@@ -19,7 +20,8 @@
   "tefekkur": "Hiç değişmeyen görüntü, belki de yalnızca görüntüdür.",
   "konu": "sıdk",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 363"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 363",
+  "sira": 0
  },
  {
   "no": 3,
@@ -30,7 +32,8 @@
   "tefekkur": "Her susuş edep değildir.",
   "konu": "doğruluk",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 245"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 245",
+  "sira": 0
  },
  {
   "no": 4,
@@ -41,7 +44,8 @@
   "tefekkur": "Doğruluğun önünde düğüm kalmaz.",
   "konu": "sıdk",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 365"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 365",
+  "sira": 77
  },
  {
   "no": 5,
@@ -52,7 +56,8 @@
   "tefekkur": "Kimsenin görmediği yer, asıl görülen yerdir.",
   "konu": "murâkabe",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 65"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 65",
+  "sira": 117
  },
  {
   "no": 6,
@@ -63,7 +68,8 @@
   "tefekkur": "Söz verdikten sonra düşmek ağırdır; yine de kapı kapanmaz.",
   "konu": "tevbe",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 214"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 214",
+  "sira": 129
  },
  {
   "no": 7,
@@ -74,7 +80,8 @@
   "tefekkur": "İstiğfar dilde başlar, terk ile tamamlanır.",
   "konu": "tevbe",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 213"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 213",
+  "sira": 118
  },
  {
   "no": 8,
@@ -85,7 +92,8 @@
   "tefekkur": "Nimet, teşekkürden hep bir adım önde.",
   "konu": "şükür",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 312"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 312",
+  "sira": 64
  },
  {
   "no": 9,
@@ -96,7 +104,8 @@
   "tefekkur": "Elden çıkan, gönülden de çıkabildi mi?",
   "konu": "zühd",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 241"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 241",
+  "sira": 22
  },
  {
   "no": 10,
@@ -107,7 +116,8 @@
   "tefekkur": "Zühd kılıkta değil, yarına bağlanan hesapta.",
   "konu": "zühd",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240",
+  "sira": 85
  },
  {
   "no": 11,
@@ -118,7 +128,8 @@
   "tefekkur": "Bırakılan şeyin ardından bakılmaz.",
   "konu": "zühd",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240",
+  "sira": 99
  },
  {
   "no": 12,
@@ -129,7 +140,8 @@
   "tefekkur": "Kibir, insanın kendine biçtiği fiyatla başlar.",
   "konu": "kibir-tevazu",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 278"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 278",
+  "sira": 24
  },
  {
   "no": 13,
@@ -140,7 +152,8 @@
   "tefekkur": "Kendini bilen, kimsenin sözüyle küçülmez.",
   "konu": "kibir-tevazu",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 277"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 277",
+  "sira": 89
  },
  {
   "no": 14,
@@ -151,7 +164,8 @@
   "tefekkur": "Övgü de dilin bir imtihanıdır.",
   "konu": "dil",
   "puan": 3,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 235"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 235",
+  "sira": 130
  },
  {
   "no": 15,
@@ -162,7 +176,8 @@
   "tefekkur": "Bu misafir her gönle konmaz.",
   "konu": "kanaat",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 294"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 294",
+  "sira": 63
  },
  {
   "no": 16,
@@ -173,7 +188,8 @@
   "tefekkur": "Kârlı bir alışveriş.",
   "konu": "kanaat",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 296"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 296",
+  "sira": 101
  },
  {
   "no": 17,
@@ -184,7 +200,8 @@
   "tefekkur": "Acının içinde de bir tat olabilirmiş.",
   "konu": "rıza",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 344"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 344",
+  "sira": 68
  },
  {
   "no": 18,
@@ -195,7 +212,8 @@
   "tefekkur": "Gösterişi ancak ondan sakınan fark eder.",
   "konu": "ihlâs",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
+  "sira": 91
  },
  {
   "no": 19,
@@ -206,7 +224,8 @@
   "tefekkur": "Niyetin asıl yeri, yalnız O'nun bildiği yerdir.",
   "konu": "ihlâs",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
+  "sira": 30
  },
  {
   "no": 20,
@@ -217,7 +236,8 @@
   "tefekkur": "Üşüyen bilir sıcağın kıymetini.",
   "konu": "zikir",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 378"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 378",
+  "sira": 72
  },
  {
   "no": 21,
@@ -228,7 +248,8 @@
   "tefekkur": "İbadet ahlaka dönüşmedikçe yol arkadaşlığı zor.",
   "konu": "ahlak",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 400"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 400",
+  "sira": 62
  },
  {
   "no": 23,
@@ -239,7 +260,8 @@
   "tefekkur": "Gönül doyunca el de dolu görünür.",
   "konu": "fakr",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 432"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 432",
+  "sira": 6
  },
  {
   "no": 24,
@@ -250,7 +272,8 @@
   "tefekkur": "Seven, verdiğini saymaz.",
   "konu": "muhabbet",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
+  "sira": 59
  },
  {
   "no": 25,
@@ -261,7 +284,8 @@
   "tefekkur": "Havada uçmaktan zor olan: bir huyu bırakmak.",
   "konu": "ahlak",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 534"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 534",
+  "sira": 51
  },
  {
   "no": 26,
@@ -272,7 +296,8 @@
   "tefekkur": "Ezgi, içimizde ne varsa onu uyandırır.",
   "konu": "semâ",
   "puan": 3,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 518"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 518",
+  "sira": 131
  },
  {
   "no": 27,
@@ -283,7 +308,8 @@
   "tefekkur": "Herkes yolda; mesele neye bindiğimiz.",
   "konu": "dünya",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 124"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 124",
+  "sira": 103
  },
  {
   "no": 28,
@@ -294,7 +320,8 @@
   "tefekkur": "Hikmet kendine boş yer arar.",
   "konu": "açlık",
   "puan": 3,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 39"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 39",
+  "sira": 132
  },
  {
   "no": 29,
@@ -305,7 +332,8 @@
   "tefekkur": "Ölümü hatırlayan gözde eşyanın değeri değişir.",
   "konu": "ölümü anma",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 115"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 115",
+  "sira": 71
  },
  {
   "no": 30,
@@ -316,7 +344,8 @@
   "tefekkur": "Nefsin hoşlandığı yerde durup bakmak.",
   "konu": "susmak",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
+  "sira": 38
  },
  {
   "no": 31,
@@ -327,7 +356,8 @@
   "tefekkur": "İkisi de aynı kapıdan geliyor.",
   "konu": "rıza",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 343"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 343",
+  "sira": 74
  },
  {
   "no": 32,
@@ -338,7 +368,8 @@
   "tefekkur": "İyilik edemediğin yerde en azından yük olmamak.",
   "konu": "gıybet",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 292"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 292",
+  "sira": 16
  },
  {
   "no": 33,
@@ -349,7 +380,8 @@
   "tefekkur": "Haset, önce sahibini yakan ateş.",
   "konu": "haset",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 289"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 289",
+  "sira": 121
  },
  {
   "no": 34,
@@ -360,7 +392,8 @@
   "tefekkur": "Kalpte üç hal, dilde üç ayrı iz.",
   "konu": "hayâ",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 368"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 368",
+  "sira": 88
  },
  {
   "no": 35,
@@ -371,7 +404,8 @@
   "tefekkur": "Bilgi çoğalırken edep de büyüyor mu?",
   "konu": "edep",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
+  "sira": 8
  },
  {
   "no": 36,
@@ -382,7 +416,8 @@
   "tefekkur": "Dış, içten haber verir.",
   "konu": "edep",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
+  "sira": 67
  },
  {
   "no": 37,
@@ -393,7 +428,8 @@
   "tefekkur": "Af dileyebilmek, affın habercisidir.",
   "konu": "dua",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427",
+  "sira": 66
  },
  {
   "no": 38,
@@ -404,7 +440,8 @@
   "tefekkur": "Korku da kapıya geri çağıran bir sestir.",
   "konu": "havf",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 252"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 252",
+  "sira": 123
  },
  {
   "no": 39,
@@ -415,7 +452,8 @@
   "tefekkur": "Dönüşün varacağı tek yer var.",
   "konu": "tevbe",
   "puan": 3,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 212"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 212",
+  "sira": 133
  },
  {
   "no": 40,
@@ -426,7 +464,8 @@
   "tefekkur": "Duru su, döküldüğü yeri de durultur.",
   "konu": "tasavvuf",
   "puan": 3,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 443"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 443",
+  "sira": 134
  },
  {
   "no": 41,
@@ -437,7 +476,8 @@
   "tefekkur": "Dümeni bırakmak değil, kime ait olduğunu bilmek.",
   "konu": "tevekkül",
   "puan": 3,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 300"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 300",
+  "sira": 135
  },
  {
   "no": 42,
@@ -448,7 +488,8 @@
   "tefekkur": "Sabrın da bir duruşu var.",
   "konu": "sabır",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 323"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 323",
+  "sira": 75
  },
  {
   "no": 43,
@@ -459,7 +500,8 @@
   "tefekkur": "Ölçü ortada: huy.",
   "konu": "ahlak",
   "puan": 4,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 442"
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 442",
+  "sira": 73
  },
  {
   "no": 44,
@@ -470,7 +512,8 @@
   "tefekkur": "Bugün de bizden bir parça gidiyor.",
   "konu": "ömür",
   "puan": 5,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 148"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 148",
+  "sira": 2
  },
  {
   "no": 45,
@@ -481,7 +524,8 @@
   "tefekkur": "Sofradan en güzel lokmayı tatmadan kalkmak.",
   "konu": "mârifet",
   "puan": 5,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358",
+  "sira": 12
  },
  {
   "no": 46,
@@ -492,7 +536,8 @@
   "tefekkur": "Ahiret derdi olmayan kalp, kimsesiz bir ev gibidir.",
   "konu": "hüzün",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 360"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 360",
+  "sira": 69
  },
  {
   "no": 47,
@@ -503,7 +548,8 @@
   "tefekkur": "En büyük ferahlık, bir hatırlayışta.",
   "konu": "zikir",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358",
+  "sira": 76
  },
  {
   "no": 48,
@@ -514,7 +560,8 @@
   "tefekkur": "En uzun mücadele, en yakındakiyle.",
   "konu": "nefis",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 62"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 62",
+  "sira": 124
  },
  {
   "no": 49,
@@ -525,7 +572,8 @@
   "tefekkur": "İsim, peşinden koşandan kaçıyor.",
   "konu": "şöhret",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88",
+  "sira": 79
  },
  {
   "no": 50,
@@ -536,7 +584,8 @@
   "tefekkur": "Söz ile iş arasındaki mesafe.",
   "konu": "amel",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 98"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 98",
+  "sira": 93
  },
  {
   "no": 51,
@@ -547,7 +596,8 @@
   "tefekkur": "Her gün aynı terazinin iki kefesi.",
   "konu": "nefis",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109",
+  "sira": 126
  },
  {
   "no": 52,
@@ -558,7 +608,8 @@
   "tefekkur": "Yol, ikisi birlikte yürünce alınıyor.",
   "konu": "havf-recâ",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156",
+  "sira": 70
  },
  {
   "no": 53,
@@ -569,7 +620,8 @@
   "tefekkur": "Hangisi daha ağır basıyor: dediklerimiz mi, yaptıklarımız mı?",
   "konu": "amel",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156",
+  "sira": 105
  },
  {
   "no": 54,
@@ -580,7 +632,8 @@
   "tefekkur": "Bu yolun yolcusu kalp.",
   "konu": "kalp",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52",
+  "sira": 65
  },
  {
   "no": 55,
@@ -591,7 +644,8 @@
   "tefekkur": "Cevap yolda; yolu kim kapattı?",
   "konu": "dua",
   "puan": 5,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 53"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 53",
+  "sira": 122
  },
  {
   "no": 56,
@@ -602,7 +656,8 @@
   "tefekkur": "\"Sonra\" dediklerimiz birikiyor.",
   "konu": "erteleme",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 122"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 122",
+  "sira": 125
  },
  {
   "no": 57,
@@ -613,7 +668,8 @@
   "tefekkur": "Uysal görünen nefis de nefistir.",
   "konu": "nefis",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 269"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 269",
+  "sira": 119
  },
  {
   "no": 58,
@@ -624,7 +680,8 @@
   "tefekkur": "Meyil ayrı, adım ayrı.",
   "konu": "nefis",
   "puan": 3,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 269"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 269",
+  "sira": 136
  },
  {
   "no": 59,
@@ -635,7 +692,8 @@
   "tefekkur": "Kendini beğenmek, yanlış tartan bir terazidir.",
   "konu": "kibir-tevazu",
   "puan": 5,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
+  "sira": 120
  },
  {
   "no": 60,
@@ -646,7 +704,8 @@
   "tefekkur": "Alkış, sessizce iş görür.",
   "konu": "övgü",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
+  "sira": 127
  },
  {
   "no": 61,
@@ -657,7 +716,8 @@
   "tefekkur": "İstek azaldıkça iç genişliyor.",
   "konu": "kanaat",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 35"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 35",
+  "sira": 107
  },
  {
   "no": 62,
@@ -668,7 +728,8 @@
   "tefekkur": "Yola çıkmak için nefsin iznini beklememek.",
   "konu": "nefis",
   "puan": 5,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 36"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 36",
+  "sira": 44
  },
  {
   "no": 63,
@@ -679,7 +740,8 @@
   "tefekkur": "En ağır ceza, unutturulmak.",
   "konu": "zikir",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 355"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 355",
+  "sira": 94
  },
  {
   "no": 64,
@@ -690,7 +752,8 @@
   "tefekkur": "Kalabalık büyüdükçe söz de çoğalıyor.",
   "konu": "gıybet",
   "puan": 4,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 8"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 8",
+  "sira": 95
  },
  {
   "no": 65,
@@ -701,7 +764,8 @@
   "tefekkur": "Sevimli görünen her şey ehlî değildir.",
   "konu": "dünya",
   "puan": 3,
-  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 343"
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 343",
+  "sira": 137
  },
  {
   "no": 66,
@@ -712,7 +776,8 @@
   "tefekkur": "Kendinden şüphe edebilmek de akıldandır.",
   "konu": "kibir-tevazu",
   "puan": 5,
-  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36"
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36",
+  "sira": 128
  },
  {
   "no": 67,
@@ -723,7 +788,8 @@
   "tefekkur": "Dizgin kimin elinde?",
   "konu": "nefis",
   "puan": 5,
-  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 85"
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 85",
+  "sira": 34
  },
  {
   "no": 68,
@@ -734,7 +800,8 @@
   "tefekkur": "Ayna silindikçe gösterir.",
   "konu": "kalp",
   "puan": 4,
-  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284"
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284",
+  "sira": 97
  },
  {
   "no": 69,
@@ -745,7 +812,8 @@
   "tefekkur": "Söylemesi kolay, işitmesi zor.",
   "konu": "nasihat",
   "puan": 5,
-  "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled"
+  "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
+  "sira": 40
  },
  {
   "no": 70,
@@ -756,7 +824,8 @@
   "tefekkur": "Bilmek ile yapmak birbirini bekler.",
   "konu": "ilim-amel",
   "puan": 5,
-  "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled"
+  "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
+  "sira": 46
  },
  {
   "no": 71,
@@ -767,7 +836,8 @@
   "tefekkur": "İçimizdeki özlemin adresi belli.",
   "konu": "özlem",
   "puan": 5,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
+  "sira": 47
  },
  {
   "no": 72,
@@ -778,7 +848,8 @@
   "tefekkur": "Ne gönderirsek o geri geliyor.",
   "konu": "amel",
   "puan": 5,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
+  "sira": 18
  },
  {
   "no": 73,
@@ -789,7 +860,8 @@
   "tefekkur": "Değişen eşya değil, ona bakan gönül.",
   "konu": "muhabbet",
   "puan": 5,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
+  "sira": 52
  },
  {
   "no": 74,
@@ -800,7 +872,8 @@
   "tefekkur": "Edep de istenerek bulunur.",
   "konu": "edep",
   "puan": 5,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
+  "sira": 28
  },
  {
   "no": 75,
@@ -811,7 +884,8 @@
   "tefekkur": "Su, susayana doğru akar.",
   "konu": "talep",
   "puan": 4,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
+  "sira": 81
  },
  {
   "no": 76,
@@ -822,7 +896,8 @@
   "tefekkur": "Ölüm, insana kendi yüzünü gösteren ayna.",
   "konu": "ölümü anma",
   "puan": 5,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
+  "sira": 61
  },
  {
   "no": 77,
@@ -833,6 +908,839 @@
   "tefekkur": "İnsanı insan yapan, içinde taşıdığı.",
   "konu": "tefekkür",
   "puan": 4,
-  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2"
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
+  "sira": 87
+ },
+ {
+  "no": 78,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Allah'ım! Kalbimdeki en tatlı bağış Senden ümit etmek, dilimdeki en hoş söz Seni övmek, en sevdiğim an Sana kavuşacağım andır.",
+  "arapca": "إلهي أحلى العطايا في قلبي رجاؤك وأعذب الكلام على لساني ثناؤك وأحب الساعات إلى ساعة يكون فيها لقاؤك",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 261 (OpenITI/Şâmile metni)",
+  "tefekkur": "Üç tatlılık, tek bir adres.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
+  "yeni": true,
+  "sira": 11
+ },
+ {
+  "no": 79,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Allah'ım! Ben âsiyken Sana nasıl dua edeyim? Sen kerem sahibiyken Sana nasıl dua etmeyeyim?",
+  "arapca": "إلهي كيف أدعوك وأنا عاص وكيف لا أدعوك وأنت كريم",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 424 (OpenITI/Şâmile metni)",
+  "tefekkur": "El, utansa da açılıyor.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 424",
+  "yeni": true,
+  "sira": 21
+ },
+ {
+  "no": 80,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Hardal tanesi kadar sevgi, bana sevgisiz yetmiş yıllık ibadetten daha sevimlidir.",
+  "arapca": "مثقال خردلة من الحب أحب إلى من عبادة سبعين سنة بلا حب",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 492 (OpenITI/Şâmile metni)",
+  "tefekkur": "Terazide ağır gelen, sevgi.",
+  "konu": "muhabbet",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 492",
+  "yeni": true,
+  "sira": 27
+ },
+ {
+  "no": 81,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Zünnûn can çekişirken onunla konuşmak istediler. \"Beni meşgul etmeyin; Allah'ın bana olan lütfunun çokluğuna hayran kaldım\" dedi.",
+  "arapca": "لا تشغلوني فقد تعجبت من كثرة لطف الله تعالى معى",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 261 (OpenITI/Şâmile metni; vefat ânı)",
+  "tefekkur": "Son nefeste görülen şey: lütuf.",
+  "konu": "lütuf",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
+  "yeni": true,
+  "sira": 14
+ },
+ {
+  "no": 82,
+  "soyleyen": "İmam Mâlik b. Enes",
+  "soz": "Vefat ettiği akşam \"Kendini nasıl buluyorsun?\" dediler. \"Allah'ın affından, hiç hesap etmediğiniz şeyler göreceksiniz\" dedi.",
+  "arapca": "ستعاينون من عفو الله تعالى ما لم يكن لك في حساب",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 261 (OpenITI/Şâmile metni; vefat ânı; metinde «لك» (anlam: sizin hesabınızda))",
+  "tefekkur": "Hesabın yetmediği yerde af başlıyor.",
+  "konu": "af",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
+  "yeni": true,
+  "sira": 57
+ },
+ {
+  "no": 83,
+  "soyleyen": "Ma'rûf-ı Kerhî",
+  "soz": "Dicle'de eğlenen gençlere beddua etmesini istediler. Elini kaldırdı: \"Allah'ım! Onları dünyada sevindirdiğin gibi âhirette de sevindir.\"",
+  "arapca": "إلهي كما فرحتهم في الدنيا ففرحهم في الآخرة",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 265 (OpenITI/Şâmile metni; devamı: «Âhirette sevindirirse onlara tevbe nasip etmiştir»)",
+  "tefekkur": "Beddua beklenen yerden dua çıktı.",
+  "konu": "merhamet",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 265",
+  "yeni": true,
+  "sira": 53
+ },
+ {
+  "no": 84,
+  "soyleyen": "Ebû Ali er-Rûzbârî",
+  "soz": "Korku ile ümit kuşun iki kanadı gibidir; ikisi denk olursa kuş dengelenir ve uçuşu tamam olur.",
+  "arapca": "الخوف والرجاء هما كجناحي الطائر إذا استويا استوى الطير وتم طيرانه",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 260 (OpenITI/Şâmile metni)",
+  "tefekkur": "Tek kanatla gökyüzü yok.",
+  "konu": "havf-recâ",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 260",
+  "yeni": true,
+  "sira": 104
+ },
+ {
+  "no": 85,
+  "soyleyen": "Râbia el-Adeviyye",
+  "soz": "Sâlih el-Mürrî \"Kapıyı çalmayı sürdürene kapı açılır\" derdi. Râbia sordu: \"Bu kapı ne zaman kapandı ki açılması istensin?\"",
+  "arapca": "متى أغلق هذا الباب حتى يستفتح",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 425 (OpenITI/Şâmile metni)",
+  "tefekkur": "Açık kapının önünde durmak.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 425",
+  "yeni": true,
+  "sira": 5
+ },
+ {
+  "no": 86,
+  "soyleyen": "Râbia el-Adeviyye",
+  "soz": "Allah'ım! Seni seven bir kalbi ateşle yakar mısın?",
+  "arapca": "إلهي أتحرق بالنار قلبا يحبك",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 494 (OpenITI/Şâmile metni; «وقيل» ile nakledilen münâcât)",
+  "tefekkur": "Sorunun içinde bir güven var.",
+  "konu": "muhabbet",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 494",
+  "yeni": true,
+  "sira": 54
+ },
+ {
+  "no": 87,
+  "soyleyen": "Ebû Bekir eş-Şiblî",
+  "soz": "Muhabbete muhabbet denmesi, kalpten Sevgili'den başka her şeyi sildiği içindir.",
+  "arapca": "سميت المحبة محبة لأنها تمحو من القلب ما سوى المحبوب",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 487 (OpenITI/Şâmile metni)",
+  "tefekkur": "Sevgi, yer açarak yerleşir.",
+  "konu": "muhabbet",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
+  "yeni": true,
+  "sira": 106
+ },
+ {
+  "no": 88,
+  "soyleyen": "Semnûn el-Muhib",
+  "soz": "Allah'ı sevenler dünyanın da âhiretin de şerefini alıp gittiler.",
+  "arapca": "ذهب المحبون لله تعالي بشرف الدنيا والآخرة",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 488 (OpenITI/Şâmile metni)",
+  "tefekkur": "İki cihanın şerefi tek bir sevgide.",
+  "konu": "muhabbet",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 488",
+  "yeni": true,
+  "sira": 108
+ },
+ {
+  "no": 89,
+  "soyleyen": "Sırrî es-Sakatî",
+  "soz": "İki kişi arasında sevgi, biri ötekine \"Ey ben!\" demedikçe yerini bulmaz.",
+  "arapca": "لا تصلح المحبة بين اثنين حتى يقول الواحد للآخر: يا أنا",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 490 (OpenITI/Şâmile metni)",
+  "tefekkur": "Sen ile ben arasındaki mesafe kalkınca.",
+  "konu": "muhabbet",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 490",
+  "yeni": true,
+  "sira": 92
+ },
+ {
+  "no": 90,
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "Şevk, kalplerin Sevgili'ye kavuşmak için coşmasıdır; şevk, muhabbet ölçüsünde olur.",
+  "arapca": "الشوق اهتياج القلوب إلى لقاء المحبوب وعلى قدر المحبة يكون الشوق",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 496 (OpenITI/Şâmile metni)",
+  "tefekkur": "Özlemin boyu, sevginin boyu kadar.",
+  "konu": "şevk",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 496",
+  "yeni": true,
+  "sira": 96
+ },
+ {
+  "no": 91,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Allah'ı gerçekten anan, O'nu anmanın yanında her şeyi unutur; Allah da onun her şeyini korur ve ona her şeyin yerini tutar.",
+  "arapca": "من ذكر الله تعالى ذكرا على الحقيقة نسى في جنب ذكره كل شيء وحفظ الله تعالى عليه كل شيء وكان له عوضا عن كل شيء",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 375 (OpenITI/Şâmile metni)",
+  "tefekkur": "Unutulanın yerini dolduran biri var.",
+  "konu": "zikir",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
+  "yeni": true,
+  "sira": 20
+ },
+ {
+  "no": 92,
+  "soyleyen": "Ebû Osman (el-Hîrî)",
+  "soz": "\"Allah'ı anıyoruz ama kalbimizde tat bulamıyoruz\" dediler. \"Bir uzvunuzu taatiyle süslediği için Allah'a hamdedin\" dedi.",
+  "arapca": "احمدوا الله تعالى على أن زين جارحة من جوارحكم بطاعته",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 375 (OpenITI/Şâmile metni)",
+  "tefekkur": "Dilin anması da bir ikram.",
+  "konu": "zikir",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
+  "yeni": true,
+  "sira": 25
+ },
+ {
+  "no": 93,
+  "soyleyen": "Ebû Ali ed-Dekkâk",
+  "soz": "Zikir velâyetin beratıdır; zikre muvaffak kılınana berat verilmiştir.",
+  "arapca": "الذكر منشور الولاية فمن وفق للذكر فقد أعطى المنشور",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 375 (OpenITI/Şâmile metni)",
+  "tefekkur": "Anabilmek, çağrılmış olmanın işareti.",
+  "konu": "zikir",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
+  "yeni": true,
+  "sira": 98
+ },
+ {
+  "no": 94,
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "Yedi yaşındaki Cüneyd'e şükrü sordular. \"Allah'ın nimetiyle O'na isyan etmemendir\" dedi.",
+  "arapca": "أن لا تعصى الله بنعمة",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 313 (OpenITI/Şâmile metni; Cüneyd'in çocukluğu; soran Sırrî es-Sakatî)",
+  "tefekkur": "Verilen, verene karşı kullanılmayınca.",
+  "konu": "şükür",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 313",
+  "yeni": true,
+  "sira": 15
+ },
+ {
+  "no": 95,
+  "soyleyen": "Hamdûn el-Kassâr",
+  "soz": "Nimetin şükrü, o nimette kendini davetsiz misafir görmendir.",
+  "arapca": "شكر النعمة أن ترى نفسك فيه طفيليا",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 312 (OpenITI/Şâmile metni)",
+  "tefekkur": "Sofra bizim değil; biz misafiriz.",
+  "konu": "şükür",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 312",
+  "yeni": true,
+  "sira": 109
+ },
+ {
+  "no": 96,
+  "soyleyen": "Ebû Ali ed-Dekkâk",
+  "soz": "Günahkâr ağladığında Allah ile mektuplaşmış olur.",
+  "arapca": "إذا بكى المذنب فقد راسل الله عز وجل",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 427 (OpenITI/Şâmile metni)",
+  "tefekkur": "Gözyaşı, adresi şaşmayan mektup.",
+  "konu": "tevbe",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427",
+  "yeni": true,
+  "sira": 43
+ },
+ {
+  "no": 97,
+  "soyleyen": "Ebû Osman (el-Hîrî)",
+  "soz": "Evladım, seni yalnız günahsızken sevenle arkadaşlık etme.",
+  "arapca": "يا بني لا تصحب من لا يحبك إلا معصوما",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 210 (OpenITI/Şâmile metni; tevbesinden sonra gevşeyip kendisinden kaçan müridine)",
+  "tefekkur": "Düşene uzanan el, dostun eli.",
+  "konu": "dostluk",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 210",
+  "yeni": true,
+  "sira": 37
+ },
+ {
+  "no": 98,
+  "soyleyen": "Ebü'l-Hasan el-Bûşencî",
+  "soz": "Günahı hatırlayıp da hatırlarken tadını bulmuyorsan, işte tevbe odur.",
+  "arapca": "إذا ذكرت الذنب ثم لا تجد حلاوته عند ذكره فهو التوبة",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 213 (OpenITI/Şâmile metni)",
+  "tefekkur": "Tadı kaçan günah, kapanan bir defter.",
+  "konu": "tevbe",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 213",
+  "yeni": true,
+  "sira": 110
+ },
+ {
+  "no": 99,
+  "soyleyen": "İbn Şübrüme",
+  "soz": "Başına bir belâ geldiğinde şöyle derdi: \"Bir buluttur, sonra dağılır.\"",
+  "arapca": "سحابة ثم تنقشع",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 327 (OpenITI/Şâmile metni)",
+  "tefekkur": "Gök, bulutun arkasında yerinde duruyor.",
+  "konu": "sabır",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 327",
+  "yeni": true,
+  "sira": 9
+ },
+ {
+  "no": 100,
+  "soyleyen": "Fudayl b. Iyâz",
+  "soz": "Kul bütün iyilikleri yapsa, ama bir tavuğu olsa da ona kötü davransa, iyilik edenlerden sayılmaz.",
+  "arapca": "لو أن العبد أحسن الإحسان كله وكانت له دجاجة فأساء إليها لم يكن من المحسنين",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 398 (OpenITI/Şâmile metni)",
+  "tefekkur": "Merhametin ölçüsü, en küçüğe bakışta.",
+  "konu": "merhamet",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
+  "yeni": true,
+  "sira": 4
+ },
+ {
+  "no": 101,
+  "soyleyen": "İbrâhim b. Edhem",
+  "soz": "Başını yaran asker özür dilemeye gelince: \"Bana vurduğunda Allah'tan senin için cenneti istedim\" dedi.",
+  "arapca": "إنك لما ضربتني سألت الله تعالى لك الجنة",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 401 (OpenITI/Şâmile metni)",
+  "tefekkur": "Yaraya karşılık dua.",
+  "konu": "ahlak",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 401",
+  "yeni": true,
+  "sira": 56
+ },
+ {
+  "no": 102,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "\"İnsanların en dertlisi kimdir?\" diye soruldu. \"Ahlakı en kötü olanıdır\" dedi.",
+  "arapca": "من أكثر الناس هما؟ قال: أسوأهم خلقا",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 398 (OpenITI/Şâmile metni)",
+  "tefekkur": "Huy güzelleşince yük hafifliyor.",
+  "konu": "ahlak",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
+  "yeni": true,
+  "sira": 82
+ },
+ {
+  "no": 103,
+  "soyleyen": "Hâris el-Muhâsibî",
+  "soz": "Fütüvvet, hakkı vermen, ama kendin için hak aramamandır.",
+  "arapca": "الفتوة أن تنصف ولا تنتصف",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 381 (OpenITI/Şâmile metni)",
+  "tefekkur": "Veren el, hesap sormayan gönül.",
+  "konu": "fütüvvet",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 381",
+  "yeni": true,
+  "sira": 111
+ },
+ {
+  "no": 104,
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "Fütüvvet, eziyeti kesmek ve cömertçe vermektir.",
+  "arapca": "الفتوة كف الأذى وبذل الندى",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 381 (OpenITI/Şâmile metni)",
+  "tefekkur": "Önce incitmemek, sonra vermek.",
+  "konu": "fütüvvet",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 381",
+  "yeni": true,
+  "sira": 78
+ },
+ {
+  "no": 105,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "İtaat hâlindeyken Allah'tan hayâ edenden, günah işlediğinde Allah hayâ eder.",
+  "arapca": "من استحيا من الله مطيعا استحيا الله تعالى منه وهو مذنب",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 370 (OpenITI/Şâmile metni; tesettür araştırması E-16)",
+  "tefekkur": "Utanmanın karşılığı, örtülmek.",
+  "konu": "hayâ",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
+  "yeni": true,
+  "sira": 33
+ },
+ {
+  "no": 106,
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "Hayâ, nimetleri görmek ile kusurunu görmek arasından doğan hâldir.",
+  "arapca": "رؤية الآلاء ورؤية التقصير فيتولد من بينهما حالة تسمى الحياء",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 370 (OpenITI/Şâmile metni; tesettür araştırması E-13)",
+  "tefekkur": "Bir yanda ikram, bir yanda eksiklik.",
+  "konu": "hayâ",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
+  "yeni": true,
+  "sira": 84
+ },
+ {
+  "no": 107,
+  "soyleyen": "Ebû Ali ed-Dekkâk",
+  "soz": "Hayâ, Allah'ın huzurunda iddiayı bırakmaktır.",
+  "arapca": "الحياء ترك الدعوى بين يدي الله عز وجل",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 370 (OpenITI/Şâmile metni; tesettür araştırması E-14)",
+  "tefekkur": "Huzurda \"ben\" demek zorlaşıyor.",
+  "konu": "hayâ",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
+  "yeni": true,
+  "sira": 112
+ },
+ {
+  "no": 108,
+  "soyleyen": "Ömer b. Abdülazîz",
+  "soz": "Yanında \"Hayâ dindendir\" denildi. \"Hayır; o, dinin tamamıdır\" dedi.",
+  "arapca": "بل هو الدين كله",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 3, s. 125 (OpenITI/Şâmile metni; tesettür araştırması E-22)",
+  "tefekkur": "Bir parça değil, bütünün kendisi.",
+  "konu": "hayâ",
+  "puan": 4,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 3, s. 125",
+  "yeni": true,
+  "sira": 100
+ },
+ {
+  "no": 109,
+  "soyleyen": "Ahmed b. Âsım el-Antâkî",
+  "soz": "En faydalı hayâ, sevdiğini O'ndan isterken O'nun sevmediğini yapmaktan utanmandır.",
+  "arapca": "أنفع الحياء أن تستحي أن تسأله ما تحب وتأتي ما يكره",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 282 (OpenITI/Şâmile metni; tesettür araştırması E-25)",
+  "tefekkur": "İsteyen el ile işleyen el aynı.",
+  "konu": "hayâ",
+  "puan": 4,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 282",
+  "yeni": true,
+  "sira": 114
+ },
+ {
+  "no": 110,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Günahım yüzünden Senden ümidimi nasıl keseyim? Sen günahım yüzünden bağışını kesmiyorsun ki.",
+  "arapca": "كيف أمتنع بالذنب من رجائك ولا أراك تمتنع للذنب من عطائك",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 51 (OpenITI/Şâmile metni)",
+  "tefekkur": "Kesilmeyen ikram, kesilmeyen ümit.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 51",
+  "yeni": true,
+  "sira": 39
+ },
+ {
+  "no": 111,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Küçük çocuğunu öpen birine dedi ki: \"Onu dünyaya getirdin diye sevgin böyle; ya onu yaratan Allah'ın ona sevgisi nasıldır?\"",
+  "arapca": "هذا حبك له إذ ولدته فكيف بحب الله له إذ خلقه",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52 (OpenITI/Şâmile metni)",
+  "tefekkur": "Anne babanın şefkati yalnızca bir örnek.",
+  "konu": "rahmet",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52",
+  "yeni": true,
+  "sira": 1
+ },
+ {
+  "no": 112,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Allah'ım! Günahlarım Senin yasağının yanında büyükse de, Senin affının yanında küçüktür.",
+  "arapca": "إلهي إن كانت ذنوبي عظمت في جنب نهيك فإنها قد صغرت في جنب عفوك",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56 (OpenITI/Şâmile metni)",
+  "tefekkur": "Büyüklük, neyin yanına konduğuna bağlı.",
+  "konu": "af",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56",
+  "yeni": true,
+  "sira": 45
+ },
+ {
+  "no": 113,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Âriflere şu iki nimet yeter: ne zaman O'na dönseler O'nu bulurlar, ne zaman dileseler O'nu anarlar.",
+  "arapca": "لو لم يكن للعارفين إلا هاتان النعمتان لكفاهم منه متى رجعوا إليه وجدوه ومتى ما شاءوا ذكروه",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57 (OpenITI/Şâmile metni)",
+  "tefekkur": "Dönülecek yer hep yerinde.",
+  "konu": "yakınlık",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
+  "yeni": true,
+  "sira": 50
+ },
+ {
+  "no": 114,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Tevbe edenin, hiçbir övüncün denk olmadığı bir övüncü vardır: Allah'ın onun tevbesine sevinmesi.",
+  "arapca": "للتائب فخر لا يعادله فخر في جميع أفخاره فرح الله بتوبته",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 59 (OpenITI/Şâmile metni)",
+  "tefekkur": "Dönen, sevinçle karşılanıyor.",
+  "konu": "tevbe",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 59",
+  "yeni": true,
+  "sira": 55
+ },
+ {
+  "no": 115,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Âdemoğlu! Feryadın geri getirmeyeceği bir kayba niye üzülürsün; ölümün elinde bırakmayacağı bir varlığa niye sevinirsin?",
+  "arapca": "ما لك تأسف على مفقود لا يرده عليك الغوث وما لك تفرح بموجود لا يتركه في يدك الموت",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 60 (OpenITI/Şâmile metni)",
+  "tefekkur": "Giden de kalan da emanet.",
+  "konu": "dünya",
+  "puan": 4,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 60",
+  "yeni": true,
+  "sira": 80
+ },
+ {
+  "no": 116,
+  "soyleyen": "Yahyâ b. Muâz",
+  "soz": "Kalbini Mevlâ'sından başka bir şeyle yatıştırmak isteyenin, o şeyi çoğaltması ancak huzursuzluğunu artırır.",
+  "arapca": "ومن أراد تسكين قلبه بشيء دون مولاه لم يزده استكثاره من ذلك إلا اضطرابا",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57 (OpenITI/Şâmile metni)",
+  "tefekkur": "Kalbin yatıştığı yer tek.",
+  "konu": "kalp huzuru",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
+  "yeni": true,
+  "sira": 60
+ },
+ {
+  "no": 117,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Dünya ancak O'nu anmakla, âhiret ancak O'nun affıyla, cennet ancak O'nu görmekle güzeldir.",
+  "arapca": "ما طابت الدنيا إلا بذكره، ولا طابت الآخرة إلا بعفوه، ولا طابت الجنان إلا برؤيته",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 372 (OpenITI/Şâmile metni)",
+  "tefekkur": "Üç yurt, üç güzellik, tek kaynak.",
+  "konu": "muhabbet",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 372",
+  "yeni": true,
+  "sira": 7
+ },
+ {
+  "no": 118,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Allah'ım! Şeytan Senin de düşmanın, bizim de. Onu, bizi affetmenden daha çok yaralayacak bir şeyle öfkelendiremezsin; bizi affet.",
+  "arapca": "إلهي الشيطان لك عدو ولنا عدو، ولن تغيظه بشيء أنكأ له من عفوك عنا فاعف عنا",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 384 (OpenITI/Şâmile metni)",
+  "tefekkur": "Af dilemenin ince bir yolu.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 384",
+  "yeni": true,
+  "sira": 26
+ },
+ {
+  "no": 119,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Sana dua için el açıyorsam, ben gafilken nice zaman bana yettin. Ellerimin yaptığı yüzünden Senden ümidimi kesmem.",
+  "arapca": "لئن مددت يدي إليك داعيا لطالما كفيتني ساهيا، فلا أقطع منك رجائي بما عملت يداي",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 395 (OpenITI/Şâmile metni)",
+  "tefekkur": "İstemeden verilenler, istemeye cesaret veriyor.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 395",
+  "yeni": true,
+  "sira": 32
+ },
+ {
+  "no": 120,
+  "soyleyen": "Bâyezîd-i Bistâmî",
+  "soz": "Başlangıçta yanıldım; O'nu ben anıyor, tanıyor, seviyor, arıyorum sandım. Sonunda gördüm: O'nun anması, tanıması, sevgisi, araması benimkinden önceymiş.",
+  "arapca": "غلطت في ابتدائي في أربعة أشياء: توهمت أني أذكره وأعرفه وأحبه وأطلبه فلما انتهيت رأيت ذكره سبق ذكري ومعرفته سبقت معرفتي , ومحبته أقدم من محبتي , وطلبه لي أولا حتى طلبته",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34 (OpenITI/Şâmile metni)",
+  "tefekkur": "Arayan, çoktan aranmış.",
+  "konu": "muhabbet",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34",
+  "yeni": true,
+  "sira": 10
+ },
+ {
+  "no": 121,
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "Kerem pınarından bir göz açılsa, kötülük edenleri iyilik edenlere katardı.",
+  "arapca": "لو بدت عين من الكرم لألحقت المسيئين بالمحسنين",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 267 (OpenITI/Şâmile metni)",
+  "tefekkur": "Kerem, hesabın ötesinde bir yer.",
+  "konu": "rahmet",
+  "puan": 4,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 267",
+  "yeni": true,
+  "sira": 90
+ },
+ {
+  "no": 122,
+  "soyleyen": "Mâlik b. Dînâr",
+  "soz": "Nice insan kardeşini görüp ziyaret etmek ister de işi engel olur. Umulur ki Allah ikisini ayrılığı olmayan bir yurtta buluşturur.",
+  "arapca": "كم من رجل يحب أن يلقى أخاه ويزوره فيمنعه من ذلك الشغل والأمر يعرض له عسى الله أن يجمع بينهما في دار لا فرقة فيها",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 362 (OpenITI/Şâmile metni)",
+  "tefekkur": "Yarım kalan buluşmalar için bir yurt var.",
+  "konu": "kardeşlik",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 362",
+  "yeni": true,
+  "sira": 42
+ },
+ {
+  "no": 123,
+  "soyleyen": "Ebû Süleyman ed-Dârânî",
+  "soz": "Allah'tan razı olmak ve yaratılmışlara merhamet etmek, peygamberlerin derecesidir.",
+  "arapca": "الرضا عن الله عز وجل والرحمة للخلق درجة المرسلين",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 262 (OpenITI/Şâmile metni)",
+  "tefekkur": "Biri yukarıya, biri etrafa bakan iki hâl.",
+  "konu": "merhamet",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 262",
+  "yeni": true,
+  "sira": 31
+ },
+ {
+  "no": 124,
+  "soyleyen": "Sırrî es-Sakatî",
+  "soz": "Sabır, yeryüzü gibi olmandır: dağları, insanları, üstündeki her şeyi taşır; bundan kaçınmaz, buna belâ demez; nimet der.",
+  "arapca": "معنى الصبر أن تكون مثل الأرض تحمل الجبال وبني آدم وكل ما عليها لا تأبى ذلك ولا تسميه بلاء، بل تسميه نعمة",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120 (OpenITI/Şâmile metni)",
+  "tefekkur": "Toprak taşır, yakınmaz.",
+  "konu": "sabır",
+  "puan": 4,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120",
+  "yeni": true,
+  "sira": 83
+ },
+ {
+  "no": 125,
+  "soyleyen": "Fudayl b. Iyâz",
+  "soz": "Bana, Seni sevmem hürmetine merhamet et; bana Senden daha sevgili hiçbir şey yok.",
+  "arapca": "ارحمني بحبي إياك فليس شيء أحب إلي منك",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109 (OpenITI/Şâmile metni)",
+  "tefekkur": "Elde sevgiden başka sermaye yok.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109",
+  "yeni": true,
+  "sira": 17
+ },
+ {
+  "no": 126,
+  "soyleyen": "Ebû Süleyman ed-Dârânî",
+  "soz": "Gece ehli gecelerinde, eğlence ehlinin eğlencesinde bulduğundan daha çok lezzet bulur. Gece olmasaydı dünyada kalmayı sevmezdim.",
+  "arapca": "أهل الليل في ليلهم ألذ من أهل اللهو في لهوهم ولولا الليل ما أحببت البقاء في الدنيا",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358 (OpenITI/Şâmile metni; Gazâlî'nin nakli)",
+  "tefekkur": "Herkes uyurken açık kalan bir sofra.",
+  "konu": "gece",
+  "puan": 5,
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
+  "yeni": true,
+  "sira": 48
+ },
+ {
+  "no": 127,
+  "soyleyen": "Fudayl b. Iyâz",
+  "soz": "Güneş batınca karanlığa sevinirim, Rabbimle baş başa kalacağım için; doğunca üzülürüm, insanlar yanıma girecek diye.",
+  "arapca": "إذا غربت الشمس فرحت بالظلام لخلوتي بربي وإذا طلعت حزنت لدخول الناس علي",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358 (OpenITI/Şâmile metni; Gazâlî'nin nakli)",
+  "tefekkur": "Gecenin kıymeti, kiminle geçtiğinde.",
+  "konu": "gece",
+  "puan": 4,
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
+  "yeni": true,
+  "sira": 86
+ },
+ {
+  "no": 128,
+  "soyleyen": "Muhammed b. el-Münkedir",
+  "soz": "Dünya lezzetlerinden üç şey kaldı: gece namazı, kardeşlerle buluşmak ve cemaatle namaz.",
+  "arapca": "ما بقي من لذات الدنيا إلا ثلاث قيام الليل ولقاء الإخوان والصلاة في الجماعة",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358 (OpenITI/Şâmile metni; Gazâlî'nin nakli)",
+  "tefekkur": "Üç lezzet; hiçbiri parayla alınmıyor.",
+  "konu": "gece",
+  "puan": 4,
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
+  "yeni": true,
+  "sira": 113
+ },
+ {
+  "no": 129,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Ümitle amel etmek, korkuyla amel etmekten üstündür; çünkü Allah'a en yakın kullar, O'nu en çok sevenlerdir.",
+  "arapca": "العمل على الرجاء أعلى منه على الخوف لأن أقرب العباد إلى الله تعالى أحبهم له",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144 (OpenITI/Şâmile metni)",
+  "tefekkur": "Yakınlık, sevginin ölçüsünde.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144",
+  "yeni": true,
+  "sira": 19
+ },
+ {
+  "no": 130,
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "\"Allah bütün günahları bağışlar\": Sanki \"Bağışlarım, bırakmam; affederim, geriye bir şey koymam\" buyurmuştur.",
+  "arapca": "فكأنه قال: أغفر ولا أترك، وأعفو ولا أبقى",
+  "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287 (OpenITI/Şâmile metni; Zümer 53 tefsiri)",
+  "tefekkur": "\"Bütün\" kelimesinin içi dolu.",
+  "konu": "rahmet",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287",
+  "yeni": true,
+  "sira": 29
+ },
+ {
+  "no": 131,
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "Kolaylığın gündüzü, zorluğun karanlığından sonra gelir.",
+  "arapca": "فنهار اليسر حاصل بعد ظلام العسر",
+  "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 45 (OpenITI/Şâmile metni; Neml 62 tefsiri içinde, İnşirâh 5'e atıfla)",
+  "tefekkur": "Karanlık, gündüzün habercisi.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 45",
+  "yeni": true,
+  "sira": 49
+ },
+ {
+  "no": 132,
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "İcabeti zühd sahibine ya da ibadet vaktine bağlamadı; \"dua edenin duasına\" dedi: ne zaman, nasıl ve nerede dua ederse.",
+  "arapca": "لم يعد إجابة من كان باستحقاق زهد أو فى زمان عبادة بل قال دعوة الداعي متى دعانى وكيفما دعانى وحيثما دعانى",
+  "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 1, s. 156 (OpenITI/Şâmile metni; Bakara 186 tefsiri)",
+  "tefekkur": "Şart koşulmamış bir davet.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 1, s. 156",
+  "yeni": true,
+  "sira": 36
+ },
+ {
+  "no": 133,
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "Kerem sahibi böyledir: gücü yetince bağışlar.",
+  "arapca": "وكذا الكريم إذا قدر غفر",
+  "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 2, s. 176 (OpenITI/Şâmile metni; Yûsuf sûresi tefsiri)",
+  "tefekkur": "Güç, affın sınandığı yer.",
+  "konu": "af",
+  "puan": 4,
+  "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 2, s. 176",
+  "yeni": true,
+  "sira": 115
+ },
+ {
+  "no": 134,
+  "soyleyen": "İsmâil Hakkı Bursevî",
+  "soz": "İlâhî ihsan, aradan uzun zaman geçse de vakti gelince kula ulaşır.",
+  "arapca": "العطية الالهية تصل الى العبد وان طال العهد إذا جاء أوانها",
+  "kaynak": "Bursevî, Rûhu'l-Beyân, c. 4, s. 233 (OpenITI/Şâmile metni; Yûsuf 22 tefsiri)",
+  "tefekkur": "Geciken, unutulmuş değil.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 4, s. 233",
+  "yeni": true,
+  "sira": 58
+ },
+ {
+  "no": 135,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Ümitsizlik sokağına gitme, ümitler var; karanlığa doğru gitme, güneşler var.",
+  "arapca": "کوی نومیدی مرو اومیدهاست / سوی تاریکی مرو خورشیدهاست",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 1 (OpenITI PDL00048 metni, bölüm 34; Farsça asıl)",
+  "tefekkur": "Yönünü değiştirmek yetiyor.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
+  "yeni": true,
+  "sira": 13
+ },
+ {
+  "no": 136,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Senin \"Allah\" deyişin, bizim \"lebbeyk\" deyişimizdir; o yakarışın, derdin ve yanışın bizim ulağımızdır.",
+  "arapca": "آن الله تو لبیک ماست / و آن نیاز و درد و سوزت پیک ماست",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 3 (OpenITI PDL00048 metni, bölüm 7; Farsça asıl; Mesnevî'de 'Allah' deyip cevap alamadığını sanan adama gelen hitap)",
+  "tefekkur": "Çağırabilmek, cevabın kendisi.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
+  "yeni": true,
+  "sira": 3
+ },
+ {
+  "no": 137,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Ey Allah'ım, ey lütfu ihtiyaçları gideren! Senin yanında başka kimseyi anmak yakışmaz.",
+  "arapca": "ای خدا ای فضل تو حاجت روا / با تو یاد هیچ کس نبود روا",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 1 (OpenITI PDL00048 metni, bölüm 96; Farsça asıl)",
+  "tefekkur": "İhtiyacın gittiği tek kapı.",
+  "konu": "dua",
+  "puan": 4,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
+  "yeni": true,
+  "sira": 102
+ },
+ {
+  "no": 138,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Elimizden tut, bizi bizden satın al; perdeyi kaldır, ama perdemizi yırtma.",
+  "arapca": "دست گیر از دست ما ما را بخر / پرده را بر دار و پرده ما مدر",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 2 (OpenITI PDL00048 metni, bölüm 59; Farsça asıl)",
+  "tefekkur": "Hem görmek hem örtülmek dileği.",
+  "konu": "dua",
+  "puan": 5,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
+  "yeni": true,
+  "sira": 23
+ },
+ {
+  "no": 139,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Dert neredeyse deva oraya gider; alçak yer neredeyse su oraya akar.",
+  "arapca": "هر کجا دردی دوا آنجا رود / هر کجا پستیست آب آنجا دود",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 2 (OpenITI PDL00048 metni, bölüm 40; Farsça asıl)",
+  "tefekkur": "Su, yükseğe çıkmıyor.",
+  "konu": "rahmet",
+  "puan": 5,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
+  "yeni": true,
+  "sira": 35
+ },
+ {
+  "no": 140,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Sakın ümitsiz olma; Hak dilerse nur gökten bir anda ulaşır.",
+  "arapca": "هین مشو نومید نور از آسمان / حق چو خواهد می‌رسد در یک زمان",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 4 (OpenITI PDL00048 metni, bölüm 19; Farsça asıl)",
+  "tefekkur": "Bir an, yılların karanlığına yeter.",
+  "konu": "ümit",
+  "puan": 5,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 4",
+  "yeni": true,
+  "sira": 41
+ },
+ {
+  "no": 141,
+  "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
+  "soz": "Gönül birliği, dil birliğinden iyidir.",
+  "arapca": "همدلی از همزبانی بهترست",
+  "kaynak": "Mevlânâ, Mesnevî, Defter 1 (OpenITI PDL00048 metni, bölüm 66; Farsça asıl)",
+  "tefekkur": "Aynı dili konuşmak yetmiyor.",
+  "konu": "gönül",
+  "puan": 4,
+  "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
+  "yeni": true,
+  "sira": 116
  }
 ]
