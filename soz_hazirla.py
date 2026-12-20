@@ -31,8 +31,9 @@ def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
             "soyleyen": "Peygamberimiz (s.a.v.)", "soz": h["metin"], "tefekkur": h.get("tefekkur", ""),
             "kaynak": h["kaynak"], "kaynak_ekran": h.get("kaynak_ekran") or h["kaynak"], "arapca": h.get("arapca", ""),
             "arkaplan": arka, "ezgi": ezgi, "baslik": f"Hadis: {h['konu']}",
-            "paylasim_metni": f"{(h['baglam'].strip() + ' ') if h.get('baglam') else ''}Peygamberimiz (s.a.v.) buyurdu:\n\n“{h['metin']}”\n\n{h.get('tefekkur', '')}\n\nKaynak: {h.get('kaynak_ekran') or h['kaynak']}",
-            "etiketler": ["hadis", "sünnet", "zaviye", h["konu"].replace(" ", "").lower()]}
+            "paylasim_metni": f"{(h['baglam'].strip() + ' ') if h.get('baglam') else ''}Peygamberimiz (s.a.v.) buyurdu:\n\n“{h['metin']}”\n\n{h.get('tefekkur', '')}{chr(10) * 2 + h['aciklama'] if h.get('aciklama') else ''}\n\nKaynak: {h.get('kaynak_ekran') or h['kaynak']}",
+            "etiketler": ["hadis", "sünnet", "zaviye", h["konu"].replace(" ", "").lower()],
+            **({"aciklama": h["aciklama"]} if h.get("aciklama") else {})}
 
 
 def ayet_sec(adet: int) -> list[dict]:
@@ -51,8 +52,9 @@ def ayet_bolumu(a: dict, arka: str) -> dict:
             "sure_adi": a["sure_adi"], "meal": a["meal"], "not_turu": a.get("not_turu", "tefsir"), "not": a["not"],
             "kaynak": a["kaynak"], "kaynak_ekran": a.get("kaynak_ekran") or a["kaynak"], "arkaplan": arka,
             "baslik": a.get("baslik") or a["sure_adi"], "soyleyen": f"{a['sure_adi']}, {ayet_yazi}. ayet",
-            "paylasim_metni": f"{a['sure_adi']}, {ayet_yazi}. ayet\n\n“{a['meal']}”\n\n{etiket}: {a['not']}\n\nKaynak: {a.get('kaynak_ekran') or a['kaynak']}",
-            "etiketler": ["kuran", "tefsir", "zaviye", a["sure_adi"].split()[0].lower()]}
+            "paylasim_metni": f"{a['sure_adi']}, {ayet_yazi}. ayet\n\n“{a['meal']}”\n\n{etiket}: {a.get('aciklama') or a['not']}\n\nKaynak: {a.get('kaynak_ekran') or a['kaynak']}",
+            "etiketler": ["kuran", "tefsir", "zaviye", a["sure_adi"].split()[0].lower()],
+            **({"aciklama": a["aciklama"]} if a.get("aciklama") else {})}
 
 
 def kullanilan() -> set[int]:
@@ -131,7 +133,8 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
              "kaynak": s["kaynak"], "kaynak_ekran": s.get("kaynak_ekran") or s["kaynak"], "arapca": s.get("arapca", ""),
              "arkaplan": arka[(sayac - 1) % len(arka)], "ezgi": ezgi[(sayac - 1) % len(ezgi)],
              "paylasim_metni": f"“{s['soz']}”\n— {s['soyleyen']}\n\n{s.get('tefekkur', '')}\n\nKaynak: {s.get('kaynak_ekran') or s['kaynak']}",
-             "etiketler": ["tasavvuf", "hikmet", "zaviye", s["konu"].replace(" ", "").replace("â", "a")]}
+             "etiketler": ["tasavvuf", "hikmet", "zaviye", s["konu"].replace(" ", "").replace("â", "a")],
+             **({"aciklama": s["aciklama"]} if s.get("aciklama") else {})}
         if saatler:
             b["yayin_zamani"] = bos_saat(saatler[len(yollar) % len(saatler)])
         os.makedirs(f"bolumler/{ad}", exist_ok=True)
