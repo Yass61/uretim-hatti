@@ -81,9 +81,9 @@ def yazi_katmani(b: dict, yol: str) -> None:
     y = (Y - toplam) / 2 - 60
 
     pd = ImageDraw.Draw(perde)
-    pd.rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 140], 40, fill=(255, 240, 215, 70))
+    pd.rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 140], 40, fill=(250, 238, 214, 175))
     from PIL import ImageFilter
-    perde = perde.filter(ImageFilter.GaussianBlur(40))
+    perde = perde.filter(ImageFilter.GaussianBlur(28))
 
     for satirlar, f, h, ara in olculu:
         y += ara

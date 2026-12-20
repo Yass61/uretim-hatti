@@ -1,0 +1,66 @@
+name: Günlük söz kartları
+
+# Her sabah kullanılmamış en iyi 2 sözü karta çevirir, aynı gün 08:30 ve 22:30'a (İstanbul) takvimler,
+# Telegram'a bilgi olarak gönderir. Sözler hoca denetiminden geçmiş havuzdan gelir (konular/soz-kartlari.json).
+on:
+  schedule:
+    - cron: "11 4 * * *"          # 07:11 İstanbul
+  workflow_dispatch:
+    inputs:
+      adet:
+        description: "Kaç kart"
+        default: "2"
+      saat:
+        description: "Yayın saatleri (İstanbul, virgüllü)"
+        default: "08:30,22:30"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: soz-gunluk
+
+jobs:
+  kart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      POSTPROXY_API_KEY: ${{ secrets.POSTPROXY_API_KEY }}
+      ADET: ${{ github.event.inputs.adet || '2' }}
+      SAAT: ${{ github.event.inputs.saat || '08:30,22:30' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt
+      - name: Kartları aç, çiz, takvime al
+        run: |
+          echo "$ADET" | grep -Eq '^[1-4]$' || { echo "adet 1-4 olmalı"; exit 1; }
+          echo "$SAAT" | grep -Eq '^[0-9]{2}:[0-9]{2}(,[0-9]{2}:[0-9]{2})*$' || { echo "saat biçimi"; exit 1; }
+          git config user.name "uretim-hatti"
+          git config user.email "actions@users.noreply.github.com"
+          python3 soz_hazirla.py "$ADET" --saat "$SAAT" | tee hazir.txt
+          for AD in $(grep '^YENI ' hazir.txt | cut -d' ' -f2); do
+            python3 soz.py "bolumler/$AD/bolum.json" --gonderme
+            python3 paylas.py "bolumler/$AD/bolum.json"
+            python3 - "$AD" <<'PY'
+          import json, sys, telegram
+          ad = sys.argv[1]; b = json.load(open(f"bolumler/{ad}/bolum.json", encoding="utf-8"))
+          z = json.loads(open(f"bolumler/{ad}/yayin.jsonl", encoding="utf-8").readlines()[-1]).get("zaman", "?")[:16].replace("T", " ")
+          telegram.video(f"bolumler/{ad}/uretim/video.mp4", f"🕊 Söz kartı otomatik takvimde: {z}\n{b['soyleyen']} · {b['kaynak_ekran']}\n(İptal için Claude'a yaz: \"{ad} sil\")")
+          PY
+            git add "bolumler/$AD"
+            git commit -qm "Söz kartı takvimde: $AD [skip ci]"
+          done
+          git pull --rebase --autostash
+          git push
+          python3 paylas.py denetle || true
+          python3 - <<'PY'
+          import glob, json, telegram
+          havuz = json.load(open("konular/soz-kartlari.json", encoding="utf-8"))
+          kalan = len(havuz) - len(glob.glob("bolumler/soz-*"))
+          if kalan <= 10:
+              telegram.mesaj(f"⚠️ Söz kartı havuzunda {kalan} söz kaldı; yeni sözler toplanmalı.")
+          PY

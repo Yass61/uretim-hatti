@@ -17,10 +17,10 @@ def kullanilan() -> set[int]:
     return {json.load(open(p, encoding="utf-8")).get("soz_no") for p in glob.glob("bolumler/soz-*/bolum.json")}
 
 
-def hazirla(adet: int) -> list[str]:
+def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
     sozler = json.load(open(KAYNAK, encoding="utf-8"))
     eski = kullanilan()
-    sira = sorted([s for s in sozler if s["no"] not in eski], key=lambda s: (-s["puan"], s["no"]))
+    sira = sorted([s for s in sozler if s["no"] not in eski], key=lambda s: (s.get("sira", 999), -s["puan"], s["no"]))
     arka = sorted(glob.glob("varliklar/arkaplan/*.jpg"))
     ezgi = sorted(glob.glob("varliklar/ezgi/*.mp3"))
     sayac = len(glob.glob("bolumler/soz-*"))
@@ -42,6 +42,8 @@ def hazirla(adet: int) -> list[str]:
              "arkaplan": arka[(sayac - 1) % len(arka)], "ezgi": ezgi[(sayac - 1) % len(ezgi)],
              "paylasim_metni": f"“{s['soz']}”\n— {s['soyleyen']}\n\n{s.get('tefekkur', '')}\n\nKaynak: {s.get('kaynak_ekran') or s['kaynak']}",
              "etiketler": ["tasavvuf", "hikmet", "zaviye", s["konu"].replace(" ", "").replace("â", "a")]}
+        if saatler:
+            b["yayin_zamani"] = saatler[len(yollar) % len(saatler)]
         os.makedirs(f"bolumler/{ad}", exist_ok=True)
         json.dump(b, open(f"bolumler/{ad}/bolum.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         yollar.append(ad)
@@ -50,4 +52,11 @@ def hazirla(adet: int) -> list[str]:
 
 
 if __name__ == "__main__":
-    hazirla(int(sys.argv[1]) if len(sys.argv) > 1 else 1)
+    # python3 soz_hazirla.py 2 --saat 08:30,22:30  → bugünün (İstanbul) o saatlerine takvim
+    from datetime import datetime, timedelta, timezone
+    saat = None
+    if "--saat" in sys.argv:
+        gun = datetime.now(timezone(timedelta(hours=3))).date().isoformat()
+        saat = [f"{gun}T{h}:00+03:00" for h in sys.argv[sys.argv.index("--saat") + 1].split(",")]
+    for ad in hazirla(int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 1, saat):
+        print("YENI", ad)
