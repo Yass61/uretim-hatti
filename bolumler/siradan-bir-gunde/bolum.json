@@ -1,0 +1,284 @@
+{
+  "baslik": "Sıradan bir günde",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Ölümü anmak · Bir kabrin kenarında",
+  "paylasim_metni": "Çay yarım kalır, söz yarım kalır. Bir kabrin kenarında söylendiği rivayet edilen söz ise hâlâ yerinde.",
+  "genlik": 1.5,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "ölüm",
+    "kabir",
+    "ahiret",
+    "tefekkür",
+    "zaviye"
+  ],
+  "ayet": [
+    3,
+    185
+  ],
+  "ayet_etiketi": "Âl-i İmrân, 185",
+  "kaynak_satirlari": [
+    "Âl-i İmrân 185",
+    "Tirmizî 2307 (hasen) · İbn Mâce 4258",
+    "İbn Mâce 4195 (derecesi ihtilaflı)",
+    "Tirmizî 2308 (hasen garîb) · İbn Mâce 4267",
+    "Kuşeyrî, Risâle (Ebû Hamza el-Horasânî)",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "cumleler": [
+    {
+      "id": "o1",
+      "metin": "Çay bardağı yarım kaldı; sahibi bir daha dönmedi.",
+      "kaynaksiz": "kanca"
+    },
+    {
+      "id": "o2",
+      "metin": "Ölüm çoğu zaman böyle, sıradan bir günde gelir.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "o3",
+      "metin": "Söz yarım kalır; yarına bırakılan iş öylece durur.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "o4",
+      "metin": "Rabbimiz şöyle buyurur: \"Her canlı ölümü tadacaktır.\"",
+      "kaynak": "Âl-i İmrân 185"
+    },
+    {
+      "id": "o5",
+      "metin": "\"Kim cehennemden uzaklaştırılıp cennete konursa o, gerçekten kurtuluşa ermiştir.\"",
+      "kaynak": "Âl-i İmrân 185"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "o6",
+      "metin": "Peygamberimiz (s.a.v.) de şöyle buyurdu: \"Lezzetleri kesip atanı çok anın.\"",
+      "kaynak": "Tirmizî 2307 (hasen)",
+      "ses_metni": "Peygamberimiz sallallâhu aleyhi ve sellem de şöyle buyurdu: Lezzetleri kesip atanı çok anın."
+    },
+    {
+      "id": "o7",
+      "metin": "Kastedilen, ölümdür.",
+      "kaynak": "Tirmizî 2307 (hasen)"
+    },
+    {
+      "id": "o8",
+      "metin": "Rivayet edildiğine göre sahâbî Berâ bin Âzib (r.a.) şöyle anlatır:",
+      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)",
+      "ses_metni": "Rivayet edildiğine göre sahâbî Berâ bin Âzib, radıyallâhu anh, şöyle anlatır:"
+    },
+    {
+      "id": "o9",
+      "metin": "\"Peygamberimizle birlikte bir cenazedeydik.\"",
+      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+    },
+    {
+      "id": "o10",
+      "metin": "\"Peygamberimiz kabrin kenarına oturdu.\"",
+      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+    },
+    {
+      "id": "o11",
+      "metin": "\"Ve toprak ıslanıncaya kadar ağladı.\"",
+      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+    },
+    {
+      "id": "o12",
+      "metin": "Sonra şöyle buyurdu: \"Ey kardeşlerim! Bunun benzeri için hazırlık yapın.\"",
+      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+    },
+    {
+      "id": "o13",
+      "metin": "Hazreti Osman bin Affân (r.a.) da bir kabrin başında durunca ağlardı; sakalı ıslanırdı.",
+      "kaynak": "Tirmizî 2308 (hasen garîb)",
+      "ses_metni": "Hazreti Osman bin Affân, radıyallâhu anh, da bir kabrin başında durunca ağlardı; sakalı ıslanırdı."
+    },
+    {
+      "id": "o14",
+      "metin": "Ona sordular: \"Cennet ve cehennem anılınca ağlamıyorsun da buna mı ağlıyorsun?\"",
+      "kaynak": "Tirmizî 2308 (hasen garîb)"
+    },
+    {
+      "id": "o15",
+      "metin": "Hazreti Osman, Peygamberimizin şu sözünü aktardı:",
+      "kaynak": "Tirmizî 2308 (hasen garîb)"
+    },
+    {
+      "id": "o16",
+      "metin": "\"Kabir, ahiret duraklarının ilkidir; insan kabirden kurtulursa sonrası daha kolaydır.\"",
+      "kaynak": "Tirmizî 2308 (hasen garîb)"
+    },
+    {
+      "id": "o17",
+      "metin": "\"Kabirden kurtulamazsa sonrası daha zordur.\"",
+      "kaynak": "Tirmizî 2308 (hasen garîb)"
+    },
+    {
+      "id": "o18",
+      "metin": "Allah dostlarından Ebû Hamza Horasânî'nin sözüyle:",
+      "kaynak": "Kuşeyrî, Risâle"
+    },
+    {
+      "id": "o19",
+      "metin": "\"Ölümü anmayı kalbine yerleştirene Allah kalıcı olanı sevdirir, geçici olanı gözünden düşürür.\"",
+      "kaynak": "Kuşeyrî, Risâle"
+    },
+    {
+      "id": "o20",
+      "metin": "Çay yine yarım kalacak, söz yine yarım kalacak.",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "o21",
+      "metin": "Bir kabrin kenarında söylendiği rivayet edilen söz hâlâ yerinde:",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "o22",
+      "metin": "\"Ey kardeşlerim! Bunun benzeri için hazırlık yapın.\"",
+      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "o1"
+      ],
+      "istem": "Top-down view of a small wooden table in a courtyard with a half-full glass of tea left behind, an empty chair pushed back, long morning shadows, nobody present, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o2"
+      ],
+      "istem": "High drone shot of a quiet rural cemetery, a group of men in white robes and white skullcaps standing in still rows around a freshly dug open grave, seen only from directly above and behind, bare earth, soft morning light, calm and dignified, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "o3"
+      ],
+      "istem": "Bird's-eye view of an empty village doorstep and a narrow dusty path leading away from the house toward distant hills, early light, stillness, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o4",
+        "o5"
+      ],
+      "istem": "Straight-down drone view of an open earth grave with a body fully wrapped in a plain white shroud lying inside, completely covered from head to toe, clean dry soil walls, serene and solemn, no blood, no injury, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "o6",
+        "o7"
+      ],
+      "istem": "Rising drone view of a quiet cemetery at sunset, rows of simple earth graves with plain uncarved headstones, one freshly covered grave, golden light, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "o8",
+        "o9"
+      ],
+      "istem": "Wide drone shot of a lonely desert cemetery on a plain outside an old mud-brick town, low plain stone markers, a footpath worn into the sand, warm low sun, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o10"
+      ],
+      "istem": "Top-down view of the edge of a freshly dug grave in pale desert soil, a mound of loose earth beside it, the rim of the grave empty, long soft shadow, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o11"
+      ],
+      "istem": "Close overhead view of the dry earthen rim of a grave in deep soft shade, fine pale dust and small stones, still air, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o12"
+      ],
+      "istem": "Slow rising drone view straight above an open grave in the desert, the grave growing small in a wide empty plain, golden light, silence and awe, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "o13"
+      ],
+      "istem": "Aerial view of an old desert graveyard at sunset, many low earth mounds with plain stones, one grave in the foreground, long shadows across the sand, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o14",
+        "o15"
+      ],
+      "istem": "Overhead view of a wooden shovel and a pickaxe lying on a heap of freshly dug earth beside a closed grave mound, dusk light, calm, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o16"
+      ],
+      "istem": "Bird's-eye view of a single freshly covered grave with a plain uncarved headstone, a narrow path beginning at the grave and running to the horizon, twilight, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "o17"
+      ],
+      "istem": "High aerial view of a path that splits in two beyond a quiet cemetery, one branch toward soft light, the other into deep shade, calm evening sky, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o18",
+        "o19"
+      ],
+      "istem": "Overhead view of a small oil lamp burning beside a plain headstone in a dark empty cemetery at night, warm circle of light on the earth, deep quiet, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "o20"
+      ],
+      "istem": "Top-down view of men in white robes and white skullcaps walking away along a cemetery path in a loose line, seen only from high above and behind, a freshly covered grave left behind them, evening shadows, calm, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "o21",
+        "o22"
+      ],
+      "istem": "Rising drone view of a quiet cemetery at sunset, one freshly covered grave in the centre, the graveyard growing small in a wide still landscape, warm fading light, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "yayin_zamani": "2026-12-22T12:30:00+03:00"
+}
