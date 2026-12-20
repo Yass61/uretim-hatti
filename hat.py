@@ -303,6 +303,9 @@ def main() -> None:
     if len(sys.argv) < 2:
         raise SystemExit(__doc__)
     ham = json.load(open(sys.argv[1], encoding="utf-8"))
+    if ham.get("tur") == "soz":
+        import soz
+        raise SystemExit(soz.akis(sys.argv[1], gonder="--gonderme" not in sys.argv))
     if ham.get("tur") == "karusel":
         raise SystemExit(karusel_akisi(sys.argv[1], gonder="--gonderme" not in sys.argv, yalniz_tahmin="--tahmin" in sys.argv))
     hat = Hat(sys.argv[1], gonder="--gonderme" not in sys.argv)
