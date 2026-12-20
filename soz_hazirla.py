@@ -20,7 +20,7 @@ def kullanilan() -> set[int]:
 def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
     sozler = json.load(open(KAYNAK, encoding="utf-8"))
     eski = kullanilan()
-    sira = sorted([s for s in sozler if s["no"] not in eski], key=lambda s: (s.get("sira", 999), -s["puan"], s["no"]))
+    sira = sorted([s for s in sozler if s["no"] not in eski and (not s.get("yeni") or s.get("denetlendi"))], key=lambda s: (s.get("sira", 999), -s["puan"], s["no"]))
     arka = sorted(glob.glob("varliklar/arkaplan/*.jpg"))
     ezgi = sorted(glob.glob("varliklar/ezgi/*.mp3"))
     sayac = len(glob.glob("bolumler/soz-*"))
