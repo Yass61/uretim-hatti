@@ -3,10 +3,17 @@
   "seri": "ozel",
   "stil": "klasik",
   "alt_baslik": "Ölümü anmak · Bir kabrin kenarında",
-  "paylasim_metni": "Çay yarım kalır, söz yarım kalır. Bir kabrin kenarında söylendiği rivayet edilen söz ise hâlâ yerinde.",
+  "paylasim_metni": "Bir sabah uyanmayacaksın. Planların yarım kalacak; dünya sensiz de dönmeye devam edecek. Bir kabrin kenarında söylendiği rivayet edilen söz ise hâlâ yerinde: \"Ey kardeşlerim! Bunun benzeri için hazırlık yapın.\"",
   "genlik": 1.5,
   "sure_ust": 170,
-  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "gorsel_saglayici": "gemini",
+  "renk": "karanlik",
+  "fon_muzik": {
+    "dosya": "varliklar/ezgi/07.mp3",
+    "seviye": 0.1
+  },
+  "ses_tempo": 0.97,
+  "ses_stil": "Aşağıdaki metni Türkçe; ağır, karanlık ve vakur bir sesle, dinleyicinin kulağına eğilmiş gibi yakın ve alçak bir tonda oku. Fısıltıya yakın ama her hece net olsun. Acele etme: her cümleden sonra uzun bir sessizlik bırak, ilk üç cümlenin ve son iki cümlenin arasında daha da uzun dur. Dram yapma, sesini yükseltme, ağlamaklı olma, korkutmaya çalışma; sükûnetle ve kesinlikle söyle. Tırnak içindeki sözleri saygıyla, yavaşlayarak ve abartmadan oku. Ayetin ümit veren cümlesinde ve Ebû Hamza'nın sözünde sesin bir parça yumuşasın. Son cümlede sesini iyice alçalt ve cümleyi yavaşça bitir. Arapça kökenli adları doğru telaffuz et. (Slow, grave, intimate, low voice, long pauses between sentences, no dramatics.)",
   "ses_grup_sinir": [
     18,
     1200
@@ -34,17 +41,17 @@
   "cumleler": [
     {
       "id": "o1",
-      "metin": "Çay bardağı yarım kaldı; sahibi bir daha dönmedi.",
+      "metin": "Bir sabah uyanmayacaksın.",
       "kaynaksiz": "kanca"
     },
     {
       "id": "o2",
-      "metin": "Ölüm çoğu zaman böyle, sıradan bir günde gelir.",
+      "metin": "Planların yarım kalacak.",
       "kaynaksiz": "köprü"
     },
     {
       "id": "o3",
-      "metin": "Söz yarım kalır; yarına bırakılan iş öylece durur.",
+      "metin": "Ve dünya, sensiz de dönmeye devam edecek.",
       "kaynaksiz": "köprü"
     },
     {
@@ -69,14 +76,14 @@
     },
     {
       "id": "o7",
-      "metin": "Kastedilen, ölümdür.",
+      "metin": "Yani ölümü.",
       "kaynak": "Tirmizî 2307 (hasen)"
     },
     {
       "id": "o8",
-      "metin": "Rivayet edildiğine göre sahâbî Berâ bin Âzib (r.a.) şöyle anlatır:",
+      "metin": "Rivayete göre sahâbî Berâ bin Âzib (r.a.) anlatır:",
       "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)",
-      "ses_metni": "Rivayet edildiğine göre sahâbî Berâ bin Âzib, radıyallâhu anh, şöyle anlatır:"
+      "ses_metni": "Rivayete göre sahâbî Berâ bin Âzib, radıyallâhu anh, anlatır:"
     },
     {
       "id": "o9",
@@ -106,48 +113,28 @@
     },
     {
       "id": "o14",
-      "metin": "Ona sordular: \"Cennet ve cehennem anılınca ağlamıyorsun da buna mı ağlıyorsun?\"",
+      "metin": "Peygamberimizden şunu aktarırdı: \"Kabir, ahiret duraklarının ilkidir.\"",
       "kaynak": "Tirmizî 2308 (hasen garîb)"
     },
     {
       "id": "o15",
-      "metin": "Hazreti Osman, Peygamberimizin şu sözünü aktardı:",
-      "kaynak": "Tirmizî 2308 (hasen garîb)"
-    },
-    {
-      "id": "o16",
-      "metin": "\"Kabir, ahiret duraklarının ilkidir; insan kabirden kurtulursa sonrası daha kolaydır.\"",
-      "kaynak": "Tirmizî 2308 (hasen garîb)"
-    },
-    {
-      "id": "o17",
-      "metin": "\"Kabirden kurtulamazsa sonrası daha zordur.\"",
+      "metin": "\"Ondan kurtulan için sonrası daha kolay; kurtulamayan için daha zordur.\"",
       "kaynak": "Tirmizî 2308 (hasen garîb)"
     },
     {
       "id": "o18",
-      "metin": "Allah dostlarından Ebû Hamza Horasânî'nin sözüyle:",
+      "metin": "Ebû Hamza Horasânî der ki: Ölümü kalbine yerleştirene Allah kalıcı olanı sevdirir.",
       "kaynak": "Kuşeyrî, Risâle"
     },
     {
       "id": "o19",
-      "metin": "\"Ölümü anmayı kalbine yerleştirene Allah kalıcı olanı sevdirir, geçici olanı gözünden düşürür.\"",
-      "kaynak": "Kuşeyrî, Risâle"
+      "metin": "Bir gün o kabrin başında senin için toplanacaklar.",
+      "kaynaksiz": "köprü"
     },
     {
       "id": "o20",
-      "metin": "Çay yine yarım kalacak, söz yine yarım kalacak.",
+      "metin": "Sonra dağılacaklar. Dünya ise dönmeye devam edecek.",
       "kaynaksiz": "köprü"
-    },
-    {
-      "id": "o21",
-      "metin": "Bir kabrin kenarında söylendiği rivayet edilen söz hâlâ yerinde:",
-      "kaynaksiz": "köprü"
-    },
-    {
-      "id": "o22",
-      "metin": "\"Ey kardeşlerim! Bunun benzeri için hazırlık yapın.\"",
-      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
     }
   ],
   "planlar": [
@@ -155,30 +142,36 @@
       "cumle": [
         "o1"
       ],
-      "istem": "Top-down view of a small wooden table in a courtyard with a half-full glass of tea left behind, an empty chair pushed back, long morning shadows, nobody present, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "Straight-down drone view into a freshly dug open earth grave at dusk, a body fully wrapped in a plain white shroud lying at the bottom, completely covered from head to toe, the white cloth the only bright shape in the frame, dark rain-soaked soil walls, thin mist drifting over the rim, nobody else in frame, no blood, no injury, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "yaklas"
     },
     {
       "cumle": [
         "o2"
       ],
-      "istem": "High drone shot of a quiet rural cemetery, a group of men in white robes and white skullcaps standing in still rows around a freshly dug open grave, seen only from directly above and behind, bare earth, soft morning light, calm and dignified, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "High top-down drone shot of a village cemetery after rain, men in white robes and white skullcaps standing in a silent ring around an open grave with a white-shrouded body inside, seen only from directly above so that only the tops of their caps and shoulders show, black wet earth, puddles, cold blue-grey twilight, low fog between the graves, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "uzaklas"
     },
     {
       "cumle": [
         "o3"
       ],
-      "istem": "Bird's-eye view of an empty village doorstep and a narrow dusty path leading away from the house toward distant hills, early light, stillness, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "saga"
+      "istem": "Very high aerial view of a small hillside cemetery swallowed by fog at nightfall, a tiny cluster of white-robed figures barely visible far below, and beyond the cemetery wall the warm lights of a village and the moving headlights of a car on a wet road, life going on as usual, heavy dark clouds, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
     },
     {
       "cumle": [
-        "o4",
+        "o4"
+      ],
+      "istem": "Top-down drone view of an open grave where a body completely wrapped in a plain white shroud lies on dark wet soil, four men in white robes and white skullcaps standing at the rim seen from directly above, wooden shovels resting in a mound of black earth beside them, rain-darkened ground, cold dusk light, solemn stillness, no blood, no injury, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
         "o5"
       ],
-      "istem": "Straight-down drone view of an open earth grave with a body fully wrapped in a plain white shroud lying inside, completely covered from head to toe, clean dry soil walls, serene and solemn, no blood, no injury, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "yaklas"
+      "istem": "Wide shot from far behind a single row of men in white robes and white skullcaps standing still at the edge of a misty cemetery, seen only from the back as small silhouettes, a thin band of pale light breaking through heavy dark clouds on the horizon in front of them, wet earth reflecting the faint glow, quiet hope in the darkness, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yuksel"
     },
     {
       "kart": "ayet",
@@ -191,88 +184,78 @@
         "o6",
         "o7"
       ],
-      "istem": "Rising drone view of a quiet cemetery at sunset, rows of simple earth graves with plain uncarved headstones, one freshly covered grave, golden light, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "uzaklas"
+      "istem": "Low drone glide over an empty fog-bound cemetery at blue hour, rows of simple earth mounds with plain uncarved stones fading into the mist, bare black trees, wet grass, not a single person, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "saga"
     },
     {
       "cumle": [
         "o8",
         "o9"
       ],
-      "istem": "Wide drone shot of a lonely desert cemetery on a plain outside an old mud-brick town, low plain stone markers, a footpath worn into the sand, warm low sun, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "saga"
+      "istem": "Aerial view of an empty narrow footpath of dark wet earth winding between old graves toward one freshly dug open grave in the distance, drifting mist, heavy grey sky, no people anywhere, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
     },
     {
       "cumle": [
         "o10"
       ],
-      "istem": "Top-down view of the edge of a freshly dug grave in pale desert soil, a mound of loose earth beside it, the rim of the grave empty, long soft shadow, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "yaklas"
+      "istem": "Top-down view of the empty rim of a freshly dug grave, a mound of dark loose earth piled beside it, the inside of the grave lost in deep black shadow, cold grey light, completely deserted, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "sola"
     },
     {
       "cumle": [
         "o11"
       ],
-      "istem": "Close overhead view of the dry earthen rim of a grave in deep soft shade, fine pale dust and small stones, still air, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "Close overhead view of dark damp earth and small stones at the very edge of a grave, soft cold shade, a wisp of mist crossing the frame, still air, no water drops, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "yaklas"
     },
     {
       "cumle": [
         "o12"
       ],
-      "istem": "Slow rising drone view straight above an open grave in the desert, the grave growing small in a wide empty plain, golden light, silence and awe, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "Slow rising drone view straight above an empty open grave, the dark rectangle growing small in a wide field of wet earth and fog, a storm-grey sky pressing down, silence and awe, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "uzaklas"
     },
     {
       "cumle": [
         "o13"
       ],
-      "istem": "Aerial view of an old desert graveyard at sunset, many low earth mounds with plain stones, one grave in the foreground, long shadows across the sand, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "Overhead view of a worn wooden shovel and a pickaxe lying across a heap of wet black earth beside a closed grave mound, rain-darkened ground, cold blue dusk, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "o14"
+      ],
+      "istem": "Aerial view of an old graveyard at dusk, long dark shadows of bare leafless trees stretching across rows of low earth mounds and plain stones, ground mist, the last grey light fading, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "saga"
     },
     {
       "cumle": [
-        "o14",
         "o15"
       ],
-      "istem": "Overhead view of a wooden shovel and a pickaxe lying on a heap of freshly dug earth beside a closed grave mound, dusk light, calm, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "yaklas"
-    },
-    {
-      "cumle": [
-        "o16"
-      ],
-      "istem": "Bird's-eye view of a single freshly covered grave with a plain uncarved headstone, a narrow path beginning at the grave and running to the horizon, twilight, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "Bird's-eye view of a single freshly covered grave with a plain uncarved headstone, a narrow wet path beginning at the grave and running straight toward a faint pale glow on the foggy horizon, deep twilight, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "uzaklas"
     },
     {
       "cumle": [
-        "o17"
+        "o18"
       ],
-      "istem": "High aerial view of a path that splits in two beyond a quiet cemetery, one branch toward soft light, the other into deep shade, calm evening sky, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "saga"
+      "istem": "Overhead view of a single small oil lamp burning beside a plain uncarved headstone in a pitch-dark empty cemetery at night, one small warm circle of light on wet earth surrounded by cold darkness and thin fog, deep quiet, no people, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "yaklas"
     },
     {
       "cumle": [
-        "o18",
         "o19"
       ],
-      "istem": "Overhead view of a small oil lamp burning beside a plain headstone in a dark empty cemetery at night, warm circle of light on the earth, deep quiet, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "yaklas"
+      "istem": "Tight top-down drone view of a close circle of men in white robes and white skullcaps gathered around a freshly filled grave mound of dark wet earth, seen only from directly above, only the round tops of their white caps and their shoulders visible, a single lantern glowing on the ground, cold night-blue light, mist, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "hareket": "sola"
     },
     {
       "cumle": [
         "o20"
       ],
-      "istem": "Top-down view of men in white robes and white skullcaps walking away along a cemetery path in a loose line, seen only from high above and behind, a freshly covered grave left behind them, evening shadows, calm, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
-      "hareket": "saga"
-    },
-    {
-      "cumle": [
-        "o21",
-        "o22"
-      ],
-      "istem": "Rising drone view of a quiet cemetery at sunset, one freshly covered grave in the centre, the graveyard growing small in a wide still landscape, warm fading light, no people, photorealistic documentary aerial view, faces not visible, no faces, no writing, no letters, no calligraphy",
+      "istem": "Rising drone view from behind and high above a loose line of men in white robes and white skullcaps walking away along a wet cemetery path into the fog, seen only from the back, a single fresh grave mound left alone in the foreground with one small lamp beside it, distant village lights still glowing under heavy dark clouds, cinematic photorealistic, dark moody low-key lighting, desaturated cold tones, overcast, faces not visible, no faces, no writing, no letters, no calligraphy",
       "hareket": "uzaklas"
     },
     {
