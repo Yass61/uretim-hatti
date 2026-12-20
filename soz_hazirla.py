@@ -27,11 +27,11 @@ def hadis_sec() -> dict | None:
 
 
 def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
-    return {"tur": "soz", "hadis_no": h["no"], "giris": "Peygamberimiz (s.a.v.) buyurdu:",
+    return {"tur": "soz", "hadis_no": h["no"], "giris": ((h["baglam"].strip() + " ") if h.get("baglam") else "") + "Peygamberimiz (s.a.v.) buyurdu:",
             "soyleyen": "Peygamberimiz (s.a.v.)", "soz": h["metin"], "tefekkur": h.get("tefekkur", ""),
             "kaynak": h["kaynak"], "kaynak_ekran": h.get("kaynak_ekran") or h["kaynak"], "arapca": h.get("arapca", ""),
             "arkaplan": arka, "ezgi": ezgi, "baslik": f"Hadis: {h['konu']}",
-            "paylasim_metni": f"Peygamberimiz (s.a.v.) buyurdu:\n\n“{h['metin']}”\n\n{h.get('tefekkur', '')}\n\nKaynak: {h.get('kaynak_ekran') or h['kaynak']}",
+            "paylasim_metni": f"{(h['baglam'].strip() + ' ') if h.get('baglam') else ''}Peygamberimiz (s.a.v.) buyurdu:\n\n“{h['metin']}”\n\n{h.get('tefekkur', '')}\n\nKaynak: {h.get('kaynak_ekran') or h['kaynak']}",
             "etiketler": ["hadis", "sünnet", "zaviye", h["konu"].replace(" ", "").lower()]}
 
 
