@@ -1,0 +1,417 @@
+{
+  "baslik": "Bir Sayfa Tâhâ · 3. Bölüm: Kapı",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Hz. Ömer'in Müslüman oluşu · 3/3",
+  "paylasim_metni": "Kapıda kılıcıyla o vardı. İçeridekiler bir duanın kabul olduğunu henüz bilmiyordu.",
+  "genlik": 1.6,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "bolum_rozeti": "3. BÖLÜM  ·  3/3",
+  "yayin_zamani": "2026-12-30T19:00:00+03:00",
+  "etiketler": [
+    "hzomer",
+    "tahasuresi",
+    "siyer",
+    "sahabe",
+    "zaviye"
+  ],
+  "kaynak_satirlari": [
+    "Beyhakî, Delâil",
+    "Buhârî 3684",
+    "Tirmizî 3681",
+    "İbn Hişâm, Sîre (İbn İshak'tan; siyer rivayeti)",
+    "Tâhâ 14",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "cumleler": [
+    {
+      "id": "t1",
+      "metin": "Safâ tepesinin yanındaki bir evin kapısı çalındı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t2",
+      "metin": "İçeride Peygamberimiz (s.a.v.) ve arkadaşları, yani sahabe (r.anhüm) vardı.",
+      "kaynak": "İbn Hişâm, Sîre",
+      "ses_metni": "İçeride Peygamberimiz sallallâhu aleyhi ve sellem ve arkadaşları, yani sahabe radıyallâhu anhüm vardı."
+    },
+    {
+      "id": "t3",
+      "metin": "Sahabeden biri kalktı, kapı aralığından baktı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t4",
+      "metin": "Korkuyla geri döndü: \"Ey Allah'ın Resulü! Gelen Ömer bin Hattâb. Kılıcını kuşanmış.\"",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t5",
+      "metin": "Oysa Hz. Ömer (r.a.) bu kez başka bir niyetle gelmişti. Biraz geriye gidelim.",
+      "kaynaksiz": "köprü",
+      "ses_metni": "Oysa Hz. Ömer radıyallâhu anh bu kez başka bir niyetle gelmişti. Biraz geriye gidelim."
+    },
+    {
+      "id": "t6",
+      "metin": "Siyer kitaplarının, yani Peygamberimizin hayatını anlatan kitapların rivayetine göre:",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t7",
+      "metin": "Hz. Ömer az önce kız kardeşinin evinde bir sayfa okumuştu.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t8",
+      "metin": "Sayfada Tâhâ suresinin baş tarafı vardı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t9",
+      "metin": "Bir rivayete göre şu ayete kadar okudu:",
+      "kaynak": "Beyhakî, Delâil"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "t10",
+      "metin": "Anlamı şudur: \"Şüphesiz ben Allah'ım. Benden başka ilah yoktur.\"",
+      "kaynak": "Tâhâ 14"
+    },
+    {
+      "id": "t11",
+      "metin": "\"Bana kulluk et ve beni anmak için namaz kıl.\"",
+      "kaynak": "Tâhâ 14"
+    },
+    {
+      "id": "t12",
+      "metin": "O evde Habbâb bin Eret (r.a.) adında bir sahabe de vardı. Hz. Ömer'e şöyle dedi:",
+      "kaynak": "İbn Hişâm, Sîre",
+      "ses_metni": "O evde Habbâb bin Eret radıyallâhu anh adında bir sahabe de vardı. Hz. Ömer'e şöyle dedi:"
+    },
+    {
+      "id": "t13",
+      "metin": "\"Peygamberimizi şöyle dua ederken işittim:\"",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t14",
+      "metin": "\"Allah'ım! İslam'ı Ebü'l-Hakem bin Hişâm ya da Ömer bin Hattâb ile güçlendir.\"",
+      "kaynak": "İbn Hişâm, Sîre",
+      "arapca": "اللهم أيد الإسلام بأبي الحكم بن هشام، أو بعمر بن الخطاب"
+    },
+    {
+      "id": "t15",
+      "metin": "Ebü'l-Hakem, Müslümanların Ebû Cehil diye andığı kişiydi; İslam'ın büyük düşmanıydı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t16",
+      "metin": "Hz. Ömer tek bir şey istedi: \"Habbâb, bana Muhammed'in yerini göster. Gidip Müslüman olayım.\"",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t17",
+      "metin": "Habbâb, Safâ'nın yanındaki evi söyledi. Hz. Ömer kılıcını kuşanıp o kapıya geldi.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t18",
+      "metin": "İçeride Peygamberimizin amcası Hz. Hamza (r.a.) konuştu: \"Ona izin ver.\"",
+      "kaynak": "İbn Hişâm, Sîre",
+      "ses_metni": "İçeride Peygamberimizin amcası Hz. Hamza radıyallâhu anh konuştu: \"Ona izin ver.\""
+    },
+    {
+      "id": "t19",
+      "metin": "\"İyilik için geldiyse esirgemeyiz. Kötülük için geldiyse onu kendi kılıcıyla öldürürüz.\"",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t20",
+      "metin": "Peygamberimiz \"Ona izin ver\" buyurdu. Kapı açıldı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t21",
+      "metin": "Peygamberimiz kalktı, Hz. Ömer'i odada karşıladı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t22",
+      "metin": "Elbisesinden tutup onu kuvvetle çekti: \"Seni buraya ne getirdi, ey Hattâb'ın oğlu?\"",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t23",
+      "metin": "Hz. Ömer cevap verdi: \"Ey Allah'ın Resulü! Sana geldim.\"",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t24",
+      "metin": "\"Allah'a, Resulüne ve Allah'tan gelene iman etmek için geldim.\"",
+      "kaynak": "İbn Hişâm, Sîre",
+      "arapca": "جئتك لأومن بالله وبرسوله، وبما جاء من عند الله"
+    },
+    {
+      "id": "t25",
+      "metin": "Peygamberimiz \"Allahu ekber\" dedi. Evdeki sahabe anladı: Hz. Ömer Müslüman olmuştu.",
+      "kaynak": "İbn Hişâm, Sîre"
+    },
+    {
+      "id": "t26",
+      "metin": "Sahabeden Abdullah bin Mes'ûd (r.a.) sonradan şöyle dedi: \"Ömer Müslüman olduğundan beri hep güçlü olduk.\"",
+      "kaynak": "Buhârî 3684",
+      "arapca": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
+      "ses_metni": "Sahabeden Abdullah bin Mes'ûd radıyallâhu anh sonradan şöyle dedi: \"Ömer Müslüman olduğundan beri hep güçlü olduk.\""
+    },
+    {
+      "id": "t27",
+      "metin": "Peygamberimizin o duası, güvenilir hadis kitaplarında şöyle geçer:",
+      "kaynak": "Tirmizî 3681"
+    },
+    {
+      "id": "t28",
+      "metin": "\"Allah'ım! İslam'ı bu iki kişiden sana daha sevgili olanla güçlendir.\"",
+      "kaynak": "Tirmizî 3681"
+    },
+    {
+      "id": "t29",
+      "metin": "Hz. Ömer'in oğlu Abdullah (r.a.) şunu ekler: \"Allah'a daha sevgili olan, Ömer'di.\"",
+      "kaynak": "Beyhakî, Delâil",
+      "ses_metni": "Hz. Ömer'in oğlu Abdullah radıyallâhu anh şunu ekler: \"Allah'a daha sevgili olan, Ömer'di.\""
+    },
+    {
+      "id": "t30",
+      "metin": "Hz. Ömer, Peygamberimize karşı yola çıkmıştı. Artık Hz. Hamza ile birlikte ona siper olacaktı.",
+      "kaynak": "İbn Hişâm, Sîre"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "t1"
+      ],
+      "istem": "A heavy wooden door of a mud-brick house at the foot of a rocky hill in ancient Mecca, seen from inside, a thin line of daylight through the door crack, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t2"
+      ],
+      "istem": "Reed mats arranged in a circle on the floor of a dim room, one oil lamp in the centre, quiet gathered stillness, shadowed walls, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "t3"
+      ],
+      "istem": "A wooden door bolt and iron latch in close-up, thin daylight leaking around the edges, a held-breath stillness, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "t4"
+      ],
+      "istem": "The hilt of a sheathed sword barely visible at the edge of a narrow gap between old door planks, hard sunlight, drifting dust, alarming hush, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "t5"
+      ],
+      "istem": "A road leading out of a hilly town, half in shadow and half in dawn glow, soft changing light, a turning point, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t6"
+      ],
+      "istem": "A shelf of worn rolled scrolls and tied bundles in a dim room, frayed edges, marks blurred, soft lamp light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "t7"
+      ],
+      "istem": "Interior of a mud-brick house with a woven reed mat and a low stool, afternoon light through a slit window, a quiet room just left behind, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "t8",
+        "t9"
+      ],
+      "istem": "A parchment sheet on a low wooden stand, a soft glow rising from it, dust motes in a beam, marks blurred and unreadable, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "t10"
+      ],
+      "istem": "A single bright beam of light falling through a high slit window onto bare packed earth, dust motes drifting, reverent hush, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "t11"
+      ],
+      "istem": "An empty reed mat laid neatly on the floor in soft side light, a clay water jar beside it, serene quiet, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "t12"
+      ],
+      "istem": "A small oil lamp in a niche beside the cloth-covered doorway of an inner room, warm glow, intimate hush, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "t13"
+      ],
+      "istem": "Pre-dawn blue light over the flat roofs of mud-brick houses, a single lit window, silent night devotion, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t14"
+      ],
+      "istem": "An oil lamp flame burning steady beside a quiet reed mat in deep darkness, intense hope, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "t15"
+      ],
+      "istem": "A tall closed doorway of a large mud-and-stone house in dark shadow, cold flat light, imposing and hostile, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "t16"
+      ],
+      "istem": "A winding path climbing from a lane toward a rocky hill in late afternoon, long shadows, steady resolve, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t17"
+      ],
+      "istem": "A sword scabbard leaning beside a heavy wooden door at the foot of a rocky hill, afternoon sun, dust, arrival mood, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "t18"
+      ],
+      "istem": "A mud-brick doorway seen from inside, a bar of shadow falling across reed mats, dim lamp, protective steadiness, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "t19"
+      ],
+      "istem": "A sheathed sword lying across a low wooden stool in a dim room, side light along the scabbard, grave tension, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "t20"
+      ],
+      "istem": "A wooden door swinging open on its hinges, daylight flooding a dim passage, dust rolling in, tension releasing, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t21"
+      ],
+      "istem": "Interior of a simple room with reed mats arranged in a circle and an oil lamp in the middle, the door now open and daylight pouring in, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "t22"
+      ],
+      "istem": "A fold of rough cloth caught on a door latch and pulled taut, dusty light, a moment of sudden motion frozen, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "t23"
+      ],
+      "istem": "A worn stone threshold with footprints in the dust leading inward from the bright lane, warm lamplight ahead, arrival, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t24"
+      ],
+      "istem": "A lamp flame burning bright and still at the centre of a room, shadows retreating, a calm turning point, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "t25"
+      ],
+      "istem": "Golden light streaming through an open doorway across reed mats, dust glowing, a joyful hush filling the room, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "t26"
+      ],
+      "istem": "The Kaaba of the 7th century as a plain stone cube with a simple cloth cover in an empty courtyard at sunrise, golden light, a sheathed sword resting on the ground in the foreground, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "sola"
+    },
+    {
+      "cumle": [
+        "t27"
+      ],
+      "istem": "A narrow quiet lane at night with a single lamp glowing in one window, moonless dark, calm, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "t28"
+      ],
+      "istem": "Two oil lamps on a wooden stand, one burning brighter, warm glow, deep shadow, quiet comparison, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yuksel"
+    },
+    {
+      "cumle": [
+        "t29"
+      ],
+      "istem": "Soft sunrise light spreading over a rocky ridge above Mecca, warm and hopeful, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "capraz"
+    },
+    {
+      "cumle": [
+        "t30"
+      ],
+      "istem": "A heavy wooden door of a mud-brick house at the foot of a rocky hill in ancient Mecca, seen from inside, a thin line of daylight through the door crack, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "ayet": [
+    20,
+    14
+  ],
+  "ayet_etiketi": "Tâhâ, 14"
+}
