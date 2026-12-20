@@ -1,10 +1,11 @@
 name: Günlük söz kartları
 
-# Her sabah kullanılmamış en iyi 3 sözü karta çevirir, aynı gün 08:30, 13:00 ve 22:30'a (İstanbul) takvimler,
-# Telegram'a bilgi olarak gönderir. Sözler hoca denetiminden geçmiş havuzdan gelir (konular/soz-kartlari.json).
+# Her akşam ERTESİ GÜNÜN kartlarını (08:30 söz, 13:00 ayet/hadis dönüşümlü, 22:30 söz) hazırlar ve onaya
+# Telegram'a yollar. Yalnız Yasin'in onayladığı kart yayına girer (onay → yayinla → takvimdeki saat).
+# Havuzlar hoca denetiminden geçmiştir: konular/soz-kartlari.json, ayet-kartlari.json, hadis-kartlari.json.
 on:
   schedule:
-    - cron: "11 4 * * *"          # 07:11 İstanbul
+    - cron: "11 17 * * *"         # 20:11 İstanbul (ertesi gün için)
   workflow_dispatch:
     inputs:
       adet:
@@ -41,22 +42,15 @@ jobs:
           echo "$SAAT" | grep -Eq '^[0-9]{2}:[0-9]{2}(,[0-9]{2}:[0-9]{2})*$' || { echo "saat biçimi"; exit 1; }
           git config user.name "uretim-hatti"
           git config user.email "actions@users.noreply.github.com"
-          python3 soz_hazirla.py "$ADET" --saat "$SAAT" | tee hazir.txt
+          python3 soz_hazirla.py "$ADET" --saat "$SAAT" --yarin | tee hazir.txt
           for AD in $(grep '^YENI ' hazir.txt | cut -d' ' -f2); do
-            python3 soz.py "bolumler/$AD/bolum.json" --gonderme
-            python3 paylas.py "bolumler/$AD/bolum.json"
-            python3 - "$AD" <<'PY'
-          import json, sys, telegram
-          ad = sys.argv[1]; b = json.load(open(f"bolumler/{ad}/bolum.json", encoding="utf-8"))
-          z = json.loads(open(f"bolumler/{ad}/yayin.jsonl", encoding="utf-8").readlines()[-1]).get("zaman", "?")[:16].replace("T", " ")
-          telegram.video(f"bolumler/{ad}/uretim/video.mp4", f"🕊 {'Ayet' if b.get('ayet') else 'Hadis' if b.get('hadis_no') else 'Söz'} kartı otomatik takvimde: {z}\n{b['soyleyen']} · {b['kaynak_ekran']}\n(İptal için Claude'a yaz: \"{ad} sil\")")
-          PY
+            python3 soz.py "bolumler/$AD/bolum.json"          # çizer ve onaya Telegram'a yollar
+            echo "$AD" >> kartlar.txt
             git add "bolumler/$AD"
-            git commit -qm "Kart takvimde: $AD [skip ci]"
+            git commit -qm "Kart onaya gönderildi: $AD [skip ci]"
           done
           git pull --rebase --autostash
           git push
-          python3 paylas.py denetle || true
           python3 - <<'PY'
           import glob, json, telegram
           havuz = json.load(open("konular/soz-kartlari.json", encoding="utf-8"))
@@ -64,3 +58,28 @@ jobs:
           if kalan <= 10:
               telegram.mesaj(f"⚠️ Söz kartı havuzunda {kalan} söz kaldı; yeni sözler toplanmalı.")
           PY
+      - name: Kart adları (onaylanınca yayinla videoyu bu çıktılardan alır)
+        if: always() && hashFiles('kartlar.txt') != ''
+        id: k
+        run: |
+          i=0; for AD in $(cat kartlar.txt); do i=$((i+1)); echo "k$i=$AD" >> "$GITHUB_OUTPUT"; done
+      - if: always() && steps.k.outputs.k1 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.k.outputs.k1 }}-${{ github.run_number }}
+          path: bolumler/${{ steps.k.outputs.k1 }}/uretim/video.mp4
+      - if: always() && steps.k.outputs.k2 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.k.outputs.k2 }}-${{ github.run_number }}
+          path: bolumler/${{ steps.k.outputs.k2 }}/uretim/video.mp4
+      - if: always() && steps.k.outputs.k3 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.k.outputs.k3 }}-${{ github.run_number }}
+          path: bolumler/${{ steps.k.outputs.k3 }}/uretim/video.mp4
+      - if: always() && steps.k.outputs.k4 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.k.outputs.k4 }}-${{ github.run_number }}
+          path: bolumler/${{ steps.k.outputs.k4 }}/uretim/video.mp4

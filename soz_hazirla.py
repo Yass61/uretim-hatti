@@ -93,11 +93,11 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
         secilen.append(s)
         onceki = s["soyleyen"]
     if adet >= 3:                                        # orta yer: günler arasında ayet / hadis dönüşümlü
-        from datetime import date
         ayetler, hadis = ayet_sec(1), hadis_sec()
         sira_ = [{"_ayet": ayetler[0]}] if ayetler else []
         if hadis:
-            sira_.insert(0 if date.today().toordinal() % 2 else len(sira_), {"_hadis": hadis})
+            hadis_once = len(glob.glob("bolumler/hadis-*")) < len(glob.glob("bolumler/ayet-*"))
+            sira_.insert(0 if hadis_once else len(sira_), {"_hadis": hadis})
         if sira_:
             secilen.insert(1, sira_[0])
             secilen = secilen[:adet]
@@ -145,11 +145,11 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
 
 
 if __name__ == "__main__":
-    # python3 soz_hazirla.py 2 --saat 08:30,22:30  → bugünün (İstanbul) o saatlerine takvim
+    # python3 soz_hazirla.py 3 --saat 08:30,13:00,22:30 [--yarin]  → bugünün/yarının (İstanbul) o saatlerine takvim
     from datetime import datetime, timedelta, timezone
     saat = None
     if "--saat" in sys.argv:
-        gun = datetime.now(timezone(timedelta(hours=3))).date().isoformat()
+        gun = (datetime.now(timezone(timedelta(hours=3))) + timedelta(days=1 if "--yarin" in sys.argv else 0)).date().isoformat()
         saat = [f"{gun}T{h}:00+03:00" for h in sys.argv[sys.argv.index("--saat") + 1].split(",")]
     for ad in hazirla(int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 1, saat):
         print("YENI", ad)
