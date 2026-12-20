@@ -125,7 +125,8 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
             continue
         sayac += 1
         ad = f"soz-{sayac:03d}"
-        b = {"tur": "soz", "soz_no": s["no"], "baslik": f"{s['soyleyen']}: {s['konu']}",
+        b = {"tur": "soz", "soz_no": s["no"],
+             **({"giris": f"{s['soyleyen']}, {s['baglam']} şöyle der:"} if s.get("baglam") else {}), "baslik": f"{s['soyleyen']}: {s['konu']}",
              "soyleyen": s["soyleyen"], "soz": s["soz"], "tefekkur": s.get("tefekkur", ""),
              "kaynak": s["kaynak"], "kaynak_ekran": s.get("kaynak_ekran") or s["kaynak"], "arapca": s.get("arapca", ""),
              "arkaplan": arka[(sayac - 1) % len(arka)], "ezgi": ezgi[(sayac - 1) % len(ezgi)],
