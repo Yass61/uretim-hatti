@@ -10,3 +10,4 @@ cikti/
 !bolumler/*/yer-tutucu/*.jpg
 anahtar.json
 .env
+!varliklar/arkaplan/*.jpg
