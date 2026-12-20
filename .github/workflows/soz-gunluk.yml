@@ -1,6 +1,6 @@
 name: Günlük söz kartları
 
-# Her sabah kullanılmamış en iyi 2 sözü karta çevirir, aynı gün 08:30 ve 22:30'a (İstanbul) takvimler,
+# Her sabah kullanılmamış en iyi 3 sözü karta çevirir, aynı gün 08:30, 13:00 ve 22:30'a (İstanbul) takvimler,
 # Telegram'a bilgi olarak gönderir. Sözler hoca denetiminden geçmiş havuzdan gelir (konular/soz-kartlari.json).
 on:
   schedule:
@@ -9,10 +9,10 @@ on:
     inputs:
       adet:
         description: "Kaç kart"
-        default: "2"
+        default: "3"
       saat:
         description: "Yayın saatleri (İstanbul, virgüllü)"
-        default: "08:30,22:30"
+        default: "08:30,13:00,22:30"
 
 permissions:
   contents: write
@@ -28,8 +28,8 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       POSTPROXY_API_KEY: ${{ secrets.POSTPROXY_API_KEY }}
-      ADET: ${{ github.event.inputs.adet || '2' }}
-      SAAT: ${{ github.event.inputs.saat || '08:30,22:30' }}
+      ADET: ${{ github.event.inputs.adet || '3' }}
+      SAAT: ${{ github.event.inputs.saat || '08:30,13:00,22:30' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

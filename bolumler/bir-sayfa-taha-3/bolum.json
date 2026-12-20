@@ -12,7 +12,6 @@
     1200
   ],
   "bolum_rozeti": "3. BÖLÜM  ·  3/3",
-  "yayin_zamani": "2026-12-30T19:00:00+03:00",
   "etiketler": [
     "hzomer",
     "tahasuresi",
@@ -413,5 +412,6 @@
     20,
     14
   ],
-  "ayet_etiketi": "Tâhâ, 14"
+  "ayet_etiketi": "Tâhâ, 14",
+  "arsiv": true
 }

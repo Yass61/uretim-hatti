@@ -12,7 +12,6 @@
     1200
   ],
   "bolum_rozeti": "2. BÖLÜM  ·  2/3",
-  "yayin_zamani": "2026-12-29T19:00:00+03:00",
   "etiketler": [
     "hzomer",
     "tahasuresi",
@@ -415,5 +414,6 @@
     20,
     2
   ],
-  "ayet_etiketi": "Tâhâ, 2"
+  "ayet_etiketi": "Tâhâ, 2",
+  "arsiv": true
 }
