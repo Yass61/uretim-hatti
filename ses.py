@@ -266,6 +266,24 @@ def zikir_zemin_ekle(bolum: dict, ayar: dict, anlatim: str, zamanlar: dict, klas
         print(f"[ses] zikir zemini {bas:.1f}-{bit:.1f} sn, seviye {sev}")
 
 
+def fon_muzik_ekle(bolum: dict, anlatim: str) -> None:
+    """bolum["fon_muzik"] = {"dosya": "varliklar/ezgi/07.mp3", "seviye": 0.12}: anlatımın altına baştan sona
+    alçak sesle ezgi döşer (döngülü, yumuşak giriş-çıkış). Ezgi kütüphanesi Lyria ile bizim üretimimiz (telifsiz)."""
+    f = bolum.get("fon_muzik") or {}
+    if not f.get("dosya"):
+        return
+    toplam = _sure(anlatim)
+    sev = float(f.get("seviye", 0.12))
+    filtre = (f"[1:a]aresample=48000,aloop=loop=-1:size=2e9,atrim=0:{toplam + 1:.3f},volume={sev},"
+              f"afade=t=in:d=2.5,afade=t=out:st={max(toplam - 3, 0):.3f}:d=3[m];"
+              f"[0:a][m]amix=inputs=2:normalize=0:duration=first[a]")
+    gecici = anlatim + ".fon.wav"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", anlatim, "-stream_loop", "-1", "-i", f["dosya"],
+                    "-filter_complex", filtre, "-map", "[a]", gecici], check=True)
+    os.replace(gecici, anlatim)
+    print(f"[ses] fon müziği: {f['dosya']} seviye {sev}")
+
+
 if __name__ == "__main__":
     import sys
 

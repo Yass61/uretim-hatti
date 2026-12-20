@@ -139,6 +139,7 @@ class Hat:
             ses_uretimi.tilavet_ekle(s["dosya"], tyol, bas, bit - bas, s["dosya"])
         ses_uretimi.zikir_zemin_ekle(self.bolum, self.ayar, s["dosya"], s["zamanlar"],
                                      os.path.join(self.cikti, "ses"), self.kapi)
+        ses_uretimi.fon_muzik_ekle(self.bolum, s["dosya"])
         self.bolum["ses"] = {**s, "dosya": os.path.relpath(s["dosya"], self.klasor)}
         self._adim("ses", "üretildi", motor=s["motor"], sure=round(max(b for _, b in s["zamanlar"].values()), 1))
 
@@ -147,7 +148,7 @@ class Hat:
                    and (planlar is None or i in planlar)]
         if not istemli:
             return self._adim("gorsel", "atlandı", neden="planlarda görsel istemi yok; eldeki dosyalar kullanılır")
-        saglayici = gorsel.ayar_coz(self.ayar)[0]
+        saglayici = self.bolum.get("gorsel_saglayici") or gorsel.ayar_coz(self.ayar)[0]
         if not gorsel.anahtar(saglayici):
             eksik = [i + 1 for i in istemli if not (self.bolum["planlar"][i].get("gorsel") and os.path.exists(
                 os.path.join(self.klasor, self.bolum["planlar"][i]["gorsel"])))]
@@ -155,7 +156,7 @@ class Hat:
                 raise SystemExit(f"{saglayici} görsel anahtarı yok ve şu planların hazır görseli de yok: {eksik}")
             self._not(f"{saglayici} görsel anahtarı yok; yeni görsel üretilmedi, eldeki yer tutucu görseller kullanıldı.")
             return self._adim("gorsel", "atlandı", neden=f"{saglayici} anahtarı yok")
-        adaylar = gorsel.uret(self.bolum, self.ayar, self.kapi, planlar=planlar)
+        adaylar = gorsel.uret(self.bolum, self.ayar, self.kapi, saglayici=saglayici, planlar=planlar)
         denetim.DONEMSIZ = self.bolum.get("seri") == "ozel"
         goz_var = denetim.goz_anahtari() is not None
         secimler = {}

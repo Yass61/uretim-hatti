@@ -694,6 +694,8 @@ def kur(bolum: dict, klasor: str, cikti: str, onizleme: list[float] | None = Non
         cmd += ["-i", os.path.join(klasor, ses), "-af", f"{ses_duzeyi(os.path.join(klasor, ses))},apad", "-ar", "48000"]
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
+    if bolum.get("renk") == "karanlik":                 # koyu, soluk renk ve kenar gölgesi (ölüm videosu, 20.12.2026)
+        cmd += ["-vf", "eq=brightness=-0.04:saturation=0.62:contrast=1.07,vignette=angle=PI/4.2"]
     cmd += ["-c:v", "libx264", "-crf", "20", "-maxrate", "6M", "-bufsize", "12M", "-preset", "medium",
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-t", f"{toplam:.3f}",
             "-movflags", "+faststart", gecici]
