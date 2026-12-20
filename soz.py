@@ -4,7 +4,7 @@ bolum.json (tur = "soz"):
   soyleyen, soz, kaynak, tefekkur, arkaplan (varliklar/arkaplan/NN.jpg), ezgi (varliklar/ezgi/NN.mp3),
   baslik, paylasim_metni, etiketler, [yayin_zamani]
 Ayet kartı (bolum["ayet"] = [sure, ilk, son]): Arapça + meal + nüzul/tefsir notu; ses yalnız tilavet
-  (müzik yok), okuma süresini dolduracak kadar tam tekrar. Alanlar: sure_adi, meal, not_turu, not, kaynak.
+  (müzik yok), bir kez okunur; okuma süresi uzunsa kalanı sessiz. Alanlar: sure_adi, meal, not_turu, not, kaynak.
 Maliyet 0: arka plan ve ezgi kütüphanesi bir kez üretildi (varliklar.py), burada yalnız çizim ve kurgu var.
 """
 from __future__ import annotations
@@ -269,7 +269,7 @@ def aciklama_katmani(b: dict, yol: str) -> None:
 
 
 def tilavet_sesi(b: dict, cikti: str, hedef=None) -> tuple[str, float]:
-    """Ayetleri indirip birleştirir; okuma süresini dolduracak kadar TAM tekrar (ayet ortasında kesilmez)."""
+    """Ayetleri indirip birleştirir; tilavet bir kez okunur, ayet ortasında kesilmez."""
     import tilavet
     sr, bas, son = b["ayet"]
     okuyucu = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ayar.json"),
@@ -295,23 +295,10 @@ def tilavet_sesi(b: dict, cikti: str, hedef=None) -> tuple[str, float]:
     b["_tek"] = uzun
     if callable(hedef):
         hedef = hedef(uzun)
-    if hedef is not None:                                # iki sayfa: süre sabit; tilavet kesilmez, artan süre sessiz
-        tekrar = max(1, min(4, int(hedef // uzun)))
-        tum = os.path.join(cikti, "tilavet.wav")
-        with open(liste, "w") as f:
-            f.write(f"file '{os.path.abspath(tek)}'\n" * tekrar)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste, tum], check=True)
-        return tum, round(max(hedef, uzun * tekrar + 0.8), 2)
-    hedef = okuma(b)
-    tekrar = max(1, -(-int(hedef * 10) // int(uzun * 10)))
-    if tekrar > 1 and uzun * (tekrar - 1) >= hedef - 3:     # son tekrar yalnız 3 sn için eklenmez
-        tekrar -= 1
-    tekrar = min(tekrar, 4)
-    tum = os.path.join(cikti, "tilavet.wav")
-    with open(liste, "w") as f:
-        f.write(f"file '{os.path.abspath(tek)}'\n" * tekrar)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste, tum], check=True)
-    return tum, round(uzun * tekrar + 0.8, 2)
+    if hedef is None:
+        hedef = okuma(b)
+    # Tilavet bir kez okunur (Yasin 20.12: tekrar etmesin); okuma süresi daha uzunsa kalan kısım sessiz geçer.
+    return tek, round(max(hedef, uzun + 0.8), 2)
 
 
 def uret(bolum_yolu: str, cikti: str) -> str:
