@@ -105,6 +105,21 @@ jobs:
               https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx
           fi
           ls -la modeller
+      - name: Büyütücü modeli (önbellek)
+        if: steps.is.outputs.asama == 'uret'
+        uses: actions/cache@v4
+        with:
+          path: modeller_sr
+          key: realesrgan-x2plus-1
+      - name: Görsel büyütücü (Real-ESRGAN x2, CPU; ücretsiz FLUX görselleri için)
+        if: steps.is.outputs.asama == 'uret'
+        continue-on-error: true
+        run: |
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch spandrel
+          mkdir -p modeller_sr
+          [ -s modeller_sr/RealESRGAN_x2plus.pth ] || curl -fL --retry 3 -o modeller_sr/RealESRGAN_x2plus.pth \
+            https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth
+          echo "BUYUTME_MODELI=$PWD/modeller_sr/RealESRGAN_x2plus.pth" >> "$GITHUB_ENV"
       - name: Son videoyu getir (yayın için)
         if: steps.is.outputs.asama == 'yayinla'
         uses: actions/cache/restore@v4

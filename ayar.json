@@ -9,9 +9,9 @@
     "tempo": 1.04
   },
   "gorsel": {
-    "saglayici": "gemini",
+    "saglayici": "pollinations",
     "aday": 1,
-    "_not": "saglayici: gemini | recraft | fal. Model ya da fiyat değişirse 'saglayicilar' altında ezilir; boşsa gorsel.py'deki varsayılanlar geçerli.",
+    "_not": "saglayici: pollinations (ücretsiz FLUX + Real-ESRGAN x2; düşerse görsel başına Gemini yedeği) | gemini | recraft | fal. Yasin 20.12.2026: 'maliyeti uygun olan; aralarında çok fark yok'.",
     "saglayicilar": {},
     "toplu": true,
     "toplu_bekleme_dk": 300,

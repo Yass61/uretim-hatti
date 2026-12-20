@@ -226,12 +226,14 @@ def _tam_boy(veri: bytes, hedef=(1080, 1920)) -> bytes:
 
             global _SR
             if "_SR" not in globals():
+                torch.set_num_threads(os.cpu_count() or 2)
                 _SR = ModelLoader().load_from_file(os.environ["BUYUTME_MODELI"]).eval()
+            t0 = time.time()
             x = torch.from_numpy(np.asarray(im)).permute(2, 0, 1).float().div(255).unsqueeze(0)
             with torch.no_grad():
                 y = _SR(x).clamp(0, 1)[0].permute(1, 2, 0).mul(255).byte().numpy()
             im = Image.fromarray(y)
-            print(f"[gorsel] Real-ESRGAN ile büyütüldü: {im.size[0]}x{im.size[1]}")
+            print(f"[gorsel] Real-ESRGAN ile büyütüldü: {im.size[0]}x{im.size[1]} ({time.time() - t0:.0f} sn)")
         except Exception as hata:                            # büyütücü düşerse Lanczos'a dön
             print("[gorsel] Real-ESRGAN çalışmadı:", str(hata)[:200])
     print(f"[gorsel] pollinations {im.size[0]}x{im.size[1]} verdi; {hedef[0]}x{hedef[1]}'e büyütüldü")
@@ -303,6 +305,21 @@ def tahmin(bolum: dict, ayar: dict, kapi: Kapi, saglayici: str | None = None) ->
     return kapi.tahmin([("gorsel", girdi, "img", usd) for _, _, girdi in istekler(bolum, ayar, saglayici)])
 
 
+YEDEK_SAYISI = [0]
+
+
+def _yedekli(asil, yedek_model: str):
+    """Ücretsiz sağlayıcı (Pollinations) başarısız olursa aynı istemi Gemini'ye (normal fiyat) yollar."""
+    def cagri(model: str, istem: str, tohum: int) -> bytes:
+        try:
+            return asil(model, istem, tohum)
+        except Exception as hata:
+            YEDEK_SAYISI[0] += 1
+            print(f"[gorsel] Pollinations düştü ({str(hata)[:120]}); Gemini yedeği kullanıldı (~0,05 USD)")
+            return _gemini(yedek_model, istem, tohum)
+    return cagri
+
+
 def uret(bolum: dict, ayar: dict, kapi: Kapi, cagri=None, saglayici: str | None = None,
          planlar: list[int] | None = None) -> dict[int, list[str]]:
     """{plan sırası: [aday dosya yolları]} döner. Aynı istem iki planda geçerse bir kez üretilir."""
@@ -311,6 +328,8 @@ def uret(bolum: dict, ayar: dict, kapi: Kapi, cagri=None, saglayici: str | None 
         if not anahtar(s):
             raise RuntimeError(f"{s} görsel anahtarı yok ({' ya da '.join(SAGLAYICILAR[s][2])})")
         cagri = CAGRILAR[s]
+        if s == "pollinations" and anahtar("gemini"):
+            cagri = _yedekli(cagri, ayar_coz(ayar, "gemini")[1])
     liste = istekler(bolum, ayar, s, planlar)
     hazir: dict[str, bytes] = {}
     if planlar is None and cagri is CAGRILAR.get(s) and toplu_mu(ayar, s):
