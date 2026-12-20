@@ -177,7 +177,7 @@
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 294",
-  "sira": 78
+  "sira": 900
  },
  {
   "no": 16,
@@ -189,7 +189,7 @@
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 296",
-  "sira": 116
+  "sira": 900
  },
  {
   "no": 17,
@@ -309,7 +309,7 @@
   "konu": "dünya",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 124",
-  "sira": 118
+  "sira": 900
  },
  {
   "no": 28,
@@ -477,7 +477,7 @@
   "konu": "tevekkül",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 300",
-  "sira": 150
+  "sira": 900
  },
  {
   "no": 42,
@@ -849,7 +849,9 @@
   "konu": "amel",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
-  "sira": 24
+  "sira": 24,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 73,
@@ -861,7 +863,9 @@
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
-  "sira": 67
+  "sira": 67,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 74,
@@ -909,7 +913,9 @@
   "konu": "tefekkür",
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
-  "sira": 102
+  "sira": 102,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 78,
@@ -1009,7 +1015,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 260",
   "yeni": true,
-  "sira": 119,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1095,7 +1101,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 496",
   "yeni": true,
-  "sira": 111,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1180,7 +1186,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427",
   "yeni": true,
-  "sira": 57,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1223,7 +1229,9 @@
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 327",
   "yeni": true,
   "sira": 12,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 100,
@@ -1390,7 +1398,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52",
   "yeni": true,
-  "sira": 1,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1404,7 +1412,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56",
   "yeni": true,
-  "sira": 60,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1474,7 +1482,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 372",
   "yeni": true,
-  "sira": 9,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1546,7 +1554,9 @@
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 362",
   "yeni": true,
   "sira": 56,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 123,
@@ -1675,7 +1685,9 @@
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 45",
   "yeni": true,
   "sira": 64,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 132,
@@ -1703,7 +1715,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 2, s. 176",
   "yeni": true,
-  "sira": 130,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1718,7 +1730,9 @@
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 4, s. 233",
   "yeni": true,
   "sira": 73,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 135,
@@ -1732,7 +1746,9 @@
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
   "sira": 17,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 136,
@@ -1760,7 +1776,7 @@
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 117,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1788,7 +1804,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
   "yeni": true,
-  "sira": 47,
+  "sira": 900,
   "denetlendi": true
  },
  {
@@ -1803,7 +1819,9 @@
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 4",
   "yeni": true,
   "sira": 55,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 141,
@@ -1817,7 +1835,9 @@
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
   "sira": 131,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "no": 142,
@@ -2092,8 +2112,9 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Söyleyen düzeltildi: Minhâcü'l-Âbidîn'de aynen (kütüphanede doğrulandı).",
-  "sira": 6
+  "denetim_notu": "Söyleyen düzeltildi: Minhâcü'l-Âbidîn'de aynen (kütüphanede doğrulandı). | 20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor).",
+  "sira": 6,
+  "cikar": true
  },
  {
   "no": 161,
@@ -2108,7 +2129,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (Minhâc'ta aynen).",
-  "sira": 175
+  "sira": 900
  },
  {
   "no": 162,
@@ -2341,7 +2362,7 @@
   "puan": 3,
   "yeni": true,
   "denetlendi": true,
-  "sira": 194
+  "sira": 900
  },
  {
   "no": 178,
@@ -2415,7 +2436,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 159
+  "sira": 900
  },
  {
   "no": 183,
@@ -2688,7 +2709,6 @@
   "no": 201,
   "yeni": true,
   "denetlendi": true,
-  "sira": -97,
   "cikar": true,
   "denetim_notu": "Yasin 20.12: basit, klişe — çıkarıldı."
  },
@@ -2704,7 +2724,7 @@
   "no": 202,
   "yeni": true,
   "denetlendi": true,
-  "sira": -96
+  "sira": -98
  },
  {
   "soyleyen": "Sa'dî-i Şîrâzî",
@@ -2718,7 +2738,7 @@
   "no": 203,
   "yeni": true,
   "denetlendi": true,
-  "sira": -95
+  "sira": -97
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -2732,7 +2752,8 @@
   "no": 204,
   "yeni": true,
   "denetlendi": true,
-  "sira": -94
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "soyleyen": "Ebû Bekir el-Vâsıtî",
@@ -2746,7 +2767,7 @@
   "no": 205,
   "yeni": true,
   "denetlendi": true,
-  "sira": -93
+  "sira": -92
  },
  {
   "soyleyen": "Bir ârif",
@@ -2760,7 +2781,8 @@
   "no": 206,
   "yeni": true,
   "denetlendi": true,
-  "sira": -92
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "soyleyen": "Ebü'l-Hasan eş-Şâzelî",
@@ -2774,7 +2796,7 @@
   "no": 207,
   "yeni": true,
   "denetlendi": true,
-  "sira": -91
+  "sira": -94
  },
  {
   "soyleyen": "Sehl b. Abdullah et-Tüsterî",
@@ -2788,7 +2810,7 @@
   "no": 208,
   "yeni": true,
   "denetlendi": true,
-  "sira": -90
+  "sira": -95
  },
  {
   "soyleyen": "Sa'dî-i Şîrâzî",
@@ -2802,7 +2824,7 @@
   "no": 209,
   "yeni": true,
   "denetlendi": true,
-  "sira": -89
+  "sira": -93
  },
  {
   "soyleyen": "Ebû Bekir eş-Şiblî",
@@ -2815,7 +2837,9 @@
   "puan": 4,
   "no": 210,
   "yeni": true,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "soyleyen": "İbn Atâ",
@@ -2828,7 +2852,9 @@
   "puan": 4,
   "no": 211,
   "yeni": true,
-  "denetlendi": true
+  "denetlendi": true,
+  "cikar": true,
+  "denetim_notu": "20.12 derinlik süzgeci: klişe/teselli (Yasin: Facebook sözü istemiyor)."
  },
  {
   "soyleyen": "Ebü'l-Abbas el-Mürsî",
@@ -2881,5 +2907,203 @@
   "no": 215,
   "yeni": true,
   "denetlendi": true
+ },
+ {
+  "soyleyen": "Yûnus b. Ubeyd",
+  "soz": "Arafat'tan dönerken dedi ki: Aralarında ben olmasaydım rahmetten şüphe etmezdim; benim yüzümden mahrum kalmalarından korkuyorum.",
+  "arapca": "لم أشك في الرحمة لولا أني كنت معهم إني أخشى أنهم حرموا بسببي",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 342 (Kitâbu Zemmi'l-Kibr ve'l-Ucb, Beyânu fazîleti't-tevâzu')",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 342",
+  "tefekkur": "Kalabalıkta kusuru önce kendinde arayan göz.",
+  "konu": "tevazu",
+  "puan": 9,
+  "no": 216,
+  "yeni": true,
+  "denetlendi": false,
+  "sira": -100
+ },
+ {
+  "soyleyen": "Mâlik b. Dînâr",
+  "soz": "Mescidin kapısında biri \"En kötünüz çıksın\" diye seslense, vallahi kapıya benden önce kimse varamazdı; ancak benden güçlü ya da hızlı olan.",
+  "arapca": "لو أن مناديا ينادي بباب المسجد ليخرج شركم رجلا والله ما كان أحد يسبقني إلى الباب إلا رجلا بفضل قوة أو سعى",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 342 (Kitâbu Zemmi'l-Kibr ve'l-Ucb, Beyânu fazîleti't-tevâzu'; metinde «رحلا» dizgi hatası)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 342",
+  "tefekkur": "Çağrının kendine yapıldığından hiç şüphe etmemek.",
+  "konu": "nefis muhasebesi",
+  "puan": 8,
+  "no": 217,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Bâyezîd-i Bistâmî",
+  "soz": "Kul, yaratılmışlar içinde kendinden kötüsü olduğunu sandıkça mütekebbirdir. \"Ne zaman mütevazı olur?\" dediler. \"Kendine ne makam ne hâl gördüğünde.\"",
+  "arapca": "ما دام العبد يظن أن في الخلق من هو شر منه فهو متكبر فقيل له فمتى يكون متواضعا قال إذا لم ير لنفسه مقاما ولا حالا",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 343 (Kitâbu Zemmi'l-Kibr ve'l-Ucb, Beyânu fazîleti't-tevâzu')",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 343",
+  "tefekkur": "Kıyas yapan terazi, kibrin kendisi.",
+  "konu": "kibir",
+  "puan": 9,
+  "no": 218,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Mutarrif b. Abdullah",
+  "soz": "Gece uyuyup sabaha pişman kalkmam, gece ibadet edip sabaha kendimi beğenmiş kalkmamdan bana daha sevimlidir.",
+  "arapca": "لأن أبيت نائما وأصبح نادما أحب إلي من أبيت قائما وأصبح معجبا",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 370 (Kitâbu Zemmi'l-Kibr ve'l-Ucb, Beyânu zemmi'l-ucb)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 370",
+  "tefekkur": "Gecenin değeri, sabahki kalpte belli olur.",
+  "konu": "ucub",
+  "puan": 9,
+  "no": 219,
+  "yeni": true,
+  "denetlendi": false,
+  "sira": -99
+ },
+ {
+  "soyleyen": "Fudayl b. Iyâz",
+  "soz": "Eskiden yaptıklarıyla gösteriş yaparlardı; bugün yapmadıklarıyla gösteriş yapar oldular.",
+  "arapca": "كانوا يراءون بما يعملون وصاروا اليوم يراءون بما لا يعملون",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 296-297 (Kitâbu Zemmi'l-Câh ve'r-Riyâ, Beyânu zemmi'r-riyâ)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 296-297",
+  "tefekkur": "Gösterilen şeyin var olması bile gerekmiyor artık.",
+  "konu": "riya",
+  "puan": 8,
+  "no": 220,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Riyayı sevmeyen biri, ibadetini insanlar görünce seviniyorsa riya kalbinde, taşta gizli ateş gibi saklıdır; insanların görmesi onu sevinç olarak dışarı vurur.",
+  "arapca": "فلقد كان الرياء مستكنا في القلب استكنان النار في الحجر فأظهر عنه اطلاع الخلق أثر الفرح والسرور",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 305 (Kitâbu Zemmi'l-Câh ve'r-Riyâ, Beyânu'r-riyâi'l-hafî)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 305",
+  "tefekkur": "Görüldüğümde içimde sevinen ne?",
+  "konu": "gizli riya",
+  "puan": 9,
+  "no": 221,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Bişr-i Hâfî",
+  "soz": "Mal, ticaretin kirinden ve şüpheden toplanınca nefis onunla bir arzusunu gidermek ister ve salih amelleri öne sürer.",
+  "arapca": "المال إذا جمع من وسخ التجارات والشبهات اقتضت النفس أن تقضي به وطرا فأظهرت الأعمال الصالحات",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 409 (Kitâbu Zemmi'l-Gurûr, Beyânu asnâfi'l-mağterrîn)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 409",
+  "tefekkur": "Nefis, hevesine bazen ihram giydirir.",
+  "konu": "gurur",
+  "puan": 8,
+  "no": 222,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Seleften biri",
+  "soz": "Lanet, yüzde bir karalık ya da maldaki bir eksilme değildir; lanet, bir günahtan çıkıp onun benzerine ya da daha kötüsüne düşmendir.",
+  "arapca": "ليست اللعنة سوادا في الوجه ونقصا في المال إنما اللعنة أن لا تخرج من ذنب إلا وقعت في مثله أو شر منه",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 53 (Kitâbu't-Tevbe, devâü't-tevbe)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 53",
+  "tefekkur": "Asıl ceza, sonraki günahın kolaylaşması.",
+  "konu": "tevbe",
+  "puan": 9,
+  "no": 223,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Ebû Süleyman ed-Dârânî",
+  "soz": "Akıllı, kalan ömründe yalnız taatsiz geçen ömrüne ağlasa, bu onu ölene dek hüzünlendirmeye yeterdi; ya kalanını aynı cehaletle karşılayan?",
+  "arapca": "لو لم يبك العاقل فيما بقي من عمره إلا على تفويت ما مضى منه في غير الطاعة لكان خليقا أن يحزنه ذلك إلى الممات فكيف من يستقبل ما بقي من عمره بمثل ما مضى من جهله",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 11 (Kitâbu't-Tevbe)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 11",
+  "tefekkur": "Kayıp, tekrarlandıkça katlanır.",
+  "konu": "ömür",
+  "puan": 9,
+  "no": 224,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Seleften biri",
+  "soz": "Şehâdet avlu kapısında, İslâm üzere ölüm oda kapısında olsa, İslâm üzere ölümü seçerdim; iki kapı arasında kalbime ne olacağını bilmiyorum.",
+  "arapca": "لو كانت الشهادة على باب الدار والموت على الإسلام عند باب الحجرة لاخترت الموت على الإسلام لأني لا أدري ما يعرض لقلبي بين باب الحجرة وباب الدار",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 172 (Kitâbu'l-Havf ve'r-Recâ)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 172",
+  "tefekkur": "Birkaç adımlık yolda bile kalbe güvence yok.",
+  "konu": "hüsn-i hâtime",
+  "puan": 9,
+  "no": 225,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Bir ârif",
+  "soz": "Biri bir ârife \"Kendimde nifaktan korkuyorum\" dedi. Ârif: \"Münafık olsaydın nifaktan korkmazdın.\"",
+  "arapca": "إني أخاف على نفسي النفاق فقال لو كنت منافقا لما خفت النفاق",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 173 (Kitâbu'l-Havf ve'r-Recâ)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 173",
+  "tefekkur": "Korku, hastalığın değil sağlığın işareti olabilir.",
+  "konu": "havf",
+  "puan": 8,
+  "no": 226,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Fudayl b. Iyâz",
+  "soz": "Sana \"Allah'ı seviyor musun?\" denirse sus: \"Hayır\" dersen küfre girersin; \"evet\" dersen hâlin sevenlerin hâli değil. Gazaptan sakın.",
+  "arapca": "إذا قيل لك أتحب الله تعالى فاسكت فإنك إن قلت لا كفرت وإن قلت نعم فليس وصفك وصف المحبين فاحذر المقت",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 332 (Kitâbu'l-Mahabbe, alâmâtü'l-mahabbe)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 332",
+  "tefekkur": "Sevgi iddiası, hâlin şahitliğini bekler.",
+  "konu": "muhabbet",
+  "puan": 9,
+  "no": 227,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Râbia el-Adeviyye",
+  "soz": "Süfyân onun yanında \"Allah'ım, benden razı ol\" dedi. Râbia: \"Sen O'ndan razı değilken O'ndan rıza istemeye utanmıyor musun?\"",
+  "arapca": "اللهم ارض عني فقالت أما تستحي من الله أن تسأله الرضا وأنت عنه غير راض",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 346 (Kitâbu'l-Mahabbe, Beyânu fazîleti'r-rızâ)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 346",
+  "tefekkur": "Rıza, önce benden istenen bir şey.",
+  "konu": "rıza",
+  "puan": 9,
+  "no": 228,
+  "yeni": true,
+  "denetlendi": false,
+  "sira": -96
+ },
+ {
+  "soyleyen": "Hasan-ı Basrî",
+  "soz": "Âdem aleyhisselâm hatadan önce emelini arkasında, ecelini gözünün önünde tutardı; hataya düşünce çevrildi: emeli önüne, eceli arkasına geçti.",
+  "arapca": "كان آدم عليه السلام قبل أن يخطئ أمله خلف ظهره وأجله بين عينيه فلما أصاب الخطيئة حول فجعل أمله بين عينيه وأجله خلف ظهره",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 455 (Kitâbu Zikri'l-Mevt, Fazîletü kasri'l-emel)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 455",
+  "tefekkur": "Önüme koyduğum, neyi unuttuğumu söylüyor.",
+  "konu": "uzun emel",
+  "puan": 9,
+  "no": 229,
+  "yeni": true,
+  "denetlendi": false
+ },
+ {
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "\"Gözümü haramdan neyle sakınırım?\" diye sordular. \"Sana bakanın bakışının, senin baktığına bakışından önce olduğunu bilmekle.\"",
+  "arapca": "بم أستعين على غض البصر فقال بعلمك أن نظر الناظر إليك أسبق من نظرك إلى المنظور إليه",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 397 (Kitâbu'l-Murâkabe ve'l-Muhâsebe)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 397",
+  "tefekkur": "Bakan, aslında bakılandır.",
+  "konu": "murakabe",
+  "puan": 9,
+  "no": 230,
+  "yeni": true,
+  "denetlendi": false
  }
 ]
