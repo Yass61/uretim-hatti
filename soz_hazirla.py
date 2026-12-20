@@ -17,6 +17,22 @@ def kullanilan() -> set[int]:
     return {json.load(open(p, encoding="utf-8")).get("soz_no") for p in glob.glob("bolumler/soz-*/bolum.json")}
 
 
+def bos_saat(z: str) -> str:
+    """Aynı dakikada başka paylaşım varsa 30 dk ileri kaydırır (takvim çakışmasın)."""
+    from datetime import datetime, timedelta
+    dolu = set()
+    for y in glob.glob("bolumler/*/yayin.jsonl"):
+        for satir in open(y, encoding="utf-8"):
+            try:
+                dolu.add(json.loads(satir).get("zaman", "")[:16])
+            except ValueError:
+                pass
+    t = datetime.fromisoformat(z)
+    while t.isoformat()[:16] in dolu:
+        t += timedelta(minutes=30)
+    return t.isoformat()
+
+
 def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
     sozler = json.load(open(KAYNAK, encoding="utf-8"))
     eski = kullanilan()
@@ -43,7 +59,7 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
              "paylasim_metni": f"“{s['soz']}”\n— {s['soyleyen']}\n\n{s.get('tefekkur', '')}\n\nKaynak: {s.get('kaynak_ekran') or s['kaynak']}",
              "etiketler": ["tasavvuf", "hikmet", "zaviye", s["konu"].replace(" ", "").replace("â", "a")]}
         if saatler:
-            b["yayin_zamani"] = saatler[len(yollar) % len(saatler)]
+            b["yayin_zamani"] = bos_saat(saatler[len(yollar) % len(saatler)])
         os.makedirs(f"bolumler/{ad}", exist_ok=True)
         json.dump(b, open(f"bolumler/{ad}/bolum.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         yollar.append(ad)
