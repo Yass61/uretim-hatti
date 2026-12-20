@@ -298,7 +298,9 @@ def tilavet_sesi(b: dict, cikti: str, hedef=None) -> tuple[str, float]:
     if hedef is None:
         hedef = okuma(b)
     # Tilavet bir kez okunur (Yasin 20.12: tekrar etmesin); okuma süresi daha uzunsa kalan kısım sessiz geçer.
-    return tek, round(max(hedef, uzun + 0.8), 2)
+    t = round(max(hedef, uzun + 0.8), 2)
+    print(f"[tilavet] {sr}:{bas}-{son} · {len(parcalar)} ayet · {uzun:.1f} sn · video {t:.1f} sn")
+    return tek, t
 
 
 def uret(bolum_yolu: str, cikti: str) -> str:
