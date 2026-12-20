@@ -46,7 +46,23 @@ def okuma(b: dict) -> float:
     return float(max(14, min(40, round(kelime / 2.4 + 6))))
 
 
+def ikinci_sure(b: dict) -> float:
+    """2. sayfa (açıklama) okuma süresi; açıklama yoksa 0."""
+    if not b.get("aciklama"):
+        return 0.0
+    return float(max(9, min(30, round(len(b["aciklama"].split()) / 2.5 + 4))))
+
+
+def birinci_sure(b: dict) -> float:
+    if b.get("ayet"):
+        return float(max(7, min(20, round(len(b.get("meal", "").split()) / 2.4 + 4))))
+    kelime = len((b["soz"] + " " + b.get("tefekkur", "")).split())
+    return float(max(10 if b.get("aciklama") else 12, min(25, round(kelime / 2.3 + 6))))
+
+
 def sure(b: dict) -> float:
+    if b.get("aciklama"):
+        return float(b.get("_sure") or birinci_sure(b) + ikinci_sure(b))
     if b.get("ayet"):
         return float(b.get("_sure") or okuma(b))
     kelime = len((b["soz"] + " " + b.get("tefekkur", "")).split())
@@ -56,14 +72,18 @@ def sure(b: dict) -> float:
 def denetle(b: dict) -> list[str]:
     s = []
     if b.get("ayet"):
-        for alan in ("sure_adi", "meal", "not", "kaynak", "arkaplan", "baslik"):
+        for alan in ("sure_adi", "meal", "kaynak", "arkaplan", "baslik"):
             if not b.get(alan):
                 s.append(f"{alan} eksik")
         sr, bas, son = b["ayet"]
         if son < bas or son - bas > 4:
             s.append("ayet aralığı hatalı (en çok 5 ayet)")
+        if not (b.get("not") or b.get("aciklama")):
+            s.append("not ya da açıklama eksik")
         if len(b.get("not", "").split()) > 50:
             s.append("not 50 kelimeden uzun")
+        if len(b.get("aciklama", "").split()) > 85:
+            s.append("açıklama 85 kelimeden uzun")
         if b.get("arkaplan") and not os.path.exists(b["arkaplan"]):
             s.append(f"arkaplan dosyası yok: {b['arkaplan']}")
         return s
@@ -72,6 +92,8 @@ def denetle(b: dict) -> list[str]:
             s.append(f"{alan} eksik")
     if len(b.get("soz", "").split()) > 40:
         s.append("söz 40 kelimeden uzun")
+    if len(b.get("aciklama", "").split()) > 85:
+        s.append("açıklama 85 kelimeden uzun")
     for alan in ("arkaplan", "ezgi"):
         if b.get(alan) and not os.path.exists(b[alan]):
             s.append(f"{alan} dosyası yok: {b[alan]}")
@@ -151,9 +173,11 @@ def ayet_katmani(b: dict, yol: str) -> None:
         bloklar = [("ust", [f"{b['sure_adi']}, {bas}{'-' + str(son) if son > bas else ''}. ayet"], f_ust, 1.3, 14),
                    ("ar", ar, f_ar, 1.85, 34),
                    ("yazi", _sar("“" + b["meal"].strip().strip('"“”') + "”", f_meal, gen), f_meal, 1.28, 20),
-                   ("sus", ["<<SUS>>"], f_meal, 1.0, 22),
-                   ("etk", ["Nüzul sebebi" if b.get("not_turu") == "nüzul" else "Tefsir"], f_etk, 1.3, 8),
-                   ("yazi", _sar(b["not"], f_not, gen), f_not, 1.3, 14)]
+                   ]
+        if not b.get("aciklama"):
+            bloklar += [("sus", ["<<SUS>>"], f_meal, 1.0, 22),
+                        ("etk", ["Nüzul sebebi" if b.get("not_turu") == "nüzul" else "Tefsir"], f_etk, 1.3, 8),
+                        ("yazi", _sar(b["not"], f_not, gen), f_not, 1.3, 14)]
         toplam = sum(len(sat) * f.size * a + ara * 2 for _, sat, f, a, ara in bloklar)
         if toplam <= 1380 or olcek <= 0.7:
             break
@@ -186,13 +210,65 @@ def ayet_katmani(b: dict, yol: str) -> None:
             y += h
         y += ara
     kay = _font("Lora_500Medium_Italic.ttf", 32)
+    kaynak_satiri = "" if b.get("aciklama") else (b.get("kaynak_ekran") or b["kaynak"])
+    for i, satir in enumerate(_sar(kaynak_satiri, kay, 900) if kaynak_satiri else []):
+        w = kay.getlength(satir)
+        d.text(((G - w) / 2, y + 44 + i * 42), satir, font=kay, fill=(70, 45, 25, 230))
+    Image.alpha_composite(perde, im).save(yol)
+
+
+def aciklama_katmani(b: dict, yol: str) -> None:
+    """2. sayfa: konuyu bağlayan açıklama + kaynak (ayet, hadis ya da söz kartı için)."""
+    if b.get("ayet"):
+        etiket = b.get("aciklama_etiketi") or ("Nüzul sebebi" if b.get("not_turu") == "nüzul" else "Tefsir")
+        ust = b["sure_adi"]
+    else:
+        etiket, ust = b.get("aciklama_etiketi") or "Açıklama", b.get("soyleyen", "")
+    olcek = 1.0
+    while True:
+        im = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        gen = 860
+        f_ust = _font("Lora_500Medium_Italic.ttf", int(38 * olcek))
+        f_etk = _font("Lora_600SemiBold.ttf", int(50 * olcek))
+        f_yazi = _font("Lora_600SemiBold.ttf", int(47 * olcek))
+        bloklar = [("ust", [ust], f_ust, 1.3, 10), ("etk", [etiket], f_etk, 1.3, 10),
+                   ("sus", ["<<SUS>>"], f_etk, 1.0, 20), ("yazi", _sar(b["aciklama"], f_yazi, gen), f_yazi, 1.36, 14)]
+        toplam = sum(len(sat) * f.size * a + ara * 2 for _, sat, f, a, ara in bloklar)
+        if toplam <= 1380 or olcek <= 0.7:
+            break
+        olcek -= 0.05
+    perde = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    y = (Y - toplam) / 2 - 50
+    from PIL import ImageFilter
+    ImageDraw.Draw(perde).rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 130], 40,
+                                            fill=(250, 238, 214, 182))
+    perde = perde.filter(ImageFilter.GaussianBlur(28))
+    for tur, sat, f, a, ara in bloklar:
+        y += ara
+        h = f.size * a
+        if tur == "sus":
+            orta, yy = G / 2, y + h / 2
+            for x1, x2 in ((orta - 170, orta - 30), (orta + 30, orta + 170)):
+                d.line([(x1, yy), (x2, yy)], fill=KOYU + (200,), width=3)
+            d.polygon([(orta, yy - 14), (orta + 14, yy), (orta, yy + 14), (orta - 14, yy)], fill=KOYU + (230,))
+            y += h + ara
+            continue
+        for satir in sat:
+            renk = (110, 70, 35, 255) if tur == "ust" else KOYU + (255,)
+            w = f.getlength(satir)
+            d.text(((G - w) / 2 + 1, y + 2), satir, font=f, fill=GOLGE + (120,))
+            d.text(((G - w) / 2, y), satir, font=f, fill=renk)
+            y += h
+        y += ara
+    kay = _font("Lora_500Medium_Italic.ttf", 32)
     for i, satir in enumerate(_sar(b.get("kaynak_ekran") or b["kaynak"], kay, 900)):
         w = kay.getlength(satir)
         d.text(((G - w) / 2, y + 44 + i * 42), satir, font=kay, fill=(70, 45, 25, 230))
     Image.alpha_composite(perde, im).save(yol)
 
 
-def tilavet_sesi(b: dict, cikti: str) -> tuple[str, float]:
+def tilavet_sesi(b: dict, cikti: str, hedef=None) -> tuple[str, float]:
     """Ayetleri indirip birleştirir; okuma süresini dolduracak kadar TAM tekrar (ayet ortasında kesilmez)."""
     import tilavet
     sr, bas, son = b["ayet"]
@@ -216,6 +292,16 @@ def tilavet_sesi(b: dict, cikti: str) -> tuple[str, float]:
                     tek], check=True)
     uzun = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", tek],
                                 capture_output=True, text=True, check=True).stdout)
+    b["_tek"] = uzun
+    if callable(hedef):
+        hedef = hedef(uzun)
+    if hedef is not None:                                # iki sayfa: süre sabit; tilavet kesilmez, artan süre sessiz
+        tekrar = max(1, min(4, int(hedef // uzun)))
+        tum = os.path.join(cikti, "tilavet.wav")
+        with open(liste, "w") as f:
+            f.write(f"file '{os.path.abspath(tek)}'\n" * tekrar)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste, tum], check=True)
+        return tum, round(max(hedef, uzun * tekrar + 0.8), 2)
     hedef = okuma(b)
     tekrar = max(1, -(-int(hedef * 10) // int(uzun * 10)))
     if tekrar > 1 and uzun * (tekrar - 1) >= hedef - 3:     # son tekrar yalnız 3 sn için eklenmez
@@ -232,29 +318,47 @@ def uret(bolum_yolu: str, cikti: str) -> str:
     b = json.load(open(bolum_yolu, encoding="utf-8"))
     os.makedirs(cikti, exist_ok=True)
     katman = os.path.join(cikti, "yazi.png")
+    katman2 = os.path.join(cikti, "yazi2.png") if b.get("aciklama") else None
+    if katman2:
+        aciklama_katmani(b, katman2)
+    t1 = None
     if b.get("ayet"):
         ayet_katmani(b, katman)
-        ses, t = tilavet_sesi(b, cikti)
+        if katman2:                                      # 1. sayfa en az bir tilavet boyu (en çok 18 sn) kalır
+            ses, t = tilavet_sesi(b, cikti, hedef=lambda u: max(birinci_sure(b), min(u, 18)) + ikinci_sure(b))
+            t1 = max(birinci_sure(b), min(b["_tek"], 18))
+        else:
+            ses, t = tilavet_sesi(b, cikti)
         b["_sure"] = t
         ses_girdi, ses_filtre = ["-i", ses], f"[2:a]apad,atrim=0:{t},asetpts=PTS-STARTPTS,afade=out:st={t - 0.6}:d=0.6[s]"
     else:
         yazi_katmani(b, katman)
         t = sure(b)
+        if katman2:
+            t1 = birinci_sure(b)
         ses_girdi = ["-stream_loop", "-1", "-i", b["ezgi"]]
         ses_filtre = f"[2:a]atrim=0:{t},asetpts=PTS-STARTPTS,afade=in:d=1.5,afade=out:st={t - 2.5}:d=2.5,volume=0.85[s]"
     video = os.path.join(cikti, "video.mp4")
     gecici = video[:-4] + "_yapim.mp4"
     n = int(t * 30)
-    # Arka plan: çok yavaş yaklaşma (1.00 → 1.06); yazı 0.8 sn'de belirir; ezgi başta yumuşak girer, sonda söner.
-    filtre = (f"[0:v]scale=1188:2112,crop=w='1188-108*n/{n}':h='2112-192*n/{n}':x='(in_w-out_w)/2':y='(in_h-out_h)/2',"
-              f"scale={G}:{Y},setsar=1,format=yuv420p[a];"
-              f"[1:v]format=rgba,fade=in:st=0.8:d=1.4:alpha=1[y];"
-              f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];" + ses_filtre)
+    # Arka plan: çok yavaş yaklaşma (1.00 → 1.06); yazı 0.8 sn'de belirir; 2. sayfa varsa t1'de yumuşak geçiş.
+    arka = (f"[0:v]scale=1188:2112,crop=w='1188-108*n/{n}':h='2112-192*n/{n}':x='(in_w-out_w)/2':y='(in_h-out_h)/2',"
+            f"scale={G}:{Y},setsar=1,format=yuv420p[a];")
+    if katman2:
+        yazi = (f"[1:v]format=rgba,fade=in:st=0.8:d=1.4:alpha=1,fade=out:st={t1 - 0.5}:d=0.6:alpha=1[y1];"
+                f"[3:v]format=rgba,fade=in:st={t1}:d=0.9:alpha=1[y2];"
+                f"[a][y1]overlay=0:0:format=auto[a1];[a1][y2]overlay=0:0:format=auto,"
+                f"fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];")
+        ek = ["-loop", "1", "-framerate", "30", "-t", str(t), "-i", katman2]
+    else:
+        yazi = (f"[1:v]format=rgba,fade=in:st=0.8:d=1.4:alpha=1[y];"
+                f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];")
+        ek = []
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
                     "-loop", "1", "-framerate", "30", "-t", str(t), "-i", b["arkaplan"],
                     "-loop", "1", "-framerate", "30", "-t", str(t), "-i", katman,
-                    *ses_girdi,
-                    "-filter_complex", filtre, "-map", "[v]", "-map", "[s]", "-t", str(t),
+                    *ses_girdi, *ek,
+                    "-filter_complex", arka + yazi + ses_filtre, "-map", "[v]", "-map", "[s]", "-t", str(t),
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-r", "30",
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", gecici], check=True)
     os.replace(gecici, video)
