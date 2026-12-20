@@ -2688,7 +2688,9 @@
   "no": 201,
   "yeni": true,
   "denetlendi": true,
-  "sira": -97
+  "sira": -97,
+  "cikar": true,
+  "denetim_notu": "Yasin 20.12: basit, klişe — çıkarıldı."
  },
  {
   "soyleyen": "Ebû Türâb",
