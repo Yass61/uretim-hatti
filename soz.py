@@ -198,7 +198,12 @@ def tilavet_sesi(b: dict, cikti: str) -> tuple[str, float]:
     sr, bas, son = b["ayet"]
     okuyucu = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ayar.json"),
                              encoding="utf-8"))["tilavet"]["okuyucu"]
-    parcalar = [tilavet.indir(okuyucu, sr, i, os.path.join(cikti, f"t_{sr:03d}{i:03d}.mp3")) for i in range(bas, son + 1)]
+    parcalar = []
+    for i in range(bas, son + 1):                       # mp3'ler tek tek wav'a çözülür (concat bozuk paket üretmesin)
+        mp3 = tilavet.indir(okuyucu, sr, i, os.path.join(cikti, f"t_{sr:03d}{i:03d}.mp3"))
+        wav = mp3[:-4] + ".wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ar", "44100", "-ac", "2", wav], check=True)
+        parcalar.append(wav)
     liste = os.path.join(cikti, "t_liste.txt")
     sessiz = os.path.join(cikti, "t_ara.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
@@ -208,7 +213,7 @@ def tilavet_sesi(b: dict, cikti: str) -> tuple[str, float]:
         for p in parcalar:
             f.write(f"file '{os.path.abspath(p)}'\nfile '{os.path.abspath(sessiz)}'\n")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste,
-                    "-ar", "44100", "-ac", "2", tek], check=True)
+                    tek], check=True)
     uzun = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", tek],
                                 capture_output=True, text=True, check=True).stdout)
     hedef = okuma(b)
