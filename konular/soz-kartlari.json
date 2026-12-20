@@ -45,7 +45,7 @@
   "konu": "sıdk",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 365",
-  "sira": 77
+  "sira": 92
  },
  {
   "no": 5,
@@ -57,7 +57,7 @@
   "konu": "murâkabe",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 65",
-  "sira": 117
+  "sira": 132
  },
  {
   "no": 6,
@@ -69,7 +69,7 @@
   "konu": "tevbe",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 214",
-  "sira": 129
+  "sira": 144
  },
  {
   "no": 7,
@@ -81,7 +81,7 @@
   "konu": "tevbe",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 213",
-  "sira": 118
+  "sira": 133
  },
  {
   "no": 8,
@@ -93,7 +93,7 @@
   "konu": "şükür",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 312",
-  "sira": 64
+  "sira": 79
  },
  {
   "no": 9,
@@ -105,7 +105,7 @@
   "konu": "zühd",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 241",
-  "sira": 22
+  "sira": 29
  },
  {
   "no": 10,
@@ -117,7 +117,7 @@
   "konu": "zühd",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240",
-  "sira": 85
+  "sira": 100
  },
  {
   "no": 11,
@@ -129,7 +129,7 @@
   "konu": "zühd",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240",
-  "sira": 99
+  "sira": 114
  },
  {
   "no": 12,
@@ -141,7 +141,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 278",
-  "sira": 24
+  "sira": 32
  },
  {
   "no": 13,
@@ -153,7 +153,7 @@
   "konu": "kibir-tevazu",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 277",
-  "sira": 89
+  "sira": 104
  },
  {
   "no": 14,
@@ -165,7 +165,7 @@
   "konu": "dil",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 235",
-  "sira": 130
+  "sira": 145
  },
  {
   "no": 15,
@@ -177,7 +177,7 @@
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 294",
-  "sira": 63
+  "sira": 78
  },
  {
   "no": 16,
@@ -189,7 +189,7 @@
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 296",
-  "sira": 101
+  "sira": 116
  },
  {
   "no": 17,
@@ -201,7 +201,7 @@
   "konu": "rıza",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 344",
-  "sira": 68
+  "sira": 83
  },
  {
   "no": 18,
@@ -213,7 +213,7 @@
   "konu": "ihlâs",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": 91
+  "sira": 106
  },
  {
   "no": 19,
@@ -225,7 +225,7 @@
   "konu": "ihlâs",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": 30
+  "sira": 40
  },
  {
   "no": 20,
@@ -237,7 +237,7 @@
   "konu": "zikir",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 378",
-  "sira": 72
+  "sira": 87
  },
  {
   "no": 21,
@@ -249,7 +249,7 @@
   "konu": "ahlak",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 400",
-  "sira": 62
+  "sira": 77
  },
  {
   "no": 23,
@@ -261,7 +261,7 @@
   "konu": "fakr",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 432",
-  "sira": 6
+  "sira": 8
  },
  {
   "no": 24,
@@ -273,7 +273,7 @@
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
-  "sira": 59
+  "sira": 74
  },
  {
   "no": 25,
@@ -285,7 +285,7 @@
   "konu": "ahlak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 534",
-  "sira": 51
+  "sira": 66
  },
  {
   "no": 26,
@@ -297,7 +297,7 @@
   "konu": "semâ",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 518",
-  "sira": 131
+  "sira": 146
  },
  {
   "no": 27,
@@ -309,7 +309,7 @@
   "konu": "dünya",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 124",
-  "sira": 103
+  "sira": 118
  },
  {
   "no": 28,
@@ -321,7 +321,7 @@
   "konu": "açlık",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 39",
-  "sira": 132
+  "sira": 147
  },
  {
   "no": 29,
@@ -333,7 +333,7 @@
   "konu": "ölümü anma",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 115",
-  "sira": 71
+  "sira": 86
  },
  {
   "no": 30,
@@ -345,7 +345,7 @@
   "konu": "susmak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
-  "sira": 38
+  "sira": 51
  },
  {
   "no": 31,
@@ -357,7 +357,7 @@
   "konu": "rıza",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 343",
-  "sira": 74
+  "sira": 89
  },
  {
   "no": 32,
@@ -369,7 +369,7 @@
   "konu": "gıybet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 292",
-  "sira": 16
+  "sira": 21
  },
  {
   "no": 33,
@@ -381,7 +381,7 @@
   "konu": "haset",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 289",
-  "sira": 121
+  "sira": 136
  },
  {
   "no": 34,
@@ -393,7 +393,7 @@
   "konu": "hayâ",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 368",
-  "sira": 88
+  "sira": 103
  },
  {
   "no": 35,
@@ -405,7 +405,7 @@
   "konu": "edep",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
-  "sira": 8
+  "sira": 11
  },
  {
   "no": 36,
@@ -417,7 +417,7 @@
   "konu": "edep",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
-  "sira": 67
+  "sira": 82
  },
  {
   "no": 37,
@@ -429,7 +429,7 @@
   "konu": "dua",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427",
-  "sira": 66
+  "sira": 81
  },
  {
   "no": 38,
@@ -441,7 +441,7 @@
   "konu": "havf",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 252",
-  "sira": 123
+  "sira": 138
  },
  {
   "no": 39,
@@ -453,7 +453,7 @@
   "konu": "tevbe",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 212",
-  "sira": 133
+  "sira": 148
  },
  {
   "no": 40,
@@ -465,7 +465,7 @@
   "konu": "tasavvuf",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 443",
-  "sira": 134
+  "sira": 149
  },
  {
   "no": 41,
@@ -477,7 +477,7 @@
   "konu": "tevekkül",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 300",
-  "sira": 135
+  "sira": 150
  },
  {
   "no": 42,
@@ -489,7 +489,7 @@
   "konu": "sabır",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 323",
-  "sira": 75
+  "sira": 90
  },
  {
   "no": 43,
@@ -501,7 +501,7 @@
   "konu": "ahlak",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 442",
-  "sira": 73
+  "sira": 88
  },
  {
   "no": 44,
@@ -513,7 +513,7 @@
   "konu": "ömür",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 148",
-  "sira": 2
+  "sira": 3
  },
  {
   "no": 45,
@@ -525,7 +525,7 @@
   "konu": "mârifet",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358",
-  "sira": 12
+  "sira": 16
  },
  {
   "no": 46,
@@ -537,7 +537,7 @@
   "konu": "hüzün",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 360",
-  "sira": 69
+  "sira": 84
  },
  {
   "no": 47,
@@ -549,7 +549,7 @@
   "konu": "zikir",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358",
-  "sira": 76
+  "sira": 91
  },
  {
   "no": 48,
@@ -561,7 +561,7 @@
   "konu": "nefis",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 62",
-  "sira": 124
+  "sira": 139
  },
  {
   "no": 49,
@@ -573,7 +573,7 @@
   "konu": "şöhret",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88",
-  "sira": 79
+  "sira": 94
  },
  {
   "no": 50,
@@ -585,7 +585,7 @@
   "konu": "amel",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 98",
-  "sira": 93
+  "sira": 108
  },
  {
   "no": 51,
@@ -597,7 +597,7 @@
   "konu": "nefis",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109",
-  "sira": 126
+  "sira": 141
  },
  {
   "no": 52,
@@ -609,7 +609,7 @@
   "konu": "havf-recâ",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156",
-  "sira": 70
+  "sira": 85
  },
  {
   "no": 53,
@@ -621,7 +621,7 @@
   "konu": "amel",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156",
-  "sira": 105
+  "sira": 120
  },
  {
   "no": 54,
@@ -633,7 +633,7 @@
   "konu": "kalp",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52",
-  "sira": 65
+  "sira": 80
  },
  {
   "no": 55,
@@ -645,7 +645,7 @@
   "konu": "dua",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 53",
-  "sira": 122
+  "sira": 137
  },
  {
   "no": 56,
@@ -657,7 +657,7 @@
   "konu": "erteleme",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 122",
-  "sira": 125
+  "sira": 140
  },
  {
   "no": 57,
@@ -669,7 +669,7 @@
   "konu": "nefis",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 269",
-  "sira": 119
+  "sira": 134
  },
  {
   "no": 58,
@@ -681,7 +681,7 @@
   "konu": "nefis",
   "puan": 3,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 269",
-  "sira": 136
+  "sira": 151
  },
  {
   "no": 59,
@@ -693,7 +693,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
-  "sira": 120
+  "sira": 135
  },
  {
   "no": 60,
@@ -705,7 +705,7 @@
   "konu": "övgü",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
-  "sira": 127
+  "sira": 142
  },
  {
   "no": 61,
@@ -717,7 +717,7 @@
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 35",
-  "sira": 107
+  "sira": 122
  },
  {
   "no": 62,
@@ -729,7 +729,7 @@
   "konu": "nefis",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 36",
-  "sira": 44
+  "sira": 59
  },
  {
   "no": 63,
@@ -741,7 +741,7 @@
   "konu": "zikir",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 355",
-  "sira": 94
+  "sira": 109
  },
  {
   "no": 64,
@@ -753,7 +753,7 @@
   "konu": "gıybet",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 8",
-  "sira": 95
+  "sira": 110
  },
  {
   "no": 65,
@@ -765,7 +765,7 @@
   "konu": "dünya",
   "puan": 3,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 7, s. 343",
-  "sira": 137
+  "sira": 152
  },
  {
   "no": 66,
@@ -777,7 +777,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36",
-  "sira": 128
+  "sira": 143
  },
  {
   "no": 67,
@@ -789,7 +789,7 @@
   "konu": "nefis",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 85",
-  "sira": 34
+  "sira": 45
  },
  {
   "no": 68,
@@ -801,7 +801,7 @@
   "konu": "kalp",
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284",
-  "sira": 97
+  "sira": 112
  },
  {
   "no": 69,
@@ -813,7 +813,7 @@
   "konu": "nasihat",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
-  "sira": 40
+  "sira": 53
  },
  {
   "no": 70,
@@ -825,7 +825,7 @@
   "konu": "ilim-amel",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
-  "sira": 46
+  "sira": 61
  },
  {
   "no": 71,
@@ -837,7 +837,7 @@
   "konu": "özlem",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
-  "sira": 47
+  "sira": 62
  },
  {
   "no": 72,
@@ -849,7 +849,7 @@
   "konu": "amel",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
-  "sira": 18
+  "sira": 24
  },
  {
   "no": 73,
@@ -861,7 +861,7 @@
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
-  "sira": 52
+  "sira": 67
  },
  {
   "no": 74,
@@ -873,7 +873,7 @@
   "konu": "edep",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
-  "sira": 28
+  "sira": 37
  },
  {
   "no": 75,
@@ -885,7 +885,7 @@
   "konu": "talep",
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
-  "sira": 81
+  "sira": 96
  },
  {
   "no": 76,
@@ -897,7 +897,7 @@
   "konu": "ölümü anma",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
-  "sira": 61
+  "sira": 76
  },
  {
   "no": 77,
@@ -909,7 +909,7 @@
   "konu": "tefekkür",
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
-  "sira": 87
+  "sira": 102
  },
  {
   "no": 78,
@@ -922,7 +922,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
-  "sira": 11,
+  "sira": 15,
   "denetlendi": true
  },
  {
@@ -936,7 +936,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 424",
   "yeni": true,
-  "sira": 21,
+  "sira": 28,
   "denetlendi": true
  },
  {
@@ -950,7 +950,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 492",
   "yeni": true,
-  "sira": 27,
+  "sira": 36,
   "denetim_notu": "Metin ve nispet doğru. Eski tefekkür ('Terazide ağır gelen') sözde olmayan bir mîzan iddiası ekliyordu; değiştirildi.",
   "denetlendi": true
  },
@@ -965,7 +965,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
-  "sira": 14,
+  "sira": 19,
   "denetlendi": true
  },
  {
@@ -979,7 +979,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
-  "sira": 57,
+  "sira": 72,
   "denetim_notu": "Metin doğru (Bekr b. Selîm es-Savvâf rivayeti; İbn Ebi'd-Dünyâ 'hüddistü an' diye aktarır, Kuşeyrî nakli). Şâmile'deki «لك» bağlamla (ستعاينون) «لكم» okunmalı; çeviri buna uygun. Asıl cümle 'Size ne diyeceğimi bilmiyorum; yalnız şu var…' diye başlar, kısaltma anlamı bozmuyor.",
   "denetlendi": true
  },
@@ -994,7 +994,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 265-266",
   "yeni": true,
-  "sira": 53,
+  "sira": 68,
   "denetim_notu": "Devam cümlesi (إذا فرحهم في الآخرة تاب عليهم, s. 266) karta eklendi; o olmadan dua, günah hâlini onaylıyor gibi okunuyordu. 'Eğlenen' yerine metindeki 'def çalıp içen' (يضربون بالدف ويشربون) verildi.",
   "denetlendi": true
  },
@@ -1009,7 +1009,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 260",
   "yeni": true,
-  "sira": 104,
+  "sira": 119,
   "denetlendi": true
  },
  {
@@ -1023,7 +1023,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 425",
   "yeni": true,
-  "sira": 5,
+  "sira": 7,
   "denetim_notu": "«يوشك أن يفتح له» = 'açılması yakındır'; 'açılır' kesinliği metinde yok, düzeltildi.",
   "denetlendi": true
  },
@@ -1038,7 +1038,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 494",
   "yeni": true,
-  "sira": 54,
+  "sira": 69,
   "denetim_notu": "Kuşeyrî bunu «وقيل: قالت رابعة» ile isnadsız aktarır; kart 'nakledilir' diye işaretlendi. Metinde ardından gelen hâtif cevabı ('Biz böyle yapmayız…') bilinçli olarak alınmadı: gaybî bir sesi ilâhî söz gibi sunmuş olurdu.",
   "denetlendi": true
  },
@@ -1053,7 +1053,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
   "yeni": true,
-  "sira": 106,
+  "sira": 121,
   "denetlendi": true
  },
  {
@@ -1067,7 +1067,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 488",
   "yeni": true,
-  "sira": 108,
+  "sira": 123,
   "denetlendi": true
  },
  {
@@ -1081,7 +1081,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 490",
   "yeni": true,
-  "sira": 92,
+  "sira": 107,
   "denetlendi": true
  },
  {
@@ -1095,7 +1095,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 496",
   "yeni": true,
-  "sira": 96,
+  "sira": 111,
   "denetlendi": true
  },
  {
@@ -1109,7 +1109,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
-  "sira": 20,
+  "sira": 27,
   "denetlendi": true
  },
  {
@@ -1123,7 +1123,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
-  "sira": 25,
+  "sira": 33,
   "denetlendi": true
  },
  {
@@ -1137,7 +1137,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
-  "sira": 98,
+  "sira": 113,
   "denetlendi": true
  },
  {
@@ -1151,7 +1151,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 313",
   "yeni": true,
-  "sira": 15,
+  "sira": 20,
   "denetim_notu": "Soran kişi metinde Sırrî es-Sakatî (يا غلام ما الشكر); 'sordular' düzeltildi.",
   "denetlendi": true
  },
@@ -1166,7 +1166,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 312",
   "yeni": true,
-  "sira": 109,
+  "sira": 124,
   "denetlendi": true
  },
  {
@@ -1180,7 +1180,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427",
   "yeni": true,
-  "sira": 43,
+  "sira": 57,
   "denetlendi": true
  },
  {
@@ -1194,7 +1194,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 210",
   "yeni": true,
-  "sira": 37,
+  "sira": 49,
   "denetlendi": true
  },
  {
@@ -1208,7 +1208,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 213",
   "yeni": true,
-  "sira": 110,
+  "sira": 125,
   "denetlendi": true
  },
  {
@@ -1222,7 +1222,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 327",
   "yeni": true,
-  "sira": 9,
+  "sira": 12,
   "denetlendi": true
  },
  {
@@ -1236,7 +1236,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
   "yeni": true,
-  "sira": 4,
+  "sira": 5,
   "denetlendi": true
  },
  {
@@ -1250,7 +1250,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 401",
   "yeni": true,
-  "sira": 56,
+  "sira": 71,
   "denetlendi": true
  },
  {
@@ -1264,7 +1264,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
   "yeni": true,
-  "sira": 82,
+  "sira": 97,
   "denetlendi": true
  },
  {
@@ -1278,7 +1278,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 381",
   "yeni": true,
-  "sira": 111,
+  "sira": 126,
   "denetlendi": true
  },
  {
@@ -1292,7 +1292,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 381",
   "yeni": true,
-  "sira": 78,
+  "sira": 93,
   "denetlendi": true
  },
  {
@@ -1306,7 +1306,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
-  "sira": 33,
+  "sira": 44,
   "denetlendi": true
  },
  {
@@ -1320,7 +1320,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
-  "sira": 84,
+  "sira": 99,
   "denetlendi": true
  },
  {
@@ -1334,7 +1334,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
-  "sira": 112,
+  "sira": 127,
   "denetlendi": true
  },
  {
@@ -1348,7 +1348,7 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 3, s. 125",
   "yeni": true,
-  "sira": 100,
+  "sira": 115,
   "denetlendi": true
  },
  {
@@ -1362,7 +1362,7 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 282",
   "yeni": true,
-  "sira": 114,
+  "sira": 129,
   "denetlendi": true
  },
  {
@@ -1376,7 +1376,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 51",
   "yeni": true,
-  "sira": 39,
+  "sira": 52,
   "denetlendi": true
  },
  {
@@ -1404,7 +1404,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56",
   "yeni": true,
-  "sira": 45,
+  "sira": 60,
   "denetlendi": true
  },
  {
@@ -1418,7 +1418,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
   "yeni": true,
-  "sira": 50,
+  "sira": 65,
   "denetlendi": true
  },
  {
@@ -1432,7 +1432,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 59",
   "yeni": true,
-  "sira": 55,
+  "sira": 70,
   "denetlendi": true
  },
  {
@@ -1446,7 +1446,7 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 60",
   "yeni": true,
-  "sira": 80,
+  "sira": 95,
   "denetlendi": true
  },
  {
@@ -1460,7 +1460,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
   "yeni": true,
-  "sira": 60,
+  "sira": 75,
   "denetlendi": true
  },
  {
@@ -1474,7 +1474,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 372",
   "yeni": true,
-  "sira": 7,
+  "sira": 9,
   "denetlendi": true
  },
  {
@@ -1488,7 +1488,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 384",
   "yeni": true,
-  "sira": 26,
+  "sira": 35,
   "denetlendi": true
  },
  {
@@ -1502,7 +1502,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 395",
   "yeni": true,
-  "sira": 32,
+  "sira": 43,
   "denetlendi": true
  },
  {
@@ -1516,7 +1516,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34",
   "yeni": true,
-  "sira": 10,
+  "sira": 13,
   "denetlendi": true
  },
  {
@@ -1530,7 +1530,7 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 267",
   "yeni": true,
-  "sira": 90,
+  "sira": 105,
   "denetim_notu": "Metnin ikinci yarısı (وبقيت أعمال العاملين فضلا لهم) eksikti; o olmadan söz 'amel boşa' gibi okunabiliyordu, eklendi.",
   "denetlendi": true
  },
@@ -1545,7 +1545,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 362",
   "yeni": true,
-  "sira": 42,
+  "sira": 56,
   "denetlendi": true
  },
  {
@@ -1559,7 +1559,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 262",
   "yeni": true,
-  "sira": 31,
+  "sira": 41,
   "denetlendi": true
  },
  {
@@ -1573,7 +1573,7 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120",
   "yeni": true,
-  "sira": 83,
+  "sira": 98,
   "denetlendi": true
  },
  {
@@ -1587,7 +1587,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109",
   "yeni": true,
-  "sira": 17,
+  "sira": 23,
   "denetim_notu": "Metinde 'son hastalığında söylerdi' bağlamı var; eklendi. Salih amelle (sevgiyle) tevessül; akideye aykırı değil.",
   "denetlendi": true
  },
@@ -1602,7 +1602,7 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
   "yeni": true,
-  "sira": 48,
+  "sira": 63,
   "denetlendi": true
  },
  {
@@ -1616,7 +1616,7 @@
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
   "yeni": true,
-  "sira": 86,
+  "sira": 101,
   "denetlendi": true
  },
  {
@@ -1630,7 +1630,7 @@
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
   "yeni": true,
-  "sira": 113,
+  "sira": 128,
   "denetlendi": true
  },
  {
@@ -1644,7 +1644,7 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144",
   "yeni": true,
-  "sira": 19,
+  "sira": 25,
   "denetim_notu": "Gerekçenin son halkası (والحب يغلب بالرجاء) eksikti; eklendi. Gazâlî aynı bahiste korku/ümit tercihini kişinin hâline bağlar; kart genel hüküm gibi okunabilir ama Gazâlî'nin kendi cümlesi.",
   "denetlendi": true
  },
@@ -1659,7 +1659,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287",
   "yeni": true,
-  "sira": 29,
+  "sira": 39,
   "denetim_notu": "Bu bir kişinin sözü ya da ilâhî söz değil; Kuşeyrî'nin «فكأنه قال» (sanki demiştir) diye yaptığı tefsir yorumu. Eski kart bunu Allah'ın sözü gibi gösterebiliyordu; âyet metni ayrıldı, yorum 'sanki' kipinde ve Kuşeyrî'ye ait olarak bırakıldı.",
   "denetlendi": true
  },
@@ -1674,7 +1674,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 45",
   "yeni": true,
-  "sira": 49,
+  "sira": 64,
   "denetlendi": true
  },
  {
@@ -1688,7 +1688,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 1, s. 156",
   "yeni": true,
-  "sira": 36,
+  "sira": 48,
   "denetim_notu": "Öznesi (Allah) ve âyet kartta yoktu, cümle bağlamsız kalıyordu; âyet eklendi.",
   "denetlendi": true
  },
@@ -1703,7 +1703,7 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 2, s. 176",
   "yeni": true,
-  "sira": 115,
+  "sira": 130,
   "denetlendi": true
  },
  {
@@ -1717,7 +1717,7 @@
   "puan": 5,
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 4, s. 233",
   "yeni": true,
-  "sira": 58,
+  "sira": 73,
   "denetlendi": true
  },
  {
@@ -1731,7 +1731,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 13,
+  "sira": 17,
   "denetlendi": true
  },
  {
@@ -1745,7 +1745,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
   "yeni": true,
-  "sira": 3,
+  "sira": 4,
   "denetim_notu": "Beyit Mevlânâ'nın kendi sözü değil; hikâyede rüyada Hızır'ın aktardığı ilâhî hitap (گفت). 'Bizim' kipi bağlamsız Mevlânâ'nın ağzından okunuyordu; hikâye çerçevesi eklendi.",
   "denetlendi": true
  },
@@ -1760,7 +1760,7 @@
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 102,
+  "sira": 117,
   "denetlendi": true
  },
  {
@@ -1774,7 +1774,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
   "yeni": true,
-  "sira": 23,
+  "sira": 31,
   "denetlendi": true
  },
  {
@@ -1788,7 +1788,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
   "yeni": true,
-  "sira": 35,
+  "sira": 47,
   "denetlendi": true
  },
  {
@@ -1802,7 +1802,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 4",
   "yeni": true,
-  "sira": 41,
+  "sira": 55,
   "denetlendi": true
  },
  {
@@ -1816,7 +1816,864 @@
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 116,
+  "sira": 131,
   "denetlendi": true
+ },
+ {
+  "no": 142,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Kalp hastalıklarını kendinde bulmanın yolu: kusurunu haber verecek sadık bir dost seçmek ve düşmanlarının sözüne kulak vermek; çünkü onlar kusurlara bakar ve onları hatırlatır.",
+  "arapca": "واختيار من ينبهه على عيبه من أصدقاء الصدق، وتفحص قول أعدائه، فإنهم ينظرون إلى عيوبه ويذكرونه بها",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 81 (archive.org taraması, görüntü 82; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 81",
+  "tefekkur": "Beni en çok kim doğru görüyor?",
+  "konu": "nefis muhasebesi",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Çeviri bağlama göre düzeltildi (cümle kalp hastalıklarını kendinde bulma yolunu anlatır).",
+  "sira": 168
+ },
+ {
+  "no": 143,
+  "soyleyen": "İmam Birgivî",
+  "soz": "İnsanlara bakmak da bir ilaçtır; çünkü onlar, basiretle arayan herkes için bir ayna ve bir hatırlatmadır.",
+  "arapca": "والنظر إلى الناس، فإنهم مرآة وتذكرة لكل طالب مستبصر",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 81 (archive.org taraması, görüntü 82; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 81",
+  "tefekkur": "Başkasında gördüğüm, bende de var mı?",
+  "konu": "nefis muhasebesi",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 171
+ },
+ {
+  "no": 144,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Hastalıklar zıtlarıyla giderilir; sağlık da benzerleriyle korunur.",
+  "arapca": "الأمراض تزال بالأضداد، كما أن الصحة تحفظ بالأنداد",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 81 (archive.org taraması, görüntü 82; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 81",
+  "tefekkur": "Cimriliğin ilacı vermek, kibrin ilacı eğilmek.",
+  "konu": "kalbin tedavisi",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 173
+ },
+ {
+  "no": 145,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Bilmediğini bilmemek, tedaviyi pek kabul etmeyen müzmin bir hastalıktır; çünkü sahibi onu cehalet ve hastalık değil, ilim ve kemal sanır, bu yüzden gidermeye çalışmaz.",
+  "arapca": "مرض مزمن قلما يقبل العلاج، لأن صاحبه يعتقد أنه علم وكمال، لا جهل ومرض، فلا يطلب إزالته",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 86 (archive.org taraması, görüntü 87; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 86",
+  "tefekkur": "En zor hastalık, hasta olduğunu bilmemek.",
+  "konu": "cehalet",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Çeviri aslına yaklaştırıldı ('az kabul eden' ve 'cehalet ve hastalık değil' eklendi).",
+  "sira": 2
+ },
+ {
+  "no": 146,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Beni kınayan doğru söylüyorsa, kusurumu bana tanıtmış, hatırlatmış ve beni uyandırmış olur.",
+  "arapca": "إن الذام إن كان صادقا فقد عرفني أو ذكرني ونبهني على عيبي",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 89 (archive.org taraması, görüntü 90; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 89",
+  "tefekkur": "Eleştiri bazen bedava bir aynadır.",
+  "konu": "kınanma",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 10
+ },
+ {
+  "no": 147,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Kınanmaktan duyulan acı, ancak bakışı dünyayla sınırlı kalana dokunur.",
+  "arapca": "فالألم من الذم إنما يحصل لمن قصر نظره على الدنيا",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 89 (archive.org taraması, görüntü 90; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 89",
+  "tefekkur": "Canımı yakan söz mü, yoksa bakışım mı?",
+  "konu": "kınanma",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 176
+ },
+ {
+  "no": 148,
+  "soyleyen": "Tarîkat-ı Muhammediyye'de nakledilen beyit",
+  "soz": "Zillet (hevân) kelimesinin nûn'u hevâdan çalınmıştır; her hevesin yere serdiği, zilletin yere serdiğidir.",
+  "arapca": "نون الهوان من الهوى مسروقة ... فصريع كل هوى صريع هوان",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 94 (archive.org taraması, görüntü 95; OCR). Metinde 've enşedû' diye geçer; şair anılmıyor.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 94",
+  "tefekkur": "Heves ile zillet arasında bir harf var.",
+  "konu": "hevâ / nefis",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "İkinci mısra OCR'da harf bozukluğuyla okunuyor (فضصريم كل هوي صريع هون), kelimeler seçilebiliyor; çeviri sadeleştirildi.",
+  "sira": 177
+ },
+ {
+  "no": 149,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Mücâhede; nefsi alıştıklarından kesmek ve her vakit onu hevesinin tersine yürütmektir. O, âbidlerin sermayesi, zâhidlerin ana malıdır.",
+  "arapca": "المجاهدة: فطم النفس عن المألوفات، وحملها على خلاف هواها في عموم الأوقات، فهي بضاعة العباد ورأس مال الزهاد",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 94 (archive.org taraması, görüntü 95; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 94",
+  "tefekkur": "Alışkanlık en sessiz efendidir.",
+  "konu": "mücâhede",
+  "puan": 3,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Çeviride düşen 'hevesinin tersine yürütmek' kısmı eklendi, Arapçadaki boşluk kapatıldı (metinde ardışık).",
+  "sira": 191
+ },
+ {
+  "no": 150,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Süslemek boşaltmaktan, bezemek temizlemekten sonra gelir.",
+  "arapca": "التحلية بعد التخلية، والتزيين بعد التطهير",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 76 (archive.org taraması, görüntü 77; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 76",
+  "tefekkur": "Önce yer açılır, sonra güzellik yerleşir.",
+  "konu": "takva / tezkiye",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 178
+ },
+ {
+  "no": 151,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "İbadetini bir insanın görmesiyle bir hayvanın görmesi arasında nefis bir fark buluyorsa, orada riyadan bir şube vardır.",
+  "arapca": "ومهما أدركت النفس تفرقة بين أن يطلع على عبادته إنسان أو بهيمة ففيه شعبة من الرياء",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 104 (archive.org taraması, görüntü 105; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-câh ve'r-riyâ (OpenITI bs. s. 306); Birgivî adını anmadan aktarır.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 104",
+  "tefekkur": "Kimin gördüğü neden fark ediyor?",
+  "konu": "riya",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: cümle İhyâ'da neredeyse aynen var (kütüphanede doğrulandı).",
+  "sira": 156
+ },
+ {
+  "no": 152,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Kimi, yalnızken de yürüyüşünü güzelleştirir; Allah'tan hayâ ettiği için değil, kalabalıkta da öyle görünsün diye.",
+  "arapca": "فإنه إنما يحسن مشيته في خلوته ليكون كذلك في الملأ، لا لحياء من الله",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 100 (archive.org taraması, görüntü 101; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-câh ve'r-riyâ (OpenITI bs. s. 299).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 100",
+  "tefekkur": "Riya bazen yalnızken prova yapar.",
+  "konu": "riya",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen); özne eklendi.",
+  "sira": 170
+ },
+ {
+  "no": 153,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Kimi, riyadan korktuğu için değil, 'riyakâr' denmesinden korktuğu için ibadeti bırakır; bu, riyanın ta kendisidir.",
+  "arapca": "وقد يتركهما لا خوفا من الرياء، بل خوفا أن ينسب إلى الرياء ويقال إنه مراء، وهذا عين الرياء",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 122 (archive.org taraması, görüntü 123; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 122",
+  "tefekkur": "Bırakmak da gösteriş olabilir.",
+  "konu": "riya",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 18
+ },
+ {
+  "no": 154,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Ey akıl sahibi! İbadetini Allah'ın bilmesiyle yetin; O'ndan başkasının bilmesini arama.",
+  "arapca": "فعليك أيها العاقل أن تقنع بعلم الله عبادتك، ولا تطلب علم غيره",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 128 (archive.org taraması, görüntü 129; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 128",
+  "tefekkur": "Bir tek şahit yeter.",
+  "konu": "ihlâs",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Metnin hitap kalıbına sadık kalındı.",
+  "sira": 155
+ },
+ {
+  "no": 155,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "İnsanlar bilmiş ya da bilmemiş, sana ne? Allah hâlini biliyor; başkasının bilmesinde ne fayda var?",
+  "arapca": "ما لك وللخلق، علموا أو لم يعلموا؟ إن الله تعالى عالم بحالك، فأي فائدة في علم غيره؟",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 129 (archive.org taraması, görüntü 130; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-câh ve'r-riyâ (Dâru'l-Minhâc bs.).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 129",
+  "tefekkur": "Bilen biliyor.",
+  "konu": "ihlâs",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
+  "sira": 161
+ },
+ {
+  "no": 156,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Riyanın sadece akla gelmesi ve tabiatın ona meyletmesi zarar vermez; yeter ki kul onu isteyerek kabul etmesin. Çünkü şeytanın dürtüsünü engellemek kulun elinde değildir.",
+  "arapca": "ومجرد خطور الرياء وميل الطبع إليه ... لا يضر إذا لم يكن منه قبول وركون بالاختيار، إذ ليس في وسع العبد منع الشيطان عن نزغاته",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 130 (archive.org taraması, görüntü 131; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 130",
+  "tefekkur": "Gelen düşünce değil, açılan kapı sorulur.",
+  "konu": "riya / vesvese",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Gerekçe cümlesi çeviriye eklendi.",
+  "sira": 30
+ },
+ {
+  "no": 157,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Sıdkın kemali, halkın bakışından sıyrılmaktır; o zaman yereni de öveni de onun yanında bir olur.",
+  "arapca": "كمال الصدق في أن يزول عن رؤية الخلق، فيستوي عنده ذامه ومادحه",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 123 (archive.org taraması, görüntü 124; OCR). Birgivî ardından 'bu pek azdır' der.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 123",
+  "tefekkur": "Övgü ve yergi aynı ağırlıkta olsaydı?",
+  "konu": "sıdk / ihlâs",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 181
+ },
+ {
+  "no": 158,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Güçlü olan, Allah'tan hayâyı insanlardan hayâya tercih eder.",
+  "arapca": "فالقوي يؤثر الحياء من الله تعالى على الحياء من الناس",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 124 (archive.org taraması, görüntü 125; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 124",
+  "tefekkur": "Kimden utandığım, kime baktığımı gösterir.",
+  "konu": "hayâ",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 184
+ },
+ {
+  "no": 159,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Vesvese veren şeytan havlayan köpek gibidir: üstüne gittikçe sana musallat olur, yüz çevirirsen susar.",
+  "arapca": "فإنه بمنزلة الكلب النابح، كلما أقبلت عليه ولع بك ولج، وإن أعرضت سكت",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 113 (archive.org taraması, görüntü 114; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 113",
+  "tefekkur": "Her sese cevap vermek gerekmiyor.",
+  "konu": "vesvese",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 42
+ },
+ {
+  "no": 160,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Ecelim elimde değil. Bugünün işini yarına bırakırsam, yarının işini ne zaman yapacağım? Her günün kendi işi var.",
+  "arapca": "ليس أجلي بيدي، على أني إن سوفت عمل اليوم إلى غد، فعمل الغد متى أعمله؟ فإن لكل يوم عملا",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 116 (archive.org taraması, görüntü 117; OCR). Asıl söyleyen: Gazâlî, Minhâcü'l-Âbidîn (Dâru'l-Minhâc bs. s. 93); Birgivî şeytanın yedi hilesini oradan aktarır.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 116",
+  "tefekkur": "Yarının da kendi yükü var.",
+  "konu": "erteleme",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: Minhâcü'l-Âbidîn'de aynen (kütüphanede doğrulandı).",
+  "sira": 6
+ },
+ {
+  "no": 161,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Tam yapılan az amel, eksik yapılan çok amelden hayırlıdır.",
+  "arapca": "قليل العمل مع التمام خير من كثيره مع النقصان",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 116 (archive.org taraması, görüntü 117; OCR). Asıl söyleyen: Gazâlî, Minhâcü'l-Âbidîn (s. 93).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 116",
+  "tefekkur": "Az ama tam.",
+  "konu": "amelde özen",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (Minhâc'ta aynen).",
+  "sira": 175
+ },
+ {
+  "no": 162,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Ben Allah'ın kuluyum, O benim efendim; dilerse amelimi açığa çıkarır, dilerse gizler.",
+  "arapca": "إنما أنا عبد الله، وهو سيدي، إن شاء أظهر، وإن شاء أخفى",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 116 (archive.org taraması, görüntü 117; OCR). Asıl söyleyen: Gazâlî, Minhâcü'l-Âbidîn (s. 93).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 116",
+  "tefekkur": "Duyulup duyulmamak benim işim değil.",
+  "konu": "teslimiyet",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (Minhâc'ta aynı cevap).",
+  "sira": 180
+ },
+ {
+  "no": 163,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Bir cahile bakınca şöyle demeli: Bu, Allah'a bilmeden isyan etti; ben ise bilerek. Öyleyse o benden daha mazurdur.",
+  "arapca": "إن نظر إلى جاهل يقول: هذا عصى الله تعالى بجهل، وأنا عصيته بعلم، فهذا أعذر مني",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 142 (archive.org taraması, görüntü 143; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr ve'l-ucb (OpenITI bs. s. 364).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 142",
+  "tefekkur": "Bilmek bir üstünlük mü, bir sorumluluk mu?",
+  "konu": "kibir",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen); özne netleştirildi.",
+  "sira": 22
+ },
+ {
+  "no": 164,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Akranına bakınca der ki: Ben kendi hâlimi biliyorum, onunkini bilmiyorum; bilinen kusur, bilinmeyenden daha çok hor görülmeye lâyıktır.",
+  "arapca": "أنا أعلم بحالي ولا أعلم حاله، والمعلوم أولى بالتحقير من المجهول",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 142 (archive.org taraması, görüntü 143; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 364).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 142",
+  "tefekkur": "Elimde tek bir dosya var: kendiminki.",
+  "konu": "tevazu",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi; bağlam (yaşıtına bakış) eklendi.",
+  "sira": 185
+ },
+ {
+  "no": 165,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Soyla büyüklenmek cehalettir; çünkü bu, başkasının kemaliyle itibar devşirmektir.",
+  "arapca": "والكبر بهما ناشئ عن الجهل أيضا، لأنه تعزز بكمال غيره",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 144 (archive.org taraması, görüntü 145; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 361).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 144",
+  "tefekkur": "Bana ait olan ne?",
+  "konu": "kibir / soy",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
+  "sira": 190
+ },
+ {
+  "no": 166,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Hayvanların seni geçtiği bir vasıfla övünmek ne övünmesi? Üstelik o kuvvet bir günlük ateşle gider.",
+  "arapca": "وأي افتخار في صفة يسبقك البهائم فيها؟ ثم إنها تزول بحمى يوم",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 145 (archive.org taraması, görüntü 146; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 362).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 145",
+  "tefekkur": "Bir ateşli gece neleri götürür?",
+  "konu": "kibir / kuvvet",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi.",
+  "sira": 193
+ },
+ {
+  "no": 167,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Bir hırsızın bir anda alıp götürdüğü şerefe yazık!",
+  "arapca": "وأف لشرف يأخذه السارق في لحظة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 145 (archive.org taraması, görüntü 146; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 362). Mal ve makamla büyüklenme bahsi.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 145",
+  "tefekkur": "Çalınabilen şey benim değerim olabilir mi?",
+  "konu": "kibir / mal",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
+  "sira": 166
+ },
+ {
+  "no": 168,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Kibir sahibine öyle gizli kalır ki, kişi kendini ondan uzak sanır.",
+  "arapca": "اعلم أن الكبر قد يخفى على صاحبه حتى يظن أنه بريء منه",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 146 (archive.org taraması, görüntü 147; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 146",
+  "tefekkur": "\"Bende yok\" dediğim yerde aramak.",
+  "konu": "kibir",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 50
+ },
+ {
+  "no": 169,
+  "soyleyen": "Süfyân",
+  "soz": "Hasetçi olma ki çabuk kavrayasın.",
+  "arapca": "لا تكن حاسدا تكن سريع الفهم",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 157 (archive.org taraması, görüntü 158; OCR). Metinde yalnız 'Süfyân'; Sevrî mi İbn Uyeyne mi belirtilmiyor.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 157",
+  "tefekkur": "Kıskançlık zihni de bulandırır.",
+  "konu": "haset",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 179
+ },
+ {
+  "no": 170,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Haset seni gıybete ve onun ayıbını açmaya götürürse, bunlar ona gönderdiğin hediyelerdir; âhirette onlardan o faydalanır.",
+  "arapca": "لا سيما إذا أخرجك إلى القول والفعل بالغيبة وهتك ستره ... فهذه هدايا تهديها إليه، فينتفع بها في الآخرة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 158 (archive.org taraması, görüntü 159; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-gadab ve'l-hıkd ve'l-hased (OpenITI bs. s. 197).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 158",
+  "tefekkur": "Kıskandığıma en çok ben mi veriyorum?",
+  "konu": "haset / gıybet",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
+  "sira": 34
+ },
+ {
+  "no": 171,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Hasedin amelî ilacı: içindeki his seni kıskandığına beddua etmeye iterse, kıskandığın nimetin artması için ona dua etmek.",
+  "arapca": "دعا له بزيادة النعمة التي حسده فيها",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 158 (archive.org taraması, görüntü 159; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 158",
+  "tefekkur": "Kıskandığım nimet için dua edebilir miyim?",
+  "konu": "haset",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Arapça yalnız taramada okunabilen kısımla sınırlandı (cümlenin başı satır kaymasıyla bozuk).",
+  "sira": 158
+ },
+ {
+  "no": 172,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Allah'ın sana gücü, senin şu insana gücünden daha büyüktür.",
+  "arapca": "فإن قدرة الله تعالى عليك أعظم من قدرتك على هذا الإنسان",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 165 (archive.org taraması, görüntü 166; OCR). Öfkenin ilmî ilacı bahsi.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 165",
+  "tefekkur": "Güç bende iken hatırladığım şey.",
+  "konu": "öfke",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 54
+ },
+ {
+  "no": 173,
+  "soyleyen": "Seleften bir zat",
+  "soz": "Hilmi, uzun zaman kaba dilli, öfkesi burnunda bir adamla bir arada yaşayarak kazandım; eziyetine sabrettim, öfkemi yuttum; sonunda huyum oldu.",
+  "arapca": "إني حصلت الحلم بمساكنة متهور بذيء اللسان مدة مديدة، وكنت أصبر على أذاه وأكظم غيظي حتى صار ملكة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 175 (archive.org taraması, görüntü 176; OCR). Metinde 've an ba'di's-selef'; adı verilmiyor.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 175",
+  "tefekkur": "Zor insan, bazen bir okuldur.",
+  "konu": "hilim / sabır",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 162
+ },
+ {
+  "no": 174,
+  "soyleyen": "Süfyân-ı Sevrî",
+  "soz": "Zan iki türlüdür: biri günahtır; zannedip onu söylemendir. Diğeri günah değildir; zannedip söylememendir.",
+  "arapca": "الظن ظنان: أحدهما إثم، وهو أن تظن وتتكلم به، والآخر ليس بإثم، وهو أن تظن ولا تتكلم",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 176 (archive.org taraması, görüntü 177; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 176",
+  "tefekkur": "Zan ile söz arasındaki eşik.",
+  "konu": "sû-i zan / dil",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 154
+ },
+ {
+  "no": 175,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Dinleyene düşen; acele ve sû-i zan değil, durup düşünmek, müminlere hüsnüzan beslemek, anlamadıysa sormaktır.",
+  "arapca": "وعلى السامع التثبت والتأمل وحسن الظن بالمؤمنين، وإن اشتبه فالاستفسار، لا العجلة وسوء الظن",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 168 (archive.org taraması, görüntü 169; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 168",
+  "tefekkur": "Kırılmadan önce bir soru.",
+  "konu": "hüsnüzan",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 186
+ },
+ {
+  "no": 176,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Düşmanın başına gelen musibete sevinmek pek kötüdür; insan, bunun kendisi için bir istidrac olmasından korkmalıdır.",
+  "arapca": "فالفرح بمصيبة العدو مذموم جدا ... بل عليه أن يخاف أن يكون مكرا له",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 161 (archive.org taraması, görüntü 162; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 161",
+  "tefekkur": "Onun düştüğü yerde ben nasıl duruyorum?",
+  "konu": "kin / şamâtet",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "'Korkar' → 'korkmalıdır' (metin: 'aleyhi en yehâfe'); 'mekr' imtihan diye yumuşatılmadan istidrac diye verildi.",
+  "sira": 189
+ },
+ {
+  "no": 177,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Mal, Allah'ın nimeti ve âhiretin tarlasıdır.",
+  "arapca": "المال نعمة الله تعالى ومزرعة الآخرة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 194 (archive.org taraması, görüntü 195; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 194",
+  "tefekkur": "Elimdeki, ekilecek bir tohum.",
+  "konu": "mal",
+  "puan": 3,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 194
+ },
+ {
+  "no": 178,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Tamahın en çirkini insanlardan beklemektir; bu, hırstan, tembellikten ve insanların birbirine muhtaç kılınmasındaki ilâhî hikmeti bilmemekten doğan bir zillettir.",
+  "arapca": "وأقبح الطمع الطمع من الناس، وهو ذل ينشأ من الحرص والبطالة والجهل بحكمة الله تعالى في الحاجة إلى التعاون",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 112 (archive.org taraması, görüntü 113; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 112",
+  "tefekkur": "Beklenti kimden, ümit Kimden?",
+  "konu": "tamah",
+  "puan": 3,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Kesilen 'yardımlaşma ihtiyacındaki hikmet' kaydı geri eklendi; anlam kesintiyle değişiyordu.",
+  "sira": 196
+ },
+ {
+  "no": 179,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Kulluk; O her hâlde senin Rabbin olduğu gibi, senin de her hâlde O'nun kulu olmandır.",
+  "arapca": "العبودية: أن تكون عبده في كل حال، كما أنه ربك على كل حال",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 216 (archive.org taraması, görüntü 217; OCR). Birgivî söyleyeni anmadan verir; Kuşeyrî, er-Risâle'de Zünnûn'a nispet edilir (OpenITI bs. s. 348).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 216",
+  "tefekkur": "Hâl değişir, bağ değişmez.",
+  "konu": "kulluk",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: Birgivî'nin değil, Zünnûn'un tarifi (Risâle'de doğrulandı).",
+  "sira": 157
+ },
+ {
+  "no": 180,
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "Hürriyet; kulun, yaratılmışların köleliği altında olmaması ve varlıkların ona hükmedememesidir.",
+  "arapca": "الحرية: أن لا يكون العبد تحت رق المخلوقات، ولا يجري عليه سلطان المكونات",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 216 (archive.org taraması, görüntü 217; OCR). Kuşeyrî, er-Risâle, bâbü'l-hürriyye ('kâle'l-üstâz', OpenITI bs. s. 371); Birgivî söyleyeni anmadan verir.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 216",
+  "tefekkur": "Beni kim, ne yönetiyor?",
+  "konu": "hürriyet",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: Kuşeyrî'nin kendi tarifi (Risâle'de doğrulandı).",
+  "sira": 14
+ },
+ {
+  "no": 181,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Bizde bir ümit sebebi kaldıysa o da şudur: hepimiz o büyükleri özlüyor ve seviyoruz.",
+  "arapca": "فما بقي فينا سبب رجاء إلا أن كلنا اشتاق إليهم وأحب",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 217 (archive.org taraması, görüntü 218; OCR). Birgivî selefin hâllerini anlattıktan sonra kendi kuşağı için söyler; ardından gelen hadis karta alınmadı.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 217",
+  "tefekkur": "Sevmek de bir yakınlıktır.",
+  "konu": "ümit",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Hadis kısmı ('el-mer'ü mea men ahabbe') çıkarıldı; hadissiz biçim bırakıldı.",
+  "sira": 160
+ },
+ {
+  "no": 182,
+  "soyleyen": "İmam Ebû Hanîfe",
+  "soz": "Ebû Hanîfe, Ebû Yûsuf'a: \"Zihnin ağırdı; seni o hâlden devamlılığın çıkardı.\"",
+  "arapca": "كنت بليدا، أخرجتك مواظبتك",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 227 (archive.org taraması, görüntü 228; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 227",
+  "tefekkur": "Yetenek değil, devam.",
+  "konu": "sebat / ilim",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 159
+ },
+ {
+  "no": 183,
+  "soyleyen": "İmam Birgivî",
+  "soz": "İhlâsın alâmeti, yalnızlıkla kalabalığın bir olmasıdır.",
+  "arapca": "وعلامة الإخلاص استواء الخلوة والخلطة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 226 (archive.org taraması, görüntü 227; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 226",
+  "tefekkur": "Kapı kapanınca ben kimim?",
+  "konu": "ihlâs",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 58
+ },
+ {
+  "no": 184,
+  "soyleyen": "Abdullah el-Ensârî el-Herevî",
+  "soz": "Edep, aşırılık ile kabalık arasındaki sınırı korumaktır.",
+  "arapca": "الأدب: حفظ الحد بين الغلو والجفاء",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 229 (archive.org taraması, görüntü 230; OCR). Herevî, Menâzilü's-Sâirîn, bâbü'l-edeb (s. 67); Birgivî söyleyeni anmadan verir.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 229",
+  "tefekkur": "Edep bir denge işidir.",
+  "konu": "edep",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: tarif Menâzilü's-Sâirîn'de aynen (kütüphanede doğrulandı).",
+  "sira": 182
+ },
+ {
+  "no": 185,
+  "soyleyen": "Ahlâk âlimlerinin tarifi",
+  "soz": "Şefkat, bütün gayreti insanlardan sıkıntıyı gidermeye yöneltmektir.",
+  "arapca": "الشفقة: صرف الهمة إلى إزالة المكروه عن الناس",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 235 (archive.org taraması, görüntü 236; OCR). Birgivî bu tarifleri 'öncekilerin yolu' diyerek ahlâk kitaplarından aktarır (görüntü 232).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 235",
+  "tefekkur": "Şefkat bir duygu değil, bir yöneliş.",
+  "konu": "şefkat",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: Birgivî'nin kendi tarifi değil, nakil.",
+  "sira": 183
+ },
+ {
+  "no": 186,
+  "soyleyen": "Ahlâk âlimlerinin tarifi",
+  "soz": "Rıza; insanın, eline geçende de elinden kaçanda da değişmeden gönül hoşluğu içinde olmasıdır.",
+  "arapca": "الرضا: طيب النفس فيما يصيبه ويفوته مع عدم التغير",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 235 (archive.org taraması, görüntü 236; OCR). Birgivî bu tarifleri 'öncekilerin yolu' diyerek ahlâk kitaplarından aktarır (görüntü 232).",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 235",
+  "tefekkur": "Gelene de gidene de aynı yüz.",
+  "konu": "rıza",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Söyleyen düzeltildi: nakil.",
+  "sira": 187
+ },
+ {
+  "no": 187,
+  "soyleyen": "Râbia el-Adeviyye",
+  "soz": "Amellerimden açığa çıkanı bir şey saymam.",
+  "arapca": "ما ظهر من أعمالي لا أعده شيئا",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 236 (archive.org taraması, görüntü 237; OCR). Metinde 'Râbia'dan hikâye edildiğine göre'.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 236",
+  "tefekkur": "Görünen mi, saklı kalan mı?",
+  "konu": "ihlâs",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 153
+ },
+ {
+  "no": 188,
+  "soyleyen": "Bâyezîd-i Bistâmî",
+  "soz": "Otuz yıl ibadetle uğraştım. Bir ses bana dedi ki: Ey Ebû Yezîd! O'nun hazineleri ibadetle dolu; O'na ulaşmak istersen boynu bükük ve kendini hiç sayarak gel.",
+  "arapca": "كابدت العبادة ثلاثين سنة، فرأيت قائلا يقول لي: يا أبا يزيد، خزائنه مملوءة من العبادات، إذا أردت الوصول إليه فعليك بالذل والاحتقار",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 236 (archive.org taraması, görüntü 237; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 236",
+  "tefekkur": "O'nda olmayan tek şey: muhtaçlık.",
+  "konu": "tevazu / kulluk",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "'ez-zül ve'l-ihtikâr' aslına yakın verildi ('alçak gönüllülük' yumuşatmasıydı).",
+  "sira": 164
+ },
+ {
+  "no": 189,
+  "soyleyen": "Bir hakîm",
+  "soz": "Bir hakîme soruldu: \"Çirkin olan doğru hangisidir?\" Dedi ki: \"Kişinin kendini övmesi.\"",
+  "arapca": "قيل لحكيم: ما الصدق القبيح؟ قال: ثناء المرء على نفسه",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 311 (archive.org taraması, görüntü 312; OCR). Birgivî istisnayı sayar: nimeti anmak, hakkını almak ya da ilim alınsın diye hâlini bildirmek bunun dışındadır.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 311",
+  "tefekkur": "Doğru ama yakışmayan söz.",
+  "konu": "kendini övmek",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 167
+ },
+ {
+  "no": 190,
+  "soyleyen": "İmam Muhammed eş-Şeybânî",
+  "soz": "İmam Muhammed'e \"Zühde dair bir kitap yazsan?\" denildi; \"Alışveriş kitabını yazdım\" dedi.",
+  "arapca": "قيل لمحمد رحمه الله: لم لا تصنف كتابا في الزهد؟ قال: صنفت كتاب البيوع",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 317 (archive.org taraması, görüntü 318; OCR). Birgivî açıklar: zühd ve takva, alışverişte bâtıl ve fâsitten sakınmadan elde edilmez.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 317",
+  "tefekkur": "Zühd, çarşıda belli olur.",
+  "konu": "zühd / helal kazanç",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 26
+ },
+ {
+  "no": 191,
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "Bütün yollar kapalıdır; ancak Resûlullah'ın izini süren müstesna.",
+  "arapca": "الطرق كلها مسدودة إلا على من اقتفى أثر الرسول صلى الله عليه وسلم",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 29 (archive.org taraması, görüntü 30; OCR). Metinde 'seyyidü't-tâife, imâmü erbâbi't-tarîka ... el-Bağdâdî' (adı taramada düşük); Birgivî bu kısmı Kuşeyrî Risâlesi'nden aktardığını görüntü 32'de belirtir.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 29",
+  "tefekkur": "Yol, izini sürdüğün kadar açılır.",
+  "konu": "sünnete uymak",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Sözün Arapçası tam okunuyor; söyleyen unvanından ve Risâle'deki nispetten belli.",
+  "sira": 169
+ },
+ {
+  "no": 192,
+  "soyleyen": "Sırrî es-Sakatî",
+  "soz": "Tasavvuf üç şeyin adıdır: marifet nuru vera nurunu söndürmez; Kitab'ın zâhirine aykırı bâtın konuşmaz; kerametler onu Allah'ın haramlarını çiğnemeye götürmez.",
+  "arapca": "التصوف اسم لثلاثة معان: هو الذي لا يطفئ نور معرفته نور ورعه، ولا يتكلم بباطن في علم ينقضه عليه ظاهر الكتاب، ولا تحمله الكرامات على هتك محارم الله تعالى",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 29 (archive.org taraması, görüntü 30; OCR). Kuşeyrî Risâlesi'nden nakil.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 29",
+  "tefekkur": "Hâl büyüdükçe titizlik de büyür.",
+  "konu": "tasavvuf",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 188
+ },
+ {
+  "no": 193,
+  "soyleyen": "Bâyezîd-i Bistâmî",
+  "soz": "Havada bağdaş kuracak kadar keramet verilmiş birini görseniz de aldanmayın; emir ve yasak karşısında nasıl durduğuna, hududu nasıl koruduğuna bakın.",
+  "arapca": "لو نظرتم إلى رجل أعطي من الكرامات حتى تربع في الهواء فلا تغتروا به حتى تنظروا كيف تجدونه عند الأمر والنهي وحفظ الحدود وأداء الشريعة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 69 (archive.org taraması, görüntü 70; OCR). İlk geçtiği yer görüntü 31 (orada satır eksik); görüntü 70'te tam.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 69",
+  "tefekkur": "Ölçü, olağanüstülük değil; istikamet.",
+  "konu": "keramet / istikamet",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 38
+ },
+ {
+  "no": 194,
+  "soyleyen": "Zünnûn-ı Mısrî",
+  "soz": "Allah'ı sevenin alâmeti, O'nun sevgilisine ahlâkında, işlerinde, emirlerinde ve sünnetlerinde uymaktır.",
+  "arapca": "من علامات المحب لله تعالى متابعة حبيب الله محمد صلى الله عليه وسلم في أخلاقه وأفعاله وأوامره وسننه",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 30 (archive.org taraması, görüntü 31; OCR). Kuşeyrî Risâlesi'nden nakil.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 30",
+  "tefekkur": "Sevgi, benzemeye çalışmaktır.",
+  "konu": "muhabbet / sünnet",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Taramada kelime sırası kaymış ama bütün kelimeler okunuyor; tamamlama yok.",
+  "sira": 172
+ },
+ {
+  "no": 195,
+  "soyleyen": "Ebû Saîd el-Harrâz",
+  "soz": "Zâhirin aykırı düştüğü her bâtın bâtıldır.",
+  "arapca": "كل باطن يخالفه ظاهر فهو باطل",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 30 (archive.org taraması, görüntü 31; OCR). Kuşeyrî Risâlesi'nden nakil.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 30",
+  "tefekkur": "İç ile dış aynı dili konuşur.",
+  "konu": "tasavvuf ve şeriat",
+  "puan": 4,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 192
+ },
+ {
+  "no": 196,
+  "soyleyen": "Mücâhid",
+  "soz": "İlmi ararken pek niyetimiz yoktu; sonra Allah bize onda niyetimizi düzeltmeyi nasip etti.",
+  "arapca": "طلبنا العلم وما لنا فيه كثير من النية، ثم رزقنا الله تعالى فيه التصحيح للنية",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 66 (archive.org taraması, görüntü 67; OCR). Birgivî Ebü'l-Leys es-Semerkandî'nin Bostânü'l-Ârifîn'inden aktarır.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 66",
+  "tefekkur": "Niyet bazen yolda olgunlaşır.",
+  "konu": "niyet / ilim",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 174
+ },
+ {
+  "no": 197,
+  "soyleyen": "Bir zat",
+  "soz": "İlmi Allah'tan başkası için öğrendik; ama ilim, Allah'tan başkası için olmayı kabul etmedi.",
+  "arapca": "تعلمنا العلم لغير الله تعالى، فأبى العلم أن يكون إلا لله",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 66 (archive.org taraması, görüntü 67; OCR). Metinde 'kâle ba'zuhum'; Bostânü'l-Ârifîn'den nakil.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 66",
+  "tefekkur": "Bazen yol, yolcuyu düzeltir.",
+  "konu": "niyet / ilim",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 46
+ },
+ {
+  "no": 198,
+  "soyleyen": "İmam Birgivî",
+  "soz": "İbadetin asıl maksadı, kalbi kötü huylardan arındırmak ve güzel huylarla süslemektir.",
+  "arapca": "المقصود الأصلي من العبادة تطهير القلب من الأخلاق الذميمة، وتحليته بالأخلاق المحمودة",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 410 (archive.org taraması, görüntü 411; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 410",
+  "tefekkur": "İbadetim huyuma ne kattı?",
+  "konu": "ibadetin gayesi",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 163
+ },
+ {
+  "no": 199,
+  "soyleyen": "İmam Birgivî",
+  "soz": "Zamanımızda vera ve takva; kalbi, dili ve diğer uzuvları korumak, zulümden ve kimseyi haksız yere incitmekten sakınmaktır.",
+  "arapca": "فالورع والتقوى في زماننا في حفظ القلب واللسان وسائر الأعضاء، والتحرز عن الظلم وإيذاء الغير بغير حق",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 419 (archive.org taraması, görüntü 420; OCR)",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 419",
+  "tefekkur": "Vera, önce kimseyi incitmemek.",
+  "konu": "vera / takva",
+  "puan": 5,
+  "yeni": true,
+  "denetlendi": true,
+  "sira": 165
+ },
+ {
+  "no": 200,
+  "soyleyen": "İmam Gazâlî",
+  "soz": "Kuruntuyu temizlik sanan bazılarının vakti, gelin süsleyen kadın gibi dışlarını süslemekle geçer; içleri ise haraptır.",
+  "arapca": "فأكثر أوقاتهم في تزيينهم الظواهر، كفعل الماشطة بعروسها، والباطن خراب",
+  "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 398 (archive.org taraması, görüntü 399; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu esrâri't-tahâre (OpenITI bs. s. 127). Söz, temizlikte vesveseye düşenler hakkındadır.",
+  "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 398",
+  "tefekkur": "Dışa harcanan vakit, içe kalan vakit.",
+  "konu": "zâhir ve bâtın",
+  "puan": 3,
+  "yeni": true,
+  "denetlendi": true,
+  "denetim_notu": "Bağlam (temizlikte vesvese) çeviriye eklendi ki genel bir yargı gibi okunmasın; İhyâ'da aynen.",
+  "sira": 195
  }
 ]
