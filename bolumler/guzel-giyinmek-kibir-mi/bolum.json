@@ -1,0 +1,340 @@
+{
+  "baslik": "Güzel giyinmek kibir mi?",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Kibir · Bir sahabenin sorusu",
+  "paylasim_metni": "Bir sahabe güzel elbiseyi, Hazreti Ebû Bekir sarkan eteğini sordu. İkisine de verilen cevap, kibrin ne olduğunu anlatıyor.",
+  "genlik": 1.5,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "kibir",
+    "güzellik",
+    "hadis",
+    "ebubekir",
+    "zaviye"
+  ],
+  "ayet": [
+    7,
+    31
+  ],
+  "ayet_etiketi": "A'râf, 31",
+  "kaynak_satirlari": [
+    "Müslim, Îmân (Abdullah b. Mes'ûd'dan) · Tirmizî 1999",
+    "Ebû Dâvûd 4092 (Ebû Hüreyre'den; isnadı sahih)",
+    "Buhârî 5784 (Abdullah b. Ömer'den) · Buhârî 3665",
+    "A'râf 31",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "cumleler": [
+    {
+      "id": "s1",
+      "metin": "Güzel giyinmek kibir mi?",
+      "kaynaksiz": "kanca",
+      "vurgu": [
+        "kibir mi"
+      ]
+    },
+    {
+      "id": "s2",
+      "metin": "Bu soruyu bir sahabe, Peygamberimize (s.a.v.) sordu.",
+      "kaynak": "Müslim, Îmân",
+      "ses_metni": "Bu soruyu bir sahabe, Peygamberimize, sallallâhu aleyhi ve sellem, sordu."
+    },
+    {
+      "id": "s3",
+      "metin": "Çünkü az önce Peygamberimizden şu sözü duymuştu:",
+      "kaynak": "Müslim, Îmân"
+    },
+    {
+      "id": "s4",
+      "metin": "\"Kalbinde zerre kadar kibir olan cennete giremez.\"",
+      "kaynak": "Müslim, Îmân",
+      "vurgu": [
+        "zerre kadar kibir"
+      ]
+    },
+    {
+      "id": "s5",
+      "metin": "Bir rivayette devamı da var: \"Kalbinde zerre kadar iman olan cehenneme girmez.\"",
+      "kaynak": "Tirmizî 1999"
+    },
+    {
+      "id": "s6",
+      "metin": "O sahabe dedi ki: \"İnsan elbisesinin de ayakkabısının da güzel olmasını sever.\"",
+      "kaynak": "Müslim, Îmân"
+    },
+    {
+      "id": "s7",
+      "metin": "Peki güzeli sevmek de kibir miydi?",
+      "kaynaksiz": "köprü"
+    },
+    {
+      "id": "s8",
+      "metin": "Peygamberimiz şöyle cevap verdi: \"Allah güzeldir, güzeli sever.\"",
+      "kaynak": "Müslim, Îmân",
+      "vurgu": [
+        "güzeli sever"
+      ]
+    },
+    {
+      "id": "s9",
+      "metin": "\"Kibir, hakkı reddetmek ve insanları küçümsemektir.\"",
+      "kaynak": "Müslim, Îmân",
+      "vurgu": [
+        "hakkı reddetmek",
+        "insanları küçümsemektir"
+      ]
+    },
+    {
+      "id": "s10",
+      "metin": "Bu tarifte ne elbise vardı ne ayakkabı.",
+      "kaynaksiz": "tefekkür"
+    },
+    {
+      "id": "s10a",
+      "metin": "Bir başka rivayette, güzelliği çok seven bir sahabe Peygamberimize geldi.",
+      "kaynak": "Ebû Dâvûd 4092"
+    },
+    {
+      "id": "s10b",
+      "metin": "Dedi ki: \"Kimsenin beni ayakkabı bağıyla bile geçmesini istemem. Bu kibir mi?\"",
+      "kaynak": "Ebû Dâvûd 4092"
+    },
+    {
+      "id": "s10c",
+      "metin": "Peygamberimiz \"Hayır\" buyurdu ve kibri yine aynı şekilde tarif etti.",
+      "kaynak": "Ebû Dâvûd 4092",
+      "vurgu": [
+        "Hayır"
+      ]
+    },
+    {
+      "id": "s11",
+      "metin": "Kur'an'da da şöyle buyrulur: \"Ey Âdemoğulları! Her mescide gidişinizde güzel giysilerinizi giyin.\"",
+      "kaynak": "A'râf 31"
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "s12",
+      "metin": "Peygamberimizin elbiseyle ilgili bir uyarısı da var.",
+      "kaynak": "Buhârî 5784"
+    },
+    {
+      "id": "s13",
+      "metin": "\"Kim elbisesini kibirle yerde sürürse, kıyamet günü Allah ona bakmaz.\"",
+      "kaynak": "Buhârî 5784"
+    },
+    {
+      "id": "s14",
+      "metin": "Bu sözün ardından Hazreti Ebû Bekir (r.a.) kendi halini anlattı.",
+      "kaynak": "Buhârî 5784",
+      "ses_metni": "Bu sözün ardından Hazreti Ebû Bekir, radıyallâhu anh, kendi halini anlattı."
+    },
+    {
+      "id": "s15",
+      "metin": "\"Ey Allah'ın Resûlü, dikkat etmezsem eteğimin bir yanı aşağı sarkıyor.\"",
+      "kaynak": "Buhârî 5784"
+    },
+    {
+      "id": "s16",
+      "metin": "O uyarıyı önce kendi üstüne almıştı.",
+      "kaynaksiz": "tefekkür"
+    },
+    {
+      "id": "s17",
+      "metin": "Peygamberimiz ona buyurdu: \"Sen bunu kibirle yapanlardan değilsin.\"",
+      "kaynak": "Buhârî 5784",
+      "vurgu": [
+        "kibirle yapanlardan değilsin"
+      ]
+    },
+    {
+      "id": "s18",
+      "metin": "Hazreti Ebû Bekir'in sarkan eteği kibir değildi.",
+      "kaynaksiz": "tefekkür"
+    },
+    {
+      "id": "s19",
+      "metin": "Güzel elbise de güzel ayakkabı da kibir değildi.",
+      "kaynaksiz": "tefekkür"
+    },
+    {
+      "id": "s20",
+      "metin": "Güzel giyinmek kibir mi?",
+      "kaynaksiz": "tefekkür"
+    },
+    {
+      "id": "s21",
+      "metin": "Cevap daha ilk soruda verilmişti: \"Allah güzeldir, güzeli sever.\"",
+      "kaynak": "Müslim, Îmân",
+      "vurgu": [
+        "Allah güzeldir"
+      ]
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "s1",
+        "s2"
+      ],
+      "istem": "A clean finely woven cream-white linen garment folded neatly on a wooden chest beside a mud-brick wall, soft morning light falling across the fabric, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s3"
+      ],
+      "istem": "The open courtyard of a simple early mosque in Medina, palm-trunk columns, palm-frond roof casting striped shade on sandy ground, quiet midday, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s4"
+      ],
+      "istem": "Fine dust motes floating in a single shaft of sunlight inside a dim mud-brick room, dark background, each speck glowing, solemn mood, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s5"
+      ],
+      "istem": "A small clay oil lamp glowing warmly in a dark mud-brick room, its gentle light spreading across the floor, hopeful and calm mood, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s6"
+      ],
+      "istem": "A pair of well-made leather sandals with neat straps placed side by side on a woven palm mat next to a folded clean cloak, warm side light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s7"
+      ],
+      "istem": "Close view of a beautiful hand-woven striped Yemeni cloth draped over a wooden rail, fine texture of the threads, soft uncertain half-shadow, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s8"
+      ],
+      "istem": "Golden sunrise light pouring over the date palm groves and low mud-brick houses of Medina, dew on palm leaves, serene radiant beauty, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s9"
+      ],
+      "istem": "A heavy wooden door of a mud-brick house firmly shut, deep shadow across it, a narrow empty lane outside in harsh light, sense of turning away, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s10"
+      ],
+      "istem": "A folded clean garment and a pair of leather sandals resting quietly on a palm mat in calm even light, nothing else in the room, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s10a"
+      ],
+      "istem": "Several fine folded garments of different soft colors stacked on a carved wooden chest, a polished bronze mirror lying face down beside them, warm light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s10b"
+      ],
+      "istem": "Extreme close view of a finely braided leather sandal strap on a pair of sandals resting on sand, careful craftsmanship, shallow focus, warm side light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s10c"
+      ],
+      "istem": "Calm clear light over the sandy courtyard of the early mosque of Medina, palm-trunk columns and still shade, peaceful and settled mood, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s11"
+      ],
+      "istem": "The entrance of a simple early mosque in Medina seen from the sandy courtyard, palm-trunk pillars, clean palm mats laid in rows, bright welcoming light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "s12"
+      ],
+      "istem": "A dusty street of Medina between mud-brick walls in late afternoon, long shadows, a soft trail drawn in the sand along the ground, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s13"
+      ],
+      "istem": "The long hem of a rich heavy cloth lying spread across dusty ground, gathering sand at its edge, low dramatic light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s14"
+      ],
+      "istem": "A quiet shaded corner of the early mosque of Medina, a plain worn palm mat on the sand beside a palm-trunk column, gentle humble light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s15",
+        "s16"
+      ],
+      "istem": "A simple plain undyed waist cloth hanging loosely from a wooden peg on a mud-brick wall, one edge drooping lower than the other, modest soft light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s17"
+      ],
+      "istem": "Warm light breaking through palm fronds onto the sandy floor of a mosque courtyard in Medina, a feeling of relief and mercy, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s18",
+        "s19"
+      ],
+      "istem": "A plain coarse cloth and a fine clean garment hanging side by side on the same wooden rail in the same warm light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s20",
+        "s21"
+      ],
+      "istem": "The clean cream-white linen garment folded on a wooden chest again, now glowing in a warm beam of light, the rest of the room in soft darkness, reverent mood, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "yayin_zamani": "2026-12-23T12:30:00+03:00"
+}

@@ -1,0 +1,330 @@
+{
+  "baslik": "11 kez «ve», tek cümle",
+  "seri": "ozel",
+  "stil": "klasik",
+  "alt_baslik": "Şems suresi · Yeminlerin cevabı",
+  "paylasim_metni": "Güneşe, aya, geceye, göğe, yere… On bir kez «ve» diyerek art arda yemin. Ardından tek bir cümle gelir.",
+  "genlik": 1.5,
+  "sure_ust": 170,
+  "ses_stil": "Aşağıdaki metni Türkçe, sıcak ve sakin bir hikâye anlatıcısı gibi oku; dinleyiciyi hikâyenin içine çek. Kısa cümleler arasında doğal nefes payı bırak. Merak cümlelerinde ve soru cümlelerinde yavaşla. Tırnak içindeki sözleri, söyleyen kişinin duygusuyla ama abartmadan oku. Doruk ve kapanış cümlelerinde sesini hafifçe alçalt. Arapça kökenli adları doğru telaffuz et.",
+  "ses_grup_sinir": [
+    18,
+    1200
+  ],
+  "etiketler": [
+    "şems",
+    "nefis",
+    "tezkiye",
+    "yemin",
+    "dua",
+    "zaviye"
+  ],
+  "ayet": [
+    91,
+    9
+  ],
+  "ayet_etiketi": "Şems, 9",
+  "kaynak_satirlari": [
+    "Şems 1-7 · Şems 8 · Şems 9 · Şems 10",
+    "Kurtubî, el-Câmi', Şems 9 · Rûhu'l-Beyân, c. 10, s. 443",
+    "Müslim, Zikir (Zeyd b. Erkam'dan) · Nesâî 5458",
+    "İbn Kesîr, Şems 7-10 (Taberânî'den; senedi zayıf)",
+    "Ayet metni: Tanzil · Meal: Elmalılı"
+  ],
+  "cumleler": [
+    {
+      "id": "s1",
+      "metin": "Allah bir surede art arda, on bir kez \"ve\" diyerek yemin eder.",
+      "kaynak": "Şems 1-7",
+      "vurgu": [
+        "on bir kez"
+      ]
+    },
+    {
+      "id": "s2",
+      "metin": "Neden mi? Hepsi, sonunda gelecek tek bir cümle için.",
+      "kaynaksiz": "kanca"
+    },
+    {
+      "id": "s3",
+      "metin": "Güneşe yemin olsun. Onun parıltısına.",
+      "kaynak": "Şems 1-7"
+    },
+    {
+      "id": "s4",
+      "metin": "Ardından gelen aya.",
+      "kaynak": "Şems 1-7"
+    },
+    {
+      "id": "s5",
+      "metin": "Güneşi ortaya çıkaran gündüze. Onu örten geceye.",
+      "kaynak": "Şems 1-7"
+    },
+    {
+      "id": "s6",
+      "metin": "Göğe ve onu bina edene.",
+      "kaynak": "Şems 1-7"
+    },
+    {
+      "id": "s7",
+      "metin": "Yere ve onu döşeyene.",
+      "kaynak": "Şems 1-7"
+    },
+    {
+      "id": "s8",
+      "metin": "Nefse ve onu biçimlendirene.",
+      "kaynak": "Şems 1-7"
+    },
+    {
+      "id": "s9",
+      "metin": "Sonra ona kötülük ve sakınma kabiliyetini verene.",
+      "kaynak": "Şems 8"
+    },
+    {
+      "id": "s10",
+      "metin": "Yeminler bitti. Birçok tefsir âlimine göre cevapları şimdi geliyor.",
+      "kaynak": "Rûhu'l-Beyân, c. 10, s. 443"
+    },
+    {
+      "id": "s11",
+      "metin": "\"Elbette nefsini temizleyip parlatan kurtulmuştur.\"",
+      "kaynak": "Şems 9",
+      "vurgu": [
+        "kurtulmuştur"
+      ]
+    },
+    {
+      "id": "tilavet",
+      "bekle": 12.0
+    },
+    {
+      "id": "s12",
+      "metin": "Hemen ardından öbür yarısı gelir: \"Onu kirletip gömen de ziyan etmiştir.\"",
+      "kaynak": "Şems 10"
+    },
+    {
+      "id": "s13",
+      "metin": "Ayetteki \"temizlemek\" kelimesinin aslı yükseltmek, \"kirletmek\" kelimesininki gizlemektir.",
+      "kaynak": "Kurtubî, el-Câmi', Şems 9"
+    },
+    {
+      "id": "s14",
+      "metin": "Tefsirlerde bunun için eski Arapların bir âdeti anlatılır.",
+      "kaynak": "Rûhu'l-Beyân, c. 10, s. 443"
+    },
+    {
+      "id": "s15",
+      "metin": "Cömertler yüksek yerlere, tepelere konardı; yerleri uzaktan belli olsun diye.",
+      "kaynak": "Rûhu'l-Beyân, c. 10, s. 443"
+    },
+    {
+      "id": "s16",
+      "metin": "Bir de ateş yakarlardı; gece gelen yolcu ışığı görüp gelsin.",
+      "kaynak": "Rûhu'l-Beyân, c. 10, s. 443",
+      "vurgu": [
+        "ateş yakarlardı"
+      ]
+    },
+    {
+      "id": "s17",
+      "metin": "Cimriler ise çukurlara, kuytu yerlere konardı; arayan bulamasın diye.",
+      "kaynak": "Rûhu'l-Beyân, c. 10, s. 443"
+    },
+    {
+      "id": "s18",
+      "metin": "Birinciler kendilerini yükseltip arındırdı; ötekiler kendilerini gizleyip gömdü.",
+      "kaynak": "Kurtubî, el-Câmi', Şems 9"
+    },
+    {
+      "id": "s20",
+      "metin": "Bir rivayete göre Peygamberimiz (s.a.v.) nefis ayetine gelince durur, dua ederdi.",
+      "kaynak": "İbn Kesîr, Şems 7-10",
+      "ses_metni": "Bir rivayete göre Peygamberimiz, sallallâhu aleyhi ve sellem, nefis ayetine gelince durur, dua ederdi."
+    },
+    {
+      "id": "s21",
+      "metin": "Duası sahih kaynaklarda da geçer: \"Allah'ım, nefsime takvasını ver, onu arındır.\"",
+      "kaynak": "Müslim, Zikir"
+    },
+    {
+      "id": "s22",
+      "metin": "\"Onu arındıranların en hayırlısı Sensin. Onun koruyanı da sahibi de Sensin.\"",
+      "kaynak": "Müslim, Zikir",
+      "vurgu": [
+        "en hayırlısı Sensin"
+      ]
+    },
+    {
+      "id": "s23",
+      "metin": "Bunca yemin, tek bir cümle içindi. Peygamberimiz o cümleyi duasına taşımıştı.",
+      "kaynaksiz": "tefekkür"
+    }
+  ],
+  "planlar": [
+    {
+      "cumle": [
+        "s1"
+      ],
+      "istem": "A blazing sun rising over endless desert dunes, long golden rays, vast and solemn, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s2"
+      ],
+      "istem": "A single small oil lamp burning on a flat rock in a dark empty desert at dusk, everything else in shadow, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s3"
+      ],
+      "istem": "The morning sun high over a rocky desert valley, dazzling brightness, heat shimmer on the sand, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s4"
+      ],
+      "istem": "A full moon rising above dark desert hills just after sunset, last orange glow on the horizon, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s5"
+      ],
+      "istem": "A desert horizon split between bright daylight on one side and deep night falling on the other, dramatic light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s6"
+      ],
+      "istem": "A vast night sky dense with stars arching over silent dunes, the Milky Way, awe, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s7"
+      ],
+      "istem": "A wide flat desert plain stretching to distant mountains at dawn, cracked earth and soft sand, seen from above, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s8"
+      ],
+      "istem": "Still water in a rock pool in a desert oasis reflecting soft morning light, calm and inward mood, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s9"
+      ],
+      "istem": "A desert path forking in two, one branch climbing toward light on a hill, the other descending into a dark ravine, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s10"
+      ],
+      "istem": "A calm desert at the first light before sunrise, a thin bright line on the horizon, stillness and expectation, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s11"
+      ],
+      "istem": "Clear spring water welling up between clean stones in an oasis, bright sunlight sparkling on the surface, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "kart": "ayet",
+      "cumle": [
+        "tilavet"
+      ]
+    },
+    {
+      "cumle": [
+        "s12"
+      ],
+      "istem": "A dry abandoned well half filled with drifting sand in a barren wadi, dull grey light, desolate, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s13"
+      ],
+      "istem": "A green shoot of grain growing tall out of dry desert soil in warm sunlight, a buried seed husk beside it, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s14"
+      ],
+      "istem": "A wide desert landscape with a high hill on one side and a deep hidden hollow on the other, late afternoon light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "saga"
+    },
+    {
+      "cumle": [
+        "s15"
+      ],
+      "istem": "A large goat-hair tent pitched on top of a high desert hill, visible from far across the plain, golden evening light, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s16"
+      ],
+      "istem": "A big campfire burning at night beside a goat-hair tent on a hilltop, its glow visible across the dark desert plain, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s17"
+      ],
+      "istem": "A small low mud-brick house hidden at the bottom of a dark narrow ravine, no light, cold blue dusk, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s18"
+      ],
+      "istem": "A hilltop fire glowing in the distance at night above a dark hollow in the foreground where a hidden hut sits unlit, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s20"
+      ],
+      "istem": "The empty courtyard of a simple mud-brick mosque with palm-trunk pillars at night, one oil lamp, deep quiet, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s21"
+      ],
+      "istem": "A woven palm prayer mat on sandy ground lit by a single warm beam of light through a small window, humble and reverent, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "cumle": [
+        "s22"
+      ],
+      "istem": "A clay oil lamp glowing steadily in a niche of a plain mud-brick wall at night, soft warm halo, stillness, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "yaklas"
+    },
+    {
+      "cumle": [
+        "s23"
+      ],
+      "istem": "The sun rising again over the desert dunes, a hilltop with the last embers of a night fire in the foreground, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no writing, no letters, no calligraphy, plain empty sky",
+      "hareket": "uzaklas"
+    },
+    {
+      "kart": "son",
+      "sure": 3.5
+    }
+  ],
+  "yayin_zamani": "2026-12-24T12:30:00+03:00"
+}
