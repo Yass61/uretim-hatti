@@ -922,7 +922,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
-  "sira": 11
+  "sira": 11,
+  "denetlendi": true
  },
  {
   "no": 79,
@@ -935,7 +936,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 424",
   "yeni": true,
-  "sira": 21
+  "sira": 21,
+  "denetlendi": true
  },
  {
   "no": 80,
@@ -943,12 +945,14 @@
   "soz": "Hardal tanesi kadar sevgi, bana sevgisiz yetmiş yıllık ibadetten daha sevimlidir.",
   "arapca": "مثقال خردلة من الحب أحب إلى من عبادة سبعين سنة بلا حب",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 492 (OpenITI/Şâmile metni)",
-  "tefekkur": "Terazide ağır gelen, sevgi.",
+  "tefekkur": "İbadetin canı, sevgi.",
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 492",
   "yeni": true,
-  "sira": 27
+  "sira": 27,
+  "denetim_notu": "Metin ve nispet doğru. Eski tefekkür ('Terazide ağır gelen') sözde olmayan bir mîzan iddiası ekliyordu; değiştirildi.",
+  "denetlendi": true
  },
  {
   "no": 81,
@@ -961,7 +965,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
-  "sira": 14
+  "sira": 14,
+  "denetlendi": true
  },
  {
   "no": 82,
@@ -974,20 +979,24 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
-  "sira": 57
+  "sira": 57,
+  "denetim_notu": "Metin doğru (Bekr b. Selîm es-Savvâf rivayeti; İbn Ebi'd-Dünyâ 'hüddistü an' diye aktarır, Kuşeyrî nakli). Şâmile'deki «لك» bağlamla (ستعاينون) «لكم» okunmalı; çeviri buna uygun. Asıl cümle 'Size ne diyeceğimi bilmiyorum; yalnız şu var…' diye başlar, kısaltma anlamı bozmuyor.",
+  "denetlendi": true
  },
  {
   "no": 83,
   "soyleyen": "Ma'rûf-ı Kerhî",
-  "soz": "Dicle'de eğlenen gençlere beddua etmesini istediler. Elini kaldırdı: \"Allah'ım! Onları dünyada sevindirdiğin gibi âhirette de sevindir.\"",
+  "soz": "Dicle'de kayıkta def çalıp içerek eğlenen gençler için beddua etmesini istediler. Elini kaldırdı: \"Allah'ım! Onları dünyada sevindirdiğin gibi âhirette de sevindir.\" \"Biz beddua istemiştik\" deyince: \"Onları âhirette sevindirirse, tevbelerini kabul etmiş olur\" dedi.",
   "arapca": "إلهي كما فرحتهم في الدنيا ففرحهم في الآخرة",
-  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 265 (OpenITI/Şâmile metni; devamı: «Âhirette sevindirirse onlara tevbe nasip etmiştir»)",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 265-266 (OpenITI/Şâmile metni)",
   "tefekkur": "Beddua beklenen yerden dua çıktı.",
   "konu": "merhamet",
   "puan": 5,
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 265",
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 265-266",
   "yeni": true,
-  "sira": 53
+  "sira": 53,
+  "denetim_notu": "Devam cümlesi (إذا فرحهم في الآخرة تاب عليهم, s. 266) karta eklendi; o olmadan dua, günah hâlini onaylıyor gibi okunuyordu. 'Eğlenen' yerine metindeki 'def çalıp içen' (يضربون بالدف ويشربون) verildi.",
+  "denetlendi": true
  },
  {
   "no": 84,
@@ -1000,12 +1009,13 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 260",
   "yeni": true,
-  "sira": 104
+  "sira": 104,
+  "denetlendi": true
  },
  {
   "no": 85,
   "soyleyen": "Râbia el-Adeviyye",
-  "soz": "Sâlih el-Mürrî \"Kapıyı çalmayı sürdürene kapı açılır\" derdi. Râbia sordu: \"Bu kapı ne zaman kapandı ki açılması istensin?\"",
+  "soz": "Sâlih el-Mürrî sık sık \"Kapıyı çalmayı sürdürene kapının açılması yakındır\" derdi. Râbia sordu: \"Bu kapı ne zaman kapandı ki açılması istensin?\"",
   "arapca": "متى أغلق هذا الباب حتى يستفتح",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 425 (OpenITI/Şâmile metni)",
   "tefekkur": "Açık kapının önünde durmak.",
@@ -1013,12 +1023,14 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 425",
   "yeni": true,
-  "sira": 5
+  "sira": 5,
+  "denetim_notu": "«يوشك أن يفتح له» = 'açılması yakındır'; 'açılır' kesinliği metinde yok, düzeltildi.",
+  "denetlendi": true
  },
  {
   "no": 86,
   "soyleyen": "Râbia el-Adeviyye",
-  "soz": "Allah'ım! Seni seven bir kalbi ateşle yakar mısın?",
+  "soz": "Râbia'nın münâcâtında şöyle dediği nakledilir: \"Allah'ım! Seni seven bir kalbi ateşle yakar mısın?\"",
   "arapca": "إلهي أتحرق بالنار قلبا يحبك",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 494 (OpenITI/Şâmile metni; «وقيل» ile nakledilen münâcât)",
   "tefekkur": "Sorunun içinde bir güven var.",
@@ -1026,7 +1038,9 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 494",
   "yeni": true,
-  "sira": 54
+  "sira": 54,
+  "denetim_notu": "Kuşeyrî bunu «وقيل: قالت رابعة» ile isnadsız aktarır; kart 'nakledilir' diye işaretlendi. Metinde ardından gelen hâtif cevabı ('Biz böyle yapmayız…') bilinçli olarak alınmadı: gaybî bir sesi ilâhî söz gibi sunmuş olurdu.",
+  "denetlendi": true
  },
  {
   "no": 87,
@@ -1039,7 +1053,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
   "yeni": true,
-  "sira": 106
+  "sira": 106,
+  "denetlendi": true
  },
  {
   "no": 88,
@@ -1052,7 +1067,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 488",
   "yeni": true,
-  "sira": 108
+  "sira": 108,
+  "denetlendi": true
  },
  {
   "no": 89,
@@ -1065,7 +1081,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 490",
   "yeni": true,
-  "sira": 92
+  "sira": 92,
+  "denetlendi": true
  },
  {
   "no": 90,
@@ -1078,7 +1095,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 496",
   "yeni": true,
-  "sira": 96
+  "sira": 96,
+  "denetlendi": true
  },
  {
   "no": 91,
@@ -1091,7 +1109,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
-  "sira": 20
+  "sira": 20,
+  "denetlendi": true
  },
  {
   "no": 92,
@@ -1104,7 +1123,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
-  "sira": 25
+  "sira": 25,
+  "denetlendi": true
  },
  {
   "no": 93,
@@ -1117,12 +1137,13 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
-  "sira": 98
+  "sira": 98,
+  "denetlendi": true
  },
  {
   "no": 94,
   "soyleyen": "Cüneyd-i Bağdâdî",
-  "soz": "Yedi yaşındaki Cüneyd'e şükrü sordular. \"Allah'ın nimetiyle O'na isyan etmemendir\" dedi.",
+  "soz": "Yedi yaşındaki Cüneyd, Sırrî es-Sakatî'nin önünde oynarken Sırrî ona şükrü sordu. \"Allah'ın nimetiyle O'na isyan etmemendir\" dedi.",
   "arapca": "أن لا تعصى الله بنعمة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 313 (OpenITI/Şâmile metni; Cüneyd'in çocukluğu; soran Sırrî es-Sakatî)",
   "tefekkur": "Verilen, verene karşı kullanılmayınca.",
@@ -1130,7 +1151,9 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 313",
   "yeni": true,
-  "sira": 15
+  "sira": 15,
+  "denetim_notu": "Soran kişi metinde Sırrî es-Sakatî (يا غلام ما الشكر); 'sordular' düzeltildi.",
+  "denetlendi": true
  },
  {
   "no": 95,
@@ -1143,7 +1166,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 312",
   "yeni": true,
-  "sira": 109
+  "sira": 109,
+  "denetlendi": true
  },
  {
   "no": 96,
@@ -1156,7 +1180,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 427",
   "yeni": true,
-  "sira": 43
+  "sira": 43,
+  "denetlendi": true
  },
  {
   "no": 97,
@@ -1169,7 +1194,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 210",
   "yeni": true,
-  "sira": 37
+  "sira": 37,
+  "denetlendi": true
  },
  {
   "no": 98,
@@ -1182,7 +1208,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 213",
   "yeni": true,
-  "sira": 110
+  "sira": 110,
+  "denetlendi": true
  },
  {
   "no": 99,
@@ -1195,7 +1222,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 327",
   "yeni": true,
-  "sira": 9
+  "sira": 9,
+  "denetlendi": true
  },
  {
   "no": 100,
@@ -1208,7 +1236,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
   "yeni": true,
-  "sira": 4
+  "sira": 4,
+  "denetlendi": true
  },
  {
   "no": 101,
@@ -1221,7 +1250,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 401",
   "yeni": true,
-  "sira": 56
+  "sira": 56,
+  "denetlendi": true
  },
  {
   "no": 102,
@@ -1234,7 +1264,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
   "yeni": true,
-  "sira": 82
+  "sira": 82,
+  "denetlendi": true
  },
  {
   "no": 103,
@@ -1247,7 +1278,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 381",
   "yeni": true,
-  "sira": 111
+  "sira": 111,
+  "denetlendi": true
  },
  {
   "no": 104,
@@ -1260,7 +1292,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 381",
   "yeni": true,
-  "sira": 78
+  "sira": 78,
+  "denetlendi": true
  },
  {
   "no": 105,
@@ -1273,7 +1306,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
-  "sira": 33
+  "sira": 33,
+  "denetlendi": true
  },
  {
   "no": 106,
@@ -1286,7 +1320,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
-  "sira": 84
+  "sira": 84,
+  "denetlendi": true
  },
  {
   "no": 107,
@@ -1299,7 +1334,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
-  "sira": 112
+  "sira": 112,
+  "denetlendi": true
  },
  {
   "no": 108,
@@ -1312,7 +1348,8 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 3, s. 125",
   "yeni": true,
-  "sira": 100
+  "sira": 100,
+  "denetlendi": true
  },
  {
   "no": 109,
@@ -1325,7 +1362,8 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 282",
   "yeni": true,
-  "sira": 114
+  "sira": 114,
+  "denetlendi": true
  },
  {
   "no": 110,
@@ -1338,7 +1376,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 51",
   "yeni": true,
-  "sira": 39
+  "sira": 39,
+  "denetlendi": true
  },
  {
   "no": 111,
@@ -1351,7 +1390,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52",
   "yeni": true,
-  "sira": 1
+  "sira": 1,
+  "denetlendi": true
  },
  {
   "no": 112,
@@ -1364,7 +1404,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56",
   "yeni": true,
-  "sira": 45
+  "sira": 45,
+  "denetlendi": true
  },
  {
   "no": 113,
@@ -1377,7 +1418,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
   "yeni": true,
-  "sira": 50
+  "sira": 50,
+  "denetlendi": true
  },
  {
   "no": 114,
@@ -1390,7 +1432,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 59",
   "yeni": true,
-  "sira": 55
+  "sira": 55,
+  "denetlendi": true
  },
  {
   "no": 115,
@@ -1403,7 +1446,8 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 60",
   "yeni": true,
-  "sira": 80
+  "sira": 80,
+  "denetlendi": true
  },
  {
   "no": 116,
@@ -1416,7 +1460,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
   "yeni": true,
-  "sira": 60
+  "sira": 60,
+  "denetlendi": true
  },
  {
   "no": 117,
@@ -1429,7 +1474,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 372",
   "yeni": true,
-  "sira": 7
+  "sira": 7,
+  "denetlendi": true
  },
  {
   "no": 118,
@@ -1442,7 +1488,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 384",
   "yeni": true,
-  "sira": 26
+  "sira": 26,
+  "denetlendi": true
  },
  {
   "no": 119,
@@ -1455,7 +1502,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 395",
   "yeni": true,
-  "sira": 32
+  "sira": 32,
+  "denetlendi": true
  },
  {
   "no": 120,
@@ -1468,12 +1516,13 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34",
   "yeni": true,
-  "sira": 10
+  "sira": 10,
+  "denetlendi": true
  },
  {
   "no": 121,
   "soyleyen": "Cüneyd-i Bağdâdî",
-  "soz": "Kerem pınarından bir göz açılsa, kötülük edenleri iyilik edenlere katardı.",
+  "soz": "Kerem pınarından bir göz açılsa, kötülük edenleri iyilik edenlere katardı; amel edenlerin amelleri de onlara fazladan bir lütuf olarak kalırdı.",
   "arapca": "لو بدت عين من الكرم لألحقت المسيئين بالمحسنين",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 267 (OpenITI/Şâmile metni)",
   "tefekkur": "Kerem, hesabın ötesinde bir yer.",
@@ -1481,7 +1530,9 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 267",
   "yeni": true,
-  "sira": 90
+  "sira": 90,
+  "denetim_notu": "Metnin ikinci yarısı (وبقيت أعمال العاملين فضلا لهم) eksikti; o olmadan söz 'amel boşa' gibi okunabiliyordu, eklendi.",
+  "denetlendi": true
  },
  {
   "no": 122,
@@ -1494,7 +1545,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 362",
   "yeni": true,
-  "sira": 42
+  "sira": 42,
+  "denetlendi": true
  },
  {
   "no": 123,
@@ -1507,7 +1559,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 262",
   "yeni": true,
-  "sira": 31
+  "sira": 31,
+  "denetlendi": true
  },
  {
   "no": 124,
@@ -1520,20 +1573,23 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120",
   "yeni": true,
-  "sira": 83
+  "sira": 83,
+  "denetlendi": true
  },
  {
   "no": 125,
   "soyleyen": "Fudayl b. Iyâz",
-  "soz": "Bana, Seni sevmem hürmetine merhamet et; bana Senden daha sevgili hiçbir şey yok.",
+  "soz": "Vefat ettiği hastalığında şöyle derdi: \"Seni sevmem hürmetine bana merhamet et; bana Senden daha sevgili hiçbir şey yok.\"",
   "arapca": "ارحمني بحبي إياك فليس شيء أحب إلي منك",
-  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109 (OpenITI/Şâmile metni)",
+  "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109 (OpenITI/Şâmile metni; son hastalığında, «في مرضه الذي مات فيه»)",
   "tefekkur": "Elde sevgiden başka sermaye yok.",
   "konu": "dua",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109",
   "yeni": true,
-  "sira": 17
+  "sira": 17,
+  "denetim_notu": "Metinde 'son hastalığında söylerdi' bağlamı var; eklendi. Salih amelle (sevgiyle) tevessül; akideye aykırı değil.",
+  "denetlendi": true
  },
  {
   "no": 126,
@@ -1546,7 +1602,8 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
   "yeni": true,
-  "sira": 48
+  "sira": 48,
+  "denetlendi": true
  },
  {
   "no": 127,
@@ -1559,7 +1616,8 @@
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
   "yeni": true,
-  "sira": 86
+  "sira": 86,
+  "denetlendi": true
  },
  {
   "no": 128,
@@ -1572,12 +1630,13 @@
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 358",
   "yeni": true,
-  "sira": 113
+  "sira": 113,
+  "denetlendi": true
  },
  {
   "no": 129,
   "soyleyen": "İmam Gazâlî",
-  "soz": "Ümitle amel etmek, korkuyla amel etmekten üstündür; çünkü Allah'a en yakın kullar, O'nu en çok sevenlerdir.",
+  "soz": "Ümitle amel etmek, korkuyla amel etmekten üstündür; çünkü Allah'a en yakın kullar O'nu en çok sevenlerdir, sevgi de ümitle güçlenir.",
   "arapca": "العمل على الرجاء أعلى منه على الخوف لأن أقرب العباد إلى الله تعالى أحبهم له",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144 (OpenITI/Şâmile metni)",
   "tefekkur": "Yakınlık, sevginin ölçüsünde.",
@@ -1585,12 +1644,14 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144",
   "yeni": true,
-  "sira": 19
+  "sira": 19,
+  "denetim_notu": "Gerekçenin son halkası (والحب يغلب بالرجاء) eksikti; eklendi. Gazâlî aynı bahiste korku/ümit tercihini kişinin hâline bağlar; kart genel hüküm gibi okunabilir ama Gazâlî'nin kendi cümlesi.",
+  "denetlendi": true
  },
  {
   "no": 130,
-  "soyleyen": "İmam Kuşeyrî",
-  "soz": "\"Allah bütün günahları bağışlar\": Sanki \"Bağışlarım, bırakmam; affederim, geriye bir şey koymam\" buyurmuştur.",
+  "soyleyen": "İmam Kuşeyrî (Zümer 53 tefsiri)",
+  "soz": "\"Ey kendilerine yazık eden kullarım! Allah'ın rahmetinden ümit kesmeyin; Allah bütün günahları bağışlar.\" Âyetteki \"bütün\" vurgusuyla sanki şöyle buyrulmuştur: \"Bağışlarım, bırakmam; affederim, geriye bir şey koymam.\"",
   "arapca": "فكأنه قال: أغفر ولا أترك، وأعفو ولا أبقى",
   "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287 (OpenITI/Şâmile metni; Zümer 53 tefsiri)",
   "tefekkur": "\"Bütün\" kelimesinin içi dolu.",
@@ -1598,7 +1659,9 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287",
   "yeni": true,
-  "sira": 29
+  "sira": 29,
+  "denetim_notu": "Bu bir kişinin sözü ya da ilâhî söz değil; Kuşeyrî'nin «فكأنه قال» (sanki demiştir) diye yaptığı tefsir yorumu. Eski kart bunu Allah'ın sözü gibi gösterebiliyordu; âyet metni ayrıldı, yorum 'sanki' kipinde ve Kuşeyrî'ye ait olarak bırakıldı.",
+  "denetlendi": true
  },
  {
   "no": 131,
@@ -1611,12 +1674,13 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 45",
   "yeni": true,
-  "sira": 49
+  "sira": 49,
+  "denetlendi": true
  },
  {
   "no": 132,
   "soyleyen": "İmam Kuşeyrî",
-  "soz": "İcabeti zühd sahibine ya da ibadet vaktine bağlamadı; \"dua edenin duasına\" dedi: ne zaman, nasıl ve nerede dua ederse.",
+  "soz": "\"Dua edenin duasına icabet ederim\" (Bakara 186) buyururken icabeti zühd sahibine ya da ibadet vaktine bağlamadı; \"dua edenin\" dedi: ne zaman, nasıl ve nerede dua ederse.",
   "arapca": "لم يعد إجابة من كان باستحقاق زهد أو فى زمان عبادة بل قال دعوة الداعي متى دعانى وكيفما دعانى وحيثما دعانى",
   "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 1, s. 156 (OpenITI/Şâmile metni; Bakara 186 tefsiri)",
   "tefekkur": "Şart koşulmamış bir davet.",
@@ -1624,7 +1688,9 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 1, s. 156",
   "yeni": true,
-  "sira": 36
+  "sira": 36,
+  "denetim_notu": "Öznesi (Allah) ve âyet kartta yoktu, cümle bağlamsız kalıyordu; âyet eklendi.",
+  "denetlendi": true
  },
  {
   "no": 133,
@@ -1637,7 +1703,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 2, s. 176",
   "yeni": true,
-  "sira": 115
+  "sira": 115,
+  "denetlendi": true
  },
  {
   "no": 134,
@@ -1650,7 +1717,8 @@
   "puan": 5,
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 4, s. 233",
   "yeni": true,
-  "sira": 58
+  "sira": 58,
+  "denetlendi": true
  },
  {
   "no": 135,
@@ -1663,12 +1731,13 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 13
+  "sira": 13,
+  "denetlendi": true
  },
  {
   "no": 136,
   "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
-  "soz": "Senin \"Allah\" deyişin, bizim \"lebbeyk\" deyişimizdir; o yakarışın, derdin ve yanışın bizim ulağımızdır.",
+  "soz": "Mesnevî'deki hikâyede, \"Allah\" deyip cevap alamadığını sanan adama rüyasında şöyle denir: \"Senin o 'Allah' deyişin bizim 'lebbeyk'imizdir; o yakarışın, derdin ve yanışın bizim ulağımızdır.\"",
   "arapca": "آن الله تو لبیک ماست / و آن نیاز و درد و سوزت پیک ماست",
   "kaynak": "Mevlânâ, Mesnevî, Defter 3 (OpenITI PDL00048 metni, bölüm 7; Farsça asıl; Mesnevî'de 'Allah' deyip cevap alamadığını sanan adama gelen hitap)",
   "tefekkur": "Çağırabilmek, cevabın kendisi.",
@@ -1676,7 +1745,9 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
   "yeni": true,
-  "sira": 3
+  "sira": 3,
+  "denetim_notu": "Beyit Mevlânâ'nın kendi sözü değil; hikâyede rüyada Hızır'ın aktardığı ilâhî hitap (گفت). 'Bizim' kipi bağlamsız Mevlânâ'nın ağzından okunuyordu; hikâye çerçevesi eklendi.",
+  "denetlendi": true
  },
  {
   "no": 137,
@@ -1689,7 +1760,8 @@
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 102
+  "sira": 102,
+  "denetlendi": true
  },
  {
   "no": 138,
@@ -1702,7 +1774,8 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
   "yeni": true,
-  "sira": 23
+  "sira": 23,
+  "denetlendi": true
  },
  {
   "no": 139,
@@ -1715,7 +1788,8 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
   "yeni": true,
-  "sira": 35
+  "sira": 35,
+  "denetlendi": true
  },
  {
   "no": 140,
@@ -1728,7 +1802,8 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 4",
   "yeni": true,
-  "sira": 41
+  "sira": 41,
+  "denetlendi": true
  },
  {
   "no": 141,
@@ -1741,6 +1816,7 @@
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 1",
   "yeni": true,
-  "sira": 116
+  "sira": 116,
+  "denetlendi": true
  }
 ]
