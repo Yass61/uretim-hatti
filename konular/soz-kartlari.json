@@ -65,11 +65,12 @@
   "soz": "Tevbeden sonraki tek bir sürçme, öncesindeki yetmiş sürçmeden daha çirkindir.",
   "arapca": "زلة واحدة بعد التوبة أقبح من سبعين قبلها",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 214 (OpenITI/Şâmile metni)",
-  "tefekkur": "Söz verdikten sonra düşmek ağırdır; yine de kapı kapanmaz.",
+  "tefekkur": "Bilerek düşmek, bilmeden düşmekten ağırdır.",
   "konu": "tevbe",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 214",
-  "sira": 144
+  "sira": 144,
+  "kural_v2": true
  },
  {
   "no": 7,
@@ -101,11 +102,12 @@
   "soz": "Zühd, elin boş olduğu şeyden kalbin de boş olmasıdır.",
   "arapca": "الزهد خلو القلب عما خلت منه اليد",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 241 (OpenITI/Şâmile metni)",
-  "tefekkur": "Elden çıkan, gönülden de çıkabildi mi?",
+  "tefekkur": "Yoksul olmak, zâhid olmaya yetmiyor.",
   "konu": "zühd",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 241",
-  "sira": 29
+  "sira": 29,
+  "kural_v2": true
  },
  {
   "no": 10,
@@ -125,11 +127,12 @@
   "soz": "Zühd, dünyayı bırakman, sonra onu kimin aldığına aldırmamandır.",
   "arapca": "الزهد أن تترك الدنيا ثم لا تبالي بمن أخذها",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 240 (OpenITI/Şâmile metni) — metinde yalnız «Ebû Osman»",
-  "tefekkur": "Bırakılan şeyin ardından bakılmaz.",
+  "tefekkur": "Bırakmanın sınavı, başkasının elinde görünce başlar.",
   "konu": "zühd",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240",
-  "sira": 114
+  "sira": 114,
+  "kural_v2": true
  },
  {
   "no": 12,
@@ -173,11 +176,12 @@
   "soz": "Kanaat bir meliktir; ancak mümin kalbe yerleşir.",
   "arapca": "القناعة ملك لا يسكن إلا في قلب مؤمن",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 294 (OpenITI/Şâmile metni)",
-  "tefekkur": "Bu misafir her gönle konmaz.",
+  "tefekkur": "Az ile yetinen, kimsenin kapısında beklemez.",
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 294",
-  "sira": 900
+  "sira": 900,
+  "kural_v2": true
  },
  {
   "no": 16,
@@ -185,11 +189,12 @@
   "soz": "Hırsı verip kanaati alan, izzet ve mürüvveti kazanır.",
   "arapca": "من باع الحرص بالقناعة ظفر بالعز والمروءة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 296 (OpenITI/Şâmile metni)",
-  "tefekkur": "Kârlı bir alışveriş.",
+  "tefekkur": "Bu takasta kaybeden taraf yalnız nefis.",
   "konu": "kanaat",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 296",
-  "sira": 900
+  "sira": 900,
+  "kural_v2": true
  },
  {
   "no": 17,
@@ -209,11 +214,12 @@
   "soz": "Riyayı ancak ihlâs sahibi tanır.",
   "arapca": "لا يعرف الرياء إلا مخلص",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 361 (OpenITI/Şâmile metni)",
-  "tefekkur": "Gösterişi ancak ondan sakınan fark eder.",
+  "tefekkur": "Riyayı göremeyen, çoğu zaman onu taşıyandır.",
   "konu": "ihlâs",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": 106
+  "sira": 106,
+  "kural_v2": true
  },
  {
   "no": 19,
@@ -221,11 +227,12 @@
   "soz": "İhlâs, Allah ile kul arasında bir sırdır; melek bilmez ki yazsın, şeytan bilmez ki bozsun, hevâ bilmez ki eğsin.",
   "arapca": "الإخلاص سر بين الله وبين العبد لا يعلمه ملك فيكتبه ولا شيطان فيفسده ولا هوى فيميله",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 361 (OpenITI/Şâmile metni)",
-  "tefekkur": "Niyetin asıl yeri, yalnız O'nun bildiği yerdir.",
+  "tefekkur": "Kimse bilmediği için kimse de bozamıyor.",
   "konu": "ihlâs",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": 40
+  "sira": 40,
+  "kural_v2": true
  },
  {
   "no": 20,
@@ -245,11 +252,12 @@
   "soz": "Güzel ahlaklı bir günahkârın bana arkadaş olması, kötü ahlaklı bir âbidin arkadaş olmasından daha sevimlidir.",
   "arapca": "لأن يصحبني فاجر حسن الخلق أحب إلي من أن يصحبني عابد سيئ الخلق",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 400 (OpenITI/Şâmile metni)",
-  "tefekkur": "İbadet ahlaka dönüşmedikçe yol arkadaşlığı zor.",
+  "tefekkur": "Yolda yük olan, ibadetin azı değil huyun darlığı.",
   "konu": "ahlak",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 400",
-  "sira": 77
+  "sira": 77,
+  "kural_v2": true
  },
  {
   "no": 23,
@@ -269,11 +277,12 @@
   "soz": "Muhabbet, kendinden olan çoğu az, sevgilinden gelen azı çok görmendir.",
   "arapca": "المحبة استقلال الكثير من نفسك واستكثار القليل من حبيبك",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 487 (OpenITI/Şâmile metni)",
-  "tefekkur": "Seven, verdiğini saymaz.",
+  "tefekkur": "Seven, verdiğini unutur; aldığını hiç unutmaz.",
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
-  "sira": 74
+  "sira": 74,
+  "kural_v2": true
  },
  {
   "no": 25,
@@ -293,11 +302,12 @@
   "soz": "Güzel ses kalbe bir şey sokmaz; yalnızca kalpte olanı harekete geçirir.",
   "arapca": "إن الصوت الحسن لا يدخل في القلب شيئا إنما يحرك من القلب ما فيه",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 518 (OpenITI/Şâmile metni)",
-  "tefekkur": "Ezgi, içimizde ne varsa onu uyandırır.",
+  "tefekkur": "Mesele sazda değil, dinleyenin içindekinde.",
   "konu": "semâ",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 518",
-  "sira": 146
+  "sira": 146,
+  "kural_v2": true
  },
  {
   "no": 27,
@@ -350,14 +360,16 @@
  {
   "no": 31,
   "soyleyen": "Râbia el-Adeviyye",
-  "soz": "Râbia'ya \"Kul ne zaman razı olmuş olur?\" diye soruldu. \"Musibet onu, nimetin sevindirdiği gibi sevindirdiğinde\" dedi.",
-  "arapca": "وسئلت رابعة متى يكون العبد راضيا؟ فقالت إذا سرته المصيبة كما سرته النعمة",
+  "soz": "Musibet onu, nimetin sevindirdiği gibi sevindirdiğinde.",
+  "arapca": "إذا سرته المصيبة كما سرته النعمة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 343 (OpenITI/Şâmile metni)",
   "tefekkur": "İkisi de aynı kapıdan geliyor.",
   "konu": "rıza",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 343",
-  "sira": 89
+  "sira": 89,
+  "baglam": "kulun ne zaman razı olmuş olacağını soranlara",
+  "kural_v2": true
  },
  {
   "no": 32,
@@ -401,11 +413,12 @@
   "soz": "Bizim az bir edebe olan ihtiyacımız, çok ilme olan ihtiyacımızdan fazladır.",
   "arapca": "نحن إلى قليل من الأدب أحوج منا إلى كثير من العلم",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 447 (OpenITI/Şâmile metni)",
-  "tefekkur": "Bilgi çoğalırken edep de büyüyor mu?",
+  "tefekkur": "Bilgiyi insana yakıştıran, onunla nasıl durduğudur.",
   "konu": "edep",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
-  "sira": 11
+  "sira": 11,
+  "kural_v2": true
  },
  {
   "no": 36,
@@ -413,11 +426,12 @@
   "soz": "Zâhirdeki güzel edep, bâtındaki güzel edebin göstergesidir.",
   "arapca": "حسن الأدب في الظاهر عنوان حسن الأدب في الباطن",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 447 (OpenITI/Şâmile metni)",
-  "tefekkur": "Dış, içten haber verir.",
+  "tefekkur": "Kalpte olan, sofrada ve sokakta görünür.",
   "konu": "edep",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
-  "sira": 82
+  "sira": 82,
+  "kural_v2": true
  },
  {
   "no": 37,
@@ -485,11 +499,12 @@
   "soz": "Sabır, belâ karşısında güzel edeple durmaktır.",
   "arapca": "الصبر الوقوف مع البلاء بحسن الأدب",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 323 (OpenITI/Şâmile metni)",
-  "tefekkur": "Sabrın da bir duruşu var.",
+  "tefekkur": "Sabır dişini sıkmak değil, saygıyı korumaktır.",
   "konu": "sabır",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 323",
-  "sira": 90
+  "sira": 90,
+  "kural_v2": true
  },
  {
   "no": 43,
@@ -497,11 +512,12 @@
   "soz": "Tasavvuf ahlaktır; ahlakta seni geçen, safâda da seni geçmiştir.",
   "arapca": "التصوف خلق فمن زاد عليك في الخلق فقد زاد عليك في الصفاء",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 442 (OpenITI/Şâmile metni)",
-  "tefekkur": "Ölçü ortada: huy.",
+  "tefekkur": "Yolun ölçüsü hâl değil, insanlarla geçinmek.",
   "konu": "ahlak",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 442",
-  "sira": 88
+  "sira": 88,
+  "kural_v2": true
  },
  {
   "no": 44,
@@ -518,14 +534,15 @@
  {
   "no": 45,
   "soyleyen": "Mâlik b. Dînâr",
-  "soz": "\"Dünya ehli, dünyanın en tatlı şeyini tatmadan dünyadan çıkıp gitti.\" \"O nedir?\" dediler. \"Allah'ı tanımak\" dedi.",
+  "soz": "Dünya ehli, dünyanın en tatlı şeyini tatmadan dünyadan çıkıp gitti; o şey Allah'ı tanımaktır.",
   "arapca": "خرج أهل الدنيا من الدنيا ولم يذوقوا أطيب شيء فيها» قالوا: وما هو يا أبا يحيى؟ قال: «معرفة الله تعالى",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358 (OpenITI/Şâmile metni)",
-  "tefekkur": "Sofradan en güzel lokmayı tatmadan kalkmak.",
+  "tefekkur": "Ömür boyu sofrada oturup asıl lokmayı görmemek.",
   "konu": "mârifet",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358",
-  "sira": 16
+  "sira": 16,
+  "kural_v2": true
  },
  {
   "no": 46,
@@ -533,11 +550,12 @@
   "soz": "Kalpte hüzün olmazsa kalp harap olur; içinde oturan olmayan evin harap olması gibi.",
   "arapca": "إذا لم يكن في القلب حزن خرب كما إذا لم يكن في البيت ساكن يخرب",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 360 (OpenITI/Şâmile metni)",
-  "tefekkur": "Ahiret derdi olmayan kalp, kimsesiz bir ev gibidir.",
+  "tefekkur": "Her hüzün kayıp değildir; bazısı canlılık işaretidir.",
   "konu": "hüzün",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 360",
-  "sira": 84
+  "sira": 84,
+  "kural_v2": true
  },
  {
   "no": 47,
@@ -617,11 +635,12 @@
   "soz": "İşin sözden fazla olması şereftir; sözün işten fazla olması eksikliktir.",
   "arapca": "فضل الفعال على المقال مكرمة وفضل المقال على الفعال منقصة",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156 (OpenITI/Şâmile metni)",
-  "tefekkur": "Hangisi daha ağır basıyor: dediklerimiz mi, yaptıklarımız mı?",
+  "tefekkur": "Şeref, anlatılmadan görünen işte.",
   "konu": "amel",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156",
-  "sira": 120
+  "sira": 120,
+  "kural_v2": true
  },
  {
   "no": 54,
@@ -641,11 +660,12 @@
   "soz": "Yollarını günahlarla tıkamışken duanın kabulünü gecikmiş sayma.",
   "arapca": "لا تستبطئ الإجابة وقد سددت طرقاتها بالذنوب",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 53 (OpenITI/Şâmile metni)",
-  "tefekkur": "Cevap yolda; yolu kim kapattı?",
+  "tefekkur": "Gecikmeyi sorgularken önce kendi yükümüze bakmak.",
   "konu": "dua",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 53",
-  "sira": 137
+  "sira": 137,
+  "kural_v2": true
  },
  {
   "no": 56,
@@ -653,11 +673,12 @@
   "soz": "Ertelemeyi âdet edinenin kıyamet günü pişmanlığı uzun olur.",
   "arapca": "من استعمل التسويف طالت حسرته يوم القيامة",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 122 (OpenITI/Şâmile metni)",
-  "tefekkur": "\"Sonra\" dediklerimiz birikiyor.",
+  "tefekkur": "Her \"yarın\" deyiş, pişmanlığa eklenen bir gün.",
   "konu": "erteleme",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 122",
-  "sira": 140
+  "sira": 140,
+  "kural_v2": true
  },
  {
   "no": 57,
@@ -770,14 +791,15 @@
  {
   "no": 66,
   "soyleyen": "İmam Gazâlî",
-  "soz": "İnsanların en ahmağı, kendi aklına en çok güvenendir; aklı en sağlam olanı ise nefsini en çok itham eden ve âlimlere en çok danışandır.",
+  "soz": "İnsanların en ahmağı, kendi aklına en çok güvenendir; aklı en sağlam olanı ise nefsini en çok itham edendir.",
   "arapca": "فأشد الناس حماقة أقواهم اعتقادا في عقل نفسه وأثبت الناس عقلا أشدهم اتهاما لنفسه",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36 (OpenITI/Şâmile metni)",
-  "tefekkur": "Kendinden şüphe edebilmek de akıldandır.",
+  "tefekkur": "En tehlikeli yanılgı, hiç yanılmadığını sanmak.",
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36",
-  "sira": 143
+  "sira": 143,
+  "kural_v2": true
  },
  {
   "no": 67,
@@ -785,11 +807,12 @@
   "soz": "Saadetin tamamı kişinin nefsine hâkim olmasındadır; bedbahtlık ise nefsinin ona hâkim olmasındadır.",
   "arapca": "السعادة كلها في أن يملك الرجل نفسه والشقاوة في أن تملكه نفسه",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 85 (OpenITI/Şâmile metni)",
-  "tefekkur": "Dizgin kimin elinde?",
+  "tefekkur": "Dizgin aynı; değişen, onu tutan el.",
   "konu": "nefis",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 85",
-  "sira": 45
+  "sira": 45,
+  "kural_v2": true
  },
  {
   "no": 68,
@@ -797,11 +820,12 @@
   "soz": "Kalp ayna gibidir; nefsin arzuları da pas gibidir.",
   "arapca": "فالقلب مثل المرآة والشهوات مثل الصدإ",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284 (OpenITI/Şâmile metni)",
-  "tefekkur": "Ayna silindikçe gösterir.",
+  "tefekkur": "Ayna kirlenmez; üstü örtülür, silinince yine gösterir.",
   "konu": "kalp",
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284",
-  "sira": 112
+  "sira": 112,
+  "kural_v2": true
  },
  {
   "no": 69,
@@ -809,11 +833,12 @@
   "soz": "Nasihat kolaydır; zor olan onu kabul etmektir.",
   "arapca": "النصيحة سهلة والمشكل قبولها",
   "kaynak": "Gazâlî, Eyyühe'l-Veled (archive.org taraması, görüntü 2; OCR metni)",
-  "tefekkur": "Söylemesi kolay, işitmesi zor.",
+  "tefekkur": "Söyleyen olmak, dinleyen olmaktan hep daha hoş.",
   "konu": "nasihat",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
-  "sira": 53
+  "sira": 53,
+  "kural_v2": true
  },
  {
   "no": 70,
@@ -885,11 +910,12 @@
   "soz": "Suyu az ara, susuzluğu ele geçir; ta ki su yukarıdan da aşağıdan da kaynasın.",
   "arapca": "آب کم جو تشنگی آور بدست / تا بجوشد آب از بالا و پست",
   "kaynak": "Mevlânâ, Mesnevî, Defter 3, b. ~3212 (OpenITI PDL00048 metni, sayımla; Farsça asıl)",
-  "tefekkur": "Su, susayana doğru akar.",
+  "tefekkur": "Aramaktan önce, eksikliği duymak gerekir.",
   "konu": "talep",
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
-  "sira": 96
+  "sira": 96,
+  "kural_v2": true
  },
  {
   "no": 76,
@@ -951,19 +977,20 @@
   "soz": "Hardal tanesi kadar sevgi, bana sevgisiz yetmiş yıllık ibadetten daha sevimlidir.",
   "arapca": "مثقال خردلة من الحب أحب إلى من عبادة سبعين سنة بلا حب",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 492 (OpenITI/Şâmile metni)",
-  "tefekkur": "İbadetin canı, sevgi.",
+  "tefekkur": "Yıllar sayılır; terazide ağır basan başka bir şey.",
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 492",
   "yeni": true,
   "sira": 36,
   "denetim_notu": "Metin ve nispet doğru. Eski tefekkür ('Terazide ağır gelen') sözde olmayan bir mîzan iddiası ekliyordu; değiştirildi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 81,
   "soyleyen": "Zünnûn-ı Mısrî",
-  "soz": "Zünnûn can çekişirken onunla konuşmak istediler. \"Beni meşgul etmeyin; Allah'ın bana olan lütfunun çokluğuna hayran kaldım\" dedi.",
+  "soz": "Beni meşgul etmeyin; Allah'ın bana olan lütfunun çokluğuna hayran kaldım.",
   "arapca": "لا تشغلوني فقد تعجبت من كثرة لطف الله تعالى معى",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 261 (OpenITI/Şâmile metni; vefat ânı)",
   "tefekkur": "Son nefeste görülen şey: lütuf.",
@@ -972,37 +999,43 @@
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
   "sira": 19,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "can çekişirken kendisiyle konuşmak isteyenlere",
+  "kural_v2": true
  },
  {
   "no": 82,
   "soyleyen": "İmam Mâlik b. Enes",
-  "soz": "Vefat ettiği akşam \"Kendini nasıl buluyorsun?\" dediler. \"Allah'ın affından, hiç hesap etmediğiniz şeyler göreceksiniz\" dedi.",
+  "soz": "Allah'ın affından, hiç hesap etmediğiniz şeyler göreceksiniz.",
   "arapca": "ستعاينون من عفو الله تعالى ما لم يكن لك في حساب",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 261 (OpenITI/Şâmile metni; vefat ânı; metinde «لك» (anlam: sizin hesabınızda))",
-  "tefekkur": "Hesabın yetmediği yerde af başlıyor.",
+  "tefekkur": "Son akşamında ameline değil, O'nun cömertliğine bakıyordu.",
   "konu": "af",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 261",
   "yeni": true,
   "sira": 72,
   "denetim_notu": "Metin doğru (Bekr b. Selîm es-Savvâf rivayeti; İbn Ebi'd-Dünyâ 'hüddistü an' diye aktarır, Kuşeyrî nakli). Şâmile'deki «لك» bağlamla (ستعاينون) «لكم» okunmalı; çeviri buna uygun. Asıl cümle 'Size ne diyeceğimi bilmiyorum; yalnız şu var…' diye başlar, kısaltma anlamı bozmuyor.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "vefat ettiği akşam hâlini soranlara",
+  "kural_v2": true
  },
  {
   "no": 83,
   "soyleyen": "Ma'rûf-ı Kerhî",
-  "soz": "Dicle'de kayıkta def çalıp içerek eğlenen gençler için beddua etmesini istediler. Elini kaldırdı: \"Allah'ım! Onları dünyada sevindirdiğin gibi âhirette de sevindir.\" \"Biz beddua istemiştik\" deyince: \"Onları âhirette sevindirirse, tevbelerini kabul etmiş olur\" dedi.",
+  "soz": "Allah'ım! Onları dünyada sevindirdiğin gibi âhirette de sevindir.",
   "arapca": "إلهي كما فرحتهم في الدنيا ففرحهم في الآخرة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 265-266 (OpenITI/Şâmile metni)",
-  "tefekkur": "Beddua beklenen yerden dua çıktı.",
+  "tefekkur": "Beddua bekleyenlere açıkladı: bu dua, tevbe duasıdır.",
   "konu": "merhamet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 265-266",
   "yeni": true,
   "sira": 68,
   "denetim_notu": "Devam cümlesi (إذا فرحهم في الآخرة تاب عليهم, s. 266) karta eklendi; o olmadan dua, günah hâlini onaylıyor gibi okunuyordu. 'Eğlenen' yerine metindeki 'def çalıp içen' (يضربون بالدف ويشربون) verildi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "def çalıp içen gençlere beddua etmesi istenince",
+  "kural_v2": true
  },
  {
   "no": 84,
@@ -1021,22 +1054,24 @@
  {
   "no": 85,
   "soyleyen": "Râbia el-Adeviyye",
-  "soz": "Sâlih el-Mürrî sık sık \"Kapıyı çalmayı sürdürene kapının açılması yakındır\" derdi. Râbia sordu: \"Bu kapı ne zaman kapandı ki açılması istensin?\"",
+  "soz": "Bu kapı ne zaman kapandı ki açılması istensin?",
   "arapca": "متى أغلق هذا الباب حتى يستفتح",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 425 (OpenITI/Şâmile metni)",
-  "tefekkur": "Açık kapının önünde durmak.",
+  "tefekkur": "Engel kapıda değil, bekleyenin gözündeymiş.",
   "konu": "dua",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 425",
   "yeni": true,
   "sira": 7,
   "denetim_notu": "«يوشك أن يفتح له» = 'açılması yakındır'; 'açılır' kesinliği metinde yok, düzeltildi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "hep “Kapıyı çalmayı sürdürene açılması yakındır” diyen Sâlih el-Mürrî'ye",
+  "kural_v2": true
  },
  {
   "no": 86,
   "soyleyen": "Râbia el-Adeviyye",
-  "soz": "Râbia'nın münâcâtında şöyle dediği nakledilir: \"Allah'ım! Seni seven bir kalbi ateşle yakar mısın?\"",
+  "soz": "Allah'ım! Seni seven bir kalbi ateşle yakar mısın?",
   "arapca": "إلهي أتحرق بالنار قلبا يحبك",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 494 (OpenITI/Şâmile metni; «وقيل» ile nakledilen münâcât)",
   "tefekkur": "Sorunun içinde bir güven var.",
@@ -1046,7 +1081,9 @@
   "yeni": true,
   "sira": 69,
   "denetim_notu": "Kuşeyrî bunu «وقيل: قالت رابعة» ile isnadsız aktarır; kart 'nakledilir' diye işaretlendi. Metinde ardından gelen hâtif cevabı ('Biz böyle yapmayız…') bilinçli olarak alınmadı: gaybî bir sesi ilâhî söz gibi sunmuş olurdu.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "nakledilen bir münâcâtında",
+  "kural_v2": true
  },
  {
   "no": 87,
@@ -1068,13 +1105,14 @@
   "soz": "Allah'ı sevenler dünyanın da âhiretin de şerefini alıp gittiler.",
   "arapca": "ذهب المحبون لله تعالي بشرف الدنيا والآخرة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 488 (OpenITI/Şâmile metni)",
-  "tefekkur": "İki cihanın şerefi tek bir sevgide.",
+  "tefekkur": "Bir şeyi seçenler, öbür ikisini de kazandı.",
   "konu": "muhabbet",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 488",
   "yeni": true,
   "sira": 123,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 89,
@@ -1096,13 +1134,14 @@
   "soz": "Şevk, kalplerin Sevgili'ye kavuşmak için coşmasıdır; şevk, muhabbet ölçüsünde olur.",
   "arapca": "الشوق اهتياج القلوب إلى لقاء المحبوب وعلى قدر المحبة يكون الشوق",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 496 (OpenITI/Şâmile metni)",
-  "tefekkur": "Özlemin boyu, sevginin boyu kadar.",
+  "tefekkur": "Özlem azaldıysa, eksilen başka bir şeydir.",
   "konu": "şevk",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 496",
   "yeni": true,
   "sira": 900,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 91,
@@ -1110,18 +1149,19 @@
   "soz": "Allah'ı gerçekten anan, O'nu anmanın yanında her şeyi unutur; Allah da onun her şeyini korur ve ona her şeyin yerini tutar.",
   "arapca": "من ذكر الله تعالى ذكرا على الحقيقة نسى في جنب ذكره كل شيء وحفظ الله تعالى عليه كل شيء وكان له عوضا عن كل شيء",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 375 (OpenITI/Şâmile metni)",
-  "tefekkur": "Unutulanın yerini dolduran biri var.",
+  "tefekkur": "Bırakılan her şey, daha emin bir elde kalıyor.",
   "konu": "zikir",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
   "sira": 27,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 92,
   "soyleyen": "Ebû Osman (el-Hîrî)",
-  "soz": "\"Allah'ı anıyoruz ama kalbimizde tat bulamıyoruz\" dediler. \"Bir uzvunuzu taatiyle süslediği için Allah'a hamdedin\" dedi.",
+  "soz": "Bir uzvunuzu taatiyle süslediği için Allah'a hamdedin.",
   "arapca": "احمدوا الله تعالى على أن زين جارحة من جوارحكم بطاعته",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 375 (OpenITI/Şâmile metni)",
   "tefekkur": "Dilin anması da bir ikram.",
@@ -1130,7 +1170,9 @@
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 375",
   "yeni": true,
   "sira": 33,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "zikrettikleri hâlde kalplerinde tat bulamadıklarını söyleyenlere",
+  "kural_v2": true
  },
  {
   "no": 93,
@@ -1149,7 +1191,7 @@
  {
   "no": 94,
   "soyleyen": "Cüneyd-i Bağdâdî",
-  "soz": "Yedi yaşındaki Cüneyd, Sırrî es-Sakatî'nin önünde oynarken Sırrî ona şükrü sordu. \"Allah'ın nimetiyle O'na isyan etmemendir\" dedi.",
+  "soz": "Allah'ın nimetiyle O'na isyan etmemendir.",
   "arapca": "أن لا تعصى الله بنعمة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 313 (OpenITI/Şâmile metni; Cüneyd'in çocukluğu; soran Sırrî es-Sakatî)",
   "tefekkur": "Verilen, verene karşı kullanılmayınca.",
@@ -1159,7 +1201,9 @@
   "yeni": true,
   "sira": 20,
   "denetim_notu": "Soran kişi metinde Sırrî es-Sakatî (يا غلام ما الشكر); 'sordular' düzeltildi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "yedi yaşındayken şükrün ne olduğunu soran Sırrî es-Sakatî'ye",
+  "kural_v2": true
  },
  {
   "no": 95,
@@ -1250,21 +1294,23 @@
  {
   "no": 101,
   "soyleyen": "İbrâhim b. Edhem",
-  "soz": "Başını yaran asker özür dilemeye gelince: \"Bana vurduğunda Allah'tan senin için cenneti istedim\" dedi.",
+  "soz": "Bana vurduğunda Allah'tan senin için cenneti istedim.",
   "arapca": "إنك لما ضربتني سألت الله تعالى لك الجنة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 401 (OpenITI/Şâmile metni)",
-  "tefekkur": "Yaraya karşılık dua.",
+  "tefekkur": "Yaranın karşılığı, öç yerine bir dilek oldu.",
   "konu": "ahlak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 401",
   "yeni": true,
   "sira": 71,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "başını yaran asker özür dilemeye gelince",
+  "kural_v2": true
  },
  {
   "no": 102,
   "soyleyen": "Zünnûn-ı Mısrî",
-  "soz": "\"İnsanların en dertlisi kimdir?\" diye soruldu. \"Ahlakı en kötü olanıdır\" dedi.",
+  "soz": "İnsanların en dertlisi, ahlakı en kötü olanıdır.",
   "arapca": "من أكثر الناس هما؟ قال: أسوأهم خلقا",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 398 (OpenITI/Şâmile metni)",
   "tefekkur": "Huy güzelleşince yük hafifliyor.",
@@ -1273,7 +1319,8 @@
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
   "yeni": true,
   "sira": 97,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 103,
@@ -1309,13 +1356,14 @@
   "soz": "İtaat hâlindeyken Allah'tan hayâ edenden, günah işlediğinde Allah hayâ eder.",
   "arapca": "من استحيا من الله مطيعا استحيا الله تعالى منه وهو مذنب",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 370 (OpenITI/Şâmile metni; tesettür araştırması E-16)",
-  "tefekkur": "Utanmanın karşılığı, örtülmek.",
+  "tefekkur": "Burada utanan, orada mahcup edilmez.",
   "konu": "hayâ",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 370",
   "yeni": true,
   "sira": 44,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 106,
@@ -1348,16 +1396,18 @@
  {
   "no": 108,
   "soyleyen": "Ömer b. Abdülazîz",
-  "soz": "Yanında \"Hayâ dindendir\" denildi. \"Hayır; o, dinin tamamıdır\" dedi.",
+  "soz": "Hayır; o, dinin tamamıdır.",
   "arapca": "بل هو الدين كله",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 3, s. 125 (OpenITI/Şâmile metni; tesettür araştırması E-22)",
-  "tefekkur": "Bir parça değil, bütünün kendisi.",
+  "tefekkur": "Utanma duygusu gidince, geriye yalnız şekil kalır.",
   "konu": "hayâ",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 3, s. 125",
   "yeni": true,
   "sira": 115,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "yanında “Hayâ dindendir” denilince",
+  "kural_v2": true
  },
  {
   "no": 109,
@@ -1390,7 +1440,7 @@
  {
   "no": 111,
   "soyleyen": "Yahyâ b. Muâz",
-  "soz": "Küçük çocuğunu öpen birine dedi ki: \"Onu dünyaya getirdin diye sevgin böyle; ya onu yaratan Allah'ın ona sevgisi nasıldır?\"",
+  "soz": "Onu dünyaya getirdin diye sevgin böyle; ya onu yaratan Allah'ın ona sevgisi nasıldır?",
   "arapca": "هذا حبك له إذ ولدته فكيف بحب الله له إذ خلقه",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52 (OpenITI/Şâmile metni)",
   "tefekkur": "Anne babanın şefkati yalnızca bir örnek.",
@@ -1399,7 +1449,9 @@
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 52",
   "yeni": true,
   "sira": 900,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "küçük çocuğunu öpen birine",
+  "kural_v2": true
  },
  {
   "no": 112,
@@ -1407,13 +1459,14 @@
   "soz": "Allah'ım! Günahlarım Senin yasağının yanında büyükse de, Senin affının yanında küçüktür.",
   "arapca": "إلهي إن كانت ذنوبي عظمت في جنب نهيك فإنها قد صغرت في جنب عفوك",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56 (OpenITI/Şâmile metni)",
-  "tefekkur": "Büyüklük, neyin yanına konduğuna bağlı.",
+  "tefekkur": "Terazinin öbür kefesinde ne olduğuna bakmak.",
   "konu": "af",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 56",
   "yeni": true,
   "sira": 900,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 113,
@@ -1435,13 +1488,14 @@
   "soz": "Tevbe edenin, hiçbir övüncün denk olmadığı bir övüncü vardır: Allah'ın onun tevbesine sevinmesi.",
   "arapca": "للتائب فخر لا يعادله فخر في جميع أفخاره فرح الله بتوبته",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 59 (OpenITI/Şâmile metni)",
-  "tefekkur": "Dönen, sevinçle karşılanıyor.",
+  "tefekkur": "Dönüşü karşılayan, dönenden daha çok seviniyor.",
   "konu": "tevbe",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 59",
   "yeni": true,
   "sira": 70,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 115,
@@ -1463,13 +1517,14 @@
   "soz": "Kalbini Mevlâ'sından başka bir şeyle yatıştırmak isteyenin, o şeyi çoğaltması ancak huzursuzluğunu artırır.",
   "arapca": "ومن أراد تسكين قلبه بشيء دون مولاه لم يزده استكثاره من ذلك إلا اضطرابا",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57 (OpenITI/Şâmile metni)",
-  "tefekkur": "Kalbin yatıştığı yer tek.",
+  "tefekkur": "Çoğaltmak, eksikliği doldurmuyor; büyütüyor.",
   "konu": "kalp huzuru",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 57",
   "yeni": true,
   "sira": 75,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 117,
@@ -1519,13 +1574,14 @@
   "soz": "Başlangıçta yanıldım; O'nu ben anıyor, tanıyor, seviyor, arıyorum sandım. Sonunda gördüm: O'nun anması, tanıması, sevgisi, araması benimkinden önceymiş.",
   "arapca": "غلطت في ابتدائي في أربعة أشياء: توهمت أني أذكره وأعرفه وأحبه وأطلبه فلما انتهيت رأيت ذكره سبق ذكري ومعرفته سبقت معرفتي , ومحبته أقدم من محبتي , وطلبه لي أولا حتى طلبته",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34 (OpenITI/Şâmile metni)",
-  "tefekkur": "Arayan, çoktan aranmış.",
+  "tefekkur": "Arayan kendini öncü sanıyordu; meğer çağrılan oymuş.",
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34",
   "yeni": true,
   "sira": 13,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 121,
@@ -1578,28 +1634,31 @@
   "soz": "Sabır, yeryüzü gibi olmandır: dağları, insanları, üstündeki her şeyi taşır; bundan kaçınmaz, buna belâ demez; nimet der.",
   "arapca": "معنى الصبر أن تكون مثل الأرض تحمل الجبال وبني آدم وكل ما عليها لا تأبى ذلك ولا تسميه بلاء، بل تسميه نعمة",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120 (OpenITI/Şâmile metni)",
-  "tefekkur": "Toprak taşır, yakınmaz.",
+  "tefekkur": "Çiğnenen yer, hepsinin altında sessizce yeşerir.",
   "konu": "sabır",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120",
   "yeni": true,
   "sira": 98,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 125,
   "soyleyen": "Fudayl b. Iyâz",
-  "soz": "Vefat ettiği hastalığında şöyle derdi: \"Seni sevmem hürmetine bana merhamet et; bana Senden daha sevgili hiçbir şey yok.\"",
+  "soz": "Seni sevmem hürmetine bana merhamet et; bana Senden daha sevgili hiçbir şey yok.",
   "arapca": "ارحمني بحبي إياك فليس شيء أحب إلي منك",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109 (OpenITI/Şâmile metni; son hastalığında, «في مرضه الذي مات فيه»)",
-  "tefekkur": "Elde sevgiden başka sermaye yok.",
+  "tefekkur": "Son günlerinde amellerini değil, sevgisini öne sürdü.",
   "konu": "dua",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 109",
   "yeni": true,
   "sira": 23,
   "denetim_notu": "Metinde 'son hastalığında söylerdi' bağlamı var; eklendi. Salih amelle (sevgiyle) tevessül; akideye aykırı değil.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "vefat ettiği hastalığında",
+  "kural_v2": true
  },
  {
   "no": 126,
@@ -1649,29 +1708,32 @@
   "soz": "Ümitle amel etmek, korkuyla amel etmekten üstündür; çünkü Allah'a en yakın kullar O'nu en çok sevenlerdir, sevgi de ümitle güçlenir.",
   "arapca": "العمل على الرجاء أعلى منه على الخوف لأن أقرب العباد إلى الله تعالى أحبهم له",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144 (OpenITI/Şâmile metni)",
-  "tefekkur": "Yakınlık, sevginin ölçüsünde.",
+  "tefekkur": "Kaçarak değil, özleyerek yaklaşmak.",
   "konu": "ümit",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144",
   "yeni": true,
   "sira": 25,
   "denetim_notu": "Gerekçenin son halkası (والحب يغلب بالرجاء) eksikti; eklendi. Gazâlî aynı bahiste korku/ümit tercihini kişinin hâline bağlar; kart genel hüküm gibi okunabilir ama Gazâlî'nin kendi cümlesi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 130,
-  "soyleyen": "İmam Kuşeyrî (Zümer 53 tefsiri)",
-  "soz": "\"Ey kendilerine yazık eden kullarım! Allah'ın rahmetinden ümit kesmeyin; Allah bütün günahları bağışlar.\" Âyetteki \"bütün\" vurgusuyla sanki şöyle buyrulmuştur: \"Bağışlarım, bırakmam; affederim, geriye bir şey koymam.\"",
+  "soyleyen": "İmam Kuşeyrî",
+  "soz": "Sanki şöyle buyrulmuştur: “Bağışlarım, bırakmam; affederim, geriye bir şey koymam.”",
   "arapca": "فكأنه قال: أغفر ولا أترك، وأعفو ولا أبقى",
   "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287 (OpenITI/Şâmile metni; Zümer 53 tefsiri)",
-  "tefekkur": "\"Bütün\" kelimesinin içi dolu.",
+  "tefekkur": "Tek bir kelime, ümitsizliğe yer bırakmıyor.",
   "konu": "rahmet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 3, s. 287",
   "yeni": true,
   "sira": 39,
   "denetim_notu": "Bu bir kişinin sözü ya da ilâhî söz değil; Kuşeyrî'nin «فكأنه قال» (sanki demiştir) diye yaptığı tefsir yorumu. Eski kart bunu Allah'ın sözü gibi gösterebiliyordu; âyet metni ayrıldı, yorum 'sanki' kipinde ve Kuşeyrî'ye ait olarak bırakıldı.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "Zümer Sûresi'ndeki “bütün günahları bağışlar” ifadesini açıklarken",
+  "kural_v2": true
  },
  {
   "no": 131,
@@ -1692,7 +1754,7 @@
  {
   "no": 132,
   "soyleyen": "İmam Kuşeyrî",
-  "soz": "\"Dua edenin duasına icabet ederim\" (Bakara 186) buyururken icabeti zühd sahibine ya da ibadet vaktine bağlamadı; \"dua edenin\" dedi: ne zaman, nasıl ve nerede dua ederse.",
+  "soz": "İcabeti zühd sahibine ya da ibadet vaktine bağlamadı; “dua edenin” dedi: ne zaman, nasıl ve nerede dua ederse.",
   "arapca": "لم يعد إجابة من كان باستحقاق زهد أو فى زمان عبادة بل قال دعوة الداعي متى دعانى وكيفما دعانى وحيثما دعانى",
   "kaynak": "Kuşeyrî, Letâifü'l-İşârât, c. 1, s. 156 (OpenITI/Şâmile metni; Bakara 186 tefsiri)",
   "tefekkur": "Şart koşulmamış bir davet.",
@@ -1702,7 +1764,9 @@
   "yeni": true,
   "sira": 48,
   "denetim_notu": "Öznesi (Allah) ve âyet kartta yoktu, cümle bağlamsız kalıyordu; âyet eklendi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "Bakara 186'daki “Dua edenin duasına icabet ederim” buyruğu için",
+  "kural_v2": true
  },
  {
   "no": 133,
@@ -1716,7 +1780,9 @@
   "kaynak_ekran": "Kuşeyrî, Letâifü'l-İşârât, c. 2, s. 176",
   "yeni": true,
   "sira": 900,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "kıtlıkta kendisine köle düşenleri Hz. Yûsuf'un azat etmesini anlatırken",
+  "kural_v2": true
  },
  {
   "no": 134,
@@ -1753,17 +1819,19 @@
  {
   "no": 136,
   "soyleyen": "Mevlânâ Celâleddîn-i Rûmî",
-  "soz": "Mesnevî'deki hikâyede, \"Allah\" deyip cevap alamadığını sanan adama rüyasında şöyle denir: \"Senin o 'Allah' deyişin bizim 'lebbeyk'imizdir; o yakarışın, derdin ve yanışın bizim ulağımızdır.\"",
+  "soz": "Senin o “Allah” deyişin bizim “lebbeyk”imizdir; o yakarışın, derdin ve yanışın bizim ulağımızdır.",
   "arapca": "آن الله تو لبیک ماست / و آن نیاز و درد و سوزت پیک ماست",
   "kaynak": "Mevlânâ, Mesnevî, Defter 3 (OpenITI PDL00048 metni, bölüm 7; Farsça asıl; Mesnevî'de 'Allah' deyip cevap alamadığını sanan adama gelen hitap)",
-  "tefekkur": "Çağırabilmek, cevabın kendisi.",
+  "tefekkur": "Cevap beklenen yerde değil, çağrının içindeymiş.",
   "konu": "dua",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
   "yeni": true,
   "sira": 4,
   "denetim_notu": "Beyit Mevlânâ'nın kendi sözü değil; hikâyede rüyada Hızır'ın aktardığı ilâhî hitap (گفت). 'Bizim' kipi bağlamsız Mevlânâ'nın ağzından okunuyordu; hikâye çerçevesi eklendi.",
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "Mesnevî'de, cevap alamadığını sanan duacıya rüyada gelen hitapta",
+  "kural_v2": true
  },
  {
   "no": 137,
@@ -1799,13 +1867,14 @@
   "soz": "Dert neredeyse deva oraya gider; alçak yer neredeyse su oraya akar.",
   "arapca": "هر کجا دردی دوا آنجا رود / هر کجا پستیست آب آنجا دود",
   "kaynak": "Mevlânâ, Mesnevî, Defter 2 (OpenITI PDL00048 metni, bölüm 40; Farsça asıl)",
-  "tefekkur": "Su, yükseğe çıkmıyor.",
+  "tefekkur": "Eğilen gönül, ikramın aktığı yer olur.",
   "konu": "rahmet",
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 2",
   "yeni": true,
   "sira": 900,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "no": 140,
@@ -1842,17 +1911,19 @@
  {
   "no": 142,
   "soyleyen": "İmam Birgivî",
-  "soz": "Kalp hastalıklarını kendinde bulmanın yolu: kusurunu haber verecek sadık bir dost seçmek ve düşmanlarının sözüne kulak vermek; çünkü onlar kusurlara bakar ve onları hatırlatır.",
+  "soz": "Kusurunu haber verecek sadık bir dost seçmek ve düşmanlarının sözüne kulak vermek; çünkü onlar kusurlara bakar ve onları hatırlatır.",
   "arapca": "واختيار من ينبهه على عيبه من أصدقاء الصدق، وتفحص قول أعدائه، فإنهم ينظرون إلى عيوبه ويذكرونه بها",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 81 (archive.org taraması, görüntü 82; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 81",
-  "tefekkur": "Beni en çok kim doğru görüyor?",
+  "tefekkur": "Kusuru en iyi, onu affetmeyen göz görür.",
   "konu": "nefis muhasebesi",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Çeviri bağlama göre düzeltildi (cümle kalp hastalıklarını kendinde bulma yolunu anlatır).",
-  "sira": 168
+  "sira": 168,
+  "baglam": "kalp hastalıklarını kendinde bulmanın yolunu anlatırken",
+  "kural_v2": true
  },
  {
   "no": 143,
@@ -1861,12 +1932,13 @@
   "arapca": "والنظر إلى الناس، فإنهم مرآة وتذكرة لكل طالب مستبصر",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 81 (archive.org taraması, görüntü 82; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 81",
-  "tefekkur": "Başkasında gördüğüm, bende de var mı?",
+  "tefekkur": "Kalabalık da bir ders kitabı; okuyabilene.",
   "konu": "nefis muhasebesi",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
-  "sira": 171
+  "sira": 171,
+  "kural_v2": true
  },
  {
   "no": 144,
@@ -1885,17 +1957,19 @@
  {
   "no": 145,
   "soyleyen": "İmam Birgivî",
-  "soz": "Bilmediğini bilmemek, tedaviyi pek kabul etmeyen müzmin bir hastalıktır; çünkü sahibi onu cehalet ve hastalık değil, ilim ve kemal sanır, bu yüzden gidermeye çalışmaz.",
-  "arapca": "مرض مزمن قلما يقبل العلاج، لأن صاحبه يعتقد أنه علم وكمال، لا جهل ومرض، فلا يطلب إزالته",
+  "soz": "Tedaviyi pek kabul etmeyen müzmin bir hastalıktır; çünkü sahibi onu cehalet ve hastalık değil, ilim ve kemal sanır.",
+  "arapca": "مرض مزمن قلما يقبل العلاج، لأن صاحبه يعتقد أنه علم وكمال، لا جهل ومرض",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 86 (archive.org taraması, görüntü 87; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 86",
-  "tefekkur": "En zor hastalık, hasta olduğunu bilmemek.",
+  "tefekkur": "Hasta olduğunu bilmeyen, ilaç da aramaz.",
   "konu": "cehalet",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Çeviri aslına yaklaştırıldı ('az kabul eden' ve 'cehalet ve hastalık değil' eklendi).",
-  "sira": 2
+  "sira": 2,
+  "baglam": "bilmediğini bilmemek için",
+  "kural_v2": true
  },
  {
   "no": 146,
@@ -1918,12 +1992,13 @@
   "arapca": "فالألم من الذم إنما يحصل لمن قصر نظره على الدنيا",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 89 (archive.org taraması, görüntü 90; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 89",
-  "tefekkur": "Canımı yakan söz mü, yoksa bakışım mı?",
+  "tefekkur": "Bakış ufka uzanınca, laf küçülür.",
   "konu": "kınanma",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
-  "sira": 176
+  "sira": 176,
+  "kural_v2": true
  },
  {
   "no": 148,
@@ -1932,13 +2007,15 @@
   "arapca": "نون الهوان من الهوى مسروقة ... فصريع كل هوى صريع هوان",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 94 (archive.org taraması, görüntü 95; OCR). Metinde 've enşedû' diye geçer; şair anılmıyor.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 94",
-  "tefekkur": "Heves ile zillet arasında bir harf var.",
+  "tefekkur": "Hevese uyan, kendini ayakta sanır.",
   "konu": "hevâ / nefis",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "İkinci mısra OCR'da harf bozukluğuyla okunuyor (فضصريم كل هوي صريع هون), kelimeler seçilebiliyor; çeviri sadeleştirildi.",
-  "sira": 177
+  "sira": 177,
+  "aciklama": "Beyit, Arapça iki kelimenin benzerliğine dayanır: heves anlamındaki \"hevâ\" kelimesine bir nûn harfi eklenince, zillet anlamındaki \"hevân\" çıkar. İmam Birgivî bu beyti Tarîkat-ı Muhammediyye'de, şairini anmadan nakleder. Yani şaire göre hevese yenik düşen, zillete de yenik düşmüş olur.",
+  "kural_v2": true
  },
  {
   "no": 149,
@@ -1976,13 +2053,14 @@
   "arapca": "ومهما أدركت النفس تفرقة بين أن يطلع على عبادته إنسان أو بهيمة ففيه شعبة من الرياء",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 104 (archive.org taraması, görüntü 105; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-câh ve'r-riyâ (OpenITI bs. s. 306); Birgivî adını anmadan aktarır.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 104",
-  "tefekkur": "Kimin gördüğü neden fark ediyor?",
+  "tefekkur": "Seyircinin kim olduğu önemliyse, niyet karışmıştır.",
   "konu": "riya",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: cümle İhyâ'da neredeyse aynen var (kütüphanede doğrulandı).",
-  "sira": 156
+  "sira": 156,
+  "kural_v2": true
  },
  {
   "no": 152,
@@ -2035,19 +2113,20 @@
   "arapca": "ما لك وللخلق، علموا أو لم يعلموا؟ إن الله تعالى عالم بحالك، فأي فائدة في علم غيره؟",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 129 (archive.org taraması, görüntü 130; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-câh ve'r-riyâ (Dâru'l-Minhâc bs.).",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 129",
-  "tefekkur": "Bilen biliyor.",
+  "tefekkur": "Başkalarının bilgisi, hâlime hiçbir şey eklemiyor.",
   "konu": "ihlâs",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": 161
+  "sira": 161,
+  "kural_v2": true
  },
  {
   "no": 156,
   "soyleyen": "İmam Birgivî",
-  "soz": "Riyanın sadece akla gelmesi ve tabiatın ona meyletmesi zarar vermez; yeter ki kul onu isteyerek kabul etmesin. Çünkü şeytanın dürtüsünü engellemek kulun elinde değildir.",
-  "arapca": "ومجرد خطور الرياء وميل الطبع إليه ... لا يضر إذا لم يكن منه قبول وركون بالاختيار، إذ ليس في وسع العبد منع الشيطان عن نزغاته",
+  "soz": "Riyanın sadece akla gelmesi ve tabiatın ona meyletmesi zarar vermez; yeter ki kul onu isteyerek kabul etmesin.",
+  "arapca": "ومجرد خطور الرياء وميل الطبع إليه ... لا يضر إذا لم يكن منه قبول وركون بالاختيار",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 130 (archive.org taraması, görüntü 131; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 130",
   "tefekkur": "Gelen düşünce değil, açılan kapı sorulur.",
@@ -2056,7 +2135,8 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Gerekçe cümlesi çeviriye eklendi.",
-  "sira": 30
+  "sira": 30,
+  "kural_v2": true
  },
  {
   "no": 157,
@@ -2065,12 +2145,13 @@
   "arapca": "كمال الصدق في أن يزول عن رؤية الخلق، فيستوي عنده ذامه ومادحه",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 123 (archive.org taraması, görüntü 124; OCR). Birgivî ardından 'bu pek azdır' der.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 123",
-  "tefekkur": "Övgü ve yergi aynı ağırlıkta olsaydı?",
+  "tefekkur": "Gözü halkta olmayanın terazisi şaşmaz.",
   "konu": "sıdk / ihlâs",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
-  "sira": 181
+  "sira": 181,
+  "kural_v2": true
  },
  {
   "no": 158,
@@ -2123,13 +2204,14 @@
   "arapca": "قليل العمل مع التمام خير من كثيره مع النقصان",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 116 (archive.org taraması, görüntü 117; OCR). Asıl söyleyen: Gazâlî, Minhâcü'l-Âbidîn (s. 93).",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 116",
-  "tefekkur": "Az ama tam.",
+  "tefekkur": "Sayı göz doldurur; terazi başka şeye bakar.",
   "konu": "amelde özen",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (Minhâc'ta aynen).",
-  "sira": 900
+  "sira": 900,
+  "kural_v2": true
  },
  {
   "no": 162,
@@ -2153,13 +2235,14 @@
   "arapca": "إن نظر إلى جاهل يقول: هذا عصى الله تعالى بجهل، وأنا عصيته بعلم، فهذا أعذر مني",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 142 (archive.org taraması, görüntü 143; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr ve'l-ucb (OpenITI bs. s. 364).",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 142",
-  "tefekkur": "Bilmek bir üstünlük mü, bir sorumluluk mu?",
+  "tefekkur": "Bilgi üstünlük vermiyor; yükü ağırlaştırıyor.",
   "konu": "kibir",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen); özne netleştirildi.",
-  "sira": 22
+  "sira": 22,
+  "kural_v2": true
  },
  {
   "no": 164,
@@ -2183,13 +2266,14 @@
   "arapca": "والكبر بهما ناشئ عن الجهل أيضا، لأنه تعزز بكمال غيره",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 144 (archive.org taraması, görüntü 145; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 361).",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 144",
-  "tefekkur": "Bana ait olan ne?",
+  "tefekkur": "Başkasının kazancıyla övünmek, ödünç elbiseyle gezmek.",
   "konu": "kibir / soy",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": 190
+  "sira": 190,
+  "kural_v2": true
  },
  {
   "no": 166,
@@ -2198,13 +2282,14 @@
   "arapca": "وأي افتخار في صفة يسبقك البهائم فيها؟ ثم إنها تزول بحمى يوم",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 145 (archive.org taraması, görüntü 146; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 362).",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 145",
-  "tefekkur": "Bir ateşli gece neleri götürür?",
+  "tefekkur": "Güce dayanan gurur, bir hastalığa bakar.",
   "konu": "kibir / kuvvet",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi.",
-  "sira": 193
+  "sira": 193,
+  "kural_v2": true
  },
  {
   "no": 167,
@@ -2213,13 +2298,14 @@
   "arapca": "وأف لشرف يأخذه السارق في لحظة",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 145 (archive.org taraması, görüntü 146; OCR). Asıl söyleyen: Gazâlî, İhyâ, Kitâbu zemmi'l-kibr (s. 362). Mal ve makamla büyüklenme bahsi.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 145",
-  "tefekkur": "Çalınabilen şey benim değerim olabilir mi?",
+  "tefekkur": "Çalınabilen bir şey, insanın değeri olamaz.",
   "konu": "kibir / mal",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": 166
+  "sira": 166,
+  "kural_v2": true
  },
  {
   "no": 168,
@@ -2271,13 +2357,14 @@
   "arapca": "دعا له بزيادة النعمة التي حسده فيها",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 158 (archive.org taraması, görüntü 159; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 158",
-  "tefekkur": "Kıskandığım nimet için dua edebilir miyim?",
+  "tefekkur": "Kalbin istemediği duayı dil başlatabilir.",
   "konu": "haset",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Arapça yalnız taramada okunabilen kısımla sınırlandı (cümlenin başı satır kaymasıyla bozuk).",
-  "sira": 158
+  "sira": 158,
+  "kural_v2": true
  },
  {
   "no": 172,
@@ -2342,13 +2429,14 @@
   "arapca": "فالفرح بمصيبة العدو مذموم جدا ... بل عليه أن يخاف أن يكون مكرا له",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 161 (archive.org taraması, görüntü 162; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 161",
-  "tefekkur": "Onun düştüğü yerde ben nasıl duruyorum?",
+  "tefekkur": "Başkasının düşüşüne sevinmek, kendi ayağını kaydırabilir.",
   "konu": "kin / şamâtet",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "'Korkar' → 'korkmalıdır' (metin: 'aleyhi en yehâfe'); 'mekr' imtihan diye yumuşatılmadan istidrac diye verildi.",
-  "sira": 189
+  "sira": 189,
+  "kural_v2": true
  },
  {
   "no": 177,
@@ -2362,7 +2450,10 @@
   "puan": 3,
   "yeni": true,
   "denetlendi": true,
-  "sira": 900
+  "sira": 900,
+  "cikar": true,
+  "denetim_notu": "kural_v2 (21.12.2026): slogan tipi; 'âhiretin tarlası' kalıbı yaygın ve bağlamsız tek cümle malı övüyor gibi okunuyor; bağlam kartın içine sığmıyor.",
+  "kural_v2": true
  },
  {
   "no": 178,
@@ -2371,13 +2462,14 @@
   "arapca": "وأقبح الطمع الطمع من الناس، وهو ذل ينشأ من الحرص والبطالة والجهل بحكمة الله تعالى في الحاجة إلى التعاون",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 112 (archive.org taraması, görüntü 113; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 112",
-  "tefekkur": "Beklenti kimden, ümit Kimden?",
+  "tefekkur": "İnsandan beklemek, ona borçlu kalmaktır.",
   "konu": "tamah",
   "puan": 3,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Kesilen 'yardımlaşma ihtiyacındaki hikmet' kaydı geri eklendi; anlam kesintiyle değişiyordu.",
-  "sira": 196
+  "sira": 196,
+  "kural_v2": true
  },
  {
   "no": 179,
@@ -2401,13 +2493,14 @@
   "arapca": "الحرية: أن لا يكون العبد تحت رق المخلوقات، ولا يجري عليه سلطان المكونات",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 216 (archive.org taraması, görüntü 217; OCR). Kuşeyrî, er-Risâle, bâbü'l-hürriyye ('kâle'l-üstâz', OpenITI bs. s. 371); Birgivî söyleyeni anmadan verir.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 216",
-  "tefekkur": "Beni kim, ne yönetiyor?",
+  "tefekkur": "Eşyaya sahip olmak kolay; esir olmamak zor.",
   "konu": "hürriyet",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: Kuşeyrî'nin kendi tarifi (Risâle'de doğrulandı).",
-  "sira": 14
+  "sira": 14,
+  "kural_v2": true
  },
  {
   "no": 181,
@@ -2427,16 +2520,18 @@
  {
   "no": 182,
   "soyleyen": "İmam Ebû Hanîfe",
-  "soz": "Ebû Hanîfe, Ebû Yûsuf'a: \"Zihnin ağırdı; seni o hâlden devamlılığın çıkardı.\"",
+  "soz": "Zihnin ağırdı; seni o hâlden devamlılığın çıkardı.",
   "arapca": "كنت بليدا، أخرجتك مواظبتك",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 227 (archive.org taraması, görüntü 228; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 227",
-  "tefekkur": "Yetenek değil, devam.",
+  "tefekkur": "Yavaş anlayan, bırakmazsa hızlıyı geçebilir.",
   "konu": "sebat / ilim",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 900
+  "sira": 900,
+  "baglam": "Ebû Yûsuf'a",
+  "kural_v2": true
  },
  {
   "no": 183,
@@ -2445,12 +2540,13 @@
   "arapca": "وعلامة الإخلاص استواء الخلوة والخلطة",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 226 (archive.org taraması, görüntü 227; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 226",
-  "tefekkur": "Kapı kapanınca ben kimim?",
+  "tefekkur": "Kapı kapanınca değişmeyen hâl, sahici hâldir.",
   "konu": "ihlâs",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 58
+  "sira": 58,
+  "kural_v2": true
  },
  {
   "no": 184,
@@ -2459,13 +2555,14 @@
   "arapca": "الأدب: حفظ الحد بين الغلو والجفاء",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 229 (archive.org taraması, görüntü 230; OCR). Herevî, Menâzilü's-Sâirîn, bâbü'l-edeb (s. 67); Birgivî söyleyeni anmadan verir.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 229",
-  "tefekkur": "Edep bir denge işidir.",
+  "tefekkur": "Fazla samimiyet de soğukluk kadar yorar.",
   "konu": "edep",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: tarif Menâzilü's-Sâirîn'de aynen (kütüphanede doğrulandı).",
-  "sira": 182
+  "sira": 182,
+  "kural_v2": true
  },
  {
   "no": 185,
@@ -2474,13 +2571,14 @@
   "arapca": "الشفقة: صرف الهمة إلى إزالة المكروه عن الناس",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 235 (archive.org taraması, görüntü 236; OCR). Birgivî bu tarifleri 'öncekilerin yolu' diyerek ahlâk kitaplarından aktarır (görüntü 232).",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 235",
-  "tefekkur": "Şefkat bir duygu değil, bir yöneliş.",
+  "tefekkur": "His kalırsa eksik; el uzanırsa tamam.",
   "konu": "şefkat",
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: Birgivî'nin kendi tarifi değil, nakil.",
-  "sira": 183
+  "sira": 183,
+  "kural_v2": true
  },
  {
   "no": 186,
@@ -2504,18 +2602,19 @@
   "arapca": "ما ظهر من أعمالي لا أعده شيئا",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 236 (archive.org taraması, görüntü 237; OCR). Metinde 'Râbia'dan hikâye edildiğine göre'.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 236",
-  "tefekkur": "Görünen mi, saklı kalan mı?",
+  "tefekkur": "Râbia'nın hesabı, gizli kalanlarla tutuluyor.",
   "konu": "ihlâs",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 153
+  "sira": 153,
+  "kural_v2": true
  },
  {
   "no": 188,
   "soyleyen": "Bâyezîd-i Bistâmî",
-  "soz": "Otuz yıl ibadetle uğraştım. Bir ses bana dedi ki: Ey Ebû Yezîd! O'nun hazineleri ibadetle dolu; O'na ulaşmak istersen boynu bükük ve kendini hiç sayarak gel.",
-  "arapca": "كابدت العبادة ثلاثين سنة، فرأيت قائلا يقول لي: يا أبا يزيد، خزائنه مملوءة من العبادات، إذا أردت الوصول إليه فعليك بالذل والاحتقار",
+  "soz": "Bir ses bana şöyle dedi: Ey Ebû Yezîd! O'nun hazineleri ibadetle dolu; O'na ulaşmak istersen boynu bükük ve kendini hiç sayarak gel.",
+  "arapca": "فرأيت قائلا يقول لي: يا أبا يزيد، خزائنه مملوءة من العبادات، إذا أردت الوصول إليه فعليك بالذل والاحتقار",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 236 (archive.org taraması, görüntü 237; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 236",
   "tefekkur": "O'nda olmayan tek şey: muhtaçlık.",
@@ -2524,27 +2623,30 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "'ez-zül ve'l-ihtikâr' aslına yakın verildi ('alçak gönüllülük' yumuşatmasıydı).",
-  "sira": 164
+  "sira": 164,
+  "baglam": "otuz yıl ibadetle uğraştıktan sonra",
+  "kural_v2": true
  },
  {
   "no": 189,
   "soyleyen": "Bir hakîm",
-  "soz": "Bir hakîme soruldu: \"Çirkin olan doğru hangisidir?\" Dedi ki: \"Kişinin kendini övmesi.\"",
+  "soz": "Çirkin olan doğru, kişinin kendini övmesidir.",
   "arapca": "قيل لحكيم: ما الصدق القبيح؟ قال: ثناء المرء على نفسه",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 311 (archive.org taraması, görüntü 312; OCR). Birgivî istisnayı sayar: nimeti anmak, hakkını almak ya da ilim alınsın diye hâlini bildirmek bunun dışındadır.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 311",
-  "tefekkur": "Doğru ama yakışmayan söz.",
+  "tefekkur": "Doğru olması, söylenmesini güzel yapmıyor.",
   "konu": "kendini övmek",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 167
+  "sira": 167,
+  "kural_v2": true
  },
  {
   "no": 190,
   "soyleyen": "İmam Muhammed eş-Şeybânî",
-  "soz": "İmam Muhammed'e \"Zühde dair bir kitap yazsan?\" denildi; \"Alışveriş kitabını yazdım\" dedi.",
-  "arapca": "قيل لمحمد رحمه الله: لم لا تصنف كتابا في الزهد؟ قال: صنفت كتاب البيوع",
+  "soz": "Alışveriş kitabını yazdım.",
+  "arapca": "صنفت كتاب البيوع",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 317 (archive.org taraması, görüntü 318; OCR). Birgivî açıklar: zühd ve takva, alışverişte bâtıl ve fâsitten sakınmadan elde edilmez.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 317",
   "tefekkur": "Zühd, çarşıda belli olur.",
@@ -2552,7 +2654,10 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 26
+  "sira": 26,
+  "baglam": "zühde dair bir kitap yazmasını isteyenlere",
+  "aciklama": "Söz, İmam Birgivî'nin Tarîkat-ı Muhammediyye'sinde geçer. Kendisinden zühde dair bir kitap istenen İmam Muhammed, alım satım hükümlerini yazdığı eserini gösterir. Birgivî bunu şöyle açıklar: Zühd ve takva, alışverişte geçersiz ve bozuk akitlerden sakınmadan elde edilmez. Yani zühd, kazancın helal olmasıyla başlar.",
+  "kural_v2": true
  },
  {
   "no": 191,
@@ -2604,13 +2709,14 @@
   "arapca": "من علامات المحب لله تعالى متابعة حبيب الله محمد صلى الله عليه وسلم في أخلاقه وأفعاله وأوامره وسننه",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 30 (archive.org taraması, görüntü 31; OCR). Kuşeyrî Risâlesi'nden nakil.",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 30",
-  "tefekkur": "Sevgi, benzemeye çalışmaktır.",
+  "tefekkur": "Sevgi iddiası, adımların izinde sınanır.",
   "konu": "muhabbet / sünnet",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Taramada kelime sırası kaymış ama bütün kelimeler okunuyor; tamamlama yok.",
-  "sira": 172
+  "sira": 172,
+  "kural_v2": true
  },
  {
   "no": 195,
@@ -2661,12 +2767,13 @@
   "arapca": "المقصود الأصلي من العبادة تطهير القلب من الأخلاق الذميمة، وتحليته بالأخلاق المحمودة",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 410 (archive.org taraması, görüntü 411; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 410",
-  "tefekkur": "İbadetim huyuma ne kattı?",
+  "tefekkur": "Secde sayısı artıp öfke azalmıyorsa, eksik var.",
   "konu": "ibadetin gayesi",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 163
+  "sira": 163,
+  "kural_v2": true
  },
  {
   "no": 199,
@@ -2675,12 +2782,13 @@
   "arapca": "فالورع والتقوى في زماننا في حفظ القلب واللسان وسائر الأعضاء، والتحرز عن الظلم وإيذاء الغير بغير حق",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 419 (archive.org taraması, görüntü 420; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 419",
-  "tefekkur": "Vera, önce kimseyi incitmemek.",
+  "tefekkur": "Zararı dokunmayan, sakınanların arasındadır.",
   "konu": "vera / takva",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 165
+  "sira": 165,
+  "kural_v2": true
  },
  {
   "no": 200,
@@ -2732,13 +2840,14 @@
   "arapca": "دوست نزديكتر از من بمنست ... وين عجبتر كه من از وى دورم",
   "kaynak": "İsmâil Hakkı Bursevî, Rûhu'l-Beyân, c. 1, s. 33 (OpenITI/Şâmile metni; Bakara 3 tefsiri; Farsça beyit, metinde 'kâle'ş-Şeyh Sa'dî'. Aynı beyit c. 1, s. 296'da da geçer)",
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 1, s. 33",
-  "tefekkur": "Uzaklık hangi tarafta?",
+  "tefekkur": "Mesafeyi açan, yaklaşan taraf değil.",
   "konu": "muhabbet / yakınlık",
   "puan": 5,
   "no": 203,
   "yeni": true,
   "denetlendi": true,
-  "sira": -97
+  "sira": -97,
+  "kural_v2": true
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -2761,13 +2870,14 @@
   "arapca": "للعلم طغيان وهو التفاخر به وللمال طغيان وهو البخل وللعمل والعبادة طغيان وهو الرياء والسمعة وللنفس طغيان وهو اتباع شهواتها",
   "kaynak": "İsmâil Hakkı Bursevî, Rûhu'l-Beyân, c. 6, s. 98 (OpenITI/Şâmile metni; Mü'minûn 75 tefsiri; metinde 'kâle'l-Vâsıtî')",
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 6, s. 98",
-  "tefekkur": "Her nimetin kendine göre bir taşkınlığı var.",
+  "tefekkur": "Dördünde de nimet aynı kalıyor; bozulan, sahibinin ölçüsü.",
   "konu": "nefs / ahlak",
   "puan": 5,
   "no": 205,
   "yeni": true,
   "denetlendi": true,
-  "sira": -92
+  "sira": -92,
+  "kural_v2": true
  },
  {
   "soyleyen": "Bir ârif",
@@ -2790,13 +2900,14 @@
   "arapca": "آيست من نفع نفسي لنفسي، فكيف لا آيس من نفع غيري لها، ورجوت الله لغيري فكيف لا أرجوه لنفسي؟",
   "kaynak": "İbn Acîbe, el-Bahrü'l-Medîd, c. 3, s. 17 (OpenITI/Şâmile metni; Ra'd 16 tefsirinin işaret kısmı)",
   "kaynak_ekran": "İbn Acîbe, el-Bahrü'l-Medîd, c. 3, s. 17",
-  "tefekkur": "Başkası için umduğum rahmeti kendime çok görmem.",
+  "tefekkur": "Ümidin cömertliği, önce sahibine uğramalı.",
   "konu": "ümit / tevekkül",
   "puan": 5,
   "no": 207,
   "yeni": true,
   "denetlendi": true,
-  "sira": -94
+  "sira": -94,
+  "kural_v2": true
  },
  {
   "soyleyen": "Sehl b. Abdullah et-Tüsterî",
@@ -2862,12 +2973,13 @@
   "arapca": "من أحب الظهور فهو عبد الظهور، ومن أحب الخفاء فهو عبد الخفاء، ومن أحب الله فلا عليه أخفاه أو أظهره",
   "kaynak": "İbn Acîbe, el-Bahrü'l-Medîd, c. 7, s. 322 (OpenITI/Şâmile metni; İnşirâh 4 tefsiri; metinde 'eş-Şeyh el-Mürsî'. Yakın lafızla c. 1, s. 305'te de geçer)",
   "kaynak_ekran": "İbn Acîbe, el-Bahrü'l-Medîd, c. 7, s. 322",
-  "tefekkur": "Gizlenmek de bir gösteriş olabilir.",
+  "tefekkur": "Gizlenme merakı da bir ayna merakıdır.",
   "konu": "ihlâs",
   "puan": 5,
   "no": 212,
   "yeni": true,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "soyleyen": "Ebû Bekir el-Vâsıtî",
@@ -2875,12 +2987,13 @@
   "arapca": "من المحال ان يعرفه العبد ثم لا يحبه ومن المحال ان يحبه ثم لا يذكره ومن المحال ان يذكره ثم لا يجد حلاوة ذكره ومن المحال ان يجد حلاوة ذكره ثم يشتغل بغيره",
   "kaynak": "İsmâil Hakkı Bursevî, Rûhu'l-Beyân, c. 1, s. 101 (OpenITI/Şâmile metni; Bakara 31-32 tefsiri; metinde 'kâle Ebû Bekir el-Vâsıtî')",
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 1, s. 101",
-  "tefekkur": "Tanımak sevmeye, sevmek anmaya çıkar.",
+  "tefekkur": "Basamaklardan biri eksikse, öncekinden şüphe etmeli.",
   "konu": "muhabbet / zikir",
   "puan": 5,
   "no": 213,
   "yeni": true,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "soyleyen": "Hâtim el-Esam",
@@ -2888,12 +3001,13 @@
   "arapca": "ما من صباح الا ويقول الشيطان لى ما تأكل وما تلبس واين تسكن فاقول له آكل الموت والبس الكفن واسكن القبر",
   "kaynak": "İsmâil Hakkı Bursevî, Rûhu'l-Beyân, c. 7, s. 154 (OpenITI/Şâmile metni; Ahzâb 16 tefsiri)",
   "kaynak_ekran": "Bursevî, Rûhu'l-Beyân, c. 7, s. 154",
-  "tefekkur": "Son durak belliyse telaş neye?",
+  "tefekkur": "Cevabı hazır olana vesvese tutunacak yer bulamıyor.",
   "konu": "ölümü anma / dünya kaygısı",
   "puan": 4,
   "no": 214,
   "yeni": true,
-  "denetlendi": true
+  "denetlendi": true,
+  "kural_v2": true
  },
  {
   "soyleyen": "Ebû Bekir el-Verrâk",
@@ -2906,22 +3020,26 @@
   "puan": 4,
   "no": 215,
   "yeni": true,
-  "denetlendi": true
+  "denetlendi": true,
+  "baglam": "Rahmân Sûresi'nde anılan cennetler için",
+  "kural_v2": true
  },
  {
   "soyleyen": "Yûnus b. Ubeyd",
-  "soz": "Arafat'tan dönerken, hacılar için dedi ki: \"Ben aralarında olmasaydım, onlara rahmet indiğinden şüphe etmezdim. Benim yüzümden mahrum kalmalarından korkuyorum.\"",
+  "soz": "Ben aralarında olmasaydım, onlara rahmet indiğinden şüphe etmezdim. Benim yüzümden mahrum kalmalarından korkuyorum.",
   "arapca": "لم أشك في الرحمة لولا أني كنت معهم إني أخشى أنهم حرموا بسببي",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 342 (Kitâbu Zemmi'l-Kibr ve'l-Ucb, Beyânu fazîleti't-tevâzu')",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 342",
-  "tefekkur": "Kalabalıkta kusuru önce kendinde arayan göz.",
+  "tefekkur": "Binlerce kişinin içinde şüphelendiği tek kişi kendisiydi.",
   "konu": "tevazu",
   "puan": 9,
   "no": 216,
   "yeni": true,
   "denetlendi": true,
   "sira": -100,
-  "denetim_notu": "Metin s. 342'de birebir. Çeviri: 'onlar'ın Arafat'taki hacılar olduğu açık edildi."
+  "denetim_notu": "Metin s. 342'de birebir. Çeviri: 'onlar'ın Arafat'taki hacılar olduğu açık edildi.",
+  "baglam": "Arafat'tan dönerken hacılar için",
+  "kural_v2": true
  },
  {
   "soyleyen": "Mâlik b. Dînâr",
@@ -2935,11 +3053,12 @@
   "no": 217,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru."
+  "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
-  "soz": "Kul, yaratılmışlar içinde kendinden kötüsü bulunduğunu sandıkça mütekebbirdir. \"Peki ne zaman mütevazı olur?\" dediler. \"Kendinde hiçbir makam, hiçbir hâl görmediğinde.\"",
+  "soz": "Kul, yaratılmışlar içinde kendinden kötüsü bulunduğunu sandıkça mütekebbirdir; kendinde hiçbir makam, hiçbir hâl görmediğinde mütevazı olur.",
   "arapca": "ما دام العبد يظن أن في الخلق من هو شر منه فهو متكبر فقيل له فمتى يكون متواضعا قال إذا لم ير لنفسه مقاما ولا حالا",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 343 (Kitâbu Zemmi'l-Kibr ve'l-Ucb, Beyânu fazîleti't-tevâzu')",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 343",
@@ -2949,7 +3068,8 @@
   "no": 218,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 343'te birebir. Son cümle Türkçede belirsizdi ('ne makam ne hâl gördüğünde'), açık yazıldı."
+  "denetim_notu": "Metin s. 343'te birebir. Son cümle Türkçede belirsizdi ('ne makam ne hâl gördüğünde'), açık yazıldı.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Mutarrif b. Abdullah",
@@ -2982,88 +3102,98 @@
  },
  {
   "soyleyen": "İmam Gazâlî",
-  "soz": "Amelinde ihlâslı olup riyadan hoşlanmayan nice kul vardır; ama insanlar ibadetini görünce sevinir. Bu sevinç gizli riyanın alametidir: riya kalpte, taşta saklı ateş gibi gizliydi; insanların görmesi onu sevinç olarak dışarı vurdu.",
+  "soz": "Riya kalpte, taşta saklı ateş gibi gizliydi; insanların görmesi onu sevinç olarak dışarı vurdu.",
   "arapca": "فلقد كان الرياء مستكنا في القلب استكنان النار في الحجر فأظهر عنه اطلاع الخلق أثر الفرح والسرور",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 305-306 (Kitâbu Zemmi'l-Câh ve'r-Riyâ, Beyânu'r-riyâi'l-hafî; övülen sevinç ayrımı s. 306)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 305-306",
-  "tefekkur": "Gazâlî hemen ardından ayırır: Allah'ın güzeli gösterip çirkini örtmesine sevinmek kınanmaz; kınanan, insanların övgüsüne sevinmektir.",
+  "tefekkur": "Kıvılcım, çakmak taşı vurulunca belli olur.",
   "konu": "gizli riya",
-  "puan": 9,
+  "puan": 10,
   "no": 221,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 305'te. Söz kartta tek başına 'insanların görmesine her sevinç riyadır' vesvesesi doğurabilirdi; Gazâlî s. 306'da her sevincin kınanmadığını açıkça ayırır — tefekkür bu ayrıma çevrildi, söz bağlamıyla (ihlâslı kul) tamamlandı."
+  "denetim_notu": "Metin s. 305'te. Söz kartta tek başına 'insanların görmesine her sevinç riyadır' vesvesesi doğurabilirdi; Gazâlî s. 306'da her sevincin kınanmadığını açıkça ayırır — tefekkür bu ayrıma çevrildi, söz bağlamıyla (ihlâslı kul) tamamlandı.",
+  "baglam": "riyadan hoşlanmadığı hâlde ibadeti görülünce sevinen kul için",
+  "aciklama": "Gazâlî bu sözü İhyâ'nın riya bölümünde, ihlâslı kulun bile fark etmediği gizli riyayı anlatırken söyler. Hemen ardından bir ayrım yapar: Allah'ın güzel ameli gösterip çirkini örtmesine sevinmek kınanmaz. Kınanan, insanların övgüsüne sevinmektir. Yani mesele sevinmek değil, neye sevindiğimizdir.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Bişr-i Hâfî",
-  "soz": "Mal ticaretin kirinden ve şüpheli yollardan toplanınca nefis onunla bir hevesini gidermek ister ve bunu salih amel kılığında gösterir. Oysa Allah yalnız takva sahiplerinin amelini kabul edeceğini bildirmiştir.",
-  "arapca": "المال إذا جمع من وسخ التجارات والشبهات اقتضت النفس أن تقضي به وطرا فأظهرت الأعمال الصالحات وقد آلى الله على نفسه أن لا يقبل إلا عمل المتقين",
+  "soz": "Mal ticaretin kirinden ve şüpheli yollardan toplanınca nefis onunla bir hevesini gidermek ister ve bunu salih amel kılığında gösterir.",
+  "arapca": "المال إذا جمع من وسخ التجارات والشبهات اقتضت النفس أن تقضي به وطرا فأظهرت الأعمال الصالحات",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 409 (Kitâbu Zemmi'l-Gurûr, Beyânu asnâfi'l-mağterrîn)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 409",
-  "tefekkur": "Nefis, hevesine bazen ihram giydirir.",
+  "tefekkur": "Kirli kazanç, sevaba boyanınca temizlenmiş olmuyor.",
   "konu": "gurur",
   "puan": 8,
   "no": 222,
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Metin s. 409'da; Bişr-i Hâfî'nin hacca tekrar gitmek isteyen adama cevabı. Bağlamsız 'ticaretin kiri' ticareti kınıyor gibi okunuyordu; bağlam ve devamı (takva şartı) eklendi.",
-  "baglam": "malını ihtiyaç sahiplerine vermek yerine yeniden hacca gitmek isteyen birine"
+  "baglam": "malını muhtaçlara vermeyip yeniden hacca gitmek isteyen birine",
+  "kural_v2": true
  },
  {
   "soyleyen": "Seleften biri",
-  "soz": "Lanet, yüzde bir karalık ya da maldaki bir eksilme değildir; lanet, bir günahtan çıkıp onun benzerine ya da daha kötüsüne düşmendir. (Gazâlî: Doğru söylemiş; çünkü lanet uzaklaştırılmaktır. Hayra muvaffak kılınmayıp şerri kolaylaştırılan, uzaklaştırılmış demektir.)",
-  "arapca": "ليست اللعنة سوادا في الوجه ونقصا في المال إنما اللعنة أن لا تخرج من ذنب إلا وقعت في مثله أو شر منه وهو كما قال لأن اللعنة هي الطرد والإبعاد فإذا لم يوفق للخير ويسر له الشر فقد أبعد",
+  "soz": "Lanet, yüzde bir karalık ya da maldaki bir eksilme değildir; lanet, bir günahtan çıkıp onun benzerine ya da daha kötüsüne düşmendir.",
+  "arapca": "ليست اللعنة سوادا في الوجه ونقصا في المال إنما اللعنة أن لا تخرج من ذنب إلا وقعت في مثله أو شر منه",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 53 (Kitâbu't-Tevbe, devâü't-tevbe)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 53",
-  "tefekkur": "Asıl ceza sonraki günahın kolaylaşması; tevbenin geciktirilmemesi bu yüzden.",
+  "tefekkur": "Tevbeyi ertelemenin bedeli, bir sonraki düşüşün kolaylaşması.",
   "konu": "tevbe",
-  "puan": 9,
+  "puan": 8,
   "no": 223,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 53'te; 'ba'zu's-selef' doğru. Bağlamsız 'yine düştüm, lanetliyim' ümitsizliği doğurabilirdi; Gazâlî'nin aynı yerdeki şerhi (lanet = uzaklaştırılma, tevfikten mahrumiyet) eklendi, tefekkür tevbeye bağlandı (Tevbe kitabının bağlamı)."
+  "denetim_notu": "Metin c. 4 s. 53'te; 'ba'zu's-selef' doğru. Bağlamsız 'yine düştüm, lanetliyim' ümitsizliği doğurabilirdi; Gazâlî'nin aynı yerdeki şerhi (lanet = uzaklaştırılma, tevfikten mahrumiyet) eklendi, tefekkür tevbeye bağlandı (Tevbe kitabının bağlamı).",
+  "aciklama": "Gazâlî bu sözü İhyâ'nın Tevbe bölümünde aktarır ve doğrular: Lanet, Allah'tan uzaklaştırılmaktır. Hayra muvaffak kılınmayıp kötülüğü kolaylaştırılan kişi, uzaklaştırılmış demektir. Ardından her günahın başka bir günaha çağırdığını söyler. Yani asıl ceza, günahtan sonra gelen günahtır.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Ebû Süleyman ed-Dârânî",
-  "soz": "Akıllı kişi kalan ömründe, geçmiş ömrünün taatsiz heba olmasından başka bir şeye ağlamasa bile, bu onu ölünceye dek hüzünlendirmeye yeterdi. Ya kalan ömrünü geçmişteki cehaletiyle karşılayan?",
-  "arapca": "لو لم يبك العاقل فيما بقي من عمره إلا على تفويت ما مضى منه في غير الطاعة لكان خليقا أن يحزنه ذلك إلى الممات فكيف من يستقبل ما بقي من عمره بمثل ما مضى من جهله",
+  "soz": "Akıllı kişi kalan ömründe, geçmiş ömrünün taatsiz heba olmasından başka bir şeye ağlamasa bile, bu onu ölünceye dek hüzünlendirmeye yeterdi.",
+  "arapca": "لو لم يبك العاقل فيما بقي من عمره إلا على تفويت ما مضى منه في غير الطاعة لكان خليقا أن يحزنه ذلك إلى الممات",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 11 (Kitâbu't-Tevbe)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 11",
-  "tefekkur": "Gazâlî'nin şerhiyle: her nefes, yerine yenisi konamayan bir cevher.",
+  "tefekkur": "Geçen günlerin yası, kalanların kıymetini gösterir.",
   "konu": "ömür",
   "puan": 9,
   "no": 224,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı."
+  "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Seleften biri",
-  "soz": "Şehâdet evin dış kapısında, İslâm üzere ölüm odanın kapısında olsa, İslâm üzere ölümü seçerdim; çünkü oda kapısından dış kapıya varıncaya dek kalbime ne arız olacağını bilmiyorum.",
+  "soz": "Şehâdet evin dış kapısında, İslâm üzere ölüm oda kapısında olsa, İslâm üzere ölümü seçerdim; çünkü iki kapı arasında kalbime ne geleceğini bilmiyorum.",
   "arapca": "لو كانت الشهادة على باب الدار والموت على الإسلام عند باب الحجرة لاخترت الموت على الإسلام لأني لا أدري ما يعرض لقلبي بين باب الحجرة وباب الدار",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 172 (Kitâbu'l-Havf ve'r-Recâ)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 172",
   "tefekkur": "Güven amelde değil, kalpleri çevirendedir.",
   "konu": "hüsn-i hâtime",
-  "puan": 9,
+  "puan": 8,
   "no": 225,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 172'de ('ba'zuhum'). Şehâdeti küçümseme değil sû-i hâtime korkusu; 'avlu/oda' imgesi netleştirildi. Ümitsizlik riskine karşı tefekkür kalbi çevirene (Allah'a) yönlendirildi; aynı sayfada Sufyân'a 'aleyke bi'r-recâ' denmesi bu dengeyi destekler."
+  "denetim_notu": "Metin c. 4 s. 172'de ('ba'zuhum'). Şehâdeti küçümseme değil sû-i hâtime korkusu; 'avlu/oda' imgesi netleştirildi. Ümitsizlik riskine karşı tefekkür kalbi çevirene (Allah'a) yönlendirildi; aynı sayfada Sufyân'a 'aleyke bi'r-recâ' denmesi bu dengeyi destekler.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Bir ârif",
-  "soz": "Biri bir ârife \"Kendimde nifaktan korkuyorum\" dedi. Ârif: \"Münafık olsaydın nifaktan korkmazdın.\"",
-  "arapca": "إني أخاف على نفسي النفاق فقال لو كنت منافقا لما خفت النفاق",
+  "soz": "Münafık olsaydın nifaktan korkmazdın.",
+  "arapca": "لو كنت منافقا لما خفت النفاق",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 173 (Kitâbu'l-Havf ve'r-Recâ)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 173",
-  "tefekkur": "Aynı sayfada Gazâlî'nin aktardığı söz: nifaktan emin olan, münafıktır.",
+  "tefekkur": "Korkunun kendisi, korkulan şeyin olmadığına işaret.",
   "konu": "havf",
-  "puan": 8,
+  "puan": 7,
   "no": 226,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 173'te birebir. Tefekkür, aynı satırdaki 'من أمن النفاق فهو منافق' sözüne bağlandı (önceki genel ifade yerine)."
+  "denetim_notu": "Metin c. 4 s. 173'te birebir. Tefekkür, aynı satırdaki 'من أمن النفاق فهو منافق' sözüne bağlandı (önceki genel ifade yerine).",
+  "baglam": "kendinde nifaktan korktuğunu söyleyen birine",
+  "kural_v2": true
  },
  {
   "soyleyen": "Fudayl b. Iyâz",
@@ -3071,28 +3201,32 @@
   "arapca": "إذا قيل لك أتحب الله تعالى فاسكت فإنك إن قلت لا كفرت وإن قلت نعم فليس وصفك وصف المحبين فاحذر المقت",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 332 (Kitâbu'l-Mahabbe, alâmâtü'l-mahabbe)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 332",
-  "tefekkur": "Gazâlî hemen öncesinde der ki: günah sevgiyi değil, sevginin kemalini giderir; tehlike iddiadadır.",
+  "tefekkur": "Sevgi dille ilan edilmez, hâlle şahitlenir.",
   "konu": "muhabbet",
   "puan": 9,
   "no": 227,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 332'de birebir. Tek başına 'Allah'ı sevdiğini söyleme / sevmiyorsun' gibi okunabilirdi; Gazâlî hemen öncesinde günahkâr sahabî için 'Allah'ı ve Resûlünü seviyor' hadisini getirip günahın sevginin kemalini giderdiğini söyler. Tehlikenin iddiada olduğu söze ve tefekküre işlendi."
+  "denetim_notu": "Metin c. 4 s. 332'de birebir. Tek başına 'Allah'ı sevdiğini söyleme / sevmiyorsun' gibi okunabilirdi; Gazâlî hemen öncesinde günahkâr sahabî için 'Allah'ı ve Resûlünü seviyor' hadisini getirip günahın sevginin kemalini giderdiğini söyler. Tehlikenin iddiada olduğu söze ve tefekküre işlendi.",
+  "aciklama": "Gazâlî bu sözü İhyâ'nın Muhabbet bölümünde, sevginin alametlerini anlatırken aktarır. Hemen öncesinde, günah işlemiş bir sahabî için \"Allah'ı ve Resûlünü seviyor\" buyrulduğunu hatırlatır: Günah sevgiyi değil, sevginin kemalini giderir. Yani Fudayl sevgiyi yasaklamıyor; tehlike, hâlin taşımadığı iddiadadır.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Râbia el-Adeviyye",
-  "soz": "Süfyân es-Sevrî onun yanında \"Allah'ım, benden razı ol\" dedi. Râbia: \"Sen O'ndan razı değilken O'ndan rıza istemeye utanmıyor musun?\" Süfyân: \"Estağfirullah\" dedi.",
-  "arapca": "اللهم ارض عني فقالت أما تستحي من الله أن تسأله الرضا وأنت عنه غير راض فقال أستغفر الله",
+  "soz": "Sen O'ndan razı değilken O'ndan rıza istemeye utanmıyor musun?",
+  "arapca": "أما تستحي من الله أن تسأله الرضا وأنت عنه غير راض",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 346 (Kitâbu'l-Mahabbe, Beyânu fazîleti'r-rızâ)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 346",
-  "tefekkur": "Rıza, önce benden istenen bir şey.",
+  "tefekkur": "Süfyân'ın cevabı tek kelimeydi: Estağfirullah.",
   "konu": "rıza",
   "puan": 9,
   "no": 228,
   "yeni": true,
   "denetlendi": true,
   "sira": -96,
-  "denetim_notu": "Metin c. 4 s. 346'da birebir; Süfyân = es-Sevrî (metinde الثوري). Süfyân'ın 'Estağfirullah' cevabı eklendi. Râbia-Sevrî karşılaşmasının tarihî sıhhati tartışmalıdır; kaynak İhyâ rivayeti olarak verilir."
+  "denetim_notu": "Metin c. 4 s. 346'da birebir; Süfyân = es-Sevrî (metinde الثوري). Süfyân'ın 'Estağfirullah' cevabı eklendi. Râbia-Sevrî karşılaşmasının tarihî sıhhati tartışmalıdır; kaynak İhyâ rivayeti olarak verilir.",
+  "baglam": "yanında “Allah'ım, benden razı ol” diyen Süfyân es-Sevrî'ye",
+  "kural_v2": true
  },
  {
   "soyleyen": "Hasan-ı Basrî",
@@ -3102,24 +3236,188 @@
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 455",
   "tefekkur": "Önüme koyduğum, neyi unuttuğumu söylüyor.",
   "konu": "uzun emel",
-  "puan": 9,
+  "puan": 10,
   "no": 229,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 455'te birebir; Hasan-ı Basrî. Çeviri ve tefekkür uygun."
+  "denetim_notu": "Metin c. 4 s. 455'te birebir; Hasan-ı Basrî. Çeviri ve tefekkür uygun.",
+  "kural_v2": true
  },
  {
   "soyleyen": "Cüneyd-i Bağdâdî",
-  "soz": "\"Gözümü haramdan sakınmak için neden yardım alayım?\" diye sordular. \"Sana Bakan'ın (Allah'ın) bakışının, senin baktığın şeye bakışından önce olduğunu bilmekten.\"",
-  "arapca": "بم أستعين على غض البصر فقال بعلمك أن نظر الناظر إليك أسبق من نظرك إلى المنظور إليه",
+  "soz": "Allah'ın sana bakışının, senin baktığın şeye bakışından önce olduğunu bilmekle.",
+  "arapca": "بعلمك أن نظر الناظر إليك أسبق من نظرك إلى المنظور إليه",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 397 (Kitâbu'l-Murâkabe ve'l-Muhâsebe)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 397",
-  "tefekkur": "Bakan, aslında bakılandır.",
+  "tefekkur": "Bakıldığını bilen göz, kendiliğinden iner.",
   "konu": "murakabe",
   "puan": 9,
   "no": 230,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 397'de birebir. 'Sana bakan' insanlar sanılıp riya gerekçesi gibi okunabilirdi; murâkabe bağlamına göre Allah olduğu belirtildi."
+  "denetim_notu": "Metin c. 4 s. 397'de birebir. 'Sana bakan' insanlar sanılıp riya gerekçesi gibi okunabilirdi; murâkabe bağlamına göre Allah olduğu belirtildi.",
+  "baglam": "gözünü haramdan sakınmak için neyle yardım alacağını soran birine",
+  "kural_v2": true
+ },
+ {
+  "tema": "anne-baba",
+  "soyleyen": "Sa'dî-i Şîrâzî",
+  "baglam": "Gülistân'ın yaşlılık bölümünde",
+  "soz": "Yıllar geçer de bir kez olsun babanın mezarına uğramazsın. Sen babana ne iyilik ettin ki aynısını oğlundan bekliyorsun?",
+  "arapca": "سالها بر تو بگذرد که گذار / نکنی سوی تربت پدرت ۞ تو به جای پدر چه کردی خیر / تا همان چشم داری از پسرت",
+  "kaynak": "Sa'dî-i Şîrâzî, Gülistân, 6. bâb (Zayıflık ve yaşlılık üzerine), beyit 1-2 (OpenITI PDL00052 metni, 6. bölüm s. 3)",
+  "kaynak_ekran": "Sa'dî, Gülistân, 6. bâb",
+  "tefekkur": "Bugün açtığın yol, yarın sana döner.",
+  "konu": "anne-baba / vefa",
+  "puan": 9,
+  "no": 231,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "anne-baba",
+  "soyleyen": "Süfyân b. Uyeyne",
+  "baglam": "ölü için sadaka sorulunca",
+  "soz": "Hepsi ona ulaşır. Ama bağışlanma dilemekten daha faydalı bir şey yoktur; olsaydı, anne baba için o emredilirdi.",
+  "arapca": "كل ذلك واصل إليه ولا شيء أنفع له من الاستغفار ولو كان شيء أفضل منه لأمرت به في الأبوين",
+  "kaynak": "İsmâil Hakkı Bursevî, Rûhu'l-Beyân, İsrâ 24 tefsiri, c. 5, s. 147 (OpenITI/Şâmile metni)",
+  "kaynak_ekran": "Rûhu'l-Beyân, c. 5, s. 147",
+  "tefekkur": "Kabre ulaşan en kısa yol dua.",
+  "konu": "anne-baba / dua",
+  "aciklama": "Mekkeli hadis âlimi Süfyân b. Uyeyne'ye, ölü adına verilen sadaka soruldu. Hepsinin ulaştığını söyledi, ama en faydalısının bağışlanma dilemek olduğunu ekledi. Bursevî bu sözü, anne baba için \"Rabbim, onlara merhamet et\" demeyi öğreten İsrâ Sûresi'nin 24. ayetinin tefsirinde aktarır.",
+  "puan": 8,
+  "no": 232,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "rızık",
+  "soyleyen": "Hz. Ömer (r.a.)",
+  "soz": "Sizden biri \"Allah'ım, bana rızık ver\" deyip rızık aramaktan geri oturmasın. Bilirsiniz ki gök altın ve gümüş yağdırmaz.",
+  "arapca": "لا يقعد أحدكم عن طلب الرزق يقول اللهم ارزقني فقد علمتم أن السماء لا تمطر ذهبا ولا فضة",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 2, s. 62 (Kitâbu Âdâbi'l-kesb ve'l-maâş, 1. bâb; Şâmile 9472 sayfalaması, OpenITI)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 2, s. 62",
+  "tefekkur": "Dua kapıyı açar; yolu yürümek insana düşer.",
+  "konu": "rızık / çalışmak",
+  "puan": 9,
+  "no": 233,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "rızık",
+  "soyleyen": "İbrâhim b. Edhem",
+  "baglam": "fırtınada \"Bu sıkıntıyı görmüyor musun?\" diyenlere",
+  "soz": "Bu sıkıntı değil; asıl sıkıntı, insanlara muhtaç olmaktır.",
+  "arapca": "ما هذه الشدة وإنما الشدة الحاجة إلى الناس",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 2, s. 62 (Kitâbu Âdâbi'l-kesb ve'l-maâş, 1. bâb; Şâmile 9472 sayfalaması, OpenITI)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 2, s. 62",
+  "tefekkur": "Dalgadan değil, el açmaktan korktu.",
+  "konu": "rızık / el açmamak",
+  "puan": 9,
+  "no": 234,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "gençlik",
+  "soyleyen": "Seriyy-i Sakatî",
+  "baglam": "çevresindeki gençlere",
+  "soz": "Ey gençler! Benim yaşıma gelip zayıf düşmeden, geri kalmadan önce gayret edin; benim zayıf düştüğüm ve geri kaldığım gibi.",
+  "arapca": "يا معشر الشباب جدوا قبل أن تبلغوا مبلغي فتضعفوا وتقصروا كما ضعفت وقصرت",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 217 (Seriyy-i Sakatî'nin sözleri; OpenITI/Şâmile metni). Benzeri: Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 126",
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 217",
+  "tefekkur": "O gün gençler ibadette ona yetişemiyordu.",
+  "konu": "gençlik / vakit",
+  "puan": 9,
+  "no": 235,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "gençlik",
+  "soyleyen": "Meymûn b. Mihrân",
+  "baglam": "etrafındaki gençlere ve yaşlılara",
+  "soz": "Ey gençler! Gücünüzü gençliğinizde, canlılığınızı Allah'a itaatte kullanın. Ey yaşlılar! Ne zamana kadar?",
+  "arapca": "يا معشر الشباب قوتكم اجعلوها في شبابكم ونشاطكم في طاعة الله يا معشر الشيوخ حتى متى",
+  "kaynak": "Ebû Nuaym el-İsfahânî, Hilyetü'l-Evliyâ, c. 4, s. 87 (Meymûn b. Mihrân maddesi; OpenITI/Şâmile metni)",
+  "kaynak_ekran": "Hilyetü'l-Evliyâ, c. 4, s. 87",
+  "tefekkur": "Bir tarafa fırsat, öbür tarafa soru.",
+  "konu": "gençlik / ömür",
+  "aciklama": "Meymûn b. Mihrân, sahabeyi görmüş nesilden (tâbiîn) bir âlimdir. Bu sözü, çevresinde oturanlara söyler. Gençlere bir iş verir: gücünü gençliğinde, canlılığını ibadette kullanmak. Yaşlılara ise öğüt vermez, yalnız bir soru sorar. Sözün ağırlığı, cevabın dinleyene bırakılmasındadır.",
+  "puan": 8,
+  "no": 236,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "aile",
+  "soyleyen": "Hz. Ömer (r.a.)",
+  "baglam": "sertliğiyle bilindiği hâlde",
+  "soz": "Erkek, ailesinin içinde çocuk gibi olmalı; ondan bir şey beklendiğinde ise erkek bulunmalı.",
+  "arapca": "ينبغي للرجل أن يكون في أهله مثل الصبي فإذا التمسوا ما عنده وجد رجلا",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 2, s. 44 (Kitâbu Âdâbi'n-nikâh; Şâmile 9472 sayfalaması, OpenITI)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 2, s. 44",
+  "tefekkur": "Sertliği evin eşiğinde biten bir adam.",
+  "konu": "aile / eşler",
+  "puan": 9,
+  "no": 237,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "aile",
+  "soyleyen": "Hasan-ı Basrî",
+  "baglam": "kızını kime vereceğini soran bir babaya",
+  "soz": "Allah'tan korkan birine ver. Onu severse ona ikram eder; sevmezse ona zulmetmez.",
+  "arapca": "ممن يتقي الله فإن أحبها أكرمها وإن أبغضها لم يظلمها",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 2, s. 41 (Kitâbu Âdâbi'n-nikâh; Şâmile 9472 sayfalaması, OpenITI). Benzeri adsız olarak: Ebû Tâlib el-Mekkî, Kûtü'l-Kulûb, c. 2, s. 415",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 2, s. 41",
+  "tefekkur": "Sevginin azaldığı gün de güvende kalmak.",
+  "konu": "aile / evlilik",
+  "puan": 9,
+  "no": 238,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "öfke",
+  "soyleyen": "Ömer b. Abdülaziz",
+  "baglam": "ağır söz söyleyen birine uzun sessizlikten sonra",
+  "soz": "Şeytan, hükümdarlığın gücüyle beni kışkırtsın da bugün senden alacağımı yarın sen benden alasın diye mi istedin?",
+  "arapca": "أردت أن يستفزني الشيطان بعز السلطان فأنال منك اليوم ما تناله مني غدا",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 166 (Kitâbu Zemmi'l-gadab, Âsâr; Ali b. Zeyd'in naklettiği; Şâmile 9472 sayfalaması, OpenITI)",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 166",
+  "tefekkur": "Bugünkü öfke, yarınki borç.",
+  "konu": "öfke / güç",
+  "aciklama": "Gazâlî'nin aktardığına göre Kureyş'ten bir adam, Emevî halifesi Ömer b. Abdülaziz'e ağır sözler söyledi. Halife uzun süre başını önüne eğip sustu. Sonra bu cevabı verdi. Elinde ceza verecek güç vardı; onu kullanmamayı, yarın kendisinden hesap sorulacağını düşünerek seçti.",
+  "puan": 9,
+  "no": 239,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
+ },
+ {
+  "tema": "öfke",
+  "soyleyen": "Abdullah b. Mes'ûd (r.a.)",
+  "soz": "Bir adamın yumuşak huyluluğuna, öfkelendiği anda bakın. Öfkelenmedikçe yumuşak huylu olduğunu nereden bileceksin?",
+  "arapca": "انظروا إلى حلم الرجل عند غضبه ... وما علمك بحلمه إذا لم يغضب",
+  "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 166 (Kitâbu Zemmi'l-gadab, Âsâr; Şâmile 9472 sayfalaması, OpenITI). Kesit: sözün 'emanet ve tamah' kısmı alınmadı",
+  "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 166",
+  "tefekkur": "Sakin günler kimsenin huyunu göstermez.",
+  "konu": "öfke / hilim",
+  "puan": 8,
+  "no": 240,
+  "yeni": true,
+  "denetlendi": false,
+  "kural_v2": true
  }
 ]
