@@ -27,17 +27,19 @@ def _font(ad: str, boy: int) -> ImageFont.FreeTypeFont:
 
 
 def _sar(metin: str, font, genislik: int) -> list[str]:
-    """Kelime kelime sarar (piksel ölçüsüyle)."""
-    satirlar, satir = [], ""
-    for k in metin.split():
-        aday = (satir + " " + k).strip()
-        if font.getlength(aday) <= genislik or not satir:
-            satir = aday
-        else:
+    """Kelime kelime sarar (piksel ölçüsüyle); metindeki \n zorunlu satır sonudur."""
+    satirlar = []
+    for parca in metin.split("\n"):
+        satir = ""
+        for k in parca.split():
+            aday = (satir + " " + k).strip()
+            if font.getlength(aday) <= genislik or not satir:
+                satir = aday
+            else:
+                satirlar.append(satir)
+                satir = k
+        if satir:
             satirlar.append(satir)
-            satir = k
-    if satir:
-        satirlar.append(satir)
     return satirlar
 
 
@@ -50,14 +52,14 @@ def ikinci_sure(b: dict) -> float:
     """2. sayfa (açıklama) okuma süresi; açıklama yoksa 0."""
     if not b.get("aciklama"):
         return 0.0
-    return float(max(9, min(30, round(len(b["aciklama"].split()) / 2.5 + 4))))
+    return float(max(9, min(25, round(len(b["aciklama"].split()) / 2.3 + 3))))
 
 
 def birinci_sure(b: dict) -> float:
     if b.get("ayet"):
         return float(max(7, min(20, round(len(b.get("meal", "").split()) / 2.4 + 4))))
-    kelime = len((b["soz"] + " " + b.get("tefekkur", "")).split())
-    return float(max(10 if b.get("aciklama") else 12, min(25, round(kelime / 2.3 + 6))))
+    kelime = len((b.get("giris", "") + " " + b["soz"] + " " + b.get("tefekkur", "")).split())
+    return float(max(9, min(16, round(kelime / 2.2 + 3))))
 
 
 def sure(b: dict) -> float:
@@ -65,8 +67,8 @@ def sure(b: dict) -> float:
         return float(b.get("_sure") or birinci_sure(b) + ikinci_sure(b))
     if b.get("ayet"):
         return float(b.get("_sure") or okuma(b))
-    kelime = len((b["soz"] + " " + b.get("tefekkur", "")).split())
-    return float(max(12, min(25, round(kelime / 2.3 + 6))))
+    kelime = len((b.get("giris", "") + " " + b["soz"] + " " + b.get("tefekkur", "")).split())
+    return float(max(9, min(16, round(kelime / 2.2 + 3))))
 
 
 def denetle(b: dict) -> list[str]:
@@ -111,7 +113,8 @@ def yazi_katmani(b: dict, yol: str) -> None:
     tef = _font("Lora_600SemiBold.ttf", 50)
     kay = _font("Lora_500Medium_Italic.ttf", 34)
 
-    bloklar = [(b.get("giris") or f"{b['soyleyen']} şöyle der:", giris, 18),
+    bloklar = ([(b["kanca"], _font("Lora_600SemiBold.ttf", 46), 12)] if b.get("kanca") else []) + [
+               (b.get("giris") or f"{b['soyleyen']} şöyle der:", giris, 18),
                ("“" + b["soz"].strip().strip('"“”') + "”", ana, 22)]
     if b.get("tefekkur"):
         bloklar += [("<<SUS>>", tef, 26), (b["tefekkur"], tef, 18)]
@@ -121,7 +124,7 @@ def yazi_katmani(b: dict, yol: str) -> None:
         h = f.size * 1.28
         olculu.append((satirlar, f, h, ara))
     toplam = sum(len(s) * h + a * 2 for s, _, h, a in olculu)
-    y = (Y - toplam) / 2 - 60
+    y = (Y - toplam) / 2 - 90
 
     pd = ImageDraw.Draw(perde)
     pd.rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 140], 40, fill=(250, 238, 214, 175))
@@ -170,7 +173,11 @@ def ayet_katmani(b: dict, yol: str) -> None:
         f_etk = _font("Lora_500Medium_Italic.ttf", int(36 * olcek))
         f_not = _font("Lora_500Medium_Italic.ttf", int(41 * olcek))
         ar = kurgu.satirla(d, arapca.split(" "), f_ar, gen, **kw)
-        bloklar = [("ust", [f"{b['sure_adi']}, {bas}{'-' + str(son) if son > bas else ''}. ayet"], f_ust, 1.3, 14),
+        kunye = f"{b['sure_adi']}, {bas}{'-' + str(son) if son > bas else ''}. ayet"
+        bloklar = ([("kanca", _sar(b["kanca"], _font("Lora_600SemiBold.ttf", int(48 * olcek)), gen),
+                     _font("Lora_600SemiBold.ttf", int(48 * olcek)), 1.25, 8),
+                    ("ust", [kunye], _font("Lora_500Medium_Italic.ttf", int(34 * olcek)), 1.3, 10)]
+                   if b.get("kanca") else [("ust", [kunye], f_ust, 1.3, 14)]) + [
                    ("ar", ar, f_ar, 1.85, 34),
                    ("yazi", _sar("“" + b["meal"].strip().strip('"“”') + "”", f_meal, gen), f_meal, 1.28, 20),
                    ]
@@ -233,13 +240,13 @@ def aciklama_katmani(b: dict, yol: str) -> None:
         f_etk = _font("Lora_600SemiBold.ttf", int(50 * olcek))
         f_yazi = _font("Lora_600SemiBold.ttf", int(47 * olcek))
         bloklar = [("ust", [ust], f_ust, 1.3, 10), ("etk", [etiket], f_etk, 1.3, 10),
-                   ("sus", ["<<SUS>>"], f_etk, 1.0, 20), ("yazi", _sar(b["aciklama"], f_yazi, gen), f_yazi, 1.36, 14)]
+                   ("sus", ["<<SUS>>"], f_etk, 1.0, 20), ("yazi", _sar(b["aciklama"], f_yazi, gen), f_yazi, 1.32, 14)]
         toplam = sum(len(sat) * f.size * a + ara * 2 for _, sat, f, a, ara in bloklar)
-        if toplam <= 1380 or olcek <= 0.7:
+        if toplam <= 1380 or olcek <= 0.85:
             break
         olcek -= 0.05
     perde = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
-    y = (Y - toplam) / 2 - 50
+    y = (Y - toplam) / 2 - 90                            # alttaki Reels yazı alanından uzak
     from PIL import ImageFilter
     ImageDraw.Draw(perde).rounded_rectangle([(G - gen) / 2 - 50, y - 60, (G + gen) / 2 + 50, y + toplam + 130], 40,
                                             fill=(250, 238, 214, 182))
@@ -334,14 +341,14 @@ def uret(bolum_yolu: str, cikti: str) -> str:
     arka = (f"[0:v]scale=1188:2112,crop=w='1188-108*n/{n}':h='2112-192*n/{n}':x='(in_w-out_w)/2':y='(in_h-out_h)/2',"
             f"scale={G}:{Y},setsar=1,format=yuv420p[a];")
     if katman2:
-        yazi = (f"[1:v]format=rgba,fade=in:st=0.8:d=1.4:alpha=1,fade=out:st={t1 - 0.5}:d=0.6:alpha=1[y1];"
+        yazi = (f"[1:v]format=rgba,fade=in:st=0:d=0.3:alpha=1,fade=out:st={t1 - 0.5}:d=0.6:alpha=1[y1];"
                 f"[3:v]format=rgba,fade=in:st={t1}:d=0.9:alpha=1[y2];"
                 f"[a][y1]overlay=0:0:format=auto[a1];[a1][y2]overlay=0:0:format=auto,"
-                f"fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];")
+                f"fade=out:st={t - 0.6}:d=0.6,format=yuv420p[v];")
         ek = ["-loop", "1", "-framerate", "30", "-t", str(t), "-i", katman2]
     else:
-        yazi = (f"[1:v]format=rgba,fade=in:st=0.8:d=1.4:alpha=1[y];"
-                f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 1.2}:d=1.2,format=yuv420p[v];")
+        yazi = (f"[1:v]format=rgba,fade=in:st=0:d=0.3:alpha=1[y];"
+                f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 0.6}:d=0.6,format=yuv420p[v];")
         ek = []
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error",
                     "-loop", "1", "-framerate", "30", "-t", str(t), "-i", b["arkaplan"],

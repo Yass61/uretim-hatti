@@ -31,7 +31,8 @@ def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
             "soyleyen": "Peygamberimiz (s.a.v.)", "soz": h["metin"], "tefekkur": h.get("tefekkur", ""),
             "kaynak": h["kaynak"], "kaynak_ekran": h.get("kaynak_ekran") or h["kaynak"], "arapca": h.get("arapca", ""),
             "arkaplan": arka, "ezgi": ezgi, "baslik": f"Hadis: {h['konu']}",
-            "paylasim_metni": f"{(h['baglam'].strip() + ' ') if h.get('baglam') else ''}Peygamberimiz (s.a.v.) buyurdu:\n\n“{h['metin']}”\n\n{h.get('tefekkur', '')}{chr(10) * 2 + h['aciklama'] if h.get('aciklama') else ''}\n\nKaynak: {h.get('kaynak_ekran') or h['kaynak']}",
+            "kanca": h.get("kanca", ""),
+            "paylasim_metni": f"Hadis-i şerif · {h['konu']}\n{h.get('kaynak_ekran') or h['kaynak']} · {h.get('derece', 'sahih').split('(')[0].split(';')[0].strip()}",
             "etiketler": ["hadis", "sünnet", "zaviye", h["konu"].replace(" ", "").lower()],
             **({"aciklama": h["aciklama"]} if h.get("aciklama") else {})}
 
@@ -52,7 +53,8 @@ def ayet_bolumu(a: dict, arka: str) -> dict:
             "sure_adi": a["sure_adi"], "meal": a["meal"], "not_turu": a.get("not_turu", "tefsir"), "not": a["not"],
             "kaynak": a["kaynak"], "kaynak_ekran": a.get("kaynak_ekran") or a["kaynak"], "arkaplan": arka,
             "baslik": a.get("baslik") or a["sure_adi"], "soyleyen": f"{a['sure_adi']}, {ayet_yazi}. ayet",
-            "paylasim_metni": f"{a['sure_adi']}, {ayet_yazi}. ayet\n\n“{a['meal']}”\n\n{etiket}: {a.get('aciklama') or a['not']}\n\nKaynak: {a.get('kaynak_ekran') or a['kaynak']}",
+            "kanca": a.get("kanca", ""),
+            "paylasim_metni": f"{a['sure_adi']}, {ayet_yazi}. ayet\n{etiket}: {a.get('kaynak_ekran') or a['kaynak']}",
             "etiketler": ["kuran", "tefsir", "zaviye", a["sure_adi"].split()[0].lower()],
             **({"aciklama": a["aciklama"]} if a.get("aciklama") else {})}
 
@@ -154,7 +156,7 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
              "soyleyen": s["soyleyen"], "soz": s["soz"], "tefekkur": s.get("tefekkur", ""),
              "kaynak": s["kaynak"], "kaynak_ekran": s.get("kaynak_ekran") or s["kaynak"], "arapca": s.get("arapca", ""),
              "arkaplan": arka[(sayac - 1) % len(arka)], "ezgi": ezgi[(sayac - 1) % len(ezgi)],
-             "paylasim_metni": f"“{s['soz']}”\n— {s['soyleyen']}\n\n{s.get('tefekkur', '')}\n\nKaynak: {s.get('kaynak_ekran') or s['kaynak']}",
+             "paylasim_metni": f"{s['soyleyen']}\n{s.get('kaynak_ekran') or s['kaynak']}",
              "etiketler": ["tasavvuf", "hikmet", "zaviye", s["konu"].replace(" ", "").replace("â", "a")],
              **({"aciklama": s["aciklama"]} if s.get("aciklama") else {})}
         if saatler:
