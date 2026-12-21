@@ -65,12 +65,14 @@
   "soz": "Tevbeden sonraki tek bir sürçme, öncesindeki yetmiş sürçmeden daha çirkindir.",
   "arapca": "زلة واحدة بعد التوبة أقبح من سبعين قبلها",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 214 (OpenITI/Şâmile metni)",
-  "tefekkur": "Bilerek düşmek, bilmeden düşmekten ağırdır.",
+  "tefekkur": "Tevbe bir söz; asıl iş, sözde durabilmek.",
   "konu": "tevbe",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 214",
   "sira": 144,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): tefekkür sözde olmayan 'bilerek' ayrımını ekliyordu; değiştirildi.",
+  "v2_denetlendi": true
  },
  {
   "no": 7,
@@ -107,7 +109,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 241",
   "sira": 29,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 10,
@@ -132,7 +135,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 240",
   "sira": 114,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 12,
@@ -181,7 +185,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 294",
   "sira": 900,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 16,
@@ -194,7 +199,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 296",
   "sira": 900,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 17,
@@ -219,7 +225,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
   "sira": 106,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 19,
@@ -232,7 +239,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
   "sira": 40,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 20,
@@ -257,7 +265,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 400",
   "sira": 77,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 23,
@@ -282,7 +291,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 487",
   "sira": 74,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 25,
@@ -302,12 +312,14 @@
   "soz": "Güzel ses kalbe bir şey sokmaz; yalnızca kalpte olanı harekete geçirir.",
   "arapca": "إن الصوت الحسن لا يدخل في القلب شيئا إنما يحرك من القلب ما فيه",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 518 (OpenITI/Şâmile metni)",
-  "tefekkur": "Mesele sazda değil, dinleyenin içindekinde.",
+  "tefekkur": "Mesele seste değil, dinleyenin içindekinde.",
   "konu": "semâ",
   "puan": 3,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 518",
   "sira": 146,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): 'saz' kaynakta yok (الصوت الحسن = güzel ses); 'ses' yapıldı.",
+  "v2_denetlendi": true
  },
  {
   "no": 27,
@@ -368,8 +380,10 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 343",
   "sira": 89,
-  "baglam": "kulun ne zaman razı olmuş olacağını soranlara",
-  "kural_v2": true
+  "baglam": "kulun ne zaman razı olmuş sayılacağını soranlara",
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): giriş satırı akıcılığı ('sayılacağını').",
+  "v2_denetlendi": true
  },
  {
   "no": 32,
@@ -418,7 +432,8 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
   "sira": 11,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 36,
@@ -431,7 +446,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 447",
   "sira": 82,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 37,
@@ -504,7 +520,8 @@
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 323",
   "sira": 90,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 43,
@@ -512,12 +529,14 @@
   "soz": "Tasavvuf ahlaktır; ahlakta seni geçen, safâda da seni geçmiştir.",
   "arapca": "التصوف خلق فمن زاد عليك في الخلق فقد زاد عليك في الصفاء",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 442 (OpenITI/Şâmile metni)",
-  "tefekkur": "Yolun ölçüsü hâl değil, insanlarla geçinmek.",
+  "tefekkur": "İlerleyip ilerlemediğimizi huyumuz söyler.",
   "konu": "ahlak",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 442",
   "sira": 88,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): tefekkürdeki 'hâl değil' iddiası kaynakta yok; değiştirildi.",
+  "v2_denetlendi": true
  },
  {
   "no": 44,
@@ -542,7 +561,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 358",
   "sira": 16,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 46,
@@ -555,7 +575,8 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 360",
   "sira": 84,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 47,
@@ -640,7 +661,8 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 2, s. 156",
   "sira": 120,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 54,
@@ -665,7 +687,8 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 53",
   "sira": 137,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 56,
@@ -678,7 +701,8 @@
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 122",
   "sira": 140,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 57,
@@ -791,15 +815,18 @@
  {
   "no": 66,
   "soyleyen": "İmam Gazâlî",
-  "soz": "İnsanların en ahmağı, kendi aklına en çok güvenendir; aklı en sağlam olanı ise nefsini en çok itham edendir.",
-  "arapca": "فأشد الناس حماقة أقواهم اعتقادا في عقل نفسه وأثبت الناس عقلا أشدهم اتهاما لنفسه",
+  "soz": "İnsanların en ahmağı, kendi aklına en çok güvenendir; aklı en sağlam olanı ise nefsini en çok itham eden ve âlimlere en çok danışandır.",
+  "arapca": "فأشد الناس حماقة أقواهم اعتقادا في عقل نفسه وأثبت الناس عقلا أشدهم اتهاما لنفسه وأكثرهم سؤالا من العلماء",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36 (OpenITI/Şâmile metni)",
   "tefekkur": "En tehlikeli yanılgı, hiç yanılmadığını sanmak.",
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 36",
   "sira": 143,
-  "kural_v2": true
+  "kural_v2": true,
+  "baglam": "aklının ermediği meselelere dalıp bunu zekâ sananları anlatırken",
+  "denetim_notu": "v2 denetim (21.12.2026): kesit (أكثرهم سؤالا من العلماء düşürülmüştü) anlamı kaydırıyordu: Gazâlî'nin çaresi yalnız nefsi itham değil, âlime sormak da; bağlamda akıl sınırını aşan meselelere dalanlar anlatılıyor (Minhâc bs. s. 30 / Şâmile s. 36). Geri eklendi, bağlam yazıldı.",
+  "v2_denetlendi": true
  },
  {
   "no": 67,
@@ -812,7 +839,8 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 85",
   "sira": 45,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 68,
@@ -820,12 +848,14 @@
   "soz": "Kalp ayna gibidir; nefsin arzuları da pas gibidir.",
   "arapca": "فالقلب مثل المرآة والشهوات مثل الصدإ",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284 (OpenITI/Şâmile metni)",
-  "tefekkur": "Ayna kirlenmez; üstü örtülür, silinince yine gösterir.",
+  "tefekkur": "Pas silinince ayna yine gösterir.",
   "konu": "kalp",
   "puan": 4,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 1, s. 284",
   "sira": 112,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): 'ayna kirlenmez' sözdeki pas benzetmesiyle çelişiyordu.",
+  "v2_denetlendi": true
  },
  {
   "no": 69,
@@ -838,7 +868,8 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
   "sira": 53,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 70,
@@ -915,7 +946,8 @@
   "puan": 4,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
   "sira": 96,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 76,
@@ -977,15 +1009,16 @@
   "soz": "Hardal tanesi kadar sevgi, bana sevgisiz yetmiş yıllık ibadetten daha sevimlidir.",
   "arapca": "مثقال خردلة من الحب أحب إلى من عبادة سبعين سنة بلا حب",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 492 (OpenITI/Şâmile metni)",
-  "tefekkur": "Yıllar sayılır; terazide ağır basan başka bir şey.",
+  "tefekkur": "Sayılan yıllar mı, içine konan sevgi mi?",
   "konu": "muhabbet",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 492",
   "yeni": true,
   "sira": 36,
-  "denetim_notu": "Metin ve nispet doğru. Eski tefekkür ('Terazide ağır gelen') sözde olmayan bir mîzan iddiası ekliyordu; değiştirildi.",
+  "denetim_notu": "Metin ve nispet doğru. Eski tefekkür ('Terazide ağır gelen') sözde olmayan bir mîzan iddiası ekliyordu; değiştirildi. | v2 denetim (21.12.2026): yeni tefekkür, kendi notunda reddedilen terazi iddiasını geri getirmişti; değiştirildi.",
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 81,
@@ -1001,7 +1034,8 @@
   "sira": 19,
   "denetlendi": true,
   "baglam": "can çekişirken kendisiyle konuşmak isteyenlere",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 82,
@@ -1018,7 +1052,8 @@
   "denetim_notu": "Metin doğru (Bekr b. Selîm es-Savvâf rivayeti; İbn Ebi'd-Dünyâ 'hüddistü an' diye aktarır, Kuşeyrî nakli). Şâmile'deki «لك» bağlamla (ستعاينون) «لكم» okunmalı; çeviri buna uygun. Asıl cümle 'Size ne diyeceğimi bilmiyorum; yalnız şu var…' diye başlar, kısaltma anlamı bozmuyor.",
   "denetlendi": true,
   "baglam": "vefat ettiği akşam hâlini soranlara",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 83,
@@ -1035,7 +1070,8 @@
   "denetim_notu": "Devam cümlesi (إذا فرحهم في الآخرة تاب عليهم, s. 266) karta eklendi; o olmadan dua, günah hâlini onaylıyor gibi okunuyordu. 'Eğlenen' yerine metindeki 'def çalıp içen' (يضربون بالدف ويشربون) verildi.",
   "denetlendi": true,
   "baglam": "def çalıp içen gençlere beddua etmesi istenince",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 84,
@@ -1066,7 +1102,8 @@
   "denetim_notu": "«يوشك أن يفتح له» = 'açılması yakındır'; 'açılır' kesinliği metinde yok, düzeltildi.",
   "denetlendi": true,
   "baglam": "hep “Kapıyı çalmayı sürdürene açılması yakındır” diyen Sâlih el-Mürrî'ye",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 86,
@@ -1083,7 +1120,8 @@
   "denetim_notu": "Kuşeyrî bunu «وقيل: قالت رابعة» ile isnadsız aktarır; kart 'nakledilir' diye işaretlendi. Metinde ardından gelen hâtif cevabı ('Biz böyle yapmayız…') bilinçli olarak alınmadı: gaybî bir sesi ilâhî söz gibi sunmuş olurdu.",
   "denetlendi": true,
   "baglam": "nakledilen bir münâcâtında",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 87,
@@ -1105,14 +1143,16 @@
   "soz": "Allah'ı sevenler dünyanın da âhiretin de şerefini alıp gittiler.",
   "arapca": "ذهب المحبون لله تعالي بشرف الدنيا والآخرة",
   "kaynak": "Kuşeyrî, er-Risâle, c. 2, s. 488 (OpenITI/Şâmile metni)",
-  "tefekkur": "Bir şeyi seçenler, öbür ikisini de kazandı.",
+  "tefekkur": "Tek bir seçim, iki cihana yetti.",
   "konu": "muhabbet",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 488",
   "yeni": true,
   "sira": 123,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): 'bir şeyi seçenler, öbür ikisini' anlaşılmıyordu.",
+  "v2_denetlendi": true
  },
  {
   "no": 89,
@@ -1141,7 +1181,8 @@
   "yeni": true,
   "sira": 900,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 91,
@@ -1156,7 +1197,8 @@
   "yeni": true,
   "sira": 27,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 92,
@@ -1172,7 +1214,8 @@
   "sira": 33,
   "denetlendi": true,
   "baglam": "zikrettikleri hâlde kalplerinde tat bulamadıklarını söyleyenlere",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 93,
@@ -1203,7 +1246,8 @@
   "denetim_notu": "Soran kişi metinde Sırrî es-Sakatî (يا غلام ما الشكر); 'sordular' düzeltildi.",
   "denetlendi": true,
   "baglam": "yedi yaşındayken şükrün ne olduğunu soran Sırrî es-Sakatî'ye",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 95,
@@ -1305,7 +1349,8 @@
   "sira": 71,
   "denetlendi": true,
   "baglam": "başını yaran asker özür dilemeye gelince",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 102,
@@ -1320,7 +1365,8 @@
   "yeni": true,
   "sira": 97,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 103,
@@ -1363,7 +1409,8 @@
   "yeni": true,
   "sira": 44,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 106,
@@ -1407,7 +1454,8 @@
   "sira": 115,
   "denetlendi": true,
   "baglam": "yanında “Hayâ dindendir” denilince",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 109,
@@ -1451,7 +1499,8 @@
   "sira": 900,
   "denetlendi": true,
   "baglam": "küçük çocuğunu öpen birine",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 112,
@@ -1466,7 +1515,8 @@
   "yeni": true,
   "sira": 900,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 113,
@@ -1495,7 +1545,8 @@
   "yeni": true,
   "sira": 70,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 115,
@@ -1524,7 +1575,8 @@
   "yeni": true,
   "sira": 75,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 117,
@@ -1581,7 +1633,8 @@
   "yeni": true,
   "sira": 13,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 121,
@@ -1634,14 +1687,16 @@
   "soz": "Sabır, yeryüzü gibi olmandır: dağları, insanları, üstündeki her şeyi taşır; bundan kaçınmaz, buna belâ demez; nimet der.",
   "arapca": "معنى الصبر أن تكون مثل الأرض تحمل الجبال وبني آدم وكل ما عليها لا تأبى ذلك ولا تسميه بلاء، بل تسميه نعمة",
   "kaynak": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120 (OpenITI/Şâmile metni)",
-  "tefekkur": "Çiğnenen yer, hepsinin altında sessizce yeşerir.",
+  "tefekkur": "Şikâyet etmeden taşımak, toprağın dersi.",
   "konu": "sabır",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 120",
   "yeni": true,
   "sira": 98,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): 'sessizce yeşerir' kaynakta olmayan imge; değiştirildi.",
+  "v2_denetlendi": true
  },
  {
   "no": 125,
@@ -1658,7 +1713,8 @@
   "denetim_notu": "Metinde 'son hastalığında söylerdi' bağlamı var; eklendi. Salih amelle (sevgiyle) tevessül; akideye aykırı değil.",
   "denetlendi": true,
   "baglam": "vefat ettiği hastalığında",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 126,
@@ -1716,7 +1772,8 @@
   "sira": 25,
   "denetim_notu": "Gerekçenin son halkası (والحب يغلب بالرجاء) eksikti; eklendi. Gazâlî aynı bahiste korku/ümit tercihini kişinin hâline bağlar; kart genel hüküm gibi okunabilir ama Gazâlî'nin kendi cümlesi.",
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 130,
@@ -1733,7 +1790,8 @@
   "denetim_notu": "Bu bir kişinin sözü ya da ilâhî söz değil; Kuşeyrî'nin «فكأنه قال» (sanki demiştir) diye yaptığı tefsir yorumu. Eski kart bunu Allah'ın sözü gibi gösterebiliyordu; âyet metni ayrıldı, yorum 'sanki' kipinde ve Kuşeyrî'ye ait olarak bırakıldı.",
   "denetlendi": true,
   "baglam": "Zümer Sûresi'ndeki “bütün günahları bağışlar” ifadesini açıklarken",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 131,
@@ -1766,7 +1824,8 @@
   "denetim_notu": "Öznesi (Allah) ve âyet kartta yoktu, cümle bağlamsız kalıyordu; âyet eklendi.",
   "denetlendi": true,
   "baglam": "Bakara 186'daki “Dua edenin duasına icabet ederim” buyruğu için",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 133,
@@ -1781,8 +1840,10 @@
   "yeni": true,
   "sira": 900,
   "denetlendi": true,
-  "baglam": "kıtlıkta kendisine köle düşenleri Hz. Yûsuf'un azat etmesini anlatırken",
-  "kural_v2": true
+  "baglam": "Hz. Yûsuf'un, kıtlıkta kölesi olanları azat etmesini anlatırken",
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): 'kendisine' öznesi Kuşeyrî'ye kayıyordu; giriş satırı düzeltildi.",
+  "v2_denetlendi": true
  },
  {
   "no": 134,
@@ -1831,7 +1892,8 @@
   "denetim_notu": "Beyit Mevlânâ'nın kendi sözü değil; hikâyede rüyada Hızır'ın aktardığı ilâhî hitap (گفت). 'Bizim' kipi bağlamsız Mevlânâ'nın ağzından okunuyordu; hikâye çerçevesi eklendi.",
   "denetlendi": true,
   "baglam": "Mesnevî'de, cevap alamadığını sanan duacıya rüyada gelen hitapta",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 137,
@@ -1874,7 +1936,8 @@
   "yeni": true,
   "sira": 900,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 140,
@@ -1911,7 +1974,7 @@
  {
   "no": 142,
   "soyleyen": "İmam Birgivî",
-  "soz": "Kusurunu haber verecek sadık bir dost seçmek ve düşmanlarının sözüne kulak vermek; çünkü onlar kusurlara bakar ve onları hatırlatır.",
+  "soz": "Kusurunu sana haber verecek sadık bir dost seç; düşmanlarının sözüne de kulak ver; çünkü onlar kusurlara bakar ve onları hatırlatır.",
   "arapca": "واختيار من ينبهه على عيبه من أصدقاء الصدق، وتفحص قول أعدائه، فإنهم ينظرون إلى عيوبه ويذكرونه بها",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 81 (archive.org taraması, görüntü 82; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 81",
@@ -1920,10 +1983,11 @@
   "puan": 4,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Çeviri bağlama göre düzeltildi (cümle kalp hastalıklarını kendinde bulma yolunu anlatır).",
+  "denetim_notu": "Çeviri bağlama göre düzeltildi (cümle kalp hastalıklarını kendinde bulma yolunu anlatır). | v2 denetim (21.12.2026): kesit yüklemsiz (masdar) kalıyordu; emir kipine çevrildi, anlam aynı.",
   "sira": 168,
   "baglam": "kalp hastalıklarını kendinde bulmanın yolunu anlatırken",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 143,
@@ -1938,7 +2002,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 171,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 144,
@@ -1969,7 +2034,8 @@
   "denetim_notu": "Çeviri aslına yaklaştırıldı ('az kabul eden' ve 'cehalet ve hastalık değil' eklendi).",
   "sira": 2,
   "baglam": "bilmediğini bilmemek için",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 146,
@@ -1998,7 +2064,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 176,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 148,
@@ -2015,7 +2082,8 @@
   "denetim_notu": "İkinci mısra OCR'da harf bozukluğuyla okunuyor (فضصريم كل هوي صريع هون), kelimeler seçilebiliyor; çeviri sadeleştirildi.",
   "sira": 177,
   "aciklama": "Beyit, Arapça iki kelimenin benzerliğine dayanır: heves anlamındaki \"hevâ\" kelimesine bir nûn harfi eklenince, zillet anlamındaki \"hevân\" çıkar. İmam Birgivî bu beyti Tarîkat-ı Muhammediyye'de, şairini anmadan nakleder. Yani şaire göre hevese yenik düşen, zillete de yenik düşmüş olur.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 149,
@@ -2060,7 +2128,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: cümle İhyâ'da neredeyse aynen var (kütüphanede doğrulandı).",
   "sira": 156,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 152,
@@ -2120,7 +2189,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
   "sira": 161,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 156,
@@ -2134,9 +2204,10 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Gerekçe cümlesi çeviriye eklendi.",
+  "denetim_notu": "Gerekçe cümlesi çeviriye eklendi. | v2 denetim (21.12.2026): gerekçe cümlesi (şeytanın dürtüsü) kesitte alınmadı; kalan hüküm tek başına yeterli ve vesvese doğurmaz.",
   "sira": 30,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 157,
@@ -2151,7 +2222,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 181,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 158,
@@ -2211,7 +2283,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (Minhâc'ta aynen).",
   "sira": 900,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 162,
@@ -2242,7 +2315,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen); özne netleştirildi.",
   "sira": 22,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 164,
@@ -2273,7 +2347,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
   "sira": 190,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 166,
@@ -2289,7 +2364,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi.",
   "sira": 193,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 167,
@@ -2305,7 +2381,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
   "sira": 166,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 168,
@@ -2364,7 +2441,8 @@
   "denetlendi": true,
   "denetim_notu": "Arapça yalnız taramada okunabilen kısımla sınırlandı (cümlenin başı satır kaymasıyla bozuk).",
   "sira": 158,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 172,
@@ -2436,7 +2514,8 @@
   "denetlendi": true,
   "denetim_notu": "'Korkar' → 'korkmalıdır' (metin: 'aleyhi en yehâfe'); 'mekr' imtihan diye yumuşatılmadan istidrac diye verildi.",
   "sira": 189,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 177,
@@ -2453,7 +2532,8 @@
   "sira": 900,
   "cikar": true,
   "denetim_notu": "kural_v2 (21.12.2026): slogan tipi; 'âhiretin tarlası' kalıbı yaygın ve bağlamsız tek cümle malı övüyor gibi okunuyor; bağlam kartın içine sığmıyor.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 178,
@@ -2462,14 +2542,15 @@
   "arapca": "وأقبح الطمع الطمع من الناس، وهو ذل ينشأ من الحرص والبطالة والجهل بحكمة الله تعالى في الحاجة إلى التعاون",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 112 (archive.org taraması, görüntü 113; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 112",
-  "tefekkur": "İnsandan beklemek, ona borçlu kalmaktır.",
+  "tefekkur": "İnsandan beklemek, insanı küçültür.",
   "konu": "tamah",
   "puan": 3,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Kesilen 'yardımlaşma ihtiyacındaki hikmet' kaydı geri eklendi; anlam kesintiyle değişiyordu.",
+  "denetim_notu": "Kesilen 'yardımlaşma ihtiyacındaki hikmet' kaydı geri eklendi; anlam kesintiyle değişiyordu. | v2 denetim (21.12.2026): 'borçlu kalmak' kaynakta yok; metindeki 'zillet'e bağlandı.",
   "sira": 196,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 179,
@@ -2500,7 +2581,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: Kuşeyrî'nin kendi tarifi (Risâle'de doğrulandı).",
   "sira": 14,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 181,
@@ -2531,7 +2613,8 @@
   "denetlendi": true,
   "sira": 900,
   "baglam": "Ebû Yûsuf'a",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 183,
@@ -2546,7 +2629,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 58,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 184,
@@ -2562,7 +2646,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: tarif Menâzilü's-Sâirîn'de aynen (kütüphanede doğrulandı).",
   "sira": 182,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 185,
@@ -2578,7 +2663,8 @@
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi: Birgivî'nin kendi tarifi değil, nakil.",
   "sira": 183,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 186,
@@ -2608,7 +2694,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 153,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 188,
@@ -2625,7 +2712,8 @@
   "denetim_notu": "'ez-zül ve'l-ihtikâr' aslına yakın verildi ('alçak gönüllülük' yumuşatmasıydı).",
   "sira": 164,
   "baglam": "otuz yıl ibadetle uğraştıktan sonra",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 189,
@@ -2640,7 +2728,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 167,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 190,
@@ -2657,7 +2746,8 @@
   "sira": 26,
   "baglam": "zühde dair bir kitap yazmasını isteyenlere",
   "aciklama": "Söz, İmam Birgivî'nin Tarîkat-ı Muhammediyye'sinde geçer. Kendisinden zühde dair bir kitap istenen İmam Muhammed, alım satım hükümlerini yazdığı eserini gösterir. Birgivî bunu şöyle açıklar: Zühd ve takva, alışverişte geçersiz ve bozuk akitlerden sakınmadan elde edilmez. Yani zühd, kazancın helal olmasıyla başlar.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 191,
@@ -2716,7 +2806,8 @@
   "denetlendi": true,
   "denetim_notu": "Taramada kelime sırası kaymış ama bütün kelimeler okunuyor; tamamlama yok.",
   "sira": 172,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 195,
@@ -2773,7 +2864,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": 163,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "no": 199,
@@ -2782,13 +2874,15 @@
   "arapca": "فالورع والتقوى في زماننا في حفظ القلب واللسان وسائر الأعضاء، والتحرز عن الظلم وإيذاء الغير بغير حق",
   "kaynak": "İmam Birgivî, et-Tarîkatü'l-Muhammediyye ve's-Sîretü'l-Ahmediyye (Dâru'l-Kalemi'l-Arabî, Halep), s. 419 (archive.org taraması, görüntü 420; OCR)",
   "kaynak_ekran": "Birgivî, et-Tarîkatü'l-Muhammediyye, s. 419",
-  "tefekkur": "Zararı dokunmayan, sakınanların arasındadır.",
+  "tefekkur": "Takva, secdede olduğu kadar dilin ucunda.",
   "konu": "vera / takva",
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
   "sira": 165,
-  "kural_v2": true
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): 'zararı dokunmayan sakınanlardandır' takvayı tek şarta indiriyordu.",
+  "v2_denetlendi": true
  },
  {
   "no": 200,
@@ -2847,7 +2941,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": -97,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -2877,7 +2972,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": -92,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Bir ârif",
@@ -2907,7 +3003,8 @@
   "yeni": true,
   "denetlendi": true,
   "sira": -94,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Sehl b. Abdullah et-Tüsterî",
@@ -2979,7 +3076,8 @@
   "no": 212,
   "yeni": true,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Ebû Bekir el-Vâsıtî",
@@ -2993,7 +3091,8 @@
   "no": 213,
   "yeni": true,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Hâtim el-Esam",
@@ -3007,7 +3106,8 @@
   "no": 214,
   "yeni": true,
   "denetlendi": true,
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Ebû Bekir el-Verrâk",
@@ -3022,7 +3122,8 @@
   "yeni": true,
   "denetlendi": true,
   "baglam": "Rahmân Sûresi'nde anılan cennetler için",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Yûnus b. Ubeyd",
@@ -3039,7 +3140,8 @@
   "sira": -100,
   "denetim_notu": "Metin s. 342'de birebir. Çeviri: 'onlar'ın Arafat'taki hacılar olduğu açık edildi.",
   "baglam": "Arafat'tan dönerken hacılar için",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Mâlik b. Dînâr",
@@ -3054,7 +3156,8 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3069,7 +3172,8 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Metin s. 343'te birebir. Son cümle Türkçede belirsizdi ('ne makam ne hâl gördüğünde'), açık yazıldı.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Mutarrif b. Abdullah",
@@ -3106,16 +3210,17 @@
   "arapca": "فلقد كان الرياء مستكنا في القلب استكنان النار في الحجر فأظهر عنه اطلاع الخلق أثر الفرح والسرور",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 3, s. 305-306 (Kitâbu Zemmi'l-Câh ve'r-Riyâ, Beyânu'r-riyâi'l-hafî; övülen sevinç ayrımı s. 306)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 305-306",
-  "tefekkur": "Kıvılcım, çakmak taşı vurulunca belli olur.",
+  "tefekkur": "Sevincin kaynağına bakmak, kalbi tanımanın yolu.",
   "konu": "gizli riya",
   "puan": 10,
   "no": 221,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 305'te. Söz kartta tek başına 'insanların görmesine her sevinç riyadır' vesvesesi doğurabilirdi; Gazâlî s. 306'da her sevincin kınanmadığını açıkça ayırır — tefekkür bu ayrıma çevrildi, söz bağlamıyla (ihlâslı kul) tamamlandı.",
+  "denetim_notu": "Metin s. 305'te. Söz kartta tek başına 'insanların görmesine her sevinç riyadır' vesvesesi doğurabilirdi; Gazâlî s. 306'da her sevincin kınanmadığını açıkça ayırır — tefekkür bu ayrıma çevrildi, söz bağlamıyla (ihlâslı kul) tamamlandı. | v2 denetim (21.12.2026): tefekkür sözdeki taş/ateş imgesini tekrar ediyordu; ayrım açıklamada (s. 306), tefekkür sevincin kaynağına çevrildi. Önceki notta tefekküre çevrildi denen ayrım artık 'aciklama' alanında.",
   "baglam": "riyadan hoşlanmadığı hâlde ibadeti görülünce sevinen kul için",
   "aciklama": "Gazâlî bu sözü İhyâ'nın riya bölümünde, ihlâslı kulun bile fark etmediği gizli riyayı anlatırken söyler. Hemen ardından bir ayrım yapar: Allah'ın güzel ameli gösterip çirkini örtmesine sevinmek kınanmaz. Kınanan, insanların övgüsüne sevinmektir. Yani mesele sevinmek değil, neye sevindiğimizdir.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Bişr-i Hâfî",
@@ -3129,9 +3234,10 @@
   "no": 222,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 409'da; Bişr-i Hâfî'nin hacca tekrar gitmek isteyen adama cevabı. Bağlamsız 'ticaretin kiri' ticareti kınıyor gibi okunuyordu; bağlam ve devamı (takva şartı) eklendi.",
+  "denetim_notu": "Metin s. 409'da; Bişr-i Hâfî'nin hacca tekrar gitmek isteyen adama cevabı. Bağlamsız 'ticaretin kiri' ticareti kınıyor gibi okunuyordu; bağlam ve devamı (takva şartı) eklendi. | v2 denetim (21.12.2026): takva cümlesi kesitte düştü; bağlam (hacca tekrar gitmek isteyene) ile söz kendi başına doğru okunuyor, kabul.",
   "baglam": "malını muhtaçlara vermeyip yeniden hacca gitmek isteyen birine",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Seleften biri",
@@ -3139,15 +3245,16 @@
   "arapca": "ليست اللعنة سوادا في الوجه ونقصا في المال إنما اللعنة أن لا تخرج من ذنب إلا وقعت في مثله أو شر منه",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 53 (Kitâbu't-Tevbe, devâü't-tevbe)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 53",
-  "tefekkur": "Tevbeyi ertelemenin bedeli, bir sonraki düşüşün kolaylaşması.",
+  "tefekkur": "Zinciri kıran, geciktirilmeden yapılan tevbedir.",
   "konu": "tevbe",
   "puan": 8,
   "no": 223,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 53'te; 'ba'zu's-selef' doğru. Bağlamsız 'yine düştüm, lanetliyim' ümitsizliği doğurabilirdi; Gazâlî'nin aynı yerdeki şerhi (lanet = uzaklaştırılma, tevfikten mahrumiyet) eklendi, tefekkür tevbeye bağlandı (Tevbe kitabının bağlamı).",
+  "denetim_notu": "Metin c. 4 s. 53'te; 'ba'zu's-selef' doğru. Bağlamsız 'yine düştüm, lanetliyim' ümitsizliği doğurabilirdi; Gazâlî'nin aynı yerdeki şerhi (lanet = uzaklaştırılma, tevfikten mahrumiyet) eklendi, tefekkür tevbeye bağlandı (Tevbe kitabının bağlamı). | v2 denetim (21.12.2026): ümitsizlik dengesi: tefekkür çıkış yolunu (tevbe) gösterecek şekilde yazıldı; Gazâlî şerhi 'aciklama'da.",
   "aciklama": "Gazâlî bu sözü İhyâ'nın Tevbe bölümünde aktarır ve doğrular: Lanet, Allah'tan uzaklaştırılmaktır. Hayra muvaffak kılınmayıp kötülüğü kolaylaştırılan kişi, uzaklaştırılmış demektir. Ardından her günahın başka bir günaha çağırdığını söyler. Yani asıl ceza, günahtan sonra gelen günahtır.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Ebû Süleyman ed-Dârânî",
@@ -3161,8 +3268,9 @@
   "no": 224,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı.",
-  "kural_v2": true
+  "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı. | v2 denetim (21.12.2026): son soru cümlesi kesitte düştü; anlam değişmiyor. Tefekkür artık 'her nefes' şerhine değil, söze bağlı.",
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Seleften biri",
@@ -3176,8 +3284,10 @@
   "no": 225,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 172'de ('ba'zuhum'). Şehâdeti küçümseme değil sû-i hâtime korkusu; 'avlu/oda' imgesi netleştirildi. Ümitsizlik riskine karşı tefekkür kalbi çevirene (Allah'a) yönlendirildi; aynı sayfada Sufyân'a 'aleyke bi'r-recâ' denmesi bu dengeyi destekler.",
-  "kural_v2": true
+  "denetim_notu": "Metin c. 4 s. 172'de ('ba'zuhum'). Şehâdeti küçümseme değil sû-i hâtime korkusu; 'avlu/oda' imgesi netleştirildi. Ümitsizlik riskine karşı tefekkür kalbi çevirene (Allah'a) yönlendirildi; aynı sayfada Sufyân'a 'aleyke bi'r-recâ' denmesi bu dengeyi destekler. | v2 denetim (21.12.2026): bağlam eklendi (sû-i hâtime korkusu; şehâdeti küçümseme okumasını önler). Arapça Dâru'l-Minhâc s. 565 ve Şâmile s. 172'de doğrulandı.",
+  "kural_v2": true,
+  "baglam": "son nefesteki imanı için duyduğu korkuyu anlatırken",
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Bir ârif",
@@ -3191,9 +3301,10 @@
   "no": 226,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 173'te birebir. Tefekkür, aynı satırdaki 'من أمن النفاق فهو منافق' sözüne bağlandı (önceki genel ifade yerine).",
+  "denetim_notu": "Metin c. 4 s. 173'te birebir. Tefekkür, aynı satırdaki 'من أمن النفاق فهو منافق' sözüne bağlandı (önceki genel ifade yerine). | v2 denetim (21.12.2026): tefekkür artık 'من أمن النفاق' sözüne değil, ârifin cevabına bağlı.",
   "baglam": "kendinde nifaktan korktuğunu söyleyen birine",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Fudayl b. Iyâz",
@@ -3207,9 +3318,10 @@
   "no": 227,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 332'de birebir. Tek başına 'Allah'ı sevdiğini söyleme / sevmiyorsun' gibi okunabilirdi; Gazâlî hemen öncesinde günahkâr sahabî için 'Allah'ı ve Resûlünü seviyor' hadisini getirip günahın sevginin kemalini giderdiğini söyler. Tehlikenin iddiada olduğu söze ve tefekküre işlendi.",
+  "denetim_notu": "Metin c. 4 s. 332'de birebir. Tek başına 'Allah'ı sevdiğini söyleme / sevmiyorsun' gibi okunabilirdi; Gazâlî hemen öncesinde günahkâr sahabî için 'Allah'ı ve Resûlünü seviyor' hadisini getirip günahın sevginin kemalini giderdiğini söyler. Tehlikenin iddiada olduğu söze ve tefekküre işlendi. | v2 denetim (21.12.2026): Gazâlî'nin dengeleyici şerhi tefekkürden 'aciklama'ya taşındı.",
   "aciklama": "Gazâlî bu sözü İhyâ'nın Muhabbet bölümünde, sevginin alametlerini anlatırken aktarır. Hemen öncesinde, günah işlemiş bir sahabî için \"Allah'ı ve Resûlünü seviyor\" buyrulduğunu hatırlatır: Günah sevgiyi değil, sevginin kemalini giderir. Yani Fudayl sevgiyi yasaklamıyor; tehlike, hâlin taşımadığı iddiadadır.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Râbia el-Adeviyye",
@@ -3226,7 +3338,8 @@
   "sira": -96,
   "denetim_notu": "Metin c. 4 s. 346'da birebir; Süfyân = es-Sevrî (metinde الثوري). Süfyân'ın 'Estağfirullah' cevabı eklendi. Râbia-Sevrî karşılaşmasının tarihî sıhhati tartışmalıdır; kaynak İhyâ rivayeti olarak verilir.",
   "baglam": "yanında “Allah'ım, benden razı ol” diyen Süfyân es-Sevrî'ye",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Hasan-ı Basrî",
@@ -3241,11 +3354,12 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Metin c. 4 s. 455'te birebir; Hasan-ı Basrî. Çeviri ve tefekkür uygun.",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Cüneyd-i Bağdâdî",
-  "soz": "Allah'ın sana bakışının, senin baktığın şeye bakışından önce olduğunu bilmekle.",
+  "soz": "Allah'ın sana bakışının, senin baktığın şeye bakmandan önce olduğunu bilmekle.",
   "arapca": "بعلمك أن نظر الناظر إليك أسبق من نظرك إلى المنظور إليه",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 397 (Kitâbu'l-Murâkabe ve'l-Muhâsebe)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 4, s. 397",
@@ -3255,15 +3369,16 @@
   "no": 230,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin c. 4 s. 397'de birebir. 'Sana bakan' insanlar sanılıp riya gerekçesi gibi okunabilirdi; murâkabe bağlamına göre Allah olduğu belirtildi.",
+  "denetim_notu": "Metin c. 4 s. 397'de birebir. 'Sana bakan' insanlar sanılıp riya gerekçesi gibi okunabilirdi; murâkabe bağlamına göre Allah olduğu belirtildi. | v2 denetim (21.12.2026): 'senin baktığın şeye bakışından' belirsizdi.",
   "baglam": "gözünü haramdan sakınmak için neyle yardım alacağını soran birine",
-  "kural_v2": true
+  "kural_v2": true,
+  "v2_denetlendi": true
  },
  {
   "tema": "anne-baba",
   "soyleyen": "Sa'dî-i Şîrâzî",
   "baglam": "Gülistân'ın yaşlılık bölümünde",
-  "soz": "Yıllar geçer de bir kez olsun babanın mezarına uğramazsın. Sen babana ne iyilik ettin ki aynısını oğlundan bekliyorsun?",
+  "soz": "Yıllar geçer de babanın mezarına uğramazsın. Sen babana ne iyilik ettin ki aynısını oğlundan bekliyorsun?",
   "arapca": "سالها بر تو بگذرد که گذار / نکنی سوی تربت پدرت ۞ تو به جای پدر چه کردی خیر / تا همان چشم داری از پسرت",
   "kaynak": "Sa'dî-i Şîrâzî, Gülistân, 6. bâb (Zayıflık ve yaşlılık üzerine), beyit 1-2 (OpenITI PDL00052 metni, 6. bölüm s. 3)",
   "kaynak_ekran": "Sa'dî, Gülistân, 6. bâb",
@@ -3272,25 +3387,27 @@
   "puan": 9,
   "no": 231,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): Gülistân'da birebir (görüntü 143). 'bir kez olsun' metinde yok, çıkarıldı."
  },
  {
   "tema": "anne-baba",
   "soyleyen": "Süfyân b. Uyeyne",
-  "baglam": "ölü için sadaka sorulunca",
+  "baglam": "ölü adına verilen sadaka sorulunca",
   "soz": "Hepsi ona ulaşır. Ama bağışlanma dilemekten daha faydalı bir şey yoktur; olsaydı, anne baba için o emredilirdi.",
   "arapca": "كل ذلك واصل إليه ولا شيء أنفع له من الاستغفار ولو كان شيء أفضل منه لأمرت به في الأبوين",
   "kaynak": "İsmâil Hakkı Bursevî, Rûhu'l-Beyân, İsrâ 24 tefsiri, c. 5, s. 147 (OpenITI/Şâmile metni)",
   "kaynak_ekran": "Rûhu'l-Beyân, c. 5, s. 147",
-  "tefekkur": "Kabre ulaşan en kısa yol dua.",
+  "tefekkur": "Kabre gönderilecek hediyelerin başı: bağışlanma dileği.",
   "konu": "anne-baba / dua",
   "aciklama": "Mekkeli hadis âlimi Süfyân b. Uyeyne'ye, ölü adına verilen sadaka soruldu. Hepsinin ulaştığını söyledi, ama en faydalısının bağışlanma dilemek olduğunu ekledi. Bursevî bu sözü, anne baba için \"Rabbim, onlara merhamet et\" demeyi öğreten İsrâ Sûresi'nin 24. ayetinin tefsirinde aktarır.",
   "puan": 8,
   "no": 232,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): Rûhu'l-Beyân İsrâ 24'te birebir doğrulandı. Tefekkürdeki 'en kısa yol / dua' sözde yok (istiğfar 'en faydalı'); düzeltildi."
  },
  {
   "tema": "rızık",
@@ -3304,40 +3421,43 @@
   "puan": 9,
   "no": 233,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir (Dâru'l-Minhâc'ta da)."
  },
  {
   "tema": "rızık",
   "soyleyen": "İbrâhim b. Edhem",
-  "baglam": "fırtınada \"Bu sıkıntıyı görmüyor musun?\" diyenlere",
+  "baglam": "denizde fırtına çıkınca “Bu sıkıntıyı görmüyor musun?” diyen gemi yolcularına",
   "soz": "Bu sıkıntı değil; asıl sıkıntı, insanlara muhtaç olmaktır.",
   "arapca": "ما هذه الشدة وإنما الشدة الحاجة إلى الناس",
   "kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 2, s. 62 (Kitâbu Âdâbi'l-kesb ve'l-maâş, 1. bâb; Şâmile 9472 sayfalaması, OpenITI)",
   "kaynak_ekran": "Gazâlî, İhyâ, c. 2, s. 62",
-  "tefekkur": "Dalgadan değil, el açmaktan korktu.",
+  "tefekkur": "Ona göre dalga değil, el açmak ağırdı.",
   "konu": "rızık / el açmamak",
   "puan": 9,
   "no": 234,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir; bağlam metne göre (denizde, gemi yolcuları)."
  },
  {
   "tema": "gençlik",
-  "soyleyen": "Seriyy-i Sakatî",
-  "baglam": "çevresindeki gençlere",
-  "soz": "Ey gençler! Benim yaşıma gelip zayıf düşmeden, geri kalmadan önce gayret edin; benim zayıf düştüğüm ve geri kaldığım gibi.",
+  "soyleyen": "Sırrî es-Sakatî",
+  "baglam": "gençlere seslenerek",
+  "soz": "Ey gençler! Benim yaşıma varıp benim gibi zayıf düşmeden ve geri kalmadan önce gayret edin.",
   "arapca": "يا معشر الشباب جدوا قبل أن تبلغوا مبلغي فتضعفوا وتقصروا كما ضعفت وقصرت",
   "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 217 (Seriyy-i Sakatî'nin sözleri; OpenITI/Şâmile metni). Benzeri: Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 126",
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 217",
-  "tefekkur": "O gün gençler ibadette ona yetişemiyordu.",
+  "tefekkur": "Bunu diyen, gençlerin ibadette yetişemediği bir ihtiyardı.",
   "konu": "gençlik / vakit",
   "puan": 9,
   "no": 235,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): Risâle s. 217'de birebir. Söyleyen adı havuzdaki yazımla birleştirildi; 'çevresindeki' metinde yok; çeviri akıcılaştırıldı."
  },
  {
   "tema": "gençlik",
@@ -3353,8 +3473,9 @@
   "puan": 8,
   "no": 236,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): Hilye c. 4 s. 87'de birebir (ونحن حوله)."
  },
  {
   "tema": "aile",
@@ -3369,8 +3490,9 @@
   "puan": 9,
   "no": 237,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 44'te birebir (مع خشونته)."
  },
  {
   "tema": "aile",
@@ -3385,8 +3507,9 @@
   "puan": 9,
   "no": 238,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 41'de birebir."
  },
  {
   "tema": "öfke",
@@ -3398,12 +3521,13 @@
   "kaynak_ekran": "Gazâlî, İhyâ, c. 3, s. 166",
   "tefekkur": "Bugünkü öfke, yarınki borç.",
   "konu": "öfke / güç",
-  "aciklama": "Gazâlî'nin aktardığına göre Kureyş'ten bir adam, Emevî halifesi Ömer b. Abdülaziz'e ağır sözler söyledi. Halife uzun süre başını önüne eğip sustu. Sonra bu cevabı verdi. Elinde ceza verecek güç vardı; onu kullanmamayı, yarın kendisinden hesap sorulacağını düşünerek seçti.",
+  "aciklama": "Gazâlî'nin aktardığına göre Kureyş'ten bir adam, Emevî halifesi Ömer b. Abdülaziz'e ağır sözler söyledi. Halife uzun süre başını önüne eğip sustu. Sonra bu cevabı verdi. Elinde ceza verecek güç vardı; bugün öç alırsa yarın bunun karşılığının kendisinden alınacağını düşünerek onu kullanmadı.",
   "puan": 9,
   "no": 239,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir (Ali b. Zeyd rivayeti). Açıklamadaki 'hesap sorulacak' metnin 'yarın benden alırsın' ifadesine yaklaştırıldı."
  },
  {
   "tema": "öfke",
@@ -3417,7 +3541,8 @@
   "puan": 8,
   "no": 240,
   "yeni": true,
-  "denetlendi": false,
-  "kural_v2": true
+  "denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir."
  }
 ]
