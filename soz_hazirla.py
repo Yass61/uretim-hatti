@@ -20,7 +20,7 @@ HADIS = "konular/hadis-kartlari.json"
 def hadis_sec() -> dict | None:
     if not os.path.exists(HADIS):
         return None
-    eski = {json.load(open(p, encoding="utf-8")).get("hadis_no") for p in glob.glob("bolumler/hadis-*/bolum.json")}
+    eski = {b.get("hadis_no") for b in _kartlar("hadis-*")}
     havuz = [h for h in json.load(open(HADIS, encoding="utf-8")) if h.get("denetlendi") and not h.get("cikar")
              and h["no"] not in eski]
     return sorted(havuz, key=lambda h: (h.get("sira", 999), -h.get("puan", 0), h["no"]))[0] if havuz else None
@@ -39,7 +39,7 @@ def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
 def ayet_sec(adet: int) -> list[dict]:
     if not os.path.exists(AYET):
         return []
-    eski = {json.load(open(p, encoding="utf-8")).get("ayet_no") for p in glob.glob("bolumler/ayet-*/bolum.json")}
+    eski = {b.get("ayet_no") for b in _kartlar("ayet-*")}
     havuz = [a for a in json.load(open(AYET, encoding="utf-8")) if a.get("denetlendi") and not a.get("cikar")
              and a["no"] not in eski]
     return sorted(havuz, key=lambda a: (a.get("sira", 999), a["no"]))[:adet]
@@ -57,8 +57,23 @@ def ayet_bolumu(a: dict, arka: str) -> dict:
             **({"aciklama": a["aciklama"]} if a.get("aciklama") else {})}
 
 
+def _kartlar(desen: str) -> list[dict]:
+    """İptal edilmemiş kartlar (iptal edilen kartın sözü/ayeti/hadisi havuza geri döner)."""
+    out = []
+    for p in glob.glob(f"bolumler/{desen}/bolum.json"):
+        b = json.load(open(p, encoding="utf-8"))
+        if not b.get("iptal"):
+            out.append(b)
+    return out
+
+
 def kullanilan() -> set[int]:
-    return {json.load(open(p, encoding="utf-8")).get("soz_no") for p in glob.glob("bolumler/soz-*/bolum.json")}
+    return {b.get("soz_no") for b in _kartlar("soz-*")}
+
+
+def gun_dolu(gun: str) -> bool:
+    """O güne (YYYY-AA-GG) hazırlanmış kart varsa aynı gün için yeniden kart açılmaz."""
+    return any(b.get("yayin_zamani", "").startswith(gun) for d in ("soz-*", "ayet-*", "hadis-*") for b in _kartlar(d))
 
 
 def bos_saat(z: str) -> str:
@@ -71,6 +86,10 @@ def bos_saat(z: str) -> str:
                 dolu.add(json.loads(satir).get("zaman", "")[:16])
             except ValueError:
                 pass
+    for d in ("soz-*", "ayet-*", "hadis-*"):              # onay bekleyen kartların saatleri de dolu sayılır
+        for b in _kartlar(d):
+            if b.get("yayin_zamani"):
+                dolu.add(b["yayin_zamani"][:16])
     t = datetime.fromisoformat(z)
     while t.isoformat()[:16] in dolu:
         t += timedelta(minutes=30)
@@ -78,6 +97,9 @@ def bos_saat(z: str) -> str:
 
 
 def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
+    if saatler and gun_dolu(saatler[0][:10]):
+        print(f"{saatler[0][:10]} için kartlar zaten hazır; yeni kart açılmadı.")
+        return []
     sozler = json.load(open(KAYNAK, encoding="utf-8"))
     eski = kullanilan()
     sira = sorted([s for s in sozler if s["no"] not in eski and (not s.get("yeni") or s.get("denetlendi")) and not s.get("cikar")], key=lambda s: (s.get("sira", 999), -s["puan"], s["no"]))

@@ -17,5 +17,7 @@
     "zaviye",
     "muhabbet/yakınlık"
   ],
-  "yayin_zamani": "2026-12-21T23:00:00+03:00"
+  "yayin_zamani": "2026-12-21T23:00:00+03:00",
+  "iptal": true,
+  "iptal_nedeni": "21.12: onaylanmadan saati geçti ya da aynı güne çift açılmıştı (cron + elle koşu); söz havuza döndü."
 }

@@ -19,5 +19,7 @@
     "ihlâs/gizliamel"
   ],
   "aciklama": "Bu hadis şöyle anlaşılabilir: İçine biraz gösteriş karışan amel tamamen boşa gider. Gazâlî İhyâ'da bir ayrım yapar. Hadis, Allah rızası ile gösteriş isteğinin eşit olduğu ya da gösterişin ağır bastığı amel içindir. Kişi o ibadeti zaten yapacak, insanların görmesi yalnız şevkini artırıyor olabilir. Gazâlî'ye göre bu, sevabı tamamen yok etmez; gösteriş kadarını eksiltir. Bunu da \"Doğrusunu Allah bilir\" diyerek ihtiyatla söyler. Yani belirleyici olan, amelin kimin için yapıldığıdır.",
-  "yayin_zamani": "2026-12-21T14:00:00+03:00"
+  "yayin_zamani": "2026-12-21T14:00:00+03:00",
+  "iptal": true,
+  "iptal_nedeni": "21.12: onaylanmadan saati geçti ya da aynı güne çift açılmıştı (cron + elle koşu); söz havuza döndü."
 }

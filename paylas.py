@@ -231,6 +231,8 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
 
     klasor = os.path.dirname(os.path.abspath(bolum_yolu))
     bolum = json.load(open(bolum_yolu, encoding="utf-8"))
+    if bolum.get("iptal"):
+        raise SystemExit(f"{os.path.basename(klasor)} iptal edildi (yayına alınmaz).")
     if bolum.get("arsiv"):                         # Yasin 20.12.2026: uzun videolara ara; üretilen stokta bekler
         raise SystemExit(f"{os.path.basename(klasor)} arşivde (yayına alınmaz). Yayınlamak için bolum.json'dan 'arsiv' alanını kaldırın.")
     yayin = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8")).get("yayin") or {}
