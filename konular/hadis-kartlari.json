@@ -145,7 +145,7 @@
   "konu": "ölüm/dünya",
   "puan": 9,
   "neden": "Hayatı neye harcadığımızı cenaze yolunun tek bir sahnesiyle tartan, sade ama sarsıcı bir hadis.",
-  "sira": 9,
+  "sira": -50,
   "denetlendi": true,
   "aciklama": "Gazâlî, İhyâ'da İbrâhîm ez-Zeyyât'ın ölüye acıyanlara söylediği sözü aktarır: \"Kendinize acısanız daha iyi olurdu. O, üç büyük korkudan kurtuldu: Ölüm meleğini gördü, ölümün acısını tattı, kötü bir son korkusu da geride kaldı.\" Yani Zeyyât'a göre acınacak olan, o yolu henüz yürümemiş olandır.",
   "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbu âdâbi'l-ülfe ve'l-uhuvve, II, 210 ('ve minhâ en yüşeyyia cenâizehüm' başlığı altında Mâlik b. Dînâr, A'meş ve İbrâhîm ez-Zeyyât'ın sözlerinden sonra hadis; ez-Zeyyât: 'lev terahhamtum enfüsekum le-kâne evlâ, innehû necâ min ehvâlin selâse: vechü meleki'l-mevti kad raâ, ve merâratü'l-mevti kad zâk, ve havfü'l-hâtimeti kad emin'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 11 (el-Mücâhede), no. 104, s. 68 ve bâb 55 (Fazlü'z-zühdi fi'd-dünyâ), no. 461, s. 173.",
@@ -352,7 +352,8 @@
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: Buhârî 5971 kütüphanede doğrulandı (Ebû Hüreyre, lafız aynı). Kurtubî Lokmân 14, 2. mesele doğrulandı; basılı sayfa (XVI, 473) bulundu. 'Yani' Kurtubî'ye nispet edildi."
+  "denetim_notu": "21.12 hoca denetimi: Buhârî 5971 kütüphanede doğrulandı (Ebû Hüreyre, lafız aynı). Kurtubî Lokmân 14, 2. mesele doğrulandı; basılı sayfa (XVI, 473) bulundu. 'Yani' Kurtubî'ye nispet edildi.",
+  "sira": -49
  },
  {
   "tema": "rızık",
@@ -373,7 +374,8 @@
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: geçti; Tirmizî 2344 ('hasenun sahîh'), Gazâlî II, 63 (Ahmed'in sözü) ve İbn Kesîr VIII, 179 kütüphanede doğrulandı."
+  "denetim_notu": "21.12 hoca denetimi: geçti; Tirmizî 2344 ('hasenun sahîh'), Gazâlî II, 63 (Ahmed'in sözü) ve İbn Kesîr VIII, 179 kütüphanede doğrulandı.",
+  "sira": -48
  },
  {
   "tema": "gençlik",
@@ -395,7 +397,8 @@
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: Tirmizî 2516 ('hasenun sahîh') doğrulandı. Bağlam '... arkasındaydı.' + 'Peygamberimiz (s.a.v.) buyurdu:' iki kez 'Peygamberimiz' okutuyordu; tek cümleye bağlandı. Metin 'delikanlı' (gulâm) derken kanca 'çocuk' diyordu, 'küçük' kaynakta yok; 'genç' yapıldı."
+  "denetim_notu": "21.12 hoca denetimi: Tirmizî 2516 ('hasenun sahîh') doğrulandı. Bağlam '... arkasındaydı.' + 'Peygamberimiz (s.a.v.) buyurdu:' iki kez 'Peygamberimiz' okutuyordu; tek cümleye bağlandı. Metin 'delikanlı' (gulâm) derken kanca 'çocuk' diyordu, 'küçük' kaynakta yok; 'genç' yapıldı.",
+  "sira": -47
  },
  {
   "tema": "aile",
@@ -439,6 +442,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: Buhârî 6116 doğrulandı. 'sevip başka bir şeyi sevmedikçe' Gazâlî'nin 'yuhibbu şey'en ve yekrahu şey'en' sözünün yanlış karşılığıydı; düzeltildi. Bağlam 'Peygamberimiz'den ... istedi.' + 'Peygamberimiz (s.a.v.) buyurdu:' çift okunuyordu; 'Öğüt isteyen bir adama' yapıldı."
+  "denetim_notu": "21.12 hoca denetimi: Buhârî 6116 doğrulandı. 'sevip başka bir şeyi sevmedikçe' Gazâlî'nin 'yuhibbu şey'en ve yekrahu şey'en' sözünün yanlış karşılığıydı; düzeltildi. Bağlam 'Peygamberimiz'den ... istedi.' + 'Peygamberimiz (s.a.v.) buyurdu:' çift okunuyordu; 'Öğüt isteyen bir adama' yapıldı.",
+  "sira": -46
  }
 ]

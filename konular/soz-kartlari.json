@@ -2032,7 +2032,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Çeviri aslına yaklaştırıldı ('az kabul eden' ve 'cehalet ve hastalık değil' eklendi).",
-  "sira": 2,
+  "sira": -98,
   "baglam": "bilmediğini bilmemek için",
   "kural_v2": true,
   "v2_denetlendi": true
@@ -2926,7 +2926,7 @@
   "no": 202,
   "yeni": true,
   "denetlendi": true,
-  "sira": -98
+  "sira": -91
  },
  {
   "soyleyen": "Sa'dî-i Şîrâzî",
@@ -2940,9 +2940,9 @@
   "no": 203,
   "yeni": true,
   "denetlendi": true,
-  "sira": -97,
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -99
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -2971,9 +2971,9 @@
   "no": 205,
   "yeni": true,
   "denetlendi": true,
-  "sira": -92,
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -83
  },
  {
   "soyleyen": "Bir ârif",
@@ -3002,7 +3002,6 @@
   "no": 207,
   "yeni": true,
   "denetlendi": true,
-  "sira": -94,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -3032,7 +3031,7 @@
   "no": 209,
   "yeni": true,
   "denetlendi": true,
-  "sira": -93
+  "sira": -82
  },
  {
   "soyleyen": "Ebû Bekir eş-Şiblî",
@@ -3137,11 +3136,11 @@
   "no": 216,
   "yeni": true,
   "denetlendi": true,
-  "sira": -100,
   "denetim_notu": "Metin s. 342'de birebir. Çeviri: 'onlar'ın Arafat'taki hacılar olduğu açık edildi.",
   "baglam": "Arafat'tan dönerken hacılar için",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -100
  },
  {
   "soyleyen": "Mâlik b. Dînâr",
@@ -3157,7 +3156,8 @@
   "denetlendi": true,
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -90
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3173,7 +3173,8 @@
   "denetlendi": true,
   "denetim_notu": "Metin s. 343'te birebir. Son cümle Türkçede belirsizdi ('ne makam ne hâl gördüğünde'), açık yazıldı.",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -94
  },
  {
   "soyleyen": "Mutarrif b. Abdullah",
@@ -3187,7 +3188,6 @@
   "no": 219,
   "yeni": true,
   "denetlendi": true,
-  "sira": -99,
   "denetim_notu": "Metin s. 370'te birebir; söyleyen Mutarrif (metinde 'مطرف'). Çeviri sadık."
  },
  {
@@ -3220,7 +3220,8 @@
   "baglam": "riyadan hoşlanmadığı hâlde ibadeti görülünce sevinen kul için",
   "aciklama": "Gazâlî bu sözü İhyâ'nın riya bölümünde, ihlâslı kulun bile fark etmediği gizli riyayı anlatırken söyler. Hemen ardından bir ayrım yapar: Allah'ın güzel ameli gösterip çirkini örtmesine sevinmek kınanmaz. Kınanan, insanların övgüsüne sevinmektir. Yani mesele sevinmek değil, neye sevindiğimizdir.",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -87
  },
  {
   "soyleyen": "Bişr-i Hâfî",
@@ -3270,7 +3271,8 @@
   "denetlendi": true,
   "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı. | v2 denetim (21.12.2026): son soru cümlesi kesitte düştü; anlam değişmiyor. Tefekkür artık 'her nefes' şerhine değil, söze bağlı.",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -81
  },
  {
   "soyleyen": "Seleften biri",
@@ -3321,7 +3323,8 @@
   "denetim_notu": "Metin c. 4 s. 332'de birebir. Tek başına 'Allah'ı sevdiğini söyleme / sevmiyorsun' gibi okunabilirdi; Gazâlî hemen öncesinde günahkâr sahabî için 'Allah'ı ve Resûlünü seviyor' hadisini getirip günahın sevginin kemalini giderdiğini söyler. Tehlikenin iddiada olduğu söze ve tefekküre işlendi. | v2 denetim (21.12.2026): Gazâlî'nin dengeleyici şerhi tefekkürden 'aciklama'ya taşındı.",
   "aciklama": "Gazâlî bu sözü İhyâ'nın Muhabbet bölümünde, sevginin alametlerini anlatırken aktarır. Hemen öncesinde, günah işlemiş bir sahabî için \"Allah'ı ve Resûlünü seviyor\" buyrulduğunu hatırlatır: Günah sevgiyi değil, sevginin kemalini giderir. Yani Fudayl sevgiyi yasaklamıyor; tehlike, hâlin taşımadığı iddiadadır.",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -89
  },
  {
   "soyleyen": "Râbia el-Adeviyye",
@@ -3335,11 +3338,11 @@
   "no": 228,
   "yeni": true,
   "denetlendi": true,
-  "sira": -96,
   "denetim_notu": "Metin c. 4 s. 346'da birebir; Süfyân = es-Sevrî (metinde الثوري). Süfyân'ın 'Estağfirullah' cevabı eklendi. Râbia-Sevrî karşılaşmasının tarihî sıhhati tartışmalıdır; kaynak İhyâ rivayeti olarak verilir.",
   "baglam": "yanında “Allah'ım, benden razı ol” diyen Süfyân es-Sevrî'ye",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -97
  },
  {
   "soyleyen": "Hasan-ı Basrî",
@@ -3355,7 +3358,8 @@
   "denetlendi": true,
   "denetim_notu": "Metin c. 4 s. 455'te birebir; Hasan-ı Basrî. Çeviri ve tefekkür uygun.",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -85
  },
  {
   "soyleyen": "Cüneyd-i Bağdâdî",
@@ -3372,7 +3376,8 @@
   "denetim_notu": "Metin c. 4 s. 397'de birebir. 'Sana bakan' insanlar sanılıp riya gerekçesi gibi okunabilirdi; murâkabe bağlamına göre Allah olduğu belirtildi. | v2 denetim (21.12.2026): 'senin baktığın şeye bakışından' belirsizdi.",
   "baglam": "gözünü haramdan sakınmak için neyle yardım alacağını soran birine",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -93
  },
  {
   "tema": "anne-baba",
@@ -3407,7 +3412,8 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "denetim_notu": "v2 denetim (21.12.2026): Rûhu'l-Beyân İsrâ 24'te birebir doğrulandı. Tefekkürdeki 'en kısa yol / dua' sözde yok (istiğfar 'en faydalı'); düzeltildi."
+  "denetim_notu": "v2 denetim (21.12.2026): Rûhu'l-Beyân İsrâ 24'te birebir doğrulandı. Tefekkürdeki 'en kısa yol / dua' sözde yok (istiğfar 'en faydalı'); düzeltildi.",
+  "sira": -96
  },
  {
   "tema": "rızık",
@@ -3423,7 +3429,8 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir (Dâru'l-Minhâc'ta da)."
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir (Dâru'l-Minhâc'ta da).",
+  "sira": -92
  },
  {
   "tema": "rızık",
@@ -3440,7 +3447,8 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir; bağlam metne göre (denizde, gemi yolcuları)."
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir; bağlam metne göre (denizde, gemi yolcuları).",
+  "sira": -86
  },
  {
   "tema": "gençlik",
@@ -3457,7 +3465,8 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "denetim_notu": "v2 denetim (21.12.2026): Risâle s. 217'de birebir. Söyleyen adı havuzdaki yazımla birleştirildi; 'çevresindeki' metinde yok; çeviri akıcılaştırıldı."
+  "denetim_notu": "v2 denetim (21.12.2026): Risâle s. 217'de birebir. Söyleyen adı havuzdaki yazımla birleştirildi; 'çevresindeki' metinde yok; çeviri akıcılaştırıldı.",
+  "sira": -88
  },
  {
   "tema": "gençlik",
@@ -3543,6 +3552,7 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir."
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir.",
+  "sira": -84
  }
 ]

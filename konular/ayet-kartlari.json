@@ -15,7 +15,7 @@
   "baslik": "\"Ebter\" diyen kimdi?",
   "puan": 8,
   "neden": "Sûrenin hedef aldığı sözü ve onu söyleyenler hakkındaki ihtilafı somut isimlerle gösteriyor; ayetin 'asıl ebter odur' cevabını tarihî bağlamına oturtuyor.",
-  "sira": 10,
+  "sira": -48,
   "denetlendi": true,
   "denetim_notu": "Not netleştirildi: Ka'b rivayetinde Ka'b'ın Kureyş'i onayladığı eklendi (Lübâb s. 217), Vâhidî rivayetinin İbn Abbas'a nispeti ve oğlun adı (Abdullah, Vâhidî s. 466) yazıldı; iki görüş eşit ağırlıkta, dengeli. | 20.12 kart sığsın diye kısaltıldı (anlam korunarak). | aciklama denetimi 20.12: 'cennette vaat edilen nehir' Müslim 400 lafzında yok ('nehrun ve'adenîhi rabbî, aleyhi hayrun kesîr'); lafza uyduruldu. | 21.12 kural v2: kanca eklendi; açıklama 35-50 kelime / ≤9 satıra yeniden kuruldu (mevcut doğrulanmış bilgiden seçildi, yeni bilgi yok). | 21.12 hoca denetimi: geçti.",
   "aciklama": "\"Ebter\", soyu kesik, ardı gelmeyen kişi demektir. Senedi zayıf bir rivayete göre Âs b. Vâil, Peygamberimiz (s.a.v.) için \"Bırakın onu, soyu yok; ölünce adı unutulur\" derdi. Suyûtî'nin sahih senedle aktardığı başka bir rivayette ise Kureyşliler onu \"kavminden kopmuş\" diye anar. Yani iki rivayette de sûre, o sözü söyleyenlere cevaptır.",
@@ -145,7 +145,7 @@
   "baslik": "Bir zorluk, iki kolaylık",
   "puan": 9,
   "neden": "Tekrar gibi görünen iki ayetin aslında iki ayrı kolaylık müjdelediğini Arapçanın belirlilik inceliğiyle gösteriyor.",
-  "sira": 6,
+  "sira": -50,
   "denetlendi": true,
   "denetim_notu": "Meal: 2. ayetteki 'bir kolaylık daha' ifadesindeki 'daha' Arapçada yok (tefsir yorumu, notta zaten izah ediliyor); lafza sadık hâle getirildi. | 21.12 kural v2: kanca eklendi; açıklama 35-50 kelime / ≤9 satıra yeniden kuruldu (mevcut doğrulanmış bilgiden seçildi, yeni bilgi yok). | 21.12 hoca denetimi: geçti.",
   "aciklama": "Müfessirlere göre müşrikler, müminleri yoksullukla ayıplıyordu. Arapçada \"zorluk\" iki ayette de belirli, \"kolaylık\" belirsizdir. İbn Kesîr'e göre bu yüzden zorluk aynı, kolaylıklar ayrıdır. Senedi zayıf bir rivayette Peygamberimiz (s.a.v.) \"Bir zorluk iki kolaylığa galip gelemez\" buyurur. Yani bu yorumda zorluk tek, kolaylık çift.",
@@ -301,7 +301,7 @@
   "baslik": "Ayrılırken okunan sûre",
   "puan": 8,
   "neden": "Sûrenin 'birbirine tavsiye' emrini sahabenin gündelik vedalaşma âdetinde somut olarak gösteriyor.",
-  "sira": 8,
+  "sira": -46,
   "denetlendi": true,
   "denetim_notu": "Meal, not, kaynak ve derece kütüphaneyle karşılaştırıldı; değişiklik gerekmedi. | 21.12 kural v2: kanca eklendi; açıklama 35-50 kelime / ≤9 satıra yeniden kuruldu (mevcut doğrulanmış bilgiden seçildi, yeni bilgi yok). | 21.12 hoca denetimi: aciklama_kaynak'a VIII, 479 eklendi (Taberânî rivayeti ve Şâfiî sözü kütüphanede doğrulandı). Taberânî rivayetinin derecesi kütüphanede yok; kart 'rivayetine göre' diye veriyor.",
   "aciklama": "Taberânî'nin rivayetine göre iki sahabi karşılaştığında, biri ötekine Asr sûresini sonuna kadar okumadan selam verip ayrılmazdı. İbn Kesîr'e göre \"asr\", insanların iyi ve kötü bütün işlerinin geçtiği zamandır. Yani İmam Şâfiî'nin dediği gibi, insanlar bu sûreyi gereğince düşünseydi onlara yeterdi.",
@@ -412,7 +412,8 @@
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: İbn Kesîr V, 64 ve Bursevî V, 147 kütüphanede doğrulandı. 'Yani ... inmek için kanat açar' kaynakta yoktu (Bursevî 'açmak' değil 'indirmek' der); Bursevî'nin kendi sonucuna ('mesel fi't-tevâzu') indirildi. 'Sözden davranışa geçer' yerine İbn Kesîr'in lafzı ('tevâda' lehümâ bi-fi'lik') kondu."
+  "denetim_notu": "21.12 hoca denetimi: İbn Kesîr V, 64 ve Bursevî V, 147 kütüphanede doğrulandı. 'Yani ... inmek için kanat açar' kaynakta yoktu (Bursevî 'açmak' değil 'indirmek' der); Bursevî'nin kendi sonucuna ('mesel fi't-tevâzu') indirildi. 'Sözden davranışa geçer' yerine İbn Kesîr'in lafzı ('tevâda' lehümâ bi-fi'lik') kondu.",
+  "sira": -49
  },
  {
   "tema": "rızık",
@@ -437,7 +438,8 @@
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: geçti; Bursevî IV, 95 (et-Tibyân ve 'hamlen li'l-mükellefîn ale's-sika') ve İbn Kesîr IV, 305 (Ali b. Ebî Talha) kütüphanede doğrulandı."
+  "denetim_notu": "21.12 hoca denetimi: geçti; Bursevî IV, 95 (et-Tibyân ve 'hamlen li'l-mükellefîn ale's-sika') ve İbn Kesîr IV, 305 (Ali b. Ebî Talha) kütüphanede doğrulandı.",
+  "sira": -47
  },
  {
   "tema": "gençlik",
