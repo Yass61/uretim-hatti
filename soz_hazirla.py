@@ -118,7 +118,7 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
         ayetler, hadis = ayet_sec(1), hadis_sec()
         sira_ = [{"_ayet": ayetler[0]}] if ayetler else []
         if hadis:
-            hadis_once = len(glob.glob("bolumler/hadis-*")) < len(glob.glob("bolumler/ayet-*"))
+            hadis_once = len(_kartlar("hadis-*")) < len(_kartlar("ayet-*"))
             sira_.insert(0 if hadis_once else len(sira_), {"_hadis": hadis})
         if sira_:
             secilen.insert(1, sira_[0])
