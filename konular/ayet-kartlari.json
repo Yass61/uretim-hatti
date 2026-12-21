@@ -430,15 +430,15 @@
   "arapca_dayanak": "Bursevî: قال في التبيان هو إيجاب كرم لا وجوب حق ... وحملا للمكلفين على الثقة به تعالى في شأن الرزق — İbn Kesîr: عن ابن عباس ويعلم مستقرها أي حيث تأوي ومستودعها حيث تموت",
   "baslik": "Rızkı kimin üzerine?",
   "kanca": "Hiçbir canlı bu ayetin dışında değil",
-  "aciklama": "Ayet, rızkın Allah'ın \"üzerine\" olduğunu söyler. Bursevî'nin aktardığına göre bu bir borç değil, Allah'ın kendi cömertliğiyle üstlendiği bir sözdür; kul rızık konusunda O'na güvensin diye böyle söylenmiştir. \"Kalacağı yer\" ve \"emanet bırakılacağı yer\" ise İbn Abbas'a göre sığındığı yer ile öldüğü yerdir. Yani rızkı veren, son durağı da bilir.",
-  "aciklama_kaynak": "Bursevî, Rûhu'l-Beyân (OpenITI), Hûd 6, IV, 95 ('kâle fi't-Tibyân: hüve îcâbu keremin lâ vucûbu hakk ... ve hamlen li'l-mükellefîne ale's-sikati bihî teâlâ fî şe'ni'r-rızk'); İbn Kesîr, Tefsîr (OpenITI), Hûd 6, IV, 305 (Ali b. Ebî Talha, İbn Abbas'tan: 've ya'lemu müstekarrahâ ey haysü te'vî ve müstevda'ahâ haysü temût').",
+  "aciklama": "Bursevî'nin aktardığına göre \"rızkı Allah'ın üzerinedir\" ifadesi bir borç değil, Allah'ın cömertliğiyle üstlendiği bir sözdür. Bu güvence başka ayetlerde de tekrarlanır: Ankebût 60'ta \"Onları da sizi de Allah rızıklandırır\" denir, Zâriyât 22-23'te rızkın gökte olduğu bildirilip üzerine yemin edilir. Yani hiçbir canlının rızkı sahipsiz değildir.",
+  "aciklama_kaynak": "Bursevî, Rûhu'l-Beyân (OpenITI), Hûd 6, IV, 95 ('kâle fi't-Tibyân: hüve îcâbu keremin lâ vucûbu hakk'); Ankebût 60 (Allâhu yerzukuhâ ve iyyâkum); Zâriyât 22-23 (ve fi's-semâi rızkukum ... fe-ve rabbi's-semâi ve'l-ardı innehû le-hakk); yemin vurgusu: İbn Kesîr, Tefsîr (Şâmile 8473), Zâriyât 23, VII, 420 (Hasan-ı Basrî'nin 'bana ulaştı' diye mürsel naklettiği 'kâtelallâhu akvâmen aksame lehum rabbuhum sümme lem yusaddikû'); Kurtubî, Zâriyât 23 (aynı rivayet); Ebû Tâlib el-Mekkî, Kûtü'l-Kulûb, Tevekkül ('iz kâne'llâhu teâlâ kad aksame bi-nefsihî enne'r-rızka fi's-semâi hakk'). Kefalet dili: Âlûsî, Rûhu'l-Meânî (Şâmile 22835), Hûd 6, VI, 204 ('innehû sübhânehû mütekeffilun bi-rızkı külli dâbbe'); Kurtubî, Tâhâ 132 ('bel nahnü netekeffelu bi-rızkıke ve iyyâhum').",
   "puan": 8,
   "no": 17,
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
   "aciklama_denetlendi": true,
-  "denetim_notu": "21.12 hoca denetimi: geçti; Bursevî IV, 95 (et-Tibyân ve 'hamlen li'l-mükellefîn ale's-sika') ve İbn Kesîr IV, 305 (Ali b. Ebî Talha) kütüphanede doğrulandı.",
+  "denetim_notu": "21.12 hoca denetimi: geçti; Bursevî IV, 95 (et-Tibyân ve 'hamlen li'l-mükellefîn ale's-sika') ve İbn Kesîr IV, 305 (Ali b. Ebî Talha) kütüphanede doğrulandı. | 21.12 rızık araştırması: 2. sayfa kefalet ayetleriyle yeniden yazıldı; İbn Abbas'ın 'kalacağı yer' yorumu 'not' alanında duruyor, açıklamadan çıktı. Sayı VERİLMEDİ: 'kaç ayette kefil' sorusunun ölçüte bağlı tek cevabı yok (dar ölçütle 9 pasaj); yaygın '123' rakamı rızık kökünün geçiş sayısı, kefalet ayeti sayısı değil. | 21.12 hoca denetimi (hadis/tefsir): açıklama GEÇTİ, metin değişmedi. Bursevî IV, 95: 'li-tekeffülihî iyyâhu tefaddulen ve rahmeh; kâle fi't-Tibyân: hüve îcâbu keremin lâ vucûbu hakk … li-ennehû lâ hakka li'l-mahlûk ale'l-hâlık' ve 'i'tibâran li-sebki'l-va'd' — 'borç değil, cömertlikle üstlenilen söz' sadık (Bursevî'nin et-Tibyân'dan naklettiği; 'aktardığına göre' bunu karşılıyor). Ankebût 60 'Allâhu yerzukuhâ ve iyyâkum' = 'Onları da sizi de Allah rızıklandırır' sadık. Zâriyât 22-23: 'rızkın gökte olduğu bildirilip üzerine yemin edilir' sadık; 'innehû'nun neye döndüğü (rızık/vaad) tefsirde ihtilaflı, İbn Kesîr ve Kurtubî rızıkla ilişkilendiriyor — ifade bu yüzden yumuşak tutulmuş, yeterli. eski_aciklama_2112 silindi.",
   "sira": -47
  },
  {

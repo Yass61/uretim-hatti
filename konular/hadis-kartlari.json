@@ -145,7 +145,6 @@
   "konu": "ölüm/dünya",
   "puan": 9,
   "neden": "Hayatı neye harcadığımızı cenaze yolunun tek bir sahnesiyle tartan, sade ama sarsıcı bir hadis.",
-  "sira": -50,
   "denetlendi": true,
   "aciklama": "Gazâlî, İhyâ'da İbrâhîm ez-Zeyyât'ın ölüye acıyanlara söylediği sözü aktarır: \"Kendinize acısanız daha iyi olurdu. O, üç büyük korkudan kurtuldu: Ölüm meleğini gördü, ölümün acısını tattı, kötü bir son korkusu da geride kaldı.\" Yani Zeyyât'a göre acınacak olan, o yolu henüz yürümemiş olandır.",
   "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 baskı sayfalaması, OpenITI), Kitâbu âdâbi'l-ülfe ve'l-uhuvve, II, 210 ('ve minhâ en yüşeyyia cenâizehüm' başlığı altında Mâlik b. Dînâr, A'meş ve İbrâhîm ez-Zeyyât'ın sözlerinden sonra hadis; ez-Zeyyât: 'lev terahhamtum enfüsekum le-kâne evlâ, innehû necâ min ehvâlin selâse: vechü meleki'l-mevti kad raâ, ve merâratü'l-mevti kad zâk, ve havfü'l-hâtimeti kad emin'); Nevevî, Riyâzü's-Sâlihîn (Şâmile 12014 baskı sayfalaması, OpenITI), bâb 11 (el-Mücâhede), no. 104, s. 68 ve bâb 55 (Fazlü'z-zühdi fi'd-dünyâ), no. 461, s. 173.",
@@ -153,7 +152,8 @@
   "aciklama_denetlendi": true,
   "sade_dil": true,
   "kanca": "\"Ölüye değil, kendinize acıyın\"",
-  "kural_v2": true
+  "kural_v2": true,
+  "sira": -50
  },
  {
   "no": 8,
@@ -375,7 +375,7 @@
   "kural_v2": true,
   "aciklama_denetlendi": true,
   "denetim_notu": "21.12 hoca denetimi: geçti; Tirmizî 2344 ('hasenun sahîh'), Gazâlî II, 63 (Ahmed'in sözü) ve İbn Kesîr VIII, 179 kütüphanede doğrulandı.",
-  "sira": -48
+  "sira": -45
  },
  {
   "tema": "gençlik",
@@ -444,5 +444,27 @@
   "aciklama_denetlendi": true,
   "denetim_notu": "21.12 hoca denetimi: Buhârî 6116 doğrulandı. 'sevip başka bir şeyi sevmedikçe' Gazâlî'nin 'yuhibbu şey'en ve yekrahu şey'en' sözünün yanlış karşılığıydı; düzeltildi. Bağlam 'Peygamberimiz'den ... istedi.' + 'Peygamberimiz (s.a.v.) buyurdu:' çift okunuyordu; 'Öğüt isteyen bir adama' yapıldı.",
   "sira": -46
+ },
+ {
+  "tema": "rızık",
+  "metin": "Allah Teâlâ buyurur: Ey kullarım! Benim doyurduklarım dışında hepiniz açsınız. Öyleyse benden yiyecek isteyin, sizi doyurayım.",
+  "arapca": "يَا عِبَادِي كُلُّكُمْ جَائِعٌ إِلاَّ مَنْ أَطْعَمْتُهُ فَاسْتَطْعِمُونِي أُطْعِمْكُمْ",
+  "ravi": "Ebû Zer el-Gıfârî (r.a.)",
+  "kaynak": "Müslim, el-Câmiu's-Sahîh, Kitâbü'l-Birr ve's-Sıla ve'l-Âdâb, 15. Bâbu tahrîmi'z-zulm, no. 2577 (Abdülbâkî numarası; Abdülbâkî baskısı c. 4, s. 1994; kütüphanedeki hadis dosyasında sıra no. 6572; kudsî hadis: 'fî-mâ revâ ani'llâhi tebâreke ve teâlâ'). Ayrıca Nevevî, el-Erbaûn, no. 24.",
+  "kaynak_ekran": "Müslim 2577 · Nevevî, Kırk Hadis 24",
+  "derece": "sahih (Müslim)",
+  "tefekkur": "Doyuran belliyse, istenecek kapı da bellidir.",
+  "konu": "rızık",
+  "kanca": "Kimse kendi kendini doyurmuyor",
+  "aciklama": "Hadisin devamında Allah, hidayetin, giyeceğin ve bağışlanmanın da kendisinden istenmesini söyler. Sonra şunu bildirir: Bütün insanlar ve cinler bir yerde toplanıp O'ndan isteseler, O da her birine istediğini verse, bu, katındakinden ancak denize batırılıp çıkarılan iğnenin eksilttiği kadar eksiltir. Yani istemekle O'nun hazinesi azalmaz.",
+  "aciklama_kaynak": "Müslim, el-Câmiu's-Sahîh, Birr, 2577 (hadisin tamamı: 'fe'stehdûnî ehdikum ... fe'steksûnî eksukum ... fe'stağfirûnî ağfir lekum ... lev enne evvelekum ve âhirakum ve insekum ve cinnekum kâmû fî saîdin vâhidin fe-se'elûnî fe-a'taytu külle insânin mes'eletehû mâ nekasa zâlike mimmâ indî illâ kemâ yenkusu'l-mihyatu izâ udhile'l-bahr'). Kütüphanede doğrulandı (hadis/muslim.jsonl.gz no. 6572; hadis/nawawi.jsonl.gz no. 24).",
+  "puan": 9,
+  "no": 21,
+  "yeni": true,
+  "denetlendi": true,
+  "aciklama_denetlendi": true,
+  "kural_v2": true,
+  "denetim_notu": "21.12 rızık araştırması: yeni kudsî kart. Müslim lafzı kütüphanede doğrulandı;  Kanca hadisin 'kullukum câiun illâ men et'amtuh' cümlesinin özeti. Aday 2 (yedek): Tirmizî 2466 'tefarrağ li-ibâdetî' (Tirmizî: hasen garîb) — kart yapılmadı. 'Ey Âdemoğlu, benden yarının rızkını isteme…' sözü hadis değil (Ka'bü'l-Ahbâr'ın Tevrat'tan naklı; Rûhu'l-Beyân V, 57) — bu yüzden kudsî olarak kullanılmadı. | 21.12 hoca denetimi (hadis/tefsir): GEÇTİ. Abdülbâkî numarası 2577 DOĞRULANDI: kutuphane/muslim (Şâmile 1727, OpenITI) metninde '55 - (2577)', Bâbu tahrîmi'z-zulm, cilt 4, s. 1994. Lafız 'yâ ibâdî kullukum câiun illâ men et'amtuhû fe'stat'imûnî ut'imkum' Müslim ve Nevevî 24'te birebir; çeviri sadık ('Allah Teâlâ buyurur' girişi 'fî-mâ revâ ani'llâh'ı karşılıyor). Açıklamadaki iğne cümlesi metne göre yeniden kuruldu: 'kâmû fî saîdin vâhid fe-se'elûnî fe-a'taytu külle insânin mes'eletehû mâ nekasa zâlike mimmâ indî illâ kemâ yenkusu'l-mihyatu izâ udhile'l-bahr'; 'bütün insanlar ve cinler' = 'evvelekum ve âhirakum ve insekum ve cinnekum'. 'batırılıp çıkarılan' ifadesi metindeki 'udhile' (sokulunca) için açıklayıcı ekleme (Nevevî şerhindeki anlamla uyumlu); 44 kelime.",
+  "sira": -48
  }
 ]

@@ -2032,10 +2032,10 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Çeviri aslına yaklaştırıldı ('az kabul eden' ve 'cehalet ve hastalık değil' eklendi).",
-  "sira": -98,
   "baglam": "bilmediğini bilmemek için",
   "kural_v2": true,
-  "v2_denetlendi": true
+  "v2_denetlendi": true,
+  "sira": -98
  },
  {
   "no": 146,
@@ -3429,7 +3429,11 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir (Dâru'l-Minhâc'ta da).",
+  "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir (Dâru'l-Minhâc'ta da). | 21.12 rızık araştırması: 2. sayfa açıklaması eklendi (kefalet ↔ çalışma dengesi); hadis lafzı Gazâlî'deki 'nefese fî rûî' rivayetinin kısa hâli, İbn Mâce 2144 ile karşılaştırıldı. | 21.12 hoca denetimi (hadis/tefsir): GEÇTİ (düzeltmeyle). İhyâ II, 62 (Şâmile 9472) doğrulandı: 'emera bi'l-icmâli fi't-taleb ve lem yekul utrukû't-taleb' var. DÜZELTME: eski metin Hz. Ömer'in sözünün hadisin 'hemen ardından' geldiğini söylüyordu; arada üç hadis ve Lokmân'ın sözü var — 'hadislerden sonra … bunlardan biri' olarak kuruldu. İbn Mâce 2144 (Câbir) lafzı ve dereceleri kütüphanede doğrulandı; derece aciklama_derece alanına yazıldı (Zevâid'in senet notuyla). Sonuç cümlesi dengelendi: kefalet + helal yoldan arama (hadisteki 'huzû mâ halle' ile uyumlu).",
+  "aciklama": "Gazâlî bu sözü İhyâ'nın kazanç bölümünde, Peygamberimizin hadislerinden sonra aktarır. Bunlardan biri şöyledir: \"Hiçbir can, rızkını tamamlamadan ölmez; Allah'tan sakının ve rızkı güzel yoldan arayın.\" Gazâlî'ye göre hadis aramayı bırakmayı değil, güzel aramayı emreder. Yani rızık Allah'ın güvencesindedir; onu helal yoldan aramak kulun işidir.",
+  "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 sayfalaması, OpenITI), Kitâbu Âdâbi'l-kesb, II, 62 ('inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ fe'ttekullâhe ve ecmilû fi't-taleb — emera bi'l-icmâli fi't-taleb ve lem yekul utrukû't-taleb', arada üç hadis ve Lokmân'ın sözü, ardından Hz. Ömer'in sözü); hadis: İbn Mâce, Ticârât, no. 2144 (Câbir; 'eyyühe'n-nâs ittekullâhe ve ecmilû fi't-taleb fe-inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ'), kütüphanedeki derece notları: Elbânî, Abdülbâkî, Arnaût 'sahih'; Zevâid'de senedinde tedlis notu var, İbn Hibbân'da başka iki senedi var.",
+  "aciklama_denetlendi": true,
+  "aciklama_derece": "sahih (İbn Mâce 2144: Elbânî, Abdülbâkî, Arnaût, Zübeyr Ali Zâî 'sahih'; Zevâid: bu senet tedlis yüzünden zayıf, İbn Hibbân'daki iki senetle desteklenir). Gazâlî'deki 'nefese fî rûî' lafzı farklı bir rivayettir; ekrandaki kısa lafız İbn Mâce'ye uyar.",
   "sira": -92
  },
  {
@@ -3448,7 +3452,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir; bağlam metne göre (denizde, gemi yolcuları).",
-  "sira": -86
+  "sira": -80
  },
  {
   "tema": "gençlik",
@@ -3554,5 +3558,26 @@
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir.",
   "sira": -84
+ },
+ {
+  "tema": "rızık",
+  "soyleyen": "Şakîk-i Belhî",
+  "baglam": "Allah'ın kendilerini bugün öldürse yarının namazını istemeyeceğini kabul eden meclisindekilere",
+  "soz": "O sizden yarının namazını istemediği gibi, siz de O'ndan yarının rızkını istemeyin. Belki yarına ulaşmazsınız.",
+  "arapca": "فكما لا يطالبكم بصلاة غد فأنتم لا تطلبوا منه رزق غد، عسى أن لا تصيرون إلى غد",
+  "kaynak": "Ebû Nuaym el-İsfahânî, Hilyetü'l-Evliyâ, c. 8, s. 69 (Şakîk-i Belhî maddesi; Ahmed b. Abdullah ez-Zâhid'in naklettiği; Şâmile 10495 sayfalaması, OpenITI)",
+  "kaynak_ekran": "Ebû Nuaym, Hilye, c. 8, s. 69",
+  "tefekkur": "Yarına çıkacağımızın senedi yokken yarının rızkını dert ediyoruz.",
+  "konu": "rızık / tevekkül",
+  "puan": 9,
+  "no": 241,
+  "yeni": true,
+  "kural_v2": true,
+  "aciklama": "\"Ey Âdemoğlu, benden yarının rızkını isteme…\" diye bilinen söz hadis-i kudsî değildir. Bursevî onu Nahl 71 tefsirinde, Ka'bü'l-Ahbâr'ın Tevrat'tan naklettiği sözler arasında verir. Aynı fikir Şakîk-i Belhî'de bu sözle geçer. Yani yarının rızkı da yarının kendisi gibi Allah'ın elindedir.",
+  "aciklama_kaynak": "Bursevî, Rûhu'l-Beyân (OpenITI, Şâmile 23612), Nahl 71, V, 57 ('ve mine'l-kelimâti'lletî nekalehâ Ka'bü'l-Ahbâr ani't-Tevrât … yâ ibne Âdem lâ tutâlibnî bi-rızkı ğadin kemâ lâ utâlibüke bi-ameli ğadin'); Hilye VIII, 69 (Şakîk). Kütüphanedeki sekiz hadis külliyatında (Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce, Muvatta, Nevevî) 'rızku ğad / amelu ğad' lafzı yok.",
+  "denetlendi": true,
+  "aciklama_denetlendi": true,
+  "denetim_notu": "21.12 hoca denetimi (hadis/tefsir): YENİ kart. Arapça Hilye VIII, 69'da (Şâmile 10495, OpenITI) birebir: '…li-ehli meclisihî: e-raeytum in emâtekumullâhu'l-yevme yutâlibukum bi-salâti ğadin? Kâlû: lâ … Kâle Şakîk: fe-kemâ lâ yutâlibukum bi-salâti ğadin fe-entum lâ tatlubû minhu rızka ğadin, asâ en lâ tasîrûne ilâ ğad'. ('lâ tasîrûne' metindeki yazımla aynen bırakıldı.) Soru-cevap bağlama alındı; senet: Ahmed b. Abdullah ez-Zâhid'den nakil (Şakîk'ten doğrudan işitme değil). Açıklamadaki Bursevî bilgisi V, 57'de (Nahl 71) doğrulandı.",
+  "sira": -86
  }
 ]
