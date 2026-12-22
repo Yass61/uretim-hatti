@@ -159,7 +159,7 @@ def ayet_katmani(b: dict, yol: str) -> None:
     import kurgu
     sr, bas, son = b["ayet"]
     rakam = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
-    arapca = " ".join(kurgu.ayet_oku(sr, i)["arapca"].replace("\u200f", "").strip() + f"\u00A0\u06DD{str(i).translate(rakam)}"
+    arapca = " ".join(kurgu.ayet_oku(sr, i)["arapca"].replace("\u200f", "").replace("\u06DE", "").strip() + f"\u00A0\u06DD{str(i).translate(rakam)}"
                       for i in range(bas, son + 1))
     kw = dict(direction="rtl", language="ar")
     olcek = 1.0
