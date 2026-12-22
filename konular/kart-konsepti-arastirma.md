@@ -106,6 +106,8 @@ Daha önce örnek gösterilen hesaplar (m.ay456, kuransanadiyor, asrisaadetimiz)
 | 2. sayfa yapısı | bağlam (1 cümle) → olay ya da bilgi (2-3 cümle) → kimin yorumu → "Yani …" sonucu |
 | Süre | 1. sayfa: tilavet bir kez, 8-18 sn; 2. sayfa: kelime/2,3 + 3, **tavan 25 sn**; toplam hedef ≤ 40 sn |
 
+- **Nüzul sebebi atlanmaz (Yasin, 22.12.2026):** ayetin kaynaklarda bir nüzul sebebi varsa 2. sayfada mutlaka yer alır; tefsir notu onun yerine geçmez, ona bağlanır. Rivayet zayıfsa "senedi zayıf bir rivayete göre" denir. Kaynaklarda nüzul sebebi yoksa kart kaydına `nuzul_durumu: "kaynakta yok"` yazılır.
+
 ### HADİS kartı
 | Alan | Sınır |
 |---|---|
