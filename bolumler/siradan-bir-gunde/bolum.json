@@ -15,8 +15,8 @@
   "ses_tempo": 0.97,
   "ses_stil": "Aşağıdaki metni Türkçe; ağır, karanlık ve vakur bir sesle, dinleyicinin kulağına eğilmiş gibi yakın ve alçak bir tonda oku. Fısıltıya yakın ama her hece net olsun. Acele etme: her cümleden sonra uzun bir sessizlik bırak, ilk üç cümlenin ve son iki cümlenin arasında daha da uzun dur. Dram yapma, sesini yükseltme, ağlamaklı olma, korkutmaya çalışma; sükûnetle ve kesinlikle söyle. Tırnak içindeki sözleri saygıyla, yavaşlayarak ve abartmadan oku. Ayetin ümit veren cümlesinde ve Ebû Hamza'nın sözünde sesin bir parça yumuşasın. Son cümlede sesini iyice alçalt ve cümleyi yavaşça bitir. Arapça kökenli adları doğru telaffuz et. (Slow, grave, intimate, low voice, long pauses between sentences, no dramatics.)",
   "ses_grup_sinir": [
-    18,
-    1200
+    6,
+    600
   ],
   "etiketler": [
     "ölüm",
@@ -81,9 +81,9 @@
     },
     {
       "id": "o8",
-      "metin": "Rivayete göre sahâbî Berâ bin Âzib (r.a.) anlatır:",
+      "metin": "Berâ bin Âzib'den (r.a.) şöyle rivayet edilir:",
       "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)",
-      "ses_metni": "Rivayete göre sahâbî Berâ bin Âzib, radıyallâhu anh, anlatır:"
+      "ses_metni": "Berâ bin Âzib hazretlerinden şöyle rivayet edilir:"
     },
     {
       "id": "o9",
@@ -263,5 +263,5 @@
       "sure": 3.5
     }
   ],
-  "arsiv": true
+  "yayin_zamani": "2026-12-31T19:00:00+03:00"
 }

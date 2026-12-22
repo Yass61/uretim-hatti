@@ -22,7 +22,6 @@
   "kaynak_satirlari": [
     "Beyhakî, Delâil",
     "Buhârî 3684",
-    "Tirmizî 3681",
     "İbn Hişâm, Sîre (İbn İshak'tan; siyer rivayeti)",
     "Tâhâ 14",
     "Ayet metni: Tanzil · Meal: Elmalılı"
@@ -35,9 +34,8 @@
     },
     {
       "id": "t2",
-      "metin": "İçeride Peygamberimiz (s.a.v.) ve arkadaşları, yani sahabe (r.anhüm) vardı.",
-      "kaynak": "İbn Hişâm, Sîre",
-      "ses_metni": "İçeride Peygamberimiz sallallâhu aleyhi ve sellem ve arkadaşları, yani sahabe radıyallâhu anhüm vardı."
+      "metin": "İçeride Peygamberimiz (s.a.v.) ve sahabeden bazıları vardı.",
+      "kaynak": "İbn Hişâm, Sîre"
     },
     {
       "id": "t3",
@@ -57,7 +55,7 @@
     },
     {
       "id": "t6",
-      "metin": "Siyer kitaplarının, yani Peygamberimizin hayatını anlatan kitapların rivayetine göre:",
+      "metin": "Siyer kitaplarında şöyle anlatılır:",
       "kaynak": "İbn Hişâm, Sîre"
     },
     {
@@ -108,7 +106,7 @@
     },
     {
       "id": "t15",
-      "metin": "Ebü'l-Hakem, Müslümanların Ebû Cehil diye andığı kişiydi; İslam'ın büyük düşmanıydı.",
+      "metin": "Ebü'l-Hakem, Müslümanların Ebû Cehil diye andığı kişiydi.",
       "kaynak": "İbn Hişâm, Sîre"
     },
     {
@@ -138,11 +136,6 @@
       "kaynak": "İbn Hişâm, Sîre"
     },
     {
-      "id": "t21",
-      "metin": "Peygamberimiz kalktı, Hz. Ömer'i odada karşıladı.",
-      "kaynak": "İbn Hişâm, Sîre"
-    },
-    {
       "id": "t22",
       "metin": "Elbisesinden tutup onu kuvvetle çekti: \"Seni buraya ne getirdi, ey Hattâb'ın oğlu?\"",
       "kaynak": "İbn Hişâm, Sîre"
@@ -169,22 +162,6 @@
       "kaynak": "Buhârî 3684",
       "arapca": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
       "ses_metni": "Sahabeden Abdullah bin Mes'ûd radıyallâhu anh sonradan şöyle dedi: \"Ömer Müslüman olduğundan beri hep güçlü olduk.\""
-    },
-    {
-      "id": "t27",
-      "metin": "Peygamberimizin o duası, güvenilir hadis kitaplarında şöyle geçer:",
-      "kaynak": "Tirmizî 3681"
-    },
-    {
-      "id": "t28",
-      "metin": "\"Allah'ım! İslam'ı bu iki kişiden sana daha sevgili olanla güçlendir.\"",
-      "kaynak": "Tirmizî 3681"
-    },
-    {
-      "id": "t29",
-      "metin": "Hz. Ömer'in oğlu Abdullah (r.a.) şunu ekler: \"Allah'a daha sevgili olan, Ömer'di.\"",
-      "kaynak": "Beyhakî, Delâil",
-      "ses_metni": "Hz. Ömer'in oğlu Abdullah radıyallâhu anh şunu ekler: \"Allah'a daha sevgili olan, Ömer'di.\""
     },
     {
       "id": "t30",
@@ -335,13 +312,6 @@
     },
     {
       "cumle": [
-        "t21"
-      ],
-      "istem": "Interior of a simple room with reed mats arranged in a circle and an oil lamp in the middle, the door now open and daylight pouring in, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
-      "hareket": "yuksel"
-    },
-    {
-      "cumle": [
         "t22"
       ],
       "istem": "A fold of rough cloth caught on a door latch and pulled taut, dusty light, a moment of sudden motion frozen, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
@@ -377,27 +347,6 @@
     },
     {
       "cumle": [
-        "t27"
-      ],
-      "istem": "A narrow quiet lane at night with a single lamp glowing in one window, moonless dark, calm, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
-      "hareket": "yaklas"
-    },
-    {
-      "cumle": [
-        "t28"
-      ],
-      "istem": "Two oil lamps on a wooden stand, one burning brighter, warm glow, deep shadow, quiet comparison, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
-      "hareket": "yuksel"
-    },
-    {
-      "cumle": [
-        "t29"
-      ],
-      "istem": "Soft sunrise light spreading over a rocky ridge above Mecca, warm and hopeful, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
-      "hareket": "capraz"
-    },
-    {
-      "cumle": [
         "t30"
       ],
       "istem": "A heavy wooden door of a mud-brick house at the foot of a rocky hill in ancient Mecca, seen from inside, a thin line of daylight through the door crack, 7th century Arabia, cinematic painterly realism, no people, no faces, no human figures, no hands, no writing, no letters, no calligraphy, plain empty sky",
@@ -413,5 +362,6 @@
     14
   ],
   "ayet_etiketi": "Tâhâ, 14",
-  "arsiv": true
+  "ses_tempo": 1.08,
+  "yayin_zamani": "2026-12-30T19:00:00+03:00"
 }
