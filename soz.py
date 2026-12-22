@@ -178,7 +178,7 @@ def ayet_katmani(b: dict, yol: str) -> None:
                      _font("Lora_600SemiBold.ttf", int(48 * olcek)), 1.25, 8),
                     ("ust", [kunye], _font("Lora_500Medium_Italic.ttf", int(34 * olcek)), 1.3, 10)]
                    if b.get("kanca") else [("ust", [kunye], f_ust, 1.3, 14)]) + [
-                   ("ar", ar, f_ar, 1.85, 34),
+                   ("ar", ar, f_ar, 2.1, 30),
                    ("yazi", _sar("“" + b["meal"].strip().strip('"“”') + "”", f_meal, gen), f_meal, 1.28, 20),
                    ]
         if not b.get("aciklama"):
