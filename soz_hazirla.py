@@ -173,7 +173,11 @@ if __name__ == "__main__":
     from datetime import datetime, timedelta, timezone
     saat = None
     if "--saat" in sys.argv:
-        gun = (datetime.now(timezone(timedelta(hours=3))) + timedelta(days=1 if "--yarin" in sys.argv else 0)).date().isoformat()
+        simdi = datetime.now(timezone(timedelta(hours=3)))
+        # --yarin: akşam koşusu ertesi günü hazırlar; GitHub zamanlayıcısı gece yarısından sonraya kayarsa (oldu: 21.12
+        # 20:11 koşusu 02:32'de başladı) aynı günü hazırlar, bir gün atlamaz.
+        ileri = 1 if ("--yarin" in sys.argv and simdi.hour >= 12) else 0
+        gun = (simdi + timedelta(days=ileri)).date().isoformat()
         saat = [f"{gun}T{h}:00+03:00" for h in sys.argv[sys.argv.index("--saat") + 1].split(",")]
     for ad in hazirla(int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 1, saat):
         print("YENI", ad)
