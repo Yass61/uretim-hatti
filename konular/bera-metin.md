@@ -1,4 +1,4 @@
-# Berâ bin Mâlik (r.a.) — tek uzun video metni (taslak, 1. sürüm)
+# Berâ bin Mâlik (r.a.) — tek uzun video metni (taslak, 2. sürüm: bağımsız denetimden geçti)
 
 Durum: taslak; commit edilmedi, `bolumler/` altına dokunulmadı, görsel yazılmadı.
 Kaynak: `konular/bera-bin-malik-arastirma.md` + `kaynak-kutuphanesi` (22.12.2026'da asıl metinlerden yeniden okundu).
@@ -11,78 +11,100 @@ Yedek başlıklar: "Rabbine yemin et, ey Berâ" · "Köşede kalan sahabe"
 
 Alt başlık: Berâ bin Mâlik (r.a.) · Tüster'deki iki dilek
 
-Paylaşım metni: Ordu dağılırken askerler bir sahabeye döndü: "Rabbine yemin et!" O da iki şey istedi; ikisi de aynı gün yerine geldi.
+Paylaşım metni: Tarih kitapları anlatır: Ordu dağılırken askerler bir sahabeye döndü: "Rabbine yemin et!" O da iki şey istedi; ikisi de yerine geldi.
 
 ## Cümleler (metin | kaynak ya da tür)
 
-1. Ordu dağılıyordu. Askerler bir sahabeye döndü: "Rabbine yemin et!" | Ebû Nuaym, Hilye (tarihî rivayet)
-2. Tarih kitapları bu sahneyi anlatır. Peki ordu neden ona döndü? | köprü
+1. Savaşın ortasında ordu dağılıyordu. Askerler bir sahabeye döndü: "Rabbine yemin et!" | Ebû Nuaym, Hilye (tarihî rivayet)
+2. Tarih kitapları bu sahneyi anlatır. Peki neden ona? | köprü
 3. Çünkü Peygamberimiz (s.a.v.) yıllar önce şöyle buyurmuştu: | Müslim 2622 (sahih)
-4. "Saçı başı dağınık, kapılardan çevrilen nice insan vardır." | Müslim 2622 (sahih)
+4. "Saçı başı dağınık, kapılardan çevrilen nice insan vardır ki…" | Müslim 2622 (sahih)
 5. "Allah'a yemin etse, Allah onun yeminini boşa çıkarmaz." | Müslim 2622 (sahih)
-6. Yani "Allah'ım, şunu yaparsın" diye yemin etse, Allah onu yalancı çıkarmaz. | köprü
-7. Başka bir hadiste Peygamberimiz isim de verdi: "Berâ bin Mâlik de onlardandır." | Tirmizî 3854 (hasen garîb)
-8. Berâ bin Mâlik (r.a.), Peygamberimizin hizmetindeki Enes bin Mâlik'in (r.a.) kardeşiydi. | İbn Abdilber, İstîâb
-9. Bir gün kardeşi onu şiir mırıldanırken gördü ve sitem etti. | İbn Abdilber, İstîâb
-10. Berâ bin Mâlik sordu: "Beni yatağımda ölecek mi sanıyorsun?" | İbn Sa'd, Tabakât
-11. "Allah'ın bana bunu yapmayacağını umarım." | İbn Abdilber, İstîâb
-12. O, canını Allah yolunda vermeyi, yani şehit olmayı umuyordu. | köprü
+6. Yani o kul "Rabbim bunu yapar" dese, Allah lütfuyla yapar. | İbn Hacer, Fethu'l-Bârî
+7. Bu, Allah'a emir değil; kabul edilen bir duadır. | İbn Hacer, Fethu'l-Bârî
+8. Başka bir hadiste Peygamberimiz isim de verdi: "Berâ bin Mâlik de onlardandır." | Tirmizî 3854 (hasen garîb)
+9. Berâ bin Mâlik (r.a.), Peygamberimizin hizmetindeki Enes bin Mâlik'in (r.a.) kardeşiydi. | İbn Abdilber, İstîâb
+10. Bir gün kardeşi onu uzanmış, mırıldanırken gördü ve seslendi. | Ebû Nuaym, Hilye
+11. Berâ bin Mâlik doğruldu: "Beni yatağımda ölecek mi sanıyorsun?" | Ebû Nuaym, Hilye
+12. Allah'ın onu şehitlikten mahrum bırakmayacağını umuyordu. | İbn Hacer, İsâbe · İstîâb
 13. Tarih kitaplarına göre, yalancı peygamber Müseylime'nin ordusu duvarlı bir bahçeye sığınmıştı. | İstîâb (tarihî rivayet)
 14. Berâ bin Mâlik arkadaşlarına seslendi: "Beni onların üstüne atın!" | İstîâb (tarihî rivayet)
 15. Onu duvarın üstüne kaldırdılar. İçeri atladı ve kapıyı Müslümanlara açtı. | İstîâb (tarihî rivayet)
-16. O gün vücudunda seksenden fazla yara vardı. | İstîâb (Enes bin Mâlik'ten)
+16. Seksenden fazla yara almıştı; ama o gün ölmedi. | İstîâb (Enes bin Mâlik'ten)
 17. Yıllar sonra Müslümanlar, bugünkü İran'da Tüster şehrini kuşattı. | Zehebî, Siyer (tarihî rivayet)
-18. Rivayete göre savaş kötü gidiyordu. Askerler ona o hadisi hatırlattı: "Rabbine yemin et!" | İstîâb (tarihî rivayet)
-19. O da yemin etti: "Rabbim, bize zafer ver ve beni Peygamberine kavuştur." | İstîâb (tarihî rivayet)
+18. Rivayete göre ordu dağılınca askerler o hadisi hatırlattı: "Rabbine yemin et!" | İstîâb (tarihî rivayet)
+19. O da yemin etti: "Rabbim, bize zafer ver ve beni Peygamberine kavuştur." | Ebû Nuaym, Hilye (tarihî rivayet)
 20. Düşman bozuldu. Berâ bin Mâlik de o gün şehit oldu. | İstîâb (tarihî rivayet)
 21. İki dileği de yerine gelmişti. | İstîâb (tarihî rivayet)
-22. Peygamberimiz onu, "kimsenin önemsemediği" insanlar arasında saymıştı. | Tirmizî 3854 (hasen garîb)
-23. Tasavvuf âlimi Kuşeyrî bu hadisi anarken şöyle der: | Kuşeyrî, Letâifü'l-İşârât
+22. Peygamberimiz onu, insanların önemsemediği kullardan saymıştı. | Tirmizî 3854 (hasen garîb)
+23. Tasavvuf âlimi Kuşeyrî, benzer hadisi anarken şöyle der: | Kuşeyrî, Letâifü'l-İşârât
 24. "İnsanların dış görünüşüne bakılmamalı; çünkü köşelerde saklı kalanlar vardır." | Kuşeyrî, Letâifü'l-İşârât
-25. O gün koca ordunun döndüğü sahabe de onlardan biriydi. | köprü
+25. Ordu dağılırken herkesin döndüğü sahabe de onlardan biriydi. | köprü
 
 ## Ölçüm (betikle)
 
-- Cümle sayısı: 25 · en uzun cümle 13 kelime (cümle 18) · en uzun kaynak etiketi 33 harf.
-- Toplam harf (metin alanı, `hat.py` ile aynı sayım): **1601**.
-- Seslendirilen harf ((s.a.v.) ve iki (r.a.) tam okunuşla açılınca): **1638** (sınır 1650).
-- Kaynaksız cümleler: 2, 6, 12, 25 (hepsi köprü).
+- Cümle sayısı: 25 · en uzun cümle 12 kelime (cümle 8) · en uzun kaynak etiketi 33 harf.
+- Toplam harf (metin alanı, `hat.py` ile aynı sayım): **1598**.
+- Seslendirilen harf ((s.a.v.) ve iki (r.a.) tam okunuşla açılınca): **1635** (sınır 1650).
+- Kaynaksız cümleler: 2 ve 25 (ikisi de köprü).
 
 ## ses_metni gereken cümleler
 
 - 3: "Çünkü Peygamberimiz sallallâhu aleyhi ve sellem yıllar önce şöyle buyurmuştu:"
-- 8: "Berâ bin Mâlik radıyallâhu anh, Peygamberimizin hizmetindeki Enes bin Mâlik'in radıyallâhu anh kardeşiydi."
+- 9: "Berâ bin Mâlik radıyallâhu anh, Peygamberimizin hizmetindeki Enes bin Mâlik'in radıyallâhu anh kardeşiydi."
 
 ## Kaynak satırları (son kart için öneri)
 
 - Müslim 2622 (sahih)
 - Tirmizî 3854 (hasen garîb)
-- İbn Abdilber, İstîâb · İbn Sa'd, Tabakât
-- İstîâb (tarihî rivayet) · İstîâb (Enes bin Mâlik'ten)
+- İbn Hacer, Fethu'l-Bârî · İsâbe
+- İbn Abdilber, İstîâb
 - Ebû Nuaym, Hilye (tarihî rivayet)
 - Zehebî, Siyer (tarihî rivayet)
 - Kuşeyrî, Letâifü'l-İşârât
 
 ## Dayanaklar (kütüphanede okunan yer)
 
-- 1, 18-21: *Hilye* 1:350 ("Tüster günü insanlar dağıldı; 'Ey Berâ, Rabbine yemin et' dediler") ve 1:6-7; *İstîâb* 1:154. Uzun rivayette iki ayrı karşılaşma ve iki yemin var (ikincisi Sûs köprüsünde); metin *Hilye* 1:350'deki kısa yolu izler: tek yemin, iki dilek.
-- 3-5: Müslim, Ebû Hüreyre'den; kütüphanedeki nüshada parantez içi numara 2622 (tekrarı 2854).
-- 7, 22: Tirmizî 3854; müellifin hükmü "hasen garîb". "Kimsenin önemsemediği" hadisteki «لا يؤبه له».
-- 8: *İstîâb* 1:153; "anne-baba bir" ifadesi alınmadı.
-- 9-11: *İstîâb* 1:153 (İbn Sîrîn → Enes): "şiirle terennüm ediyordu… Kur'an varken?" ve «إني لأرجو ألا يفعل الله ذلك بي». 10. cümlenin lafzı İbn Sa'd 7:12 yolundan («أتراني أموت على فراشي»).
-- 13-15: *İstîâb* 1:154 (Ebû İshâk). 16: *İstîâb* 1:155 (Sümâme → Enes): «حتى فتح الباب، وبه بضع وثمانون جراحة».
-- 17: *Siyer* 1:196-197 (Tüster kuşatması).
-- 23-24: Kuşeyrî, *Letâifü'l-İşârât* 3:442, Hucurât 11 tefsiri: «ولا ينبغي أن يعتبر بظاهر أحوال الناس فإن في الزوايا خبايا» ve hemen ardından bu hadis.
+- 1, 19: *Hilye* 1:350 (Mus'ab b. Süleym → Enes): «فلما كان يوم تستر انكشف الناس فقالوا: يا براء أقسم على ربك… لما منحتنا أكتافهم وألحقتني بنبيك».
+- 3-5: Müslim, Ebû Hüreyre'den: «رب أشعث مدفوع بالأبواب لو أقسم على الله لأبره»; numara 2622 (tekrarı 2854).
+- 6-7: *Fethu'l-Bârî* açıklaması, kütüphanedeki Buhârî Türkçe metninde 6657 ve 6894'ün altında: Allah "keremi ile onun yeminini yerine getirir"; ifade "duasının kabul edilmesi anlamında kinayedir".
+- 8, 22: Tirmizî 3854, müellifin hükmü "hasen garîb". "Önemsemediği" = «لا يؤبه له».
+- 9: *İstîâb* 1:153; "anne-baba bir" ifadesi ihtilaflı olduğu için alınmadı.
+- 10-11: *Hilye* 1:350 (İbn Sîrîn → Enes): «استلقى… ثم ترنم، فقال له أنس: أي أخي، فاستوى جالسا فقال: أتراني أموت على فراشي».
+- 12: *İsâbe* 1:280: «لا والله ما كان الله ليحرمني ذلك» (İbn Hacer: Begavî'nin isnadı sahih); *İstîâb* 1:153: «إني لأرجو ألا يفعل الله ذلك بي».
+- 13-15: *İstîâb* 1:154 (Ebû İshâk). "Yalancı": *Siyer* 1:196 «مسيلمة الكذاب».
+- 16: *İstîâb* 1:155 (Sümâme → Enes): «وبه بضع وثمانون جراحة… يداوى، فأقام عليه خالد شهرا». "O gün ölmedi" bu tedavi kaydına dayanır.
+- 17: *Siyer* 1:196-198 (Tüster kuşatması).
+- 18, 20-21: *İstîâb* 1:154 ve *Hilye* 1:6-7: «فمنحوا أكتافهم، وقتل البراء شهيدا».
+- 23-24: Kuşeyrî, *Letâifü'l-İşârât* 3:442, Hucurât 11: «ولا ينبغي أن يعتبر بظاهر أحوال الناس فإن في الزوايا خبايا»; hadis hemen ardından gelir.
 
-## Emin olunmayan noktalar
+## Denetim (22.12.2026)
 
-1. **Cümle 6 ve 12 kaynaksız açıklamadır (köprü).** 6, hadisteki "yemin"in ne demek olduğunu sadeleştirir; bu açıklamayı yapan bir şerh kütüphanede yok. 12, Berâ'nın "umarım" sözünden çıkarımdır; rivayette "şehitlik" kelimesi geçmez.
-2. **Cümle 19'daki "bize zafer ver"** lafzın sadeleştirilmiş karşılığıdır; asıl söz "onların omuzlarını bize ver" (onları bozguna uğrat).
-3. **Cümle 17'deki "bugünkü İran'da"** araştırma dosyasında ve kütüphanede yok; genel coğrafya bilgisidir (Tüster = bugünkü Şuşter).
-4. **Cümle 10-11 iki ayrı yoldan birleştirildi** (soru İbn Sa'd lafzı, devamı *İstîâb* lafzı). Aynı konuşma, ama tek rivayette bu iki cümle yan yana durmaz.
-5. **Cümle 7 "rivayete göre" demeden "başka bir hadiste" diyor.** Hasen hadis makbul sayıldığı için böyle bırakıldı; derece etikette yazılı. İstenirse "Tirmizî'deki bir rivayette" yapılabilir.
-6. **Cümle 9'daki "şiir mırıldanırken"** kaynaktaki "şiirle terennüm ediyordu" ifadesinin sadeleştirilmesidir; "şarkı" denmedi.
-7. **Cümle 24 Arapçadan kendi çevirimizdir.** "Zâviye" kelimesi asıl metinde geçer («في الزوايا خبايا»: köşelerde saklı kalanlar); sayfanın adıyla örtüşüyor, ama cümle Berâ bin Mâlik hakkında değil, hadis hakkında söylenmiştir.
-8. **Kapanış** seyirciye doğrudan seslenmiyor ("Peki sen?" kalıbı `sade-dil.md`'de istenmiyor); "kimsenin önemsemediği insan" fikri Kuşeyrî'nin sözüyle veriliyor ve açılıştaki sahneye dönülüyor.
-9. **Yemâme'nin adı ve Hâlid bin Velîd, Hz. Ömer'in "komutan yapmayın" sözü, "yüze yakın" sayısı** harf sınırı ve şiddet ölçüsü yüzünden alınmadı.
-10. Selâme b. Ravh ve Mus'ab b. Süleym yollarının ravi değerlendirmesi kütüphanede yok; Tüster sahnesi bu yüzden "tarihî rivayet" etiketiyle ve metin içinde "tarih kitapları anlatır / rivayete göre" diye geçiyor.
+Metni yazmayan bağımsız denetçi yaptı. Dinleyici puanı tek denetçinin tahminidir, gerçek dinleyici testi değildir.
+
+**A) Saf dinleyici**
+- 1. sürüm: 6,5/10. İlk üç saniye tutuyor. Takılınan yerler: hangi ordu ve ne oluyor (1); "Allah'ım, şunu yaparsın" Allah'a emir gibi (6); şiire sitemden "yatağımda mı öleceğim" sözüne geçiş kopuk (9-11); "canını vermeyi umuyordu" ölümü istemek gibi (12).
+- 2. sürüm: 8/10. "Allah'a yemin etse" artık anlaşılıyor: güvenle söylenen, kabul edilen dua. En yavaş yer 22-24; son cümle açılıştaki sahneye dönüp "neden ona?" sorusunu kapatıyor.
+
+**B) Kaynak denetimi**
+
+| Konu | Sonuç |
+|---|---|
+| Müslim 2622 | Numara ve lafız doğru |
+| 4-5, lafız karışması | Yok; ikisi de Müslim'in lafzı. "Önemsenmeyen" ve "Berâ onlardandır" yalnız Tirmizî'de, metin de ayrı veriyor |
+| Tirmizî 3854 | "hasen garîb" doğru ve dürüst; kütüphanedeki Türkçe çevirinin "sahih hasen" kaydı yanlış |
+| 6 | Değişti: iki cümle oldu, dayanağı artık *Fethu'l-Bârî* |
+| 9-11 (eski) | Değişti: iki rivayetin birleşik alıntısı kalktı; sahne ve söz tek rivayetten (*Hilye*) |
+| 12 | Değişti: ölüm isteği değil, şehitlikten mahrum kalmama ümidi; alıntı değil özet |
+| 16 | "Seksenden fazla" doğru («بضع وثمانون»); "o gün ölmedi" eklendi |
+| 19 | Anlamca çeviri: "omuzlarını bize ver" = "onları bozguna uğrat" |
+| 24 | Çeviri doğru; bağlam da aynı (insanları küçümsememe ayeti ve bu hadis) |
+| "Yalancı peygamber" | Kaldı; kaynaktaki yerleşik sıfat. Metinde öldürme sayısı ve yara tasviri yok |
+
+**Kalan riskler**
+1. **Tüster sahnesi iki rivayetten kuruldu (18-20).** *Hilye* 1:350 Tüster'i ve iki dileği verir ama düşmanın bozulduğunu söylemez. Bozgun *İstîâb* ve *Hilye* 1:6-7'dedir; orada iki yemin vardır ve ikincisi Sûs köprüsündedir. "Rivayete göre" kaydı bu yüzden silinmemeli.
+2. Bu yolların ravi değerlendirmesi kütüphanede yok; derece verilmedi.
+3. 6-7'nin dayanağı kütüphanedeki Türkçe *Fethu'l-Bârî* özetidir; Arapça aslı kütüphanede yok.
+4. 17'deki "bugünkü İran'da" genel coğrafya bilgisidir (Şuşter); kütüphanede yok.
+5. 23'te Kuşeyrî'nin andığı hadiste Berâ'nın adı geçmez; "benzer hadis" bunun için dendi.
+6. 14'teki "Beni onların üstüne atın" ve 19'daki "beni Peygamberine kavuştur" lafza sadıktır; görselde beden, yara ve düşüş gösterilmemeli.
