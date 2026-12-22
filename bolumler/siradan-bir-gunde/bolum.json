@@ -13,7 +13,6 @@
     "seviye": 0.1
   },
   "ses_tempo": 0.97,
-  "ses_stil": "Aşağıdaki metni Türkçe; ağır, vakur ve alçak bir sesle oku. Acele etme: her cümleden sonra uzun bir sessizlik bırak. Abartma, sesini yükseltme; sükûnetle söyle. Tırnak içindeki sözleri saygıyla ve yavaşlayarak oku. Ümit veren cümlelerde sesin bir parça yumuşasın. Son cümlede sesini alçalt. Arapça kökenli adları doğru telaffuz et.",
   "ses_grup_sinir": [
     6,
     600
@@ -262,5 +261,6 @@
       "sure": 3.5
     }
   ],
-  "yayin_zamani": "2026-12-31T19:00:00+03:00"
+  "yayin_zamani": "2026-12-31T19:00:00+03:00",
+  "ses_sure_payi": 1.25
 }
