@@ -21,7 +21,7 @@
   "konu": "sıdk",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 363",
-  "sira": 0
+  "sira": -90
  },
  {
   "no": 3,
@@ -238,7 +238,7 @@
   "konu": "ihlâs",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": 40,
+  "sira": -82,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -1098,7 +1098,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 425",
   "yeni": true,
-  "sira": 7,
+  "sira": -88,
   "denetim_notu": "«يوشك أن يفتح له» = 'açılması yakındır'; 'açılır' kesinliği metinde yok, düzeltildi.",
   "denetlendi": true,
   "baglam": "hep “Kapıyı çalmayı sürdürene açılması yakındır” diyen Sâlih el-Mürrî'ye",
@@ -1631,7 +1631,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 10, s. 34",
   "yeni": true,
-  "sira": 13,
+  "sira": -100,
   "denetlendi": true,
   "kural_v2": true,
   "v2_denetlendi": true
@@ -1769,7 +1769,7 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144",
   "yeni": true,
-  "sira": 25,
+  "sira": -94,
   "denetim_notu": "Gerekçenin son halkası (والحب يغلب بالرجاء) eksikti; eklendi. Gazâlî aynı bahiste korku/ümit tercihini kişinin hâline bağlar; kart genel hüküm gibi okunabilir ama Gazâlî'nin kendi cümlesi.",
   "denetlendi": true,
   "kural_v2": true,
@@ -1888,7 +1888,7 @@
   "puan": 5,
   "kaynak_ekran": "Mevlânâ, Mesnevî, Defter 3",
   "yeni": true,
-  "sira": 4,
+  "sira": -97,
   "denetim_notu": "Beyit Mevlânâ'nın kendi sözü değil; hikâyede rüyada Hızır'ın aktardığı ilâhî hitap (گفت). 'Bizim' kipi bağlamsız Mevlânâ'nın ağzından okunuyordu; hikâye çerçevesi eklendi.",
   "denetlendi": true,
   "baglam": "Mesnevî'de, cevap alamadığını sanan duacıya rüyada gelen hitapta",
@@ -2035,7 +2035,7 @@
   "baglam": "bilmediğini bilmemek için",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -98
+  "sira": 806
  },
  {
   "no": 146,
@@ -2158,7 +2158,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 18
+  "sira": -95
  },
  {
   "no": 154,
@@ -2314,7 +2314,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen); özne netleştirildi.",
-  "sira": 22,
+  "sira": -89,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -2425,7 +2425,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": 34
+  "sira": -81
  },
  {
   "no": 171,
@@ -2743,7 +2743,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 26,
+  "sira": -80,
   "baglam": "zühde dair bir kitap yazmasını isteyenlere",
   "aciklama": "Söz, İmam Birgivî'nin Tarîkat-ı Muhammediyye'sinde geçer. Kendisinden zühde dair bir kitap istenen İmam Muhammed, alım satım hükümlerini yazdığı eserini gösterir. Birgivî bunu şöyle açıklar: Zühd ve takva, alışverişte geçersiz ve bozuk akitlerden sakınmadan elde edilmez. Yani zühd, kazancın helal olmasıyla başlar.",
   "kural_v2": true,
@@ -2790,7 +2790,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 38
+  "sira": -79
  },
  {
   "no": 194,
@@ -2926,7 +2926,7 @@
   "no": 202,
   "yeni": true,
   "denetlendi": true,
-  "sira": -91
+  "sira": 804
  },
  {
   "soyleyen": "Sa'dî-i Şîrâzî",
@@ -2941,8 +2941,7 @@
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,
-  "v2_denetlendi": true,
-  "sira": -99
+  "v2_denetlendi": true
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3017,7 +3016,7 @@
   "no": 208,
   "yeni": true,
   "denetlendi": true,
-  "sira": -95
+  "sira": 807
  },
  {
   "soyleyen": "Sa'dî-i Şîrâzî",
@@ -3031,7 +3030,7 @@
   "no": 209,
   "yeni": true,
   "denetlendi": true,
-  "sira": -82
+  "sira": 805
  },
  {
   "soyleyen": "Ebû Bekir eş-Şiblî",
@@ -3136,11 +3135,11 @@
   "no": 216,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 342'de birebir. Çeviri: 'onlar'ın Arafat'taki hacılar olduğu açık edildi.",
+  "denetim_notu": "Metin s. 342'de birebir. Çeviri: 'onlar'ın Arafat'taki hacılar olduğu açık edildi. | 22.12 Yasin reddetti: çok basit.",
   "baglam": "Arafat'tan dönerken hacılar için",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -100
+  "cikar": true
  },
  {
   "soyleyen": "Mâlik b. Dînâr",
@@ -3157,7 +3156,7 @@
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -90
+  "sira": 800
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3174,7 +3173,7 @@
   "denetim_notu": "Metin s. 343'te birebir. Son cümle Türkçede belirsizdi ('ne makam ne hâl gördüğünde'), açık yazıldı.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -94
+  "sira": -91
  },
  {
   "soyleyen": "Mutarrif b. Abdullah",
@@ -3221,7 +3220,7 @@
   "aciklama": "Gazâlî bu sözü İhyâ'nın riya bölümünde, ihlâslı kulun bile fark etmediği gizli riyayı anlatırken söyler. Hemen ardından bir ayrım yapar: Allah'ın güzel ameli gösterip çirkini örtmesine sevinmek kınanmaz. Kınanan, insanların övgüsüne sevinmektir. Yani mesele sevinmek değil, neye sevindiğimizdir.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -87
+  "sira": -98
  },
  {
   "soyleyen": "Bişr-i Hâfî",
@@ -3272,7 +3271,7 @@
   "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı. | v2 denetim (21.12.2026): son soru cümlesi kesitte düştü; anlam değişmiyor. Tefekkür artık 'her nefes' şerhine değil, söze bağlı.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -81
+  "sira": -84
  },
  {
   "soyleyen": "Seleften biri",
@@ -3324,7 +3323,7 @@
   "aciklama": "Gazâlî bu sözü İhyâ'nın Muhabbet bölümünde, sevginin alametlerini anlatırken aktarır. Hemen öncesinde, günah işlemiş bir sahabî için \"Allah'ı ve Resûlünü seviyor\" buyrulduğunu hatırlatır: Günah sevgiyi değil, sevginin kemalini giderir. Yani Fudayl sevgiyi yasaklamıyor; tehlike, hâlin taşımadığı iddiadadır.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -89
+  "sira": -92
  },
  {
   "soyleyen": "Râbia el-Adeviyye",
@@ -3342,7 +3341,7 @@
   "baglam": "yanında “Allah'ım, benden razı ol” diyen Süfyân es-Sevrî'ye",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -97
+  "sira": -99
  },
  {
   "soyleyen": "Hasan-ı Basrî",
@@ -3377,7 +3376,7 @@
   "baglam": "gözünü haramdan sakınmak için neyle yardım alacağını soran birine",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -93
+  "sira": -96
  },
  {
   "tema": "anne-baba",
@@ -3413,7 +3412,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): Rûhu'l-Beyân İsrâ 24'te birebir doğrulandı. Tefekkürdeki 'en kısa yol / dua' sözde yok (istiğfar 'en faydalı'); düzeltildi.",
-  "sira": -96
+  "sira": 801
  },
  {
   "tema": "rızık",
@@ -3434,7 +3433,7 @@
   "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 sayfalaması, OpenITI), Kitâbu Âdâbi'l-kesb, II, 62 ('inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ fe'ttekullâhe ve ecmilû fi't-taleb — emera bi'l-icmâli fi't-taleb ve lem yekul utrukû't-taleb', arada üç hadis ve Lokmân'ın sözü, ardından Hz. Ömer'in sözü); hadis: İbn Mâce, Ticârât, no. 2144 (Câbir; 'eyyühe'n-nâs ittekullâhe ve ecmilû fi't-taleb fe-inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ'), kütüphanedeki derece notları: Elbânî, Abdülbâkî, Arnaût 'sahih'; Zevâid'de senedinde tedlis notu var, İbn Hibbân'da başka iki senedi var.",
   "aciklama_denetlendi": true,
   "aciklama_derece": "sahih (İbn Mâce 2144: Elbânî, Abdülbâkî, Arnaût, Zübeyr Ali Zâî 'sahih'; Zevâid: bu senet tedlis yüzünden zayıf, İbn Hibbân'daki iki senetle desteklenir). Gazâlî'deki 'nefese fî rûî' lafzı farklı bir rivayettir; ekrandaki kısa lafız İbn Mâce'ye uyar.",
-  "sira": -92
+  "sira": -93
  },
  {
   "tema": "rızık",
@@ -3452,7 +3451,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 2 s. 62'de birebir; bağlam metne göre (denizde, gemi yolcuları).",
-  "sira": -80
+  "sira": 803
  },
  {
   "tema": "gençlik",
@@ -3470,7 +3469,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): Risâle s. 217'de birebir. Söyleyen adı havuzdaki yazımla birleştirildi; 'çevresindeki' metinde yok; çeviri akıcılaştırıldı.",
-  "sira": -88
+  "sira": 802
  },
  {
   "tema": "gençlik",
@@ -3557,7 +3556,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir.",
-  "sira": -84
+  "sira": -86
  },
  {
   "tema": "rızık",
@@ -3578,6 +3577,6 @@
   "denetlendi": true,
   "aciklama_denetlendi": true,
   "denetim_notu": "21.12 hoca denetimi (hadis/tefsir): YENİ kart. Arapça Hilye VIII, 69'da (Şâmile 10495, OpenITI) birebir: '…li-ehli meclisihî: e-raeytum in emâtekumullâhu'l-yevme yutâlibukum bi-salâti ğadin? Kâlû: lâ … Kâle Şakîk: fe-kemâ lâ yutâlibukum bi-salâti ğadin fe-entum lâ tatlubû minhu rızka ğadin, asâ en lâ tasîrûne ilâ ğad'. ('lâ tasîrûne' metindeki yazımla aynen bırakıldı.) Soru-cevap bağlama alındı; senet: Ahmed b. Abdullah ez-Zâhid'den nakil (Şakîk'ten doğrudan işitme değil). Açıklamadaki Bursevî bilgisi V, 57'de (Nahl 71) doğrulandı.",
-  "sira": -86
+  "sira": -87
  }
 ]

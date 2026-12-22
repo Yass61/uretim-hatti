@@ -97,6 +97,8 @@ Daha önce örnek gösterilen hesaplar (m.ay456, kuransanadiyor, asrisaadetimiz)
 | Sayfa 1 toplamı | ≤ 32 kelime |
 | Süre | kelime/2,2 + 3 sn; **hedef 9-14 sn, tavan 16 sn** (şimdiki taban 12 sn düşürülür) |
 
+- **"Çok basit" söz alınmaz (Yasin, 22.12.2026; Yûnus b. Ubeyd'in Arafat sözü bu yüzden reddedildi):** yalnız "kendimi kötü görürüm" diyen tevazu anekdotu, düz öğüt ya da ilk okumada biten cümle öne konmaz. Söz bir ters köşe, ayrım ya da kalbin gizli bir hâlini açmalı.
+
 ### AYET kartı
 | Alan | Sınır |
 |---|---|
