@@ -77,6 +77,9 @@ def gemini(metin: str, aday: dict) -> bytes:
     except (KeyError, IndexError):
         neden = ((cevap.get("candidates") or [{}])[0].get("finishReason") or
                  (cevap.get("promptFeedback") or {}).get("blockReason") or "boş cevap")
+        if neden == "SAFETY" and aday.get("stil"):      # 22.12.2026: bölüm üslubu (fısıltı, karanlık) masum cümleyi taktı
+            print(f"[ses] üslup tarifi süzgece takıldı ({len(metin)} harf); varsayılan üslupla okunuyor")
+            return gemini(metin, {**aday, "stil": None})
         raise RuntimeError(f"Gemini ses vermedi ({neden}); metin {len(metin)} harf")
     with tempfile.TemporaryDirectory() as d:
         open(os.path.join(d, "a.pcm"), "wb").write(pcm)

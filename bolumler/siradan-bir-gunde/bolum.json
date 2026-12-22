@@ -13,7 +13,7 @@
     "seviye": 0.1
   },
   "ses_tempo": 0.97,
-  "ses_stil": "Aşağıdaki metni Türkçe; ağır, karanlık ve vakur bir sesle, dinleyicinin kulağına eğilmiş gibi yakın ve alçak bir tonda oku. Fısıltıya yakın ama her hece net olsun. Acele etme: her cümleden sonra uzun bir sessizlik bırak, ilk üç cümlenin ve son iki cümlenin arasında daha da uzun dur. Dram yapma, sesini yükseltme, ağlamaklı olma, korkutmaya çalışma; sükûnetle ve kesinlikle söyle. Tırnak içindeki sözleri saygıyla, yavaşlayarak ve abartmadan oku. Ayetin ümit veren cümlesinde ve Ebû Hamza'nın sözünde sesin bir parça yumuşasın. Son cümlede sesini iyice alçalt ve cümleyi yavaşça bitir. Arapça kökenli adları doğru telaffuz et. (Slow, grave, intimate, low voice, long pauses between sentences, no dramatics.)",
+  "ses_stil": "Aşağıdaki metni Türkçe; ağır, vakur ve alçak bir sesle oku. Acele etme: her cümleden sonra uzun bir sessizlik bırak. Abartma, sesini yükseltme; sükûnetle söyle. Tırnak içindeki sözleri saygıyla ve yavaşlayarak oku. Ümit veren cümlelerde sesin bir parça yumuşasın. Son cümlede sesini alçalt. Arapça kökenli adları doğru telaffuz et.",
   "ses_grup_sinir": [
     6,
     600
@@ -33,7 +33,7 @@
   "kaynak_satirlari": [
     "Âl-i İmrân 185",
     "Tirmizî 2307 (hasen) · İbn Mâce 4258",
-    "İbn Mâce 4195 (derecesi ihtilaflı)",
+    "İbn Mâce 4195 (derecesi ihtilaflı; Berâ b. Âzib)",
     "Tirmizî 2308 (hasen garîb) · İbn Mâce 4267",
     "Kuşeyrî, Risâle (Ebû Hamza el-Horasânî)",
     "Ayet metni: Tanzil · Meal: Elmalılı"
@@ -81,29 +81,28 @@
     },
     {
       "id": "o8",
-      "metin": "Berâ bin Âzib'den (r.a.) şöyle rivayet edilir:",
-      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)",
-      "ses_metni": "Berâ bin Âzib hazretlerinden şöyle rivayet edilir:"
+      "metin": "Rivayete göre sahabeden biri şöyle anlatır:",
+      "kaynak": "İbn Mâce 4195"
     },
     {
       "id": "o9",
       "metin": "\"Peygamberimizle birlikte bir cenazedeydik.\"",
-      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+      "kaynak": "İbn Mâce 4195"
     },
     {
       "id": "o10",
       "metin": "\"Peygamberimiz kabrin kenarına oturdu.\"",
-      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+      "kaynak": "İbn Mâce 4195"
     },
     {
       "id": "o11",
       "metin": "\"Ve toprak ıslanıncaya kadar ağladı.\"",
-      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+      "kaynak": "İbn Mâce 4195"
     },
     {
       "id": "o12",
       "metin": "Sonra şöyle buyurdu: \"Ey kardeşlerim! Bunun benzeri için hazırlık yapın.\"",
-      "kaynak": "İbn Mâce 4195 (derecesi ihtilaflı)"
+      "kaynak": "İbn Mâce 4195"
     },
     {
       "id": "o13",
