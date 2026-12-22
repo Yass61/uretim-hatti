@@ -21,7 +21,7 @@ def hadis_sec() -> dict | None:
     if not os.path.exists(HADIS):
         return None
     eski = {b.get("hadis_no") for b in _kartlar("hadis-*")}
-    havuz = [h for h in json.load(open(HADIS, encoding="utf-8")) if h.get("denetlendi") and not h.get("cikar")
+    havuz = [h for h in json.load(open(HADIS, encoding="utf-8")) if h.get("denetlendi") and h.get("aciklama_denetlendi") and not h.get("cikar")
              and h["no"] not in eski]
     return sorted(havuz, key=lambda h: (h.get("sira", 999), -h.get("puan", 0), h["no"]))[0] if havuz else None
 
@@ -41,7 +41,7 @@ def ayet_sec(adet: int) -> list[dict]:
     if not os.path.exists(AYET):
         return []
     eski = {b.get("ayet_no") for b in _kartlar("ayet-*")}
-    havuz = [a for a in json.load(open(AYET, encoding="utf-8")) if a.get("denetlendi") and not a.get("cikar")
+    havuz = [a for a in json.load(open(AYET, encoding="utf-8")) if a.get("denetlendi") and a.get("aciklama_denetlendi") and not a.get("cikar")
              and a["no"] not in eski]
     return sorted(havuz, key=lambda a: (a.get("sira", 999), a["no"]))[:adet]
 
