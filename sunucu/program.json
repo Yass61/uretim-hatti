@@ -1,9 +1,23 @@
 [
- {
-  "ad": "haftalik",
-  "gun": 4,
-  "saat": "10:00",
-  "is_akisi": "haftalik.yml",
-  "girdi": {}
- }
+ {"ad": "kart-0", "gun": 0, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-0", "gun": 0, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-0", "gun": 0, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "kart-1", "gun": 1, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-1", "gun": 1, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-1", "gun": 1, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "kart-2", "gun": 2, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-2", "gun": 2, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-2", "gun": 2, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "kart-3", "gun": 3, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-3", "gun": 3, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-3", "gun": 3, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "kart-4", "gun": 4, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-4", "gun": 4, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-4", "gun": 4, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "kart-5", "gun": 5, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-5", "gun": 5, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-5", "gun": 5, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "kart-6", "gun": 6, "saat": "17:00", "is_akisi": "soz-gunluk.yml", "girdi": {}},
+ {"ad": "olcum-sabah-6", "gun": 6, "saat": "09:00", "is_akisi": "olcum.yml", "girdi": {}},
+ {"ad": "olcum-gece-6", "gun": 6, "saat": "23:05", "is_akisi": "olcum.yml", "girdi": {}}
 ]

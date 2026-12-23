@@ -1,6 +1,6 @@
 name: Performans ölçümü
 
-# Salt okunur: Postproxy istatistiklerini çeker, konular/olcum/ altına yazar.
+# Postproxy istatistiklerini çeker (konular/olcum/) ve saati geçip yayınlanmayanı Telegram'a bildirir. Sunucu botu 09:00 ve 23:05'te başlatır.
 on:
   workflow_dispatch:
 
@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 10
     env:
       POSTPROXY_API_KEY: ${{ secrets.POSTPROXY_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -16,6 +16,14 @@ def test_arapca_dizgi():
     assert features.check("raqm"), "Pillow raqm desteği yok: Arapça metin doğru dizilemez"
 
 
+def test_gun_plani_ve_cikmayan():
+    import soz_hazirla
+    assert soz_hazirla.gun_plani("2026-12-31") == (["08:30", "13:00", "22:30"], None)
+    assert soz_hazirla.gun_plani("2027-01-01") == (["13:00", "21:30"], ["ayet", "soz"])
+    prog = json.load(open("sunucu/program.json"))
+    assert len({i["ad"] for i in prog}) == len(prog) == 21
+
+
 def test_parcala():
     p = kurgu.parcala("Ebû Talha, Medine'de hurmalığı en çok olan Ensârîydi.")
     assert " ".join(p) == "Ebû Talha, Medine'de hurmalığı en çok olan Ensârîydi."

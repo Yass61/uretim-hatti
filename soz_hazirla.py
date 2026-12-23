@@ -98,7 +98,24 @@ def bos_saat(z: str) -> str:
     return t.isoformat()
 
 
-def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
+# 1 Ocak 2027'den itibaren (Yasin onayı, 23.12.2026): günde iki kart. Anahtar: haftanın günü (0 = Pazartesi).
+PLAN_BASI = "2027-01-01"
+PLAN = {0: [("08:30", "soz"), ("21:30", "ayet")], 1: [("08:30", "soz"), ("21:30", "hadis")],
+        2: [("08:30", "soz"), ("21:30", "ayet")], 3: [("08:30", "soz"), ("21:30", "hadis")],
+        4: [("13:00", "ayet"), ("21:30", "soz")], 5: [("08:30", "soz"), ("21:30", "hadis")],
+        6: [("08:30", "soz"), ("21:30", "ayet")]}
+
+
+def gun_plani(gun: str) -> tuple[list[str], list[str] | None]:
+    """(saatler, türler). Plan başlamadan önceki günlerde eski düzen: üç kart, orta kart ayet/hadis dönüşümlü."""
+    from datetime import date
+    if gun < PLAN_BASI:
+        return ["08:30", "13:00", "22:30"], None
+    p = PLAN[date.fromisoformat(gun).weekday()]
+    return [s for s, _ in p], [t for _, t in p]
+
+
+def hazirla(adet: int, saatler: list[str] | None = None, turler: list[str] | None = None) -> list[str]:
     if saatler and gun_dolu(saatler[0][:10]):
         print(f"{saatler[0][:10]} için kartlar zaten hazır; yeni kart açılmadı.")
         return []
@@ -116,7 +133,12 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
             continue
         secilen.append(s)
         onceki = s["soyleyen"]
-    if adet >= 3:                                        # orta yer: günler arasında ayet / hadis dönüşümlü
+    if turler:                                           # haftalık plan: her saatin türü belli; havuz boşsa söz
+        yedek, secilen = list(secilen), []
+        for t in turler:
+            k = (ayet_sec(1) or [None])[0] if t == "ayet" else hadis_sec() if t == "hadis" else None
+            secilen.append({f"_{t}": k} if k else yedek.pop(0))
+    elif adet >= 3:                                      # orta yer: günler arasında ayet / hadis dönüşümlü
         ayetler, hadis = ayet_sec(1), hadis_sec()
         sira_ = [{"_ayet": ayetler[0]}] if ayetler else []
         if hadis:
@@ -171,13 +193,15 @@ def hazirla(adet: int, saatler: list[str] | None = None) -> list[str]:
 if __name__ == "__main__":
     # python3 soz_hazirla.py 3 --saat 08:30,13:00,22:30 [--yarin]  → bugünün/yarının (İstanbul) o saatlerine takvim
     from datetime import datetime, timedelta, timezone
-    saat = None
-    if "--saat" in sys.argv:
-        simdi = datetime.now(timezone(timedelta(hours=3)))
-        # --yarin: akşam koşusu ertesi günü hazırlar; GitHub zamanlayıcısı gece yarısından sonraya kayarsa (oldu: 21.12
-        # 20:11 koşusu 02:32'de başladı) aynı günü hazırlar, bir gün atlamaz.
-        ileri = 1 if ("--yarin" in sys.argv and simdi.hour >= 12) else 0
-        gun = (simdi + timedelta(days=ileri)).date().isoformat()
-        saat = [f"{gun}T{h}:00+03:00" for h in sys.argv[sys.argv.index("--saat") + 1].split(",")]
-    for ad in hazirla(int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 1, saat):
+    simdi = datetime.now(timezone(timedelta(hours=3)))
+    # --yarin: akşam koşusu ertesi günü hazırlar; zamanlayıcı gece yarısından sonraya kayarsa (oldu: 21.12) aynı günü.
+    gun = (simdi + timedelta(days=1 if ("--yarin" in sys.argv and simdi.hour >= 12) else 0)).date().isoformat()
+    saat, turler = None, None
+    adet = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 1
+    if "--plan" in sys.argv:
+        saat, turler = gun_plani(gun)
+        adet = len(saat)
+    elif "--saat" in sys.argv:
+        saat = sys.argv[sys.argv.index("--saat") + 1].split(",")
+    for ad in hazirla(adet, [f"{gun}T{h}:00+03:00" for h in saat] if saat else None, turler):
         print("YENI", ad)
