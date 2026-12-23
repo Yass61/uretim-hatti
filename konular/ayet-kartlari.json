@@ -120,14 +120,15 @@
   "puan": 9,
   "neden": "Sahih sebebi verip yaygın ama zayıf rivayeti açıkça ayıklıyor; dinleyicinin bildiğini sanıp yanlış bildiği yeri düzeltiyor.",
   "denetlendi": true,
-  "denetim_notu": "Tek kartta yanlış anlaşılmasın diye sözün alaycı bir Kureyşli kadından geldiği eklendi (Buhârî 1125: 'imraatün min Kureyş'); 'kalkamadı' gece namazı olarak netleştirildi. | 21.12 kural v2: kanca eklendi; açıklama 35-50 kelime / ≤9 satıra yeniden kuruldu (mevcut doğrulanmış bilgiden seçildi, yeni bilgi yok). | 21.12 hoca denetimi: geçti. | 23.12: Yasin işleyişi beğenmedi; açıklama aynı kaynaklardan sade akışla yeniden yazıldı (gecikme → alay → yeminle cevap → sonuç).",
+  "denetim_notu": "Tek kartta yanlış anlaşılmasın diye sözün alaycı bir Kureyşli kadından geldiği eklendi (Buhârî 1125: 'imraatün min Kureyş'); 'kalkamadı' gece namazı olarak netleştirildi. | 21.12 kural v2: kanca eklendi; açıklama 35-50 kelime / ≤9 satıra yeniden kuruldu (mevcut doğrulanmış bilgiden seçildi, yeni bilgi yok). | 21.12 hoca denetimi: geçti. | 23.12: Yasin işleyişi beğenmedi; açıklama aynı kaynaklardan sade akışla yeniden yazıldı (gecikme → alay → yeminle cevap → sonuç). | 23.12 22:30: Yasin ikinci hâli de beğenmedi, 'dursun' dedi; havuzdan çıkarıldı.",
   "aciklama": "Vahiy bir süre gecikti. Kureyşli bir kadın Peygamberimizle (s.a.v.) alay etti, terk edildiğini söyledi. Allah cevabı sabaha ve geceye yemin ederek verdi. Âlûsî'nin naklettiği yoruma göre gündüzün ardından gecenin gelmesi küskünlükten değil, hikmettendir; vahyin gecikmesi de öyledir. Yani gecikmek, terk edilmek değildir.",
   "aciklama_kaynak": "Buhârî, el-Câmiu's-Sahîh, Kitâbü't-Teheccüd, 1125 ('ihtebese Cibrîlü ale'n-Nebiyyi ... fe-kâleti'mraetün min Kureyş: ebta'e aleyhi şeytânuh'); Âlûsî, Rûhu'l-Meânî (Şâmile 22835 baskı sayfalaması, OpenITI), Duhâ 2, XV, 373 ('kîle': 'ez-zamânu sâatün fe-sâah ... felâ'z-ziyâdetü li-hevâ ve le'n-nuksânu li-kılâ bel küllün li-hikmeh, ve kezâ emru'l-vahyi marraten inzâlün ve uhrâ habsün').",
   "aciklama_denetlendi": true,
   "sade_dil": true,
   "kanca": "Gecikmek, terk edilmek mi?",
   "kural_v2": true,
-  "sira": -50
+  "sira": -50,
+  "cikar": true
  },
  {
   "no": 6,
