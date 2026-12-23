@@ -1,0 +1,50 @@
+name: Blender örneği
+
+# Üç örnek kareyi ve kısa hareketli klibi üretip Telegram'a yollar (yayın yapmaz).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      matrix: { bas: [0, 12, 24, 36, 48, 60] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxrender1
+          pip install -q bpy==5.3.1 pillow numpy
+          mkdir f g
+          python blender/sahne.py klip ${{ matrix.bas }} $(( ${{ matrix.bas }} + 12 )) | tail -3
+          for x in f/*.png; do python blender/son.py $x g/$(basename $x .png).jpg; done
+      - uses: actions/upload-artifact@v4
+        with: { name: "kare-${{ matrix.bas }}", path: g, retention-days: 3 }
+  gonder:
+    needs: kare
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { path: g, merge-multiple: true }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q requests pillow numpy
+          test "$(ls g/*.jpg | wc -l)" = 72
+          ffmpeg -v error -framerate 12 -i g/%03d.jpg -vf "tpad=stop_mode=clone:stop_duration=1" -r 24 -c:v libx264 -crf 18 -pix_fmt yuv420p -movflags +faststart klip.mp4
+          python - <<'PY'
+          import telegram
+          telegram.album([f"blender/ornek/k{n}.jpg" for n in (1, 2, 3)],
+                         ["Yeni tarz örneği 1/3 · Evs öfkeyle konuşuyor", "2/3 · Havle hâlini Allah'a arz ediyor", "3/3 · Âyet sahnesi"])
+          telegram.video("klip.mp4", "Yeni tarz · hareket örneği (sessiz, 7 sn). Yayın değildir; beğenip beğenmediğini sohbete yaz.")
+          PY
