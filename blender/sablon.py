@@ -113,11 +113,11 @@ def el(ad, bilek, yon, avuc, m, ust, kapali=.25):
         boru(f"{ad}_p{i}", q, lambda t: .0125 - .003 * t, m, ust, 10)
     isaret = -1 if ad.endswith("0") else 1
     boru(ad + "_b", [b + f * .012 + s * .028 * isaret, b + f * .04 + s * .05 * isaret + a * .01, b + f * .068 + s * .056 * isaret + a * .016], .0125, m, ust, 10)
-def kol(ad, omuz, hedef, m, ten, ust, avuc, dirsek_yon, agiz=.105, kapali=.25, parmak=None):
+def kol(ad, omuz, hedef, m, ten, ust, avuc, dirsek_yon, agiz=.105, kapali=.25, parmak=None, tam=True):
     S, H = V(omuz), V(hedef); L1, L2 = .31, .29; d = H - S; u = min(d.length, .985 * (L1 + L2)); d.normalize(); H = S + d * u
     a = (L1 * L1 - L2 * L2 + u * u) / (2 * u); h = math.sqrt(max(0, L1 * L1 - a * a)); p = V(dirsek_yon); p = (p - p.dot(d) * d).normalized(); E = S + d * a + p * h   # iki kemikli IK
     yol = spline([S, ara(S, E, .55), E + (S + H - 2 * E) * .06, ara(E, H, .5), H], 6)
-    boru(ad + "_kol", yol, lambda t: .092 - .014 * math.sin(math.pi * min(1, t * 1.2)) + (agiz - .085) * max(0, (t - .55) / .45) ** 1.5, m, ust, 28, .012, uc=False)
+    boru(ad + "_kol", yol, lambda t: (.092 if tam else ara(.060, .090, yumusak(t / .4))) - .014 * math.sin(math.pi * min(1, t * 1.2)) + (agiz - .085) * max(0, (t - .55) / .45) ** 1.5, m, ust, 28, .012, uc=False)
     g = (H - E).normalized(); y = V(parmak).normalized() if parmak else g; boru(ad + "_bilek", [H - g * .05, H + g * .03], .030, ten, ust, 14); el(ad, H + g * .035, y, avuc, ten, ust, kapali)
 def bas_don(p, bas, egim, donus, yan, boyun=1.50):
     """Boyun üstünü yumuşak ağırlıkla döndürür: örtü ve baş birlikte bükülür."""
@@ -179,9 +179,9 @@ def kisi(ad, t, k, durus):
             boru(f"{A}sarik{i}", [B(V((R * math.cos(a), R * 1.08 * math.sin(a), h + eg1 * R * math.cos(a) + eg2 * R * math.sin(a)))) for a in [2 * math.pi * j / 48 for j in range(49)]], rr, ort, kok, 14, uc=False, bas_uc=False)
         boru(A + "kusak", [govde(V((.293 * math.cos(a), .236 * math.sin(a), .985 + .012 * math.sin(a)))) for a in [2 * math.pi * j / 48 for j in range(49)]], .034, mat("altin"), kok, 14, uc=False, bas_uc=False)
         for x in (-.11, .11): kure(f"{A}ayak{x}", (x, -.33, .035), .06, mat("ahsap", "ahsap"), kok, (.8, 1.7, .6))
-    om = 1.355 if kadin else 1.40; g = .235 if kadin else .275
+    om = 1.30 if kadin else 1.40; g = .195 if kadin else .275
     for i, (yn, tz, av) in enumerate(((-1, "sag", "sag_avuc"), (1, "sol", "sol_avuc"))):
-        h = V(D(tz, [.20 * yn, -.26, 1.0])); kol(f"{A}{i}", govde(V((g * yn, 0, om))), govde(h), cub, ten, kok, D(av, [-yn, 0, .3]), D("dirsek", [yn * .8, .45, -.7]) if "dirsek" in durus else [yn * .8, .45, -.7], .105, D("parmak", .25), D(tz + "_yon", None))
+        h = V(D(tz, [.20 * yn, -.26, 1.0])); kol(f"{A}{i}", govde(V((g * yn, 0, om))), govde(h), cub, ten, kok, D(av, [-yn, 0, .3]), D("dirsek", [yn * .8, .45, -.7]) if "dirsek" in durus else [yn * .8, .45, -.7], .105, D("parmak", .25), D(tz + "_yon", None), not kadin)
     return kok
 
 # ---------- mekân ----------
@@ -229,7 +229,7 @@ def ev(x, y, w, d, h, kapi=0, don=0, isikli=True):
 def tepeler():
     for x, y, a, b, c in [(-9, 34, 12, 4, 2.4), (7, 36, 14, 4, 3.1), (20, 34, 9, 4, 2.2), (-22, 37, 11, 4, 3.4)]: kure("tepe", (x, y, -.5), 1, mat("gece", "zemin"), None, (a, b, c))
 def oda():
-    d, z, a = mat("kerpic", "duvar"), mat("kum", "zemin"), mat("ahsap", "ahsap"); gokyuzu("lacivert", "safak", .45); yildizlar(16, 9, 3.2, 1.2, 6)
+    d, z, a = mat("kerpic", "duvar"), mat("kum", "zemin"), mat("ahsap", "ahsap"); gokyuzu("lacivert", "safak", .45); yildizlar(150, 14, 7, 1.0, 9)
     kutu("zemin", (0, 0, -.05), (9, 9, .1), z, 0); kutu("arka", (0, 2.3, 1.7), (4.6, .34, 3.4), d, .035, oyuk=[((-.28, 2.3, -.02), (.86, 1, 1.98), True), ((1.12, 2.10, 1.28), (.5, .5, .62), True)])
     for x in (-2.15, 2.15): kutu("yan", (x, 0, 1.7), (.3, 6, 3.4), d, .04)
     for i in range(8): boru("kiris", [(-2.3, 1.95 - i * .62, 3.02), (2.3, 1.95 - i * .62, 3.0)], .082, a, N=16)
