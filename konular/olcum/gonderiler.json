@@ -1,5 +1,5 @@
 {
- "alindi": "2026-12-23T19:12:33+00:00",
+ "alindi": "2026-12-23T20:09:13+00:00",
  "gonderiler": {
   "1RtpJWb": {
    "bolum": "bir-sayfa-taha-1",
@@ -61,11 +61,11 @@
   },
   "DjtwnPo": {
    "bolum": "soz-009",
-   "durum": "scheduled",
-   "platform_durum": "pending",
+   "durum": "processed",
+   "platform_durum": "published",
    "hata": null,
    "zaman": "2026-12-23T19:30:00.000Z",
-   "baglanti": null,
+   "baglanti": "https://www.instagram.com/p/DhTYfW9hexg",
    "ilk_satir": "Sa'dî-i Şîrâzî"
   },
   "4Xt3a2m": {
@@ -96,8 +96,8 @@
     "ig_reels_video_view_total_time": 646501,
     "reels_skip_rate": 52.6
    },
-   "olcum_zamani": "2026-12-23T17:49:14Z",
-   "olcum_sayisi": 4
+   "olcum_zamani": "2026-12-23T20:02:04Z",
+   "olcum_sayisi": 5
   },
   "yEtDW9Z": {
    "bolum": "ayet-001",
@@ -198,8 +198,8 @@
     "ig_reels_video_view_total_time": 92565,
     "reels_skip_rate": 50
    },
-   "olcum_zamani": "2026-12-23T17:20:08Z",
-   "olcum_sayisi": 4
+   "olcum_zamani": "2026-12-23T19:39:36Z",
+   "olcum_sayisi": 5
   },
   "DjtwDBl": {
    "bolum": "onbir-yemin",
@@ -616,8 +616,8 @@
     "ig_reels_video_view_total_time": 5389,
     "reels_skip_rate": 50
    },
-   "olcum_zamani": "2026-12-23T17:18:38Z",
-   "olcum_sayisi": 1
+   "olcum_zamani": "2026-12-23T19:37:54Z",
+   "olcum_sayisi": 2
   },
   "a0tZ4J7": {
    "bolum": "uc-soru-1",
