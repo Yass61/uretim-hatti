@@ -9,3 +9,10 @@ Niş önerisi: "Âyetin Hikâyesi" (nüzul sebebi, olayın içinden, konuşan ki
 
 Pilot: Havle (Mücâdele 1), eski hâli 10 kişiye ulaştı → sonra Abese, Tevbe 118. Ölçü: 3'ten 2'si 50 kişiyi geçerse biçim değişir.
 Örnek hesap bakmak: vidIQ günlük ücretsiz 20 kredi (`vidiq_daily_credits_claim`): Reels listesi 5, video çözümleme 10, profil 5.
+
+## Görsel şablon: Blender (23.12.2026 denemesi)
+`blender/sablon.py` + `blender/film/<ad>.json` (kişiler, mekân, çekim listesi) → `Blender filmi` iş akışı → Telegram. Görüntü ücretsiz.
+- Kişiler yüzsüz, eklemli; duyguyu eller, baş eğimi ve gövde taşır. Boş yüze yakın plan yapılmaz; yakın plan ellere.
+- Her çekimin `neden` alanı dolu olur; en az üç farklı kadraj ve kamera hareketi. Kamera kesmeden önce durur.
+- Kişiler 12 kare/sn, kamera ve ışık 24 kare/sn. Işık kaynağı sahnenin içinden gelir (kandil, ay). Işık hüzmesi kişinin üstüne konmaz.
+- Yöntem okunan depolar: remi-kailli/blender-procedural-animation-skill, glitch00010/blender-procedural-scenes, DisturbedMediaGroup/claude-animation-skill, aminghaseminia/blender-animation-skill (MIT), lemomo-ai/lemo-opuscar (yalnız ilke; belge lisansı CC BY-NC).

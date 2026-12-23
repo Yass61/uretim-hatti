@@ -1,32 +1,53 @@
-name: Blender örneği
+name: Blender filmi
 
-# Üç örnek kareyi ve kısa hareketli klibi üretip Telegram'a yollar (yayın yapmaz).
+# blender/film/<ad>.json dosyasını parçalara bölüp çizer, birleştirir, denetler ve Telegram'a yollar (yayın yapmaz).
 on:
   workflow_dispatch:
+    inputs:
+      film:
+        description: "blender/film altındaki dosya adı (uzantısız)"
+        default: "havle-ornek"
 
 permissions:
   contents: read
 
+env:
+  FILM: ${{ github.event.inputs.film }}
+
 jobs:
-  kare:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    outputs: { parca: "${{ steps.p.outputs.parca }}", kare: "${{ steps.p.outputs.kare }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "$FILM" | grep -Eq '^[a-z0-9][a-z0-9-]{0,60}$' || { echo "geçersiz film adı"; exit 1; }
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          n = round(sum(c["sure"] for c in json.load(open(f"blender/film/{os.environ['FILM']}.json"))["cekimler"]) * 24)
+          print("kare=%d" % n); print("parca=" + json.dumps(list(range(0, n, max(24, -(-n // 18))))))
+          PY
+  kare:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
     strategy:
-      matrix: { bas: [0, 12, 24, 36, 48, 60] }
+      matrix: { bas: "${{ fromJSON(needs.plan.outputs.parca) }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.13" }
-      - run: |
+      - env: { YUZDE: "67", ORNEK: "14", N: "${{ needs.plan.outputs.kare }}", B: "${{ matrix.bas }}" }
+        run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxrender1
-          pip install -q bpy==5.3.1 pillow numpy
-          mkdir f g
-          python blender/sahne.py klip ${{ matrix.bas }} $(( ${{ matrix.bas }} + 12 )) | tail -3
-          for x in f/*.png; do python blender/son.py $x g/$(basename $x .png).jpg; done
+          pip install -q bpy==5.3.1
+          A=$(( (N + 17) / 18 )); [ $A -lt 24 ] && A=24
+          python blender/sablon.py "blender/film/$FILM.json" aralik $B $((B + A)) | tail -3
       - uses: actions/upload-artifact@v4
-        with: { name: "kare-${{ matrix.bas }}", path: g, retention-days: 3 }
+        with: { name: "kare-${{ matrix.bas }}", path: cikti/f, retention-days: 3 }
   gonder:
-    needs: kare
+    needs: [plan, kare]
     runs-on: ubuntu-latest
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -40,11 +61,7 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q requests pillow numpy
-          test "$(ls g/*.jpg | wc -l)" = 72
-          ffmpeg -v error -framerate 12 -i g/%03d.jpg -vf "tpad=stop_mode=clone:stop_duration=1" -r 24 -c:v libx264 -crf 18 -pix_fmt yuv420p -movflags +faststart klip.mp4
-          python - <<'PY'
-          import telegram
-          telegram.album([f"blender/ornek/k{n}.jpg" for n in (1, 2, 3)],
-                         ["Yeni tarz örneği 1/3 · Evs öfkeyle konuşuyor", "2/3 · Havle hâlini Allah'a arz ediyor", "3/3 · Âyet sahnesi"])
-          telegram.video("klip.mp4", "Yeni tarz · hareket örneği (sessiz, 7 sn). Yayın değildir; beğenip beğenmediğini sohbete yaz.")
-          PY
+          python blender/birlestir.py g ${{ needs.plan.outputs.kare }} film.mp4
+          python -c "import telegram,json,os; telegram.video('film.mp4', json.load(open(f\"blender/film/{os.environ['FILM']}.json\"))['ad'] + '. Yayın değildir; görüşünü sohbete yaz.')"
+      - uses: actions/upload-artifact@v4
+        with: { name: film, path: film.mp4, retention-days: 7 }
