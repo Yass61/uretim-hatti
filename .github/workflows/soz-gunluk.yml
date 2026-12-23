@@ -52,6 +52,7 @@ jobs:
             echo "$AD" >> kartlar.txt
             git add "bolumler/$AD"
             git commit -qm "Kart onaya gönderildi: $AD [skip ci]"
+            git pull -q --rebase --autostash && git push -q    # hemen: karar düğmesine basılınca bölüm depoda olsun
           done
           git pull --rebase --autostash
           git push
