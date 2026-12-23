@@ -5,7 +5,11 @@ name: Günlük söz kartları
 # Havuzlar hoca denetiminden geçmiştir: konular/soz-kartlari.json, ayet-kartlari.json, hadis-kartlari.json.
 on:
   schedule:
-    - cron: "11 15 * * *"         # 18:11 İstanbul (ertesi gün için; GitHub gecikmesine pay)
+    # GitHub zamanlayıcısı gecikiyor ya da hiç koşmuyor (21.12: 6 saat, 23.12: koşmadı). Üç deneme; ilk koşan
+    # kartları açar, sonrakiler gun_dolu sayesinde boş geçer.
+    - cron: "11 14 * * *"         # 17:11 İstanbul
+    - cron: "23 15 * * *"         # 18:23
+    - cron: "47 16 * * *"         # 19:47
   workflow_dispatch:
     inputs:
       adet:
