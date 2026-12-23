@@ -7,6 +7,9 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: olcum          # iki ölçüm aynı anda yazmasın
+
 jobs:
   olcum:
     runs-on: ubuntu-latest
@@ -17,6 +20,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }     # sırada bekleyen koşu güncel dosyayı alsın
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests && python3 olcum.py

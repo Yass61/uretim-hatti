@@ -12,3 +12,8 @@ Araştırması bitmiş, üretimi Yasin'in kararıyla sonraya bırakılan konular
 ## Arşivdeki uzun videolar (20.12 kararı: ileride başka teknikle)
 - Ölüm (karanlık), Kibir 1, Şems "11 yemin", Bir Sayfa Tâhâ 1-3 (Tâhâ 3: 214 sn, kısaltılmalı)
 - Tâif, tesettür ("Üç Örtü"), Birgivî video fikirleri: `konular/taif-arastirma.md`, `tesettur-arastirma.md`, `birgivi-tarama.md`
+
+## Üslup örneği: @asrisaadetimiz (Yasin beğendi, 23.12.2026)
+- Yasin'in sözü: "farklı tarzda izlenecek hikayeler yaparak öğretiyor."
+- Kanal tanıtımı: sesli ve canlı hikâyeler, Mekke'den Medine'ye bölüm bölüm Asr-ı Saadet, 2.5D canlandırma, her gün 20.00'de yeni bölüm.
+- Reels'leri tek tek incelenmedi (Instagram okunamıyor, vidIQ kredisi 30.12'de yenileniyor).
