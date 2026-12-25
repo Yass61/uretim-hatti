@@ -31,3 +31,9 @@ Maliyet: 2K görsel 0,050 $, 4K 0,113 $.
 
 ## 1. Bölüm metni: Kılıç (taslak 1)
 Bkz. sohbet 25.12.2026; onaydan sonra buraya işlenir.
+
+**Yasin 25.12.2026 22:19:** 1. bölüm metni iyi. Poz levhasıyla YÜRÜYÜŞ reddedildi («seke seke, havada gidiyor»): levha yürüyüşte KULLANILMAZ; kılıç gibi kayan eşyada kullanılabilir. Eski Tâhâ dizisi durduruldu. Hedef: aynı hikâyeler YouTube'da tam bölüm; TikTok vb. de dahil.
+
+## Hareket, güncel: Gemini Omni (`anime/video_uret.py`, "Anime kareleri video modeliyle")
+`gemini-omni-1.2-flash`, 720p, 0,07 $/sn, çizimlerle aynı hesap (fal anahtarı bu depoda geçersiz, 401). Klip 5 sn'de ~20 sn'de gelir. İyi kareler: w2 (ayak), w4 (yürüyüş), w5 (karşılaşma).
+Dersler: başlangıç karesindeki kusur (kütle gölge) klibe taşınır, önce kare düzeltilir. «Başını çevir» denirse yüz açılır: Hz. Ömer (r.a.) klibinde baş dönüşü istenmez, «yüz hiç görünmez, başını çevirmez» yazılır. Her klip kare kare denetlenmeden gönderilmez.
