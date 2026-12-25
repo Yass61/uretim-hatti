@@ -1,0 +1,27 @@
+name: Anime kareleri video modeliyle
+on:
+  workflow_dispatch:
+    inputs:
+      liste: { description: "anime/ altındaki video listesi", required: true }
+      kareler: { description: "kare klasörü (anime-kare dalı)", required: true }
+      yalniz: { description: "yalnız şunlar", required: false }
+permissions: { contents: write }
+concurrency: anime-kare
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { LISTE: "${{ inputs.liste }}", KARELER: "${{ inputs.kareler }}", YALNIZ: "${{ inputs.yalniz }}", FAL_KEY: "${{ secrets.FAL_KEY }}", TAVAN_USD: "1.5" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for d in "$LISTE" "$KARELER"; do echo "$d" | grep -Eq '^[a-z0-9-]{1,40}$'; done; echo "$YALNIZ" | grep -Eq '^[a-z0-9 -]{0,120}$'
+          pip install -q requests; mkdir -p /tmp/dal; git fetch -q origin anime-kare; git archive origin/anime-kare | tar x -C /tmp/dal
+          python3 -u anime/video_uret.py "anime/$LISTE.json" "/tmp/dal/kare/$KARELER" "/tmp/dal/video/$LISTE" $YALNIZ
+      - name: Ayrı dala koy
+        if: always()
+        run: |
+          cd /tmp/dal; git init -q -b anime-kare .; git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q origin anime-kare; git reset -q --soft FETCH_HEAD
+          git add -A; git commit -qm "video: $LISTE $YALNIZ" || exit 0; git push -q origin anime-kare
