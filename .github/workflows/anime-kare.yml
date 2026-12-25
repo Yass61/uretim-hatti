@@ -3,22 +3,25 @@ on:
   workflow_dispatch:
     inputs:
       liste: { description: "anime/ altındaki liste adı", required: true }
-      tohum: { description: "boşlukla ayrılmış tohumlar", required: true, default: "11" }
+      yalniz: { description: "yalnız şu kareler yeniden (boşlukla)", required: false }
 permissions: { contents: write }
 concurrency: anime-kare
 jobs:
   kare:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    env: { LISTE: "${{ inputs.liste }}", TOHUM: "${{ inputs.tohum }}" }
+    timeout-minutes: 40
+    env: { LISTE: "${{ inputs.liste }}", YALNIZ: "${{ inputs.yalniz }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
-          echo "$LISTE" | grep -Eq '^[a-z0-9-]{1,40}$'; echo "$TOHUM" | grep -Eq '^[0-9 ]{1,40}$'
-          pip install -q requests pillow; python3 -u anime/kare_uret.py "anime/$LISTE.json" "/tmp/kare/$LISTE" $TOHUM
+          echo "$LISTE" | grep -Eq '^[a-z0-9-]{1,40}$'; echo "$YALNIZ" | grep -Eq '^[a-z0-9 ]{0,120}$'
+          pip install -q requests pillow; mkdir -p /tmp/dal/kare
+          if git fetch -q origin anime-kare; then git archive origin/anime-kare kare | tar x -C /tmp/dal; fi
+          python3 -u anime/kare_uret.py "anime/$LISTE.json" "/tmp/dal/kare/$LISTE" $YALNIZ
       - name: Kareleri ayrı dala koy (ana dal şişmesin)
+        if: always()
         run: |
-          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
-          git fetch -q origin anime-kare && git checkout -q anime-kare || git checkout -q --orphan anime-kare
-          git rm -rfq --cached . 2>/dev/null || true; git clean -fdxq; git checkout -q -- . 2>/dev/null || true
-          mkdir -p kare && cp -r /tmp/kare/* kare/ && git add -f kare && git commit -qm "kareler: $LISTE $TOHUM" && git push -q origin anime-kare
+          cd /tmp/dal; git init -q -b anime-kare .; git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          if git fetch -q origin anime-kare; then git reset -q --soft FETCH_HEAD; fi
+          git add -A; git commit -qm "kareler: $LISTE $YALNIZ" || exit 0; git push -q origin anime-kare
