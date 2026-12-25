@@ -16,3 +16,4 @@ Pilot: Havle (Mücâdele 1), eski hâli 10 kişiye ulaştı → sonra Abese, Tev
 - Her çekimin `neden` alanı dolu olur; en az üç farklı kadraj ve kamera hareketi. Kamera kesmeden önce durur.
 - Kişiler 12 kare/sn, kamera ve ışık 24 kare/sn. Işık kaynağı sahnenin içinden gelir (kandil, ay). Işık hüzmesi kişinin üstüne konmaz.
 - Yöntem okunan depolar: remi-kailli/blender-procedural-animation-skill, glitch00010/blender-procedural-scenes, DisturbedMediaGroup/claude-animation-skill, aminghaseminia/blender-animation-skill (MIT), lemomo-ai/lemo-opuscar (yalnız ilke; belge lisansı CC BY-NC).
+- 25.12.2026: çekim `soz` alanı taşıyorsa `blender/seslendir.py` her kişiyi ayrı sesle okutur, süreyi sese göre kurar, okunanı yazıya döktürüp denetler. Kişiler arkadan ya da yarım arkadan çekilir; boş yüz görünmez. Renk karışımı RGB'de yapılır (YUV karışımı mora kaydırıyordu).
