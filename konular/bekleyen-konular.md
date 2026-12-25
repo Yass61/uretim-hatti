@@ -17,3 +17,6 @@ Araştırması bitmiş, üretimi Yasin'in kararıyla sonraya bırakılan konular
 - Yasin'in sözü: "farklı tarzda izlenecek hikayeler yaparak öğretiyor."
 - Kanal tanıtımı: sesli ve canlı hikâyeler, Mekke'den Medine'ye bölüm bölüm Asr-ı Saadet, 2.5D canlandırma, her gün 20.00'de yeni bölüm.
 - Reels'leri tek tek incelenmedi (Instagram okunamıyor, vidIQ kredisi 30.12'de yenileniyor).
+
+## Fâtır 5-8 (25.12.2026)
+Araştırma: `konular/fatir-5-8-arastirma.md`. Öneri: "Aynı duada iki isim" (Ebû Cehil ve Hz. Ömer, 8. âyet), Yasin onayı bekleniyor.
