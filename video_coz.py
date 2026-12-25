@@ -28,7 +28,9 @@ def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest"):
         c = r.json(); t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"]); u = c.get("usageMetadata", {}); print(video, c.get("modelVersion"), u.get("promptTokenCount"), u.get("candidatesTokenCount"), u.get("thoughtsTokenCount"), c["candidates"][0].get("finishReason"))
         t = t[t.index("{"):t.rindex("}") + 1]
         try: return json.loads(t)
-        except ValueError: return json.loads(re.sub(r",(\s*[}\]])", r"\1", t)) if d == 3 or c["candidates"][0].get("finishReason") == "STOP" else {"ham": t}
+        except ValueError:
+            try: return json.loads(re.sub(r",(\s*[}\]])", r"\1", t))
+            except ValueError: print("bozuk yanıt, yeniden soruluyor")
     raise SystemExit("yanıt alınamadı")
 def coz(k, v, ilk=240):
     os.makedirs(k, exist_ok=True); ad = os.path.basename(v).replace(".mp4", "")
@@ -44,7 +46,7 @@ def kanal(kid, k):
     def gez(x):
         if isinstance(x, dict):
             l = x.get("lockupViewModel")
-            if l and l.get("contentId"): t = re.findall(r'"content": "([^"]+)"', json.dumps(l, ensure_ascii=False)); s = re.findall(r'"text": "(\d+:[\d:]+)"', json.dumps(l)); o[l["contentId"]] = {"baslik": t[0] if t else "", "izlenme": next((q for q in t if "view" in q), ""), "ne_zaman": next((q for q in t if "ago" in q), ""), "sure": s[0] if s else ""}
+            if l and l.get("contentId"): t = re.findall(r'"content": "([^"]+)"', json.dumps(l, ensure_ascii=False)); s = re.findall(r'"text": "(\d+:[\d:]+)"', json.dumps(l)); o[l["contentId"]] = {"baslik": t[0] if t else "", "izlenme": next(iter(re.findall(r"([\d.,]+[KM]?) views", json.dumps(l))), ""), "ne_zaman": next((q for q in t if "ago" in q), ""), "sure": s[0] if s else ""}
             v = x.get("videoRenderer")
             if v: o[v["videoId"]] = {"baslik": v["title"]["runs"][0]["text"], "izlenme": v.get("viewCountText", {}).get("simpleText", ""), "ne_zaman": v.get("publishedTimeText", {}).get("simpleText", ""), "sure": v.get("lengthText", {}).get("simpleText", "")}
             [gez(q) for q in x.values()]
