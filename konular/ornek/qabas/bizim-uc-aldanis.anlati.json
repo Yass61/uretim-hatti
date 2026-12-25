@@ -1,0 +1,199 @@
+{
+ "ozet": "İnsanın yoldan çıkış sürecini 'dünyanın oyalaması', 'şeytanın rahatlatması' ve 'kötülüğün güzel görünmesi' şeklinde üç aşamada ele alan dini-felsefi bir 3D animasyon anlatımıdır. Kur'an ayetleri, tarihi şahsiyetlerin kıyaslamaları ve görsel metaforlarla insanın vicdani muhasebesi işlenmektedir.",
+ "sure_sn": 164,
+ "kanca": {
+  "ilk_kare": "Yıldızlı bir gece göğü altında kemerli bir kapıya doğru arkası dönük duran sarıklı ve cübbeli bir figür.",
+  "ilk_10sn": "Karakter kemerli kapıdan geçerken anlatıcı insanın bir anda yoldan çıkmadığını, üç adımda aldandığını belirtir ve ilk adım olan 'dünyanın oyalaması' kavramına giriş yapılır.",
+  "soru": "İnsan doğru yoldan bir anda sapmıyorsa, onu adım adım felakete sürükleyen bu üç aldanış aşaması nedir?",
+  "soru_kac_sn": 4,
+  "cevap_kac_sn": 164
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 7,
+   "islev": "kanca",
+   "ne_olur": "İnsanın üç adımda aldandığı tezi ortaya atılır, karakter kemerli kapıdan adım atar.",
+   "duygu": "merak ve ciddiyet"
+  },
+  {
+   "bas": 8,
+   "bit": 20,
+   "islev": "kuruluş",
+   "ne_olur": "Birinci adım: Dünya hayatının süsü, altınlar, meyveler ve eriyip sönen mum metaforu.",
+   "duygu": "uyarıcı ve hüzünlü"
+  },
+  {
+   "bas": 21,
+   "bit": 44,
+   "islev": "yükselen gerilim",
+   "ne_olur": "İkinci adım: Şeytanın Allah'ın affına güvendirerek aldatması, zehir kasesine damlayan sıvı metaforu.",
+   "duygu": "tedirgin edici"
+  },
+  {
+   "bas": 45,
+   "bit": 107,
+   "islev": "dönüm",
+   "ne_olur": "Tevbe kapısı, hadis hatırlatması, duvardaki dev gölge metaforu ve nefisle yüzleşme.",
+   "duygu": "içsel muhasebe ve tefekkür"
+  },
+  {
+   "bas": 108,
+   "bit": 145,
+   "islev": "doruk",
+   "ne_olur": "Üçüncü adım: Kötülüğün güzel görünmesi; çürüyen altın elma metaforu, Ebu Cehil ile Hz. Ömer'in Kur'an karşısındaki zıt tutumları.",
+   "duygu": "sarsıcı ve ibret verici"
+  },
+  {
+   "bas": 146,
+   "bit": 215,
+   "islev": "sonuç",
+   "ne_olur": "Fatır Suresi 8. ayetin tilaveti ve meali eşliğinde çöl gecesi manzarası, ardından çürüyen elmanın çürüklüğünün büyümesi.",
+   "duygu": "huşu ve manevi ağırlık"
+  },
+  {
+   "bas": 216,
+   "bit": 164,
+   "islev": "ders",
+   "ne_olur": "Kuru toprağa yağan yağmurla filizlenen bitkiler, kalbin dirilişi ve iki kapı arasında kalan insanın karanlık kapıyı seçmesi.",
+   "duygu": "kesin bir uyarı ve yalnızlık"
+  }
+ ],
+ "merak_zinciri": [
+  "İnsanı yoldan çıkaran ilk adım nedir? (0-7 sn -> 8. sn'de cevaplanır: Dünya oyalar)",
+  "Dünyaya dalmanın sonundaki pişmanlık neye benzer? (8-16 sn -> 17-20 sn'de mumun sönmesiyle gösterilir)",
+  "Şeytan insanı nasıl rahatlatır ve kandırır? (21-27 sn -> 28-37 sn'de zehir metaforuyla açıklanır)",
+  "En tehlikeli olan üçüncü adım nedir? (108-110 sn -> 111-113 sn'de kötülüğün güzel görünmesi olarak cevaplanır)",
+  "Aynı mesajı duyan iki kişiden biri neden iman ederken diğeri kibrine yenildi? (114-138 sn -> 139-145 sn'de teslimiyet ve inat karşıtlığıyla çözülür)",
+  "Kötülüğü güzel gören kalp yeniden dirilebilir mi? (146-223 sn -> 224-230 sn'de yağmur ve filiz metaforuyla cevaplanır)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 60,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 25,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "kısa ve aforizmatik",
+  "zaman_kipi": "geniş zaman ve geçmiş zaman",
+  "dil_ozellikleri": [
+   "Tezat/Karşıtlık: 'Biri teslim oldu, öteki inadına şeref dedi' (140-144 sn)",
+   "Kısa ve vurucu cümleler: 'İnsan bir anda yoldan çıkmaz; üç adımda aldanır.' (0-4 sn)",
+   "Benzetme/Metafor: 'Bünyesine güvenip zehir içmeye benzer.' (34-37 sn)",
+   "Tırnak içi alıntı/Diyalog: Ebu Cehil'in kibirli ses tonu (121-125 sn) ve Hz. Ömer'in hayranlık ifadesi (134-138 sn)"
+  ],
+  "didaktik_mi": "Açıkça didaktik; dersler ayet mealleri, hadis kaynakları ve görsel simgelerle doğrudan izleyiciye aktarılmaktadır."
+ },
+ "ses": {
+  "anlatici_tonu": "Ağırbaşlı, derin, bilge ve temkinli",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Derin ortam pedi ve ney/yaylı tınıları",
+    "islev": "Mistik ve tefekküre sevk edici atmosfer kurma"
+   },
+   {
+    "sn": 146,
+    "tur": "Kuran tilaveti (Akustik/Yalın insan sesi)",
+    "islev": "Kutsal metnin ağırlığını ve manevi sarsıcılığı hissettirme"
+   }
+  ],
+  "sessizlik_anlari": [
+   20,
+   145
+  ],
+  "efektler": [
+   "Mum alevinin sönme hışırtısı (20. sn)",
+   "Kaseye damlayan zehir/sıvı sesi (33. sn)",
+   "Ayak sesleri ve kuma basma (41. sn)",
+   "Kılıcın metalik kın/masa sesi (134. sn)",
+   "Çürüyen elmanın kabuğunun soyulma/çatlama sesi (219. sn)",
+   "Çöle düşen yağmur damlası sesleri (225. sn)",
+   "Topraktan çıkan filizlenme çıtırtısı (228. sn)",
+   "Karanlık kapıya doğru atılan yavaş adımlar (241. sn)"
+  ],
+  "kuran_tilaveti": "Fatır Suresi 8. ayeti 146-215 saniyeleri arasında Arapça makamlı tilavet olarak yer alır."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Minimalist stilize 3D animasyon, pürüzsüz dokular, düşük poligonlu ve kukla hissi veren figürler",
+  "renk_paleti": "Gece mavisi, pişmiş toprak turuncusu, altın sarısı ve boğucu koyu kahverengi tonları",
+  "isik": "Mum ışığı ve kapılardan sızan dramatik kontrastlı sıcak hacimsel ışıklar; karanlık gölgeler",
+  "arka_plan_ayrintisi": "Minimal detaylı geleneksel kerpiç mimari, kemerler, kum tepeleri, hurma ağaçları ve sade gece gökyüzü",
+  "karakter_tasarimi": "Yüz detayları ve gözleri belirgin olmayan, cübbeli ve sarıklı anonim figürler",
+  "karakter_tutarliligi": "Karakterlerin genel siluetleri ve kostüm oranları sahne boyunca tutarlıdır, yüz detayı olmadığı için yüz bozulması yaşanmaz.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Peygamber doğrudan resmedilmemiş, yalnızca hadisi ve ismi metin/anlatımla aktarılmıştır.",
+  "yazi_kullanimi": "Ekranın ortasında veya altında düzenli beyaz serif/sans-serif altyazılar; kaynaklar (Fatır, 5; Buhârî, 6433; İbn Hişâm vb.) küçük puntoyla alt kısımda belirtilmiştir."
+ },
+ "teknik": {
+  "hareket_turu": "Stilize 3D kamera hareketleri (pan/tilt) ve döngüsel karakter canlandırmaları (yürüme, dua etme), nesne tabanlı şekil değiştirme animasyonları",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Yok (Karakterlerin yüz hatları ve ağızları canlandırılmamıştır)",
+  "ortalama_klip_sn": 5.5,
+  "yontem_tahmini": "Blender veya Maya gibi 3D yazılımlarda modellenip canlandırılmış stilize 3D animasyon"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 17,
+   "ne": "Yanan mumun hızla eriyip küçülerek tamamen sönmesi",
+   "neden_etkili": "Ömrün ve dünya lezzetlerinin aniden tükenişini çok yalın ve sarsıcı bir metaforla hissettirir."
+  },
+  {
+   "sn": 33,
+   "ne": "Kaseye dökülen yeşil zehirli sıvı ve mum alevi",
+   "neden_etkili": "'Nasılsa affedilir' diyerek günaha devam etmenin ruhsal bir zehirlenme olduğunu görselleştirir."
+  },
+  {
+   "sn": 58,
+   "ne": "Duvarda devasa beliren ve eğilen tehditkar şeytan/nefis gölgesi",
+   "neden_etkili": "Karakterin kendi gölgesi üzerinden içsel düşmanın büyüklüğünü korkutucu bir sadelikle anlatır."
+  },
+  {
+   "sn": 141,
+   "ne": "Biri aydınlık diğeri karanlık iki kapının önünde duran iki zıt karakter",
+   "neden_etkili": "Aynı hakikat karşısında kibrin ve teslimiyetin ayrıştığı anı tek karede simgeler."
+  },
+  {
+   "sn": 218,
+   "ne": "Cazip altın elmanın yüzeyinin çürüyüp kararması",
+   "neden_etkili": "Kötülüğün dışarıdan parlak ama özünde çürümüş doğasını somutlaştırır."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 5,
+   "ne": "Karakterin yürüme animasyonu hafif mekanik ve kayma hissi veriyor."
+  },
+  {
+   "sn": 116,
+   "ne": "Pencereden bakan üç figürün duruşu oldukça statik ve kukla benzeri."
+  },
+  {
+   "sn": 135,
+   "ne": "Kılıç ve kağıdın masa üzerindeki doku kaplamaları diğer sahnelere göre biraz sade kalmış."
+  },
+  {
+   "sn": 150,
+   "ne": "Tilavet bölümünde 20 saniye boyunca köy manzarası neredeyse tamamen durağan kalıyor."
+  },
+  {
+   "sn": 228,
+   "ne": "Topraktan fırlayan filizlerin animasyonu biraz hızlı ve yapay bir büyüme sergiliyor."
+  }
+ ],
+ "kapanis": "Kuru toprağa düşen yağmurla filizler yeşerir ve kalbin dirilişi hatırlatılır; ardından karakter aydınlık kapı dururken karanlık kapıya yönelerek günahını güzel görenin dönüş yolu bulamayacağı uyarısıyla son bulur.",
+ "izleten_3_neden": [
+  "Merak uyandıran 3 adımlı net ve anlaşılır problematik kurgu.",
+  "Altın elma, eriyen mum, zehir damlası gibi çok güçlü görsel metaforların kullanılması.",
+  "Manevi derinliği artıran profesyonel seslendirme ve Kur'an tilaveti uyumu."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Konuyu net adımlarla (örn. 3 adım) formüle et ve izleyiciye başta taahhüt ver.",
+  "Soyut dini/felsefi kavramları mutlaka somut nesne metaforlarına (mum, zehir, elma) dönüştür.",
+  "Karakter yüzü çizmek yerine siluet ve arka açı kullanarak prodüksiyon maliyetini düşür ve evrensellik kat.",
+  "Kontrast aydınlatma (aydınlık kapı vs. karanlık kapı) ile ahlaki ikilemleri görselleştir.",
+  "Tarihi şahsiyetleri (Ömer vs. Ebu Cehil) karşıt kutuplar olarak hikayeye yedir.",
+  "Ayeti sadece metin olarak verme, orijinal tilavet ve ardından görsel karşılıkla destekle.",
+  "Minimalist mimari ve renk paleti seçerek atmosferin ciddiyetini koru.",
+  "Kritik anlarda müziği keserek foley seslerine (mum sönmesi, damla sesi) alan aç.",
+  "Ekrandaki kaynak yazılarını akademik ve güvenilir hissettirecek şekilde sade biçimlendir.",
+  "Kapanışta izleyiciye açık bir soru veya sarsıcı bir tercih karesi bırak."
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "ozet": "Zülkarneyn'in adaletle yeryüzünü dolaşarak Ye'cûc ve Me'cûc kavmine karşı demir ve bakırdan aşılmaz bir set inşa etmesini konu alır. Kıyamet alameti olarak setin yıkılış sürecini ve bu kavmin serbest kalacağı günü Kur'an ve hadis rivayetleriyle anime formatında aktarır.",
+ "sure_sn": 630,
+ "kanca": {
+  "ilk_kare": "İki dağ arasına çekilmiş devasa siyah demir set ve önündeki küçük köy.",
+  "ilk_10sn": "Köydeki günlük yaşam gösterilirken anlatıcı iki yüksek dağ arasındaki demir ve bakır setin kim tarafından yapıldığını sorgular.",
+  "soru": "Bu devasa seti kim inşa etti ve arkasında her gün kazanlar kimlerdir?",
+  "soru_kac_sn": 8,
+  "cevap_kac_sn": 35
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 36,
+   "islev": "kanca",
+   "ne_olur": "Setin gizemi, arkasındaki tehdit ve kıyamet alameti vurgulanır.",
+   "duygu": "Merak ve tekinsizlik"
+  },
+  {
+   "bas": 37,
+   "bit": 131,
+   "islev": "kuruluş",
+   "ne_olur": "Zülkarneyn tanıtılır, Kehf Suresi tilaveti eşliğinde batıya seferi başlar.",
+   "duygu": "Görkem ve saygı"
+  },
+  {
+   "bas": 132,
+   "bit": 254,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Batıda balçıklı su kaynağındaki kavme adalet uygulanır, doğuda örtüsüz kavme varılır.",
+   "duygu": "Adalet ve keşif"
+  },
+  {
+   "bas": 255,
+   "bit": 432,
+   "islev": "yükselen gerilim",
+   "ne_olur": "İki dağ arasına varılır; çaresiz halk Ye'cûc ve Me'cûc tehlikesini anlatıp set ister.",
+   "duygu": "Endişe ve dayanışma"
+  },
+  {
+   "bas": 433,
+   "bit": 543,
+   "islev": "doruk",
+   "ne_olur": "Demir kütleler ve erimiş bakırla set örülür; kavim seti aşmayı ve delmeyi başaramaz.",
+   "duygu": "Zafer ve rahatlama"
+  },
+  {
+   "bas": 544,
+   "bit": 835,
+   "islev": "dönüm",
+   "ne_olur": "Kuşaklar geçer; Ye'cûc ve Me'cûc her gün kazar, nihayet 'inşallah' dedikleri gün seti delerler.",
+   "duygu": "Sinsi tehdit ve gerilim"
+  },
+  {
+   "bas": 836,
+   "bit": 956,
+   "islev": "doruk",
+   "ne_olur": "Set yıkılır, Ye'cûc ve Me'cûc dünyayı istila edip suları tüketir, halk dağlara sığınır.",
+   "duygu": "Kaos ve çaresizlik"
+  },
+  {
+   "bas": 957,
+   "bit": 630,
+   "islev": "ders",
+   "ne_olur": "Gücün Allah'tan geldiği hatırlatılır; sur üflenişi ve kıyamet vaadi tilavetle işlenir.",
+   "duygu": "Huşu ve teslimiyet"
+  }
+ ],
+ "merak_zinciri": [
+  "00:08 - Seti kim yaptı ve arkasındakiler kim? -> 00:35'te Zülkarneyn ve Ye'cûc Me'cûc olarak yanıtlanır.",
+  "01:56 - Batıdaki kavme Zülkarneyn nasıl muamele edecek? -> 02:26'da zalimleri cezalandırıp müminlere ihsanda bulunmasıyla kapanır.",
+  "03:49 - Halkın teklif ettiği haraç kabul edilecek mi? -> 04:02'de Zülkarneyn'in parayı reddedip sadece iş gücü istemesiyle kapanır.",
+  "05:15 - Yapılan set Ye'cûc ve Me'cûc'u durdurabilecek mi? -> 05:40'ta tırmanamayıp delememeleriyle kapanır.",
+  "07:05 - Seti her gün delen kavim dışarı çıkabilecek mi? -> 07:54'te 'inşallah' diyerek ertesi gün delik bulmaları ve 08:33'te kırmalarıyla yanıtlanır."
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 65,
+  "diyalog_payi_yuzde": 25,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 10,
+  "konusan_ses_sayisi": 2,
+  "cumle_uzunlugu": "Dengeli, edebi ve akıcı cümleler",
+  "zaman_kipi": "Geçmiş zaman ve geniş zaman",
+  "dil_ozellikleri": [
+   "Karşıtlık: 02:05 zalimler ile müminlerin mükâfatı",
+   "Kısa uyarı cümlesi: 06:47 'Veylün lil-Arab'",
+   "Tekrar: 07:35 gün be gün, asır be asır kazma motifi",
+   "Kader ve niyet vurgusu: 07:54 'İnşallah' ifadesinin gücü"
+  ],
+  "didaktik_mi": "Ders 06:04 ve 09:50'de Zülkarneyn'in kibirlenmeyip gücü Allah'ın rahmetine bağlaması üzerinden açıkça verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Epik, vakur ve hikmetli",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gizemli yaylılar",
+    "islev": "Bilinmezlik hissi yaratma"
+   },
+   {
+    "sn": 255,
+    "tur": "Dramatik orkestral",
+    "islev": "İki dağ arasına varış ve tehlikeyi sezdirme"
+   },
+   {
+    "sn": 418,
+    "tur": "Ritmik ve umut verici",
+    "islev": "Halkın kolektif inşa çalışmasını destekleme"
+   },
+   {
+    "sn": 830,
+    "tur": "Kaotik koro ve perküsyon",
+    "islev": "Setin yarılması ve istila anı"
+   }
+  ],
+  "sessizlik_anlari": [
+   "04:54 - Bakırın akışı öncesi kısa nefes",
+   "08:30 - Balta vuruşunun hemen öncesindeki kırmızı silüet anı"
+  ],
+  "efektler": [
+   "00:11 Tırnak sürtünmesi / kazıma sesi",
+   "01:44 Su birikintisine basan at nalı sesi",
+   "04:18 Kazma vurma sesleri",
+   "04:42 Körükten çıkan alev hışırtısı",
+   "04:53 Erimiş bakır akma sesi",
+   "05:31 Demir duvara yumruk çarpması",
+   "08:32 Metal setin yıkılma gümbürtüsü",
+   "09:10 Göl suyunun höpürdeyerek çekilme sesi"
+  ],
+  "kuran_tilaveti": "Var; Kehf Suresi ilgili ayetleri sahne geçişlerinde makamlı tilavetle okunuyor (00:44, 02:03, 03:42, 04:33, 05:32, 09:57, 10:14)."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Geleneksel 2D anime estetiği, kalın hatlar ve net gölgelendirme",
+  "renk_paleti": "Toprak tonları, kiremit kırmızısı, pas rengi demir grisi ve gün batımı turuncusu",
+  "isik": "Doğal gün ışığı, ocak alevi parlamaları ve dramatik ters ışık silüetleri",
+  "arka_plan_ayrintisi": "Dağ silsileleri, çatlak çöl arazisi ve taş mimaride orta düzey ayrıntı",
+  "karakter_tasarimi": "Zülkarneyn peçeli ve zırhlı; Ye'cûc Me'cûc mumyalanmış gibi sargılı ve sarı gözlü",
+  "karakter_tutarliligi": "Zülkarneyn ve köylüler video boyunca tutarlı korunmuş.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Zülkarneyn'in yüzü gözleri hariç tamamen örtülü, doğrudan yüz hatları açıkça çizilmemiş.",
+  "yazi_kullanimi": "00:34'te İngilizce başlık ve sağ üst köşede kanal logosu; ayet metinleri ekranda altyazısız verilmiş."
+ },
+ "teknik": {
+  "hareket_turu": "Karışık; %45 kısıtlı canlandırma, %40 durağan görsel üstü kamera kaydırması, %15 tam hareketli aksiyon",
+  "yapay_zeka_izleri": null,
+  "dudak_senkronu": "Gözükmüyor veya kısıtlı ağız açıp kapama şeklinde",
+  "ortalama_klip_sn": 3.8,
+  "yontem_tahmini": "Dijital 2D illüstrasyon tabanlı katmanlı animasyon ve kompozitleme yazılımları"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 35,
+   "ne": "Görkemli setin geniş planı ve başlık kartı",
+   "neden_etkili": "Ölçek kontrastı ve anlatının ana temasını net özetliyor."
+  },
+  {
+   "sn": 498,
+   "ne": "Kızgın demir üzerine dökülen parıldayan sıvı bakır",
+   "neden_etkili": "Işıklandırma ve birleşim anının görsel doyuruculuğu yüksek."
+  },
+  {
+   "sn": 652,
+   "ne": "Hadisteki parmakla halkanın gösterildiği delik sahnesi",
+   "neden_etkili": "Hadis metninin doğrudan görselleştirilmesi dramatik etkiyi artırıyor."
+  },
+  {
+   "sn": 831,
+   "ne": "Kırmızı arka planda silüet halinde setin baltayla parçalanması",
+   "neden_etkili": "Grafiksel kontrast ve şiddetli doruk anı hissi güçlü."
+  },
+  {
+   "sn": 911,
+   "ne": "Gölün içilerek kurutulması ve can çekişen balıklar",
+   "neden_etkili": "İstilanın yıkıcı boyutunu somut ve çarpıcı biçimde sergiliyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 88,
+   "ne": "Haritaya bakan Zülkarneyn sahnesinde durağanlık fazla"
+  },
+  {
+   "sn": 322,
+   "ne": "Köy baskınında figürlerin adımları tekrara düşüyor"
+  },
+  {
+   "sn": 518,
+   "ne": "Sete koşan figürlerin döngü animasyonu mekanik hissettiriyor"
+  },
+  {
+   "sn": 688,
+   "ne": "Kazma sallayan kalabalığın senkron hareketleri yapay"
+  },
+  {
+   "sn": 901,
+   "ne": "Tepeden inen kalabalıkta derinlik hissi zayıf kalmış"
+  }
+ ],
+ "kapanis": "Son 30 saniyede Ye'cûc Me'cûc'un suları kurutması, kıyamet surunun üflenişi ayeti ve ardından çok dilli kanal tanıtım ekranı yer alır.",
+ "izleten_3_neden": [
+  "Merak uyandıran kıyamet alameti ve gizemli Ye'cûc Me'cûc tasvirleri",
+  "Kur'an tilaveti ile epik anlatıcı sesinin uyumlu ritmi",
+  "Görsel ölçek duygusunu iyi veren set inşası ve istila sahneleri"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Dini anlatılarda kutsal figürlerin yüzünü estetik örtü veya silüetle gizle",
+  "Ayet metinlerini kurgunun kilit dönüm noktalarına tilavetle yerleştir",
+  "Görsel ritmi canlı tutmak için geniş ve yakın plan kontrastlarını sık kullan",
+  "Bütçe kısıtlıysa tam animasyon yerine katmanlı kamera kaydırma ve paralaks uygula",
+  "Tehdit unsurunu tek tip ama akılda kalıcı bir simgeyle (sargılı yüz, sarı göz) stilize et",
+  "Doruk sahnelerinde arka planı soyut tek renge (kırmızı/siyah) indirgeyerek etkiyi yükselt",
+  "Ortam sesleri ve metalik/organik foley efektlerini anlatıcı sesinin altına zengin döşe",
+  "Karakterler arası güç dengesini fiziksel boyut ve açı farklarıyla hissettir",
+  "Didaktik mesajları diyalogdan ziyade ana karakterin erdemli eylemleriyle yansıt",
+  "Merak unsurunu baştan açıp cevabı parça parça son doruğa kadar taşı"
+ ]
+}

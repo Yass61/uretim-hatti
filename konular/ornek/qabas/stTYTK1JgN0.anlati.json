@@ -1,0 +1,208 @@
+{
+ "ozet": "Hz. Süleyman'ın cinlere, insanlara ve hayvanlara hükmettiği muazzam krallığı, bastonuna dayanarak vefat etmesi ve cinlerin bunu fark etmeyip ağır işlerde çalışmaya devam etmesi anlatılır. Nihayet bir ağaç kurdunun asayı kemirmesiyle Süleyman'ın bedeni yere düşer; böylece cinlerin gaybı bilmediği gerçeği ortaya çıkar ve günümüz insanının gayb takıntısına ibretlik bir ders verilir.",
+ "sure_sn": 318,
+ "kanca": {
+  "ilk_kare": "Yüzü nurla örtülü, at üstünde duran Hz. Süleyman ve arkasından süzülen kuşlar.",
+  "ilk_10sn": "Hz. Süleyman'ın insanlardan, kuşlardan ve cinlerden oluşan devasa ordusu ve heybetli gücü tanıtılırken Arapça dış ses hikâyeyi başlatır.",
+  "soru": "Cinler gerçekten gaybı ve geleceği bilir mi, Süleyman'ın öldüğünü nasıl anlayamadılar?",
+  "soru_kac_sn": 20,
+  "cevap_kac_sn": 235
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 33,
+   "islev": "kanca",
+   "ne_olur": "Süleyman'ın ordusu, cinlerin ona boyun eğişi ve ölümüne rağmen cinlerin bunu bilmeyişi özetlenir, başlık kartı girer.",
+   "duygu": "merak ve ihtişam"
+  },
+  {
+   "bas": 34,
+   "bit": 156,
+   "islev": "kuruluş",
+   "ne_olur": "Süleyman'a verilen benzersiz mülk, rüzgârın emrine verilmesi, kuş dili, bakır madeni ve cinlerin mimari inşaatları sergilenir.",
+   "duygu": "hayranlık ve huşu"
+  },
+  {
+   "bas": 157,
+   "bit": 214,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Sebe melikesinin tahtının getirilmesi, insanların cinlerin gaybı bildiğine inanması ve cinlerin bu yanılsamayı yayması vurgulanır.",
+   "duygu": "gerilim ve sorgulama"
+  },
+  {
+   "bas": 215,
+   "bit": 255,
+   "islev": "dönüm",
+   "ne_olur": "Süleyman asasına yaslanmış haldeyken eceli gelir ve vefat eder; ancak bedeni dik kaldığı için cinler onu hayatta sanıp çalışmayı sürdürür.",
+   "duygu": "şaşkınlık ve tekinsizlik"
+  },
+  {
+   "bas": 256,
+   "bit": 395,
+   "islev": "doruk",
+   "ne_olur": "Aylar geçer, bir ağaç kurdu asayı kemirir, asa kırılınca Süleyman yere düşer; cinlerin gaybı bilmediği ayet eşliğinde ifşa olur.",
+   "duygu": "aydınlanma ve ibret"
+  },
+  {
+   "bas": 396,
+   "bit": 444,
+   "islev": "sonuç",
+   "ne_olur": "Cinlerin ve insanların hakikati idrak etmesi; en güçlü hükümdarın dahi ölümden kaçamayacağı gerçeği aktarılır.",
+   "duygu": "kabulleniş ve vakar"
+  },
+  {
+   "bas": 445,
+   "bit": 518,
+   "islev": "ders",
+   "ne_olur": "Günümüz modern insanının burçlara, kâhinlere ve gayb iddialarına yönelmesi eleştirilir; Rahman suresi tilavetiyle mülkün yalnızca Allah'a ait olduğu vurgulanır.",
+   "duygu": "derin tefekkür ve hüzün"
+  }
+ ],
+ "merak_zinciri": [
+  "00:18 - İnsanlar cinlerin gaybı bildiğini sanırken Süleyman'ın ölümü bunu nasıl bozacak? (03:41'de asanın kırılmasıyla çözülür)",
+  "02:22 - Cinlerin yaydığı 'biz gaybı biliriz' algısını Allah nasıl yıkacak? (02:35'te küçük bir böceğin ortaya çıkışıyla yanıt bulur)",
+  "02:50 - Asasına dayanarak ölen Süleyman'ı cinler ne zaman fark edecek? (03:55'te yere düştüğünde anlaşılır)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 85,
+  "diyalog_payi_yuzde": 5,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 10,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "Dengeli, edebi ve ağırbaşlı orta-uzun cümleler",
+  "zaman_kipi": "Geçmiş zaman (hikâye kipinde di'li geçmiş) ve geniş/şimdiki zaman (günümüz dersinde)",
+  "dil_ozellikleri": [
+   "Kur'an ayetleriyle birebir örtüşen edebi Arapça anlatım (00:01-04:45)",
+   "Zıtlık: En güçlü mülke karşı en zayıf böcek (02:34 ve 04:36)",
+   "İngilizce kısa işçi diyalogları ile atmosfer oluşturma (02:15, 02:26, 03:55, 04:06)",
+   "Güncel kıyaslama: Kadim yanılsamadan modern burç ve fal takıntılarına geçiş (04:44)"
+  ],
+  "didaktik_mi": "Açıkça didaktik; ders 04:22'den itibaren gaybın yalnızca Allah'a ait olduğu ve 04:45'ten itibaren modern hayatın aldanışları eleştirilerek veriliyor."
+ },
+ "ses": {
+  "anlatici_tonu": "Vakarlı, epik, masalsı ve derin bir belgesel/kıssa anlatıcısı tonu",
+  "muzik": [
+   {
+    "sn": 1,
+    "tur": "Epik orkestral yaylılar ve etnik koro",
+    "islev": "Görkemli orduyu ve hükümdarlığı hissettirmek"
+   },
+   {
+    "sn": 126,
+    "tur": "Ritmik perküsyon ve mistik yaylılar",
+    "islev": "Cinlerin olağanüstü inşa gücünü ve gizemini vurgulamak"
+   },
+   {
+    "sn": 229,
+    "tur": "Düşük tempolu, tekinsiz ve hüzünlü yaylılar",
+    "islev": "Ölümün gelişi ve zamanın geçişini aktarmak"
+   },
+   {
+    "sn": 444,
+    "tur": "Modern ambiyans piyano ve hüzünlü synth pad",
+    "islev": "Günümüz dünyasına geçişte yabancılaşma ve tefekkür uyandırmak"
+   }
+  ],
+  "sessizlik_anlari": [
+   325,
+   420
+  ],
+  "efektler": [
+   "00:51 - Uğuldayan şiddetli çöl rüzgârı",
+   "01:12 - Cinlerin ağır pranga ve zincir şıngırtısı",
+   "01:28 - Erimiş kızgın bakırın kazana dökülme sesi",
+   "02:01 - Belkıs'ın tahtının bir anda belirmesiyle oluşan büyülü uğultu",
+   "02:25 - Taş yontma çekici ve keski vuruşları",
+   "03:22 - Ağaç kurdunun kuru ahşabı kemirme çıtırtısı",
+   "03:41 - Asanın kırılma ve tok yere düşme sesi",
+   "04:46 - Akıllı telefon ekran kaydırma ve bildirim dokunuşları"
+  ],
+  "kuran_tilaveti": "Var; 03:26-03:53 arasında Sebe Suresi 14. ayet ve 04:58-05:08 arasında Rahman Suresi 26-27. ayetler tecvidli ve makamlı tilavetle okunuyor."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Japon anime estetiğinde (2D geleneksel çizgiler, detaylı gölgelendirmeler ve dijital arka plan boyamaları)",
+  "renk_paleti": "Çöl sarısı, kum beji, antik taş grisi, geceleri derin lacivert ve gök mavisi; cinlerde mat siyah ve turuncu kor gözler",
+  "isik": "Gündüzleri parlak ve sert çöl güneşi, dökümhanede akkor sarı-turuncu ışık, geceleri ay ve yıldız aydınlatması",
+  "arka_plan_ayrintisi": "Antik tapınaklar, devasa ziggurat benzeri taş basamaklar, kolonlar, kurak vadiler son derece yüksek detayla çizilmiş",
+  "karakter_tasarimi": "İnsanlar döneme uygun keten tünikli ve sakallı; cinler yüzleri görünmeyen, kapüşonlu, köz gibi yanan gözlü silüetler",
+  "karakter_tutarliligi": "Oldukça yüksek; taş taşıyan işçiler, sakallı ustalar ve cinlerin cübbeleri sahne geçişlerinde çizgisel bütünlüğünü koruyor",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Süleyman'ın yüzü tamamen parlayan beyaz bir nurla örtülü, elleri ve ayakları da hafif ışıltılı; doğrudan yüz hatları çizilmemiş",
+  "yazi_kullanimi": "00:30'da İngilizce stilize 'THE DEATH OF SOLOMON' ana başlığı, üst köşede kanal logosu (@QabasAnime) ve tilavet sırasında Arapça ayet metinleri altyazısız doğrudan sesle uyumlu"
+ },
+ "teknik": {
+  "hareket_turu": "Karışık: %60 sınırlı animasyon/pan-zoom kamera hareketi, %40 tam canlandırma (böcek kemirmesi, taş çekilmesi, tahtın gelişi)",
+  "yapay_zeka_izleri": [
+   null
+  ],
+  "dudak_senkronu": "İngilizce konuşan işçilerde temel 2-3 karelik ağız açıp kapama (lip flap) mevcut",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Profesyonel dijital 2D animasyon yazılımları (Toon Boom / Clip Studio Paint / After Effects) kullanılarak el çizimi anime prodüksiyonu yöntemiyle hazırlanmış."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 128,
+   "ne": "Erimiş kızgın bakırın oluktan büyük kazana dökülüşü",
+   "neden_etkili": "Akışkan animasyonu ve sıcak ışıklandırma görsel olarak büyüleyici bir kudret hissi veriyor."
+  },
+  {
+   "sn": 201,
+   "ne": "Sebe melikesinin altın tahtının göz açıp kapayıncaya kadar bir anda zeminde belirmesi",
+   "neden_etkili": "İlmin cinlerin fiziki gücünden üstün olduğunu tek bir ani kareyle vurucu biçimde anlatıyor."
+  },
+  {
+   "sn": 249,
+   "ne": "Hz. Süleyman'ın asaya dayanmış heybetli silüeti ve arkasında habersizce taş çeken cinler",
+   "neden_etkili": "Ölüm ile dünya meşgalesinin trajik tezatlığını sessizce kuran mükemmel bir kompozisyon."
+  },
+  {
+   "sn": 339,
+   "ne": "Ağaç kurdunun asayı içeriden boşaltıp talaş dökmesi ve asanın kırılma anı",
+   "neden_etkili": "Kuran'daki anlatının mikroskobik bir detaydan makro bir çöküşe dönüşmesini kusursuz gösteriyor."
+  },
+  {
+   "sn": 444,
+   "ne": "Antik saraylardan günümüz gökdelenlerine ve akıllı telefon ekranına bakan modern gence sert geçiş",
+   "neden_etkili": "Tarihi kıssayı doğrudan seyircinin bugünkü zaaflarıyla ve burç merakıyla yüzleştiren zihinsel bir şok yaratıyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 215,
+   "ne": "İngilizce konuşan işçinin ağız hareketlerinin oldukça kaba ve tekrarlı olması"
+  },
+  {
+   "sn": 105,
+   "ne": "Uçan hüthüt ve kuş sürülerinde bazı kanat çırpış döngülerinin mekanik hissettirmesi"
+  },
+  {
+   "sn": 305,
+   "ne": "Gece ve gündüz inşaat döngüsünde aynı arka planın yalnızca renk filtresi değiştirilerek uzatılması"
+  },
+  {
+   "sn": 358,
+   "ne": "Süleyman yere düştükten sonra tapınağın boş kulesinin gösterildiği karede durağanlığın fazla uzaması"
+  },
+  {
+   "sn": 412,
+   "ne": "Cinlerin ellerini açıp şaşırdığı sahnenin çok kısa tutulup hemen geniş açıya dönülmesi"
+  }
+ ],
+ "kapanis": "Son 30 saniyede modern şehir silüeti ve balkondan göğe bakan bir adam gösterilir; 'Yeryüzünde bulunan her canlı yok olacaktır, ancak celal ve ikram sahibi Rabbinin zatı baki kalacaktır' ayeti okunarak video kanala yönlendirme kartıyla biter.",
+ "izleten_3_neden": [
+  "Kuran'daki çarpıcı bir mucizeyi yüksek kaliteli anime/çizgi film diliyle görselleştirmesi",
+  "Cinler, gayb ve doğaüstü güçler gibi daima merak uyandıran bir temayı işlemesi",
+  "Hikâyenin sonunda antik olaydan modern insanın fal/burç takıntısına kurulan akıllıca köprü"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Dini şahsiyetlerin yüzünü doğrudan çizmek yerine nur ve ışıkla estetik biçimde perdelemek",
+  "Anlatıyı yalnızca mitik tutmayıp günümüz insanının güncel bir sorunuyla (burçlar, kâhinlik) bağlamak",
+  "Görsel kontrast oluşturmak: Devasa ordular ve taş bloklara karşılık minik bir ağaç kurdu",
+  "Olayın can alıcı dönüm noktasında Kuran tilavetini sahne sesiyle harmanlayarak vermek",
+  "Cin ve doğaüstü varlıkları klişe canavar yerine gizemli, yüzü örtülü ve köz gözlü tasarlamak",
+  "Talaş dökülmesi, böcek kemirmesi gibi mikro foley sesleriyle atmosferi somutlaştırmak",
+  "Hikâye anlatıcısının ses tonunu epik bir belgesel ciddiyetinde tutmak",
+  "Zaman atlamalarını aynı planın gündüz, gece ve mevsim geçişleriyle göstermek",
+  "Geniş açılı epik kadrajlar ile aşırı yakın detay çekimleri (makro böcek) arasında dinamik kurgu yapmak",
+  "Bölümün kancasını ilk 20 saniyede 'en güçlü hükümdarın ölümünü kimse fark etmedi' çelişkisiyle açmak"
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "ozet": "Tamim ed-Dari ve otuz arkadaşının fırtınalı denizde kaybolup ıssız bir adada zincire vurulmuş Deccal ile karşılaşmalarını anlatan hadis rivayeti dramatik bir anime üslubuyla aktarılmaktadır. İslam Peygamberi'nin Medine'de ashabını toplayarak bu hadiseyi doğrulaması ve Deccal'in fitnesine karşı Kehf suresinin ilk ayetlerini tavsiye etmesiyle hikaye nihayete erer.",
+ "sure_sn": 495,
+ "kanca": {
+  "ilk_kare": "Karanlık bir zindanda taşa zincirlenmiş, alnında 'ke-fe-re' yazan, sağ gözü kapalı ve dikişli, sol gözü çukurlu esrarengiz bir adama yaklaşan meşale ışığı.",
+  "ilk_10sn": "Zincirli adamın elleri ve ürkütücü tek gözü yakın planda gösterilirken, tok ve tekinsiz bir ses 'Eğer sana tek gözlü, demirlerle bağlı bir adam soru sorsa ne cevap verirdin?' diyerek Beysan hurmalarını ve Taberiye gölünü sorgular.",
+  "soru": "Issız bir adada zincirlenmiş bu esrarengiz varlık kimdir ve insanlığa dair kıyamet alametlerini neden sormaktadır?",
+  "soru_kac_sn": 14,
+  "cevap_kac_sn": 31
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 46,
+   "islev": "kanca",
+   "ne_olur": "Deccal'in zincirlenmiş görüntüsü ve sorularıyla giriş yapılır; kendisini tanıtması ve video başlığıyla kanca tamamlanır.",
+   "duygu": "Gizem ve tedirginlik"
+  },
+  {
+   "bas": 47,
+   "bit": 140,
+   "islev": "kuruluş",
+   "ne_olur": "Medine'de namaz sonrası Hz. Peygamber cemaati toplar, Tamim ed-Dari'nin Hristiyanlıktan İslam'a geçtiğini ve yaşadığı olağanüstü hadiseyi anlatacağını duyurur.",
+   "duygu": "Huşu ve ciddiyet"
+  },
+  {
+   "bas": 141,
+   "bit": 214,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Tamim ve 30 denizcinin gemisi azgın dalgalarla bir ay sürüklenir; gün batımında bilinmeyen sisli bir adaya ayak basarlar.",
+   "duygu": "Çaresizlik ve macera"
+  },
+  {
+   "bas": 215,
+   "bit": 254,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Adaya çıktıklarında her yanı kıllarla kaplı, önü arkası belli olmayan Cessase adlı yaratıkla karşılaşırlar ve bir manastıra yönlendirilirler.",
+   "duygu": "Korku ve tekinsizlik"
+  },
+  {
+   "bas": 255,
+   "bit": 344,
+   "islev": "kuruluş",
+   "ne_olur": "Manastırın derinliklerinde elleri boynuna demirlerle bağlanmış devasa adamı bulurlar ve karşılıklı sorgulama başlar.",
+   "duygu": "Şaşkınlık ve merak"
+  },
+  {
+   "bas": 345,
+   "bit": 541,
+   "islev": "doruk",
+   "ne_olur": "Deccal sırasıyla Beysan hurmalığını, Taberiye gölünü, Zugar pınarını ve son peygamberin durumunu sorar; alametlerin yaklaşmakta olduğunu açıklar.",
+   "duygu": "Tetikleyici gerilim ve dehşet"
+  },
+  {
+   "bas": 542,
+   "bit": 640,
+   "islev": "doruk",
+   "ne_olur": "Deccal kimliğini haykırarak yakında serbest kalacağını, Mekke ve Taybe (Medine) hariç her yere 40 günde gireceğini söyler.",
+   "duygu": "Korku ve tehditkar heyecan"
+  },
+  {
+   "bas": 641,
+   "bit": 743,
+   "islev": "sonuç",
+   "ne_olur": "Medine'ye dönülür; Peygamber asasını minbere vurarak Medine'nin korunduğunu teyit eder ve Deccal'in doğudan çıkacağını bildirir.",
+   "duygu": "Güven ve rahatlama"
+  },
+  {
+   "bas": 744,
+   "bit": 815,
+   "islev": "ders",
+   "ne_olur": "Deccal'in vasıfları hatırlatılır, korunmak için Kehf suresinin ilk 10 ayetinin okunması öğütlenir ve Kur'an tilavetiyle video sonlanır.",
+   "duygu": "Manevi dinginlik ve teslimiyet"
+  }
+ ],
+ "merak_zinciri": [
+  "00:00 - Zindandaki korkunç zincirli adam kim? -> 00:31'de kendisini 'Mesih' ilan etmesi ve 00:43'te başlığın 'The Dajjal' olarak gelmesiyle kapanır.",
+  "00:50 - Peygamber ashabı neden topladı ve ne açıklayacak? -> 01:25'te Tamim ed-Dari'nin Deccal ile karşılaşma rivayetini teyit etmek için topladığı söylenerek kapanır.",
+  "02:15 - Adayı saran yoğun kıllı yaratık canavar mı cin mi? -> 02:29'da kendisinin haberci Cessase olduğunu ve manastırdaki adama gitmelerini söylemesiyle kapanır.",
+  "03:45 - Deccal'in Beysan, Taberiye ve Zugar sorularının anlamı ne? -> Sorular peş peşe kuruma ve kıyamet alametlerinin vaktine işaret ederek 05:35'e kadar açılıp kapanır.",
+  "06:14 - Bu canavar dünyayı istila ettiğinde nereye sığınılacak? -> 06:21'de Mekke ve Taybe'nin meleklerce korunacağı bilgisiyle yanıtlanır.",
+  "07:25 - Müminler bu fitneden nasıl korunacak? -> 07:45'te Kehf suresinin ilk 10 ayetini ezberleyip kalbe nakşetmekle korunulacağı bildirilerek kapanır."
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 55,
+  "diyalog_payi_yuzde": 35,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 10,
+  "konusan_ses_sayisi": 4,
+  "cumle_uzunlugu": "Ağırlıklı olarak klasik Arapça edebi üsluba uygun, kısa ve vurucu diyaloglar ile akıcı bağlaçlı anlatıcı cümleleri.",
+  "zaman_kipi": "Geçmiş zaman (mazi) ve geniş/gelecek zaman kipleri karışımı.",
+  "dil_ozellikleri": [
+   "00:01 - Retorik soru kurgusu ('Lev seeleke raculun ea'ver...')",
+   "00:31 - Şok edici doğrudan bildirim ('Enel-Mesih')",
+   "02:26 - Korku nidası ve soru kalıbı ('Veyleki, ma enti?')",
+   "06:49 - Üçlü vurgu tekrarı ('Hazihi Taybeh, hazihi Taybeh, hazihi Taybeh')"
+  ],
+  "didaktik_mi": "Ders 07:25-07:54 arasında doğrudan verilir; Deccal'in tek gözlü yalancı olduğu, Allah'ın ise kusursuz olduğu vurgulanıp Kehf suresinin ilk 10 ayetinin zırh olduğu belirtilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Ağırbaşlı, epik, derin ve sinematik belgesel tonu.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Karanlık yaylılar ve tekinsiz drone tınıları",
+    "islev": "Deccal sahnesinde tekinsiz gerilim oluşturma"
+   },
+   {
+    "sn": 48,
+    "tur": "Geleneksel ney ve sıcak orkestral ezgiler",
+    "islev": "Medine atmosferine geçiş ve manevi huzur"
+   },
+   {
+    "sn": 145,
+    "tur": "Fırtına temalı ritmik perküsyon ve yaylılar",
+    "islev": "Denizdeki çaresizlik ve dalga tehlikesini büyütme"
+   },
+   {
+    "sn": 756,
+    "tur": "Yalın Kur'an tilaveti ve hafif yankı",
+    "islev": "Kapanışta ruhani ferahlama ve koruyucu etki"
+   }
+  ],
+  "sessizlik_anlari": [
+   "00:41 - Başlık ekranı öncesi kısa nefes alma ve sessizlik",
+   "02:41 - Meşalenin yere düşüşü sonrası Cessase'nin arkasında oluşan gerilimli boşluk"
+  ],
+  "efektler": [
+   "00:03 - Demir zincirlerin şakırtısı",
+   "01:07 - Namaz sonrası oturuşta kumaş sürtünmesi",
+   "01:52 - Şiddetli fırtına uğultusu ve dalga çarpması",
+   "02:41 - Yanan meşalenin kuru toprağa düşme sesi",
+   "02:53 - Manastırın ağır ahşap kapılarının gıcırtıyla açılması",
+   "03:56 - Sepete dökülen taze hurmaların tok sesi",
+   "04:18 - Toprak testinin durgun suya daldırılma şapırtısı",
+   "06:44 - Peygamber asasının ahşap minbere üç kez sertçe vurulması"
+  ],
+  "kuran_tilaveti": "Var; 07:56-08:07 arasında Kehf Suresi'nin 1. ayeti tecvidli ve makamlı bir tilavetle icra edilmektedir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Japon anime estetiğiyle birleştirilmiş yarı gerçekçi 2D dijital illüstrasyon (seinen/tarihsel anime çizgisi, belirgin çene hatları, keskin gölgelendirmeler).",
+  "renk_paleti": "Zindan ve deniz sahnelerinde soğuk gri, lacivert ve zift tonları; Medine ve vaha tasvirlerinde sıcak toprak, altın sarısı, açık kum ve yeşil tonları.",
+  "isik": "Zindanda meşalenin sıcak turuncu ışığı ile soğuk zindan taşlarının tezatlığı; Medine'de doğal gün ışığı ve minberde göz alıcı beyaz nur.",
+  "arka_plan_ayrintisi": "Terk edilmiş ada manastırının taş blokları, su birikintilerindeki yansımalar, hurma bahçeleri ve Antik Levant kırsalı oldukça detaylı ve derinlikli çizilmiş.",
+  "karakter_tasarimi": "Deccal uzun siyah saçlı, alnında hat yazısı olan, sol gözü çukurlu, sağ gözü kapalı/dikişli heybetli ve tekinsiz bir figür; sahabiler ise dönemin Arap sarıkları ve keten cübbeleriyle otantik resmedilmiş.",
+  "karakter_tutarliligi": "Tamim ed-Dari'nin peçeli yüzü ve bakışları tüm sahnelerde tutarlı; çizim kalitesi baştan sona tek stüdyo disiplinini koruyor.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber'in yüzü hiçbir şekilde çizilmemiş; minberde oturduğu yerde parlayan beyaz oval bir ışık/nur yerleştirilmiş, arkadan cübbesi, asayı tutan eli ve adımları kısmi olarak yansıtılmıştır.",
+  "yazi_kullanimi": "00:43'te koyu metal dokulu 'THE MAN WHO MET THE DAJJAL' başlığı; 06:25'te harita üzerinde 'Two cities he cannot enter', 'Mecca', 'Tayba' ve 'Arabia' infografik metinleri kullanılmıştır."
+ },
+ "teknik": {
+  "hareket_turu": "Ağırlıklı olarak 2.5D katmanlı parallax kamera hareketleri, durağan çizimlere uygulanan rüzgar/kumaş/göz kırpma animasyonları ve seçili tam canlandırma (yürüyüş, kapı açma, su daldırma) karışımı (yaklaşık %70 katmanlı hareket, %30 sınırlı geleneksel animasyon).",
+  "yapay_zeka_izleri": [
+   "Genel dokular el çizimi ve dijital boyama kontrolünde olsa da hurma bahçesi ve arka plan manzaralarında (03:47, 04:48) yapay zeka tabanlı konsept görseli üzerine dijital rötuş izleri hissedilmektedir.",
+   "Karakter elleri ve parmak anatomisi (01:07, 03:07, 06:00) tutarlı ve hatasız çizilmiş olup klasik anime çizgi kurallarına sadıktır."
+  ],
+  "dudak_senkronu": "Arapça dublajla uyumlu, klasik anime tarzı 2-3 karelik dudak açıp-kapama (mouth flap) tekniği.",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Photoshop/Clip Studio Paint ile hazırlanan katmanlı çizimlerin After Effects veya Moho ortamında kemik/kukla animasyonu ve parallax kamera hareketleriyle canlandırılması; arka planlarda dijital mat boyama teknikleri."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 31,
+   "ne": "Deccal'in yüzüne zoom yapılması ve gülümseyerek 'Enel-Mesih' demesi.",
+   "neden_etkili": "Karakter tasarımının dehşeti ve seslendirmedeki özgüven tekinsizliği doruğa ulaştırıyor."
+  },
+  {
+   "sn": 218,
+   "ne": "Cessase yaratığının kuru çalılar arasından süzülüp devasa gövdesiyle belirmesi.",
+   "neden_etkili": "Önü arkası seçilmeyen yaratık tasviri metne sadık ve görsel olarak son derece yabancılaştırıcı."
+  },
+  {
+   "sn": 298,
+   "ne": "Otuz adamın meşalelerle manastır salonunda ilerleyip köşede zincirlenmiş devi aydınlatması.",
+   "neden_etkili": "Işık-gölge kullanımı ve kurgusal derinlik sinematik bir gerilim filmi hissi veriyor."
+  },
+  {
+   "sn": 625,
+   "ne": "Harita infografiğine geçilerek Mekke ve Medine'nin melek kılıçlarıyla korunduğunun sembolize edilmesi.",
+   "neden_etkili": "Anlatıyı sadece dramatik bir masal olmaktan çıkarıp coğrafi ve belgesel bir netliğe kavuşturuyor."
+  },
+  {
+   "sn": 644,
+   "ne": "Hz. Peygamber'in asasını minbere sertçe vurması ve 'Bu Taybe'dir' nidası.",
+   "neden_etkili": "Sahabenin yaşadığı korkuyu bir anda ferahlatıcı bir emniyet ve zafere dönüştüren mükemmel bir ritim değişimi."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 18,
+   "ne": "Teknenin dalgalar arasındaki üstten görünümünde su simülasyonunun döngüsel ve yapay hissettirmesi."
+  },
+  {
+   "sn": 99,
+   "ne": "Fatıma bint Kays'ın kapı aralığından baktığı sahnenin animasyonsuz, tek bir durağan çizim olarak uzun kalması."
+  },
+  {
+   "sn": 251,
+   "ne": "Manastır kapısını açan ellerin hareketindeki mekanik kukla animasyonu hissi."
+  },
+  {
+   "sn": 444,
+   "ne": "Tarlada çapa yapan köylülerin animasyon döngüsünün fazla tekrar etmesi ve basitliği."
+  },
+  {
+   "sn": 599,
+   "ne": "Duvarı sıkan el sahnesinde darbe ve çatlama efektinin anime klişesi olarak hafif kalması."
+  }
+ ],
+ "kapanis": "Son 30 saniyede (07:45-08:15) Tamim ed-Dari'nin Kur'an-ı Kerim üzerine elini koyarak Kehf suresini tefekkür etmesi gösterilir; ardından sakinleşmiş bir denizde tek başına ilerleyen gemi eşliğinde Kehf suresinin ilk ayeti tilavet edilir ve kanalın tanıtım kartıyla video huzurlu bir tonda biter.",
+ "izleten_3_neden": [
+  "Dini bir hadis metnini kuru vaaz yerine yüksek tempolu, gizemli bir karanlık fantezi/anime atmosferiyle görselleştirmesi.",
+  "Deccal karakterine verilen ses tonunun ve soru-cevap ritminin seyircide yarattığı kıyamet gerilimi ve merak duygusu.",
+  "Hz. Peygamber'i kutsiyetine zarar vermeden nurani ve saygılı bir soyutlamayla sahneye dahil ederek anlatıyı güvenli bir manevi limana bağlaması."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "1. Kanca sahnesinde hikayenin en tekinsiz doruk anından bir replikle başla (Deccal'in ilk soruları gibi).",
+  "2. Kutsal şahsiyetleri canlandırırken yüz çizmek yerine ışık, arkadan plan, silüet veya sembolik uzuv (el, asa) kullan.",
+  "3. Anlatımı canlı tutmak için her 30-40 saniyede bir merak sorusu açıp hemen arkasından yenisini tetikle.",
+  "4. Soğuk ve tekinsiz mekanlarla (ada, zindan, fırtına) sıcak ve güvenli mekanlar (Medine, mescit, vaha) arasında keskin renk paleti zıtlığı kur.",
+  "5. Ağır bütçeli tam animasyon yerine katmanlı 2.5D illüstrasyon ve derinlikli kamera kaydırmalarıyla maliyet-zaman dengesi sağla.",
+  "6. Diyalogları edebi ve tok sesli aktörlerle seslendir; araya fısıltı ve nefes sesleri katarak mikrofon performansını zenginleştir.",
+  "7. Doğaüstü varlıkları betimlerken (Cessase gibi) metindeki tuhaflıkları birebir görselleştirerek izleyicide bilişsel şok yarat.",
+  "8. Hikaye içinde geçen coğrafi bilgileri harita/infografik animasyonlarıyla destekleyerek inandırıcılığı pekiştir.",
+  "9. Gerilim zirveye çıktığında sahne temposunu aniden yükseltip ardından gelen dini müjdeyle kurguyu aniden dinginleştir.",
+  "10. Videoyu korkuyla değil, pratik bir ibadet/korunma tavsiyesi ve iç rahatlatıcı bir Kur'an tilavetiyle sonlandırarak izleyicide katarsis oluştur."
+ ]
+}
