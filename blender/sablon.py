@@ -113,11 +113,11 @@ def el(ad, bilek, yon, avuc, m, ust, kapali=.25):
         boru(f"{ad}_p{i}", q, lambda t: .0125 - .003 * t, m, ust, 10)
     isaret = -1 if ad.endswith("0") else 1
     boru(ad + "_b", [b + f * .012 + s * .028 * isaret, b + f * .04 + s * .05 * isaret + a * .01, b + f * .068 + s * .056 * isaret + a * .016], .0125, m, ust, 10)
-def kol(ad, omuz, hedef, m, ten, ust, avuc, dirsek_yon, agiz=.105, kapali=.25, parmak=None, tam=True):
+def kol(ad, omuz, hedef, m, ten, ust, avuc, dirsek_yon, agiz=.078, kapali=.25, parmak=None, tam=True):
     S, H = V(omuz), V(hedef); L1, L2 = .31, .29; d = H - S; u = min(d.length, .985 * (L1 + L2)); d.normalize(); H = S + d * u
     a = (L1 * L1 - L2 * L2 + u * u) / (2 * u); h = math.sqrt(max(0, L1 * L1 - a * a)); p = V(dirsek_yon); p = (p - p.dot(d) * d).normalized(); E = S + d * a + p * h   # iki kemikli IK
     yol = spline([S, ara(S, E, .55), E + (S + H - 2 * E) * .06, ara(E, H, .5), H], 6)
-    boru(ad + "_kol", yol, lambda t: (.092 if tam else ara(.060, .090, yumusak(t / .4))) - .014 * math.sin(math.pi * min(1, t * 1.2)) + (agiz - .085) * max(0, (t - .55) / .45) ** 1.5, m, ust, 28, .012, uc=False)
+    boru(ad + "_kol", yol, lambda t: (ara(.088, .070, t) if tam else ara(.060, .072, yumusak(t / .4))) - .008 * math.sin(math.pi * min(1, t * 1.2)) + (agiz - .066) * max(0, (t - .55) / .45) ** 1.5, m, ust, 28, .012, uc=False)
     g = (H - E).normalized(); y = V(parmak).normalized() if parmak else g; boru(ad + "_bilek", [H - g * .05, H + g * .03], .030, ten, ust, 14); el(ad, H + g * .035, y, avuc, ten, ust, kapali)
 def bas_don(p, bas, egim, donus, yan, boyun=1.50):
     """Boyun üstünü yumuşak ağırlıkla döndürür: örtü ve baş birlikte bükülür."""
@@ -131,7 +131,7 @@ def kisi(ad, t, k, durus):
         if me and me.users == 0: bpy.data.meshes.remove(me)
     A = ad + "~"; kok = bpy.data.objects.new(A + "kok", None); bpy.context.scene.collection.objects.link(kok)
     D = lambda x, y=0: durus.get(x, y); r = math.radians; kadin = k["tur"] == "kadin"
-    kok.location = D("yer", [0, 0, 0]); kok.rotation_euler[2] = r(D("yon")); kok.scale = (k.get("boy", 1),) * 3
+    kok.location = V(D("yer", [0, 0, 0])) + V((0, 0, .016 * abs(math.sin(math.pi * 1.9 * t)) * D("yuru"))); kok.rotation_euler[2] = r(D("yon")); kok.scale = (k.get("boy", 1),) * 3
     cub, ten, ort = mat(k["cubbe"]), mat(k.get("ten", "ten"), "ten"), mat(k["ortu"]); nefes = .006 * math.sin(2 * math.pi * t / 3.4)
     eg = (r(D("egim")), r(D("donus")), r(D("yan"))); one = r(D("one"))
     def govde(p):                                                  # gövde kalçadan öne eğilir
@@ -144,7 +144,7 @@ def kisi(ad, t, k, durus):
         w = max(0, 1 - p.z / 1.02) ** 1.15
         for i in range(N):
             a = 2 * math.pi * i / N; kv = .030 * math.sin(9 * a + faz[0]) + .016 * math.sin(17 * a + faz[1]) + .010 * math.sin(26 * a + faz[2] + 3 * p.z); kv = kv * w + .006 * math.sin(13 * a + 9 * p.z) * (p.z > .95) * (p.z < 1.4)
-            R = p.x + kv + (nefes if 1 < p.z < 1.42 else 0); x, y = R * math.cos(a), .80 * R * math.sin(a); sal = D("salin") * w * .06; v.append(govde(V((x + sal, y, max(p.z, .004)))))
+            R = p.x + kv + (nefes if 1 < p.z < 1.42 else 0); x, y = R * math.cos(a), .80 * R * math.sin(a); sal = D("salin") * w * .06 + D("yuru") * w * .045 * math.sin(math.pi * 1.9 * t); y -= D("yuru") * w * .05 * math.cos(math.pi * 3.8 * t) * (1 if y < 0 else -.3); v.append(govde(V((x + sal, y, max(p.z, .004)))))
     orgu(A + "govde", v, izgara(len(s), N), cub, kok)
     kure(A + "yuz", (0, 0, 0), 1, ten, kok); yz = bpy.data.objects[A + "yuz"]
     for q in yz.data.vertices: c = q.co; q.co = B(V((c.x * ((.122 if kadin else .108) - .020 * max(0, -c.z)), c.y * (.142 if kadin else .122) - (.022 if kadin else .012), c.z * .15 + (1.70 if kadin else 1.725))))
@@ -171,7 +171,7 @@ def kisi(ad, t, k, durus):
         for j in range(R_):
             for i in range(N):
                 b_, a = math.pi * j / (R_ - 1), 2 * math.pi * i / N; d = V((math.sin(b_) * math.cos(a), math.sin(b_) * math.sin(a), math.cos(b_))); u = max(0, -d.z + .05); on = max(0, -d.y)
-                v.append(B(V((d.x * (.116 - .02 * u), d.y * .132 - .014 - .030 * u * on, d.z * .156 + zc - .105 * u ** 1.5 * (.35 + on))))); ad_[len(v) - 1] = d.z < -.20 + .62 * abs(d.x) ** 1.4 and d.y < .28
+                v.append(B(V((d.x * (.116 - .02 * u), d.y * .132 - .014 - .030 * u * on, d.z * .156 + zc - .105 * u ** 1.5 * (.35 + on))))); ad_[len(v) - 1] = (d.z < -.20 + .62 * abs(d.x) ** 1.4 and d.y < .28) or (d.y > .10 and -.86 < d.z < .7)
         f = [q[::-1] for q in izgara(R_, N) if sum(ad_[i] for i in q) >= 3]; orgu(A + "sakal", v, f, mat("sakal", "sakal"), kok, True, .012)
         kure(A + "takke", (0, 0, 0), 1, ort, kok); tk = bpy.data.objects[A + "takke"]
         for q in tk.data.vertices: c = q.co; q.co = B(V((c.x * .118, c.y * .130 - .002, c.z * .100 + 1.838)))
@@ -179,9 +179,9 @@ def kisi(ad, t, k, durus):
             boru(f"{A}sarik{i}", [B(V((R * math.cos(a), R * 1.08 * math.sin(a), h + eg1 * R * math.cos(a) + eg2 * R * math.sin(a)))) for a in [2 * math.pi * j / 48 for j in range(49)]], rr, ort, kok, 14, uc=False, bas_uc=False)
         boru(A + "kusak", [govde(V((.293 * math.cos(a), .236 * math.sin(a), .985 + .012 * math.sin(a)))) for a in [2 * math.pi * j / 48 for j in range(49)]], .034, mat("altin"), kok, 14, uc=False, bas_uc=False)
         for x in (-.11, .11): kure(f"{A}ayak{x}", (x, -.33, .035), .06, mat("ahsap", "ahsap"), kok, (.8, 1.7, .6))
-    om = 1.30 if kadin else 1.40; g = .195 if kadin else .275
+    om = 1.30 if kadin else 1.40; g = .195 if kadin else .245
     for i, (yn, tz, av) in enumerate(((-1, "sag", "sag_avuc"), (1, "sol", "sol_avuc"))):
-        h = V(D(tz, [.20 * yn, -.26, 1.0])); kol(f"{A}{i}", govde(V((g * yn, 0, om))), govde(h), cub, ten, kok, D(av, [-yn, 0, .3]), D("dirsek", [yn * .8, .45, -.7]) if "dirsek" in durus else [yn * .8, .45, -.7], .105, D("parmak", .25), D(tz + "_yon", None), not kadin)
+        h = V(D(tz, [.20 * yn, -.26, 1.0])); kol(f"{A}{i}", govde(V((g * yn, 0, om))), govde(h), cub, ten, kok, D(av, [-yn, 0, .3]), D("dirsek", [yn * .8, .45, -.7]) if "dirsek" in durus else [yn * .8, .45, -.7], .078, D("parmak", .25), D(tz + "_yon", None), not kadin)
     return kok
 
 # ---------- mekân ----------
@@ -256,7 +256,7 @@ def huzme(xy, boy):
     N, M = 41, 28; v, c = [], []
     for b in range(M):
         q = b / (M - 1)
-        for i in range(N): u = i / (N - 1) * 2 - 1; v.append((xy[0] + u * (2.3 - 1.2 * q), xy[1], boy * q)); c.append(.55 * math.exp(-(u * 2.3) ** 2) * (.30 + .7 * q) * min(1, (1 - abs(u)) * 4) * min(1, q * boy / 2))
+        for i in range(N): u = i / (N - 1) * 2 - 1; v.append((xy[0] + u * (3.4 - .6 * q), xy[1], boy * q)); c.append(.34 * math.exp(-(u * 2.3) ** 2) * (.30 + .7 * q) * min(1, (1 - abs(u)) * 4) * min(1, q * boy / 5))
     h = orgu("huzme", v, izgara(M, N, False), m, duz=False); k = h.data.color_attributes.new("a", "FLOAT_COLOR", "POINT"); [setattr(k.data[i], "color", (x, x, x, 1)) for i, x in enumerate(c)]; h.visible_shadow = False
 MEKAN = {"oda": oda, "avlu": avlu, "sehir": sehir}
 
@@ -265,7 +265,7 @@ class Film:
     def __init__(s, yol): s.f = json.load(open(yol, encoding="utf-8")); s.kurulu = None; s.sure = sum(c["sure"] for c in s.f["cekimler"])
     def bul(s, t):
         for i, c in enumerate(s.f["cekimler"]):
-            if t < c["sure"] - 1e-6 or i == len(s.f["cekimler"]) - 1: return i, c, t
+            if t < c["sure"] - 1e-6 or i == len(s.f["cekimler"]) - 1: return i, c, t * c.get("esas", c["sure"]) / c["sure"]
             t -= c["sure"]
     def kur(s, t, tek=False):
         i, c, y = s.bul(t)

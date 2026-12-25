@@ -20,30 +20,42 @@ jobs:
     outputs: { parca: "${{ steps.p.outputs.parca }}", kare: "${{ steps.p.outputs.kare }}" }
     steps:
       - uses: actions/checkout@v4
-      - id: p
+      - name: Sesler (kişi başına ayrı ses) ve kesin süreler
+        env: { GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
         run: |
           echo "$FILM" | grep -Eq '^[a-z0-9][a-z0-9-]{0,60}$' || { echo "geçersiz film adı"; exit 1; }
+          mkdir -p ses_cikti
+          if grep -q '"soz"' "blender/film/$FILM.json"; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; pip install -q -r requirements.txt
+            python3 blender/seslendir.py "blender/film/$FILM.json" ses_cikti
+          else cp "blender/film/$FILM.json" ses_cikti/film.json; fi
+      - uses: actions/upload-artifact@v4
+        with: { name: ses, path: ses_cikti, retention-days: 7 }
+      - id: p
+        run: |
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, os
-          n = round(sum(c["sure"] for c in json.load(open(f"blender/film/{os.environ['FILM']}.json"))["cekimler"]) * 24)
-          print("kare=%d" % n); print("parca=" + json.dumps(list(range(0, n, max(24, -(-n // 18))))))
+          n = round(sum(c["sure"] for c in json.load(open("ses_cikti/film.json"))["cekimler"]) * 24)
+          print("kare=%d" % n); print("parca=" + json.dumps(list(range(0, n, max(24, -(-n // 20))))))
           PY
   kare:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     strategy:
       matrix: { bas: "${{ fromJSON(needs.plan.outputs.parca) }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.13" }
-      - env: { YUZDE: "67", ORNEK: "14", N: "${{ needs.plan.outputs.kare }}", B: "${{ matrix.bas }}" }
+      - uses: actions/download-artifact@v4
+        with: { name: ses, path: ses_cikti }
+      - env: { YUZDE: "80", ORNEK: "14", N: "${{ needs.plan.outputs.kare }}", B: "${{ matrix.bas }}" }
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxrender1
           pip install -q bpy==5.3.1
-          A=$(( (N + 17) / 18 )); [ $A -lt 24 ] && A=24
-          python blender/sablon.py "blender/film/$FILM.json" aralik $B $((B + A)) | tail -3
+          A=$(( (N + 19) / 20 )); [ $A -lt 24 ] && A=24
+          python blender/sablon.py ses_cikti/film.json aralik $B $((B + A)) | tail -3
       - uses: actions/upload-artifact@v4
         with: { name: "kare-${{ matrix.bas }}", path: cikti/f, retention-days: 3 }
   gonder:
@@ -57,11 +69,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - uses: actions/download-artifact@v4
-        with: { path: g, merge-multiple: true }
+        with: { pattern: "kare-*", path: g, merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: ses, path: ses_cikti }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q requests pillow numpy
-          python blender/birlestir.py g ${{ needs.plan.outputs.kare }} film.mp4
-          python -c "import telegram,json,os; telegram.video('film.mp4', json.load(open(f\"blender/film/{os.environ['FILM']}.json\"))['ad'] + '. Yayın değildir; görüşünü sohbete yaz.')"
+          pip install -q -r requirements.txt
+          python blender/birlestir.py g film.mp4 ses_cikti/film.json $(ls ses_cikti/ses.wav 2>/dev/null)
+          python -c "import telegram,json,os; telegram.video('film.mp4', json.load(open(\"ses_cikti/film.json\"))['ad'] + '. Yayın değildir; görüşünü sohbete yaz.')"
       - uses: actions/upload-artifact@v4
         with: { name: film, path: film.mp4, retention-days: 7 }
