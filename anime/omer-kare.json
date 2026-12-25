@@ -53,5 +53,28 @@
   "ad": "k08b",
   "duzen": "k08",
   "istem": "Edit this image: remove the hand, arm and sleeve, and also the shadow of the hand on the door. Paint in the background that was hidden behind it, continuing the same walls, planks, stones, light and drawing style. Everything else must stay exactly the same: same framing, same lines, same colours. No people."
+ },
+ {
+  "ad": "p1",
+  "levha": [
+   "k03"
+  ],
+  "istem": "The attached image is the style and character reference: keep exactly its anime drawing style, clean ink outlines, two tone cel shading, palette and the same man's costume (dark blue-grey cloak, white turban, sword at the hip). Draw an ANIMATION KEY POSE SHEET: one image divided into a 2x2 grid of four equal panels, no borders, no lines, no text, no numbers. Flat pure chroma green (#00FF00) background in every panel, no floor, no cast shadow. The same subject in every panel at exactly the same size, same position in the panel, same camera, same lighting; only the described parts change. Reading order: top-left, top-right, bottom-left, bottom-right. Full body seen from directly behind, back of the head only, walking away from the viewer with a heavy determined stride. Panel 1: right leg forward planted, left heel lifted behind showing the sandal sole, left arm forward, cloak swung to the right. Panel 2: passing pose, body slightly higher, left leg lifted passing beside the straight right leg, arms near the body, cloak hanging centred. Panel 3: exact mirror contact, left leg forward planted, right heel lifted behind showing the sandal sole, right arm forward, cloak swung to the left. Panel 4: opposite passing pose, body slightly higher, right leg lifted passing beside the straight left leg, cloak centred."
+ },
+ {
+  "ad": "p2",
+  "levha": [
+   "k01",
+   "k02"
+  ],
+  "istem": "The attached image is the style and character reference: keep exactly its anime drawing style, clean ink outlines, two tone cel shading, palette and the same man's costume (dark blue-grey cloak, white turban, sword at the hip). Draw an ANIMATION KEY POSE SHEET: one image divided into a 2x2 grid of four equal panels, no borders, no lines, no text, no numbers. Flat pure chroma green (#00FF00) background in every panel, no floor, no cast shadow. The same subject in every panel at exactly the same size, same position in the panel, same camera, same lighting; only the described parts change. Reading order: top-left, top-right, bottom-left, bottom-right. Close-up of a strong right hand in a dark sleeve drawing a plain straight steel sword out of a dark leather scabbard held by the left hand at the hip; no head visible. Panel 1: sword fully sheathed, right hand gripping the hilt tightly. Panel 2: a hand's width of blade out. Panel 3: half of the blade out, arm rising. Panel 4: blade completely out of the scabbard, arm extended upward, sleeve flying back."
+ },
+ {
+  "ad": "p3",
+  "levha": [
+   "k01",
+   "k02"
+  ],
+  "istem": "The attached image is the style and character reference: keep exactly its anime drawing style, clean ink outlines, two tone cel shading, palette and the same man's costume (dark blue-grey cloak, white turban, sword at the hip). Draw an ANIMATION KEY POSE SHEET: one image divided into a 2x2 grid of four equal panels, no borders, no lines, no text, no numbers. Flat pure chroma green (#00FF00) background in every panel, no floor, no cast shadow. The same subject in every panel at exactly the same size, same position in the panel, same camera, same lighting; only the described parts change. Reading order: top-left, top-right, bottom-left, bottom-right. Extreme close-up of only the right hand of the man on the hilt of the sheathed sword at his hip. Panel 1: fist clenched hard around the hilt, tendons visible. Panel 2: grip slackening, index finger lifting. Panel 3: fingers open, palm leaving the hilt. Panel 4: open relaxed hand hanging beside the sword, not touching it."
  }
 ]
