@@ -1,5 +1,5 @@
 {
- "alindi": "2026-12-25T06:02:30+00:00",
+ "alindi": "2026-12-25T20:07:36+00:00",
  "gonderiler": {
   "3wt9z3Z": {
    "bolum": "soz-013",
@@ -8,34 +8,69 @@
    "hata": null,
    "zaman": "2026-12-25T05:30:00.000Z",
    "baglanti": "https://www.instagram.com/p/DhXB7seOFa_",
-   "ilk_satir": "Mevlânâ Celâleddîn-i Rûmî"
+   "ilk_satir": "Mevlânâ Celâleddîn-i Rûmî",
+   "olcum": {
+    "saved": 0,
+    "likes": 3,
+    "comments": 0,
+    "profile_visits": 0,
+    "follows": 0,
+    "impressions": 131
+   },
+   "ham": {
+    "reach": 107,
+    "shares": 0,
+    "comments": 0,
+    "likes": 3,
+    "saved": 0,
+    "views": 131,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 5650,
+    "ig_reels_video_view_total_time": 627243,
+    "reels_skip_rate": 52.3
+   },
+   "olcum_zamani": "2026-12-25T18:23:20Z",
+   "olcum_sayisi": 6
   },
   "rDtyjX9": {
    "bolum": "soz-014",
-   "durum": "scheduled",
-   "platform_durum": "pending",
+   "durum": "processed",
+   "platform_durum": "published",
    "hata": null,
    "zaman": "2026-12-25T19:30:00.000Z",
-   "baglanti": null,
+   "baglanti": "https://www.instagram.com/p/DhYiEINB-RH",
    "ilk_satir": "Cüneyd-i Bağdâdî"
   },
   "jdtvjEq": {
    "bolum": "ayet-004",
-   "durum": "scheduled",
-   "platform_durum": "pending",
+   "durum": "processed",
+   "platform_durum": "published",
    "hata": null,
    "zaman": "2026-12-25T10:00:00.000Z",
-   "baglanti": null,
-   "ilk_satir": "İsrâ Sûresi, 24. ayet"
-  },
-  "1RtpJWb": {
-   "bolum": "bir-sayfa-taha-1",
-   "durum": "scheduled",
-   "platform_durum": "pending",
-   "hata": null,
-   "zaman": "2026-12-28T16:00:00.000Z",
-   "baglanti": null,
-   "ilk_satir": "Kılıcını kuşanıp yola çıktı. Yolda duyduğu tek cümle, yönünü değiştirdi."
+   "baglanti": "https://www.instagram.com/p/DhXg2y3TrrI",
+   "ilk_satir": "İsrâ Sûresi, 24. ayet",
+   "olcum": {
+    "saved": 1,
+    "likes": 5,
+    "comments": 0,
+    "profile_visits": 0,
+    "follows": 0,
+    "impressions": 132
+   },
+   "ham": {
+    "reach": 113,
+    "shares": 0,
+    "comments": 0,
+    "likes": 5,
+    "saved": 1,
+    "views": 132,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 7673,
+    "ig_reels_video_view_total_time": 867124,
+    "reels_skip_rate": 59.3
+   },
+   "olcum_zamani": "2026-12-25T19:50:39Z",
+   "olcum_sayisi": 5
   },
   "YytJ0qG": {
    "bolum": "siradan-bir-gunde",
@@ -45,15 +80,6 @@
    "zaman": "2026-12-31T16:00:00.000Z",
    "baglanti": null,
    "ilk_satir": "Bir sabah uyanmayacaksın. Planların yarım kalacak; dünya sensiz de dönmeye devam edecek. B"
-  },
-  "WLtL53K": {
-   "bolum": "bir-sayfa-taha-3",
-   "durum": "scheduled",
-   "platform_durum": "pending",
-   "hata": null,
-   "zaman": "2026-12-30T16:00:00.000Z",
-   "baglanti": null,
-   "ilk_satir": "Kapıda kılıcıyla o vardı. İçeridekiler bir duanın kabul olduğunu henüz bilmiyordu."
   },
   "54tx3Pz": {
    "bolum": "soz-010",
@@ -83,8 +109,8 @@
     "ig_reels_video_view_total_time": 698287,
     "reels_skip_rate": 56.7
    },
-   "olcum_zamani": "2026-12-25T05:30:49Z",
-   "olcum_sayisi": 22
+   "olcum_zamani": "2026-12-25T17:41:32Z",
+   "olcum_sayisi": 24
   },
   "DjtwnPo": {
    "bolum": "soz-009",
@@ -114,8 +140,8 @@
     "ig_reels_video_view_total_time": 497900,
     "reels_skip_rate": 52.3
    },
-   "olcum_zamani": "2026-12-25T05:30:25Z",
-   "olcum_sayisi": 16
+   "olcum_zamani": "2026-12-25T19:20:49Z",
+   "olcum_sayisi": 22
   },
   "4Xt3a2m": {
    "bolum": "hadis-002",
@@ -131,22 +157,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 123
+    "impressions": 124
    },
    "ham": {
-    "reach": 112,
+    "reach": 113,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "saved": 0,
-    "views": 123,
+    "views": 124,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5649,
-    "ig_reels_video_view_total_time": 649654,
-    "reels_skip_rate": 52.6
+    "ig_reels_avg_watch_time": 5634,
+    "ig_reels_video_view_total_time": 653609,
+    "reels_skip_rate": 52.2
    },
-   "olcum_zamani": "2026-12-25T05:30:24Z",
-   "olcum_sayisi": 20
+   "olcum_zamani": "2026-12-25T13:59:30Z",
+   "olcum_sayisi": 22
   },
   "yEtDW9Z": {
    "bolum": "ayet-001",
@@ -176,8 +202,8 @@
     "ig_reels_video_view_total_time": 773538,
     "reels_skip_rate": 73
    },
-   "olcum_zamani": "2026-12-24T23:59:38Z",
-   "olcum_sayisi": 29
+   "olcum_zamani": "2026-12-25T18:39:42Z",
+   "olcum_sayisi": 32
   },
   "Batz1E5": {
    "bolum": "soz-005",
@@ -207,17 +233,8 @@
     "ig_reels_video_view_total_time": 442402,
     "reels_skip_rate": 63.6
    },
-   "olcum_zamani": "2026-12-25T00:58:23Z",
-   "olcum_sayisi": 27
-  },
-  "o7t4DZ6": {
-   "bolum": "bir-sayfa-taha-2",
-   "durum": "scheduled",
-   "platform_durum": "pending",
-   "hata": null,
-   "zaman": "2026-12-29T16:00:00.000Z",
-   "baglanti": null,
-   "ilk_satir": "«Ona ancak temiz olan dokunabilir» dedi kız kardeşi. Siyer kitaplarının anlattığı o sayfa "
+   "olcum_zamani": "2026-12-25T19:19:37Z",
+   "olcum_sayisi": 30
   },
   "70tqKBd": {
    "bolum": "guzel-giyinmek-kibir-mi",
@@ -233,22 +250,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 4
+    "impressions": 7
    },
    "ham": {
-    "reach": 3,
+    "reach": 4,
     "shares": 0,
     "comments": 0,
     "likes": 2,
     "saved": 0,
-    "views": 4,
+    "views": 7,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 23776,
-    "ig_reels_video_view_total_time": 95107,
-    "reels_skip_rate": 66.7
+    "ig_reels_avg_watch_time": 22050,
+    "ig_reels_video_view_total_time": 110252,
+    "reels_skip_rate": 50
    },
-   "olcum_zamani": "2026-12-25T04:29:24Z",
-   "olcum_sayisi": 20
+   "olcum_zamani": "2026-12-25T15:20:20Z",
+   "olcum_sayisi": 23
   },
   "DjtwDBl": {
    "bolum": "onbir-yemin",
@@ -278,8 +295,8 @@
     "ig_reels_video_view_total_time": 96704,
     "reels_skip_rate": 0
    },
-   "olcum_zamani": "2026-12-25T05:49:13Z",
-   "olcum_sayisi": 10
+   "olcum_zamani": "2026-12-25T18:39:41Z",
+   "olcum_sayisi": 16
   },
   "bWtrJ0W": {
    "bolum": "soz-001",
@@ -309,8 +326,8 @@
     "ig_reels_video_view_total_time": 521417,
     "reels_skip_rate": 66.1
    },
-   "olcum_zamani": "2026-12-25T02:12:27Z",
-   "olcum_sayisi": 28
+   "olcum_zamani": "2026-12-25T14:39:28Z",
+   "olcum_sayisi": 30
   },
   "LKtoE93": {
    "bolum": "soz-003",
@@ -340,8 +357,8 @@
     "ig_reels_video_view_total_time": 273771,
     "reels_skip_rate": 82
    },
-   "olcum_zamani": "2026-12-24T23:59:33Z",
-   "olcum_sayisi": 28
+   "olcum_zamani": "2026-12-25T18:39:40Z",
+   "olcum_sayisi": 31
   },
   "6MtXabw": {
    "bolum": "soz-002",
@@ -371,8 +388,8 @@
     "ig_reels_video_view_total_time": 419581,
     "reels_skip_rate": 71.6
    },
-   "olcum_zamani": "2026-12-25T03:28:58Z",
-   "olcum_sayisi": 29
+   "olcum_zamani": "2026-12-25T15:58:09Z",
+   "olcum_sayisi": 31
   },
   "jdtaZa6": {
    "bolum": "hanzala-dindar-gulmez-mi",
@@ -403,8 +420,8 @@
     "profile_activity": 0,
     "profile_activity_by_action_type": {}
    },
-   "olcum_zamani": "2026-12-25T01:19:35Z",
-   "olcum_sayisi": 29
+   "olcum_zamani": "2026-12-25T19:48:27Z",
+   "olcum_sayisi": 32
   },
   "potOXO3": {
    "bolum": "ahzab-1-ey-peygamber",
@@ -434,8 +451,8 @@
     "ig_reels_video_view_total_time": 262364,
     "reels_skip_rate": 50
    },
-   "olcum_zamani": "2026-12-25T01:19:35Z",
-   "olcum_sayisi": 30
+   "olcum_zamani": "2026-12-25T19:48:26Z",
+   "olcum_sayisi": 33
   },
   "PvtLXLZ": {
    "bolum": "hasan-b-ali-ve-hizmetci",
@@ -465,8 +482,8 @@
     "ig_reels_video_view_total_time": 147874,
     "reels_skip_rate": 62.5
    },
-   "olcum_zamani": "2026-12-24T23:59:33Z",
-   "olcum_sayisi": 31
+   "olcum_zamani": "2026-12-25T18:39:38Z",
+   "olcum_sayisi": 34
   },
   "M9tkdk8": {
    "bolum": "nisa-95-ibn-ummi-mektum",
@@ -496,8 +513,8 @@
     "ig_reels_video_view_total_time": 135074,
     "reels_skip_rate": 85.7
    },
-   "olcum_zamani": "2026-12-25T00:50:40Z",
-   "olcum_sayisi": 32
+   "olcum_zamani": "2026-12-25T19:19:28Z",
+   "olcum_sayisi": 35
   },
   "54tPbjP": {
    "bolum": "az-ama-devamli",
@@ -527,8 +544,8 @@
     "ig_reels_video_view_total_time": 155989,
     "reels_skip_rate": 25
    },
-   "olcum_zamani": "2026-12-24T23:59:33Z",
-   "olcum_sayisi": 32
+   "olcum_zamani": "2026-12-25T18:39:38Z",
+   "olcum_sayisi": 35
   },
   "q1tj2d7": {
    "bolum": "bakara-158-safa-merve",
@@ -558,8 +575,8 @@
     "ig_reels_video_view_total_time": 114638,
     "reels_skip_rate": 83.3
    },
-   "olcum_zamani": "2026-12-25T03:13:17Z",
-   "olcum_sayisi": 33
+   "olcum_zamani": "2026-12-25T15:20:18Z",
+   "olcum_sayisi": 35
   },
   "3wt8akj": {
    "bolum": "tevbe-84-omer",
@@ -620,8 +637,8 @@
     "ig_reels_video_view_total_time": 188786,
     "reels_skip_rate": 50
    },
-   "olcum_zamani": "2026-12-25T05:07:55Z",
-   "olcum_sayisi": 37
+   "olcum_zamani": "2026-12-25T17:38:29Z",
+   "olcum_sayisi": 39
   },
   "Vnt7y9q": {
    "bolum": "uc-soru-6",
@@ -643,12 +660,34 @@
   },
   "3wt8bYv": {
    "bolum": "uc-soru-4",
-   "durum": "scheduled",
-   "platform_durum": "pending",
+   "durum": "processed",
+   "platform_durum": "published",
    "hata": null,
    "zaman": "2026-12-25T16:00:00.000Z",
-   "baglanti": null,
-   "ilk_satir": "Bir peygamber, bir sepet, bir balık. Ve tek bir şart: soru sormamak."
+   "baglanti": "https://www.instagram.com/p/DhYKCGZuv9A",
+   "ilk_satir": "Bir peygamber, bir sepet, bir balık. Ve tek bir şart: soru sormamak.",
+   "olcum": {
+    "saved": 0,
+    "likes": 1,
+    "comments": 0,
+    "profile_visits": 0,
+    "follows": 0,
+    "impressions": 4
+   },
+   "ham": {
+    "reach": 2,
+    "shares": 0,
+    "comments": 0,
+    "likes": 1,
+    "saved": 0,
+    "views": 4,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 79706,
+    "ig_reels_video_view_total_time": 159413,
+    "reels_skip_rate": 50
+   },
+   "olcum_zamani": "2026-12-25T19:18:27Z",
+   "olcum_sayisi": 2
   },
   "92t01mK": {
    "bolum": "uc-soru-3",
@@ -678,8 +717,8 @@
     "ig_reels_video_view_total_time": 16936,
     "reels_skip_rate": 50
    },
-   "olcum_zamani": "2026-12-25T05:48:17Z",
-   "olcum_sayisi": 7
+   "olcum_zamani": "2026-12-25T18:38:24Z",
+   "olcum_sayisi": 13
   },
   "92tdGEd": {
    "bolum": "uc-soru-2",
@@ -695,22 +734,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 3
+    "impressions": 4
    },
    "ham": {
-    "reach": 3,
+    "reach": 4,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "saved": 0,
-    "views": 3,
+    "views": 4,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3028,
-    "ig_reels_video_view_total_time": 12114,
-    "reels_skip_rate": 66.7
+    "ig_reels_avg_watch_time": 2722,
+    "ig_reels_video_view_total_time": 13613,
+    "reels_skip_rate": 75
    },
-   "olcum_zamani": "2026-12-25T04:27:47Z",
-   "olcum_sayisi": 17
+   "olcum_zamani": "2026-12-25T15:18:42Z",
+   "olcum_sayisi": 22
   },
   "a0tZ4J7": {
    "bolum": "uc-soru-1",
@@ -740,8 +779,8 @@
     "ig_reels_video_view_total_time": 208561,
     "reels_skip_rate": 75
    },
-   "olcum_zamani": "2026-12-25T03:27:39Z",
-   "olcum_sayisi": 24
+   "olcum_zamani": "2026-12-25T15:57:00Z",
+   "olcum_sayisi": 26
   },
   "RGt9lmY": {
    "bolum": "en-guzel-kissa-3",
@@ -771,8 +810,8 @@
     "ig_reels_video_view_total_time": 2210127,
     "reels_skip_rate": 72
    },
-   "olcum_zamani": "2026-12-24T23:57:49Z",
-   "olcum_sayisi": 39
+   "olcum_zamani": "2026-12-25T12:37:21Z",
+   "olcum_sayisi": 41
   },
   "E7tno5V": {
    "bolum": "en-guzel-kissa-6",
@@ -802,8 +841,8 @@
     "ig_reels_video_view_total_time": 147966,
     "reels_skip_rate": 66.7
    },
-   "olcum_zamani": "2026-12-25T05:07:48Z",
-   "olcum_sayisi": 29
+   "olcum_zamani": "2026-12-25T17:38:05Z",
+   "olcum_sayisi": 31
   },
   "OEtRvmp": {
    "bolum": "en-guzel-kissa-5",
@@ -833,8 +872,8 @@
     "ig_reels_video_view_total_time": 72569,
     "reels_skip_rate": 37.5
    },
-   "olcum_zamani": "2026-12-25T03:47:22Z",
-   "olcum_sayisi": 32
+   "olcum_zamani": "2026-12-25T16:17:20Z",
+   "olcum_sayisi": 34
   },
   "mbt3xzy": {
    "bolum": "en-guzel-kissa-4",
@@ -864,8 +903,8 @@
     "ig_reels_video_view_total_time": 212417,
     "reels_skip_rate": 83.3
    },
-   "olcum_zamani": "2026-12-25T05:07:48Z",
-   "olcum_sayisi": 36
+   "olcum_zamani": "2026-12-25T17:38:04Z",
+   "olcum_sayisi": 38
   },
   "Yyt3ejj": {
    "bolum": "en-guzel-kissa-2",
@@ -895,8 +934,8 @@
     "ig_reels_video_view_total_time": 270276,
     "reels_skip_rate": 40
    },
-   "olcum_zamani": "2026-12-24T12:57:29Z",
-   "olcum_sayisi": 41
+   "olcum_zamani": "2026-12-25T12:57:55Z",
+   "olcum_sayisi": 42
   },
   "pot8EMB": {
    "bolum": "taslarin-arasinda-bir-soz",
@@ -957,8 +996,8 @@
     "ig_reels_video_view_total_time": 488850,
     "reels_skip_rate": 40
    },
-   "olcum_zamani": "2026-12-24T13:58:51Z",
-   "olcum_sayisi": 42
+   "olcum_zamani": "2026-12-25T14:18:13Z",
+   "olcum_sayisi": 43
   },
   "jdtJnk1": {
    "bolum": "kimsenin-inanmadigi-genc-3",
@@ -988,8 +1027,8 @@
     "ig_reels_video_view_total_time": 202550,
     "reels_skip_rate": 44.4
    },
-   "olcum_zamani": "2026-12-24T12:37:36Z",
-   "olcum_sayisi": 43
+   "olcum_zamani": "2026-12-25T12:56:40Z",
+   "olcum_sayisi": 44
   },
   "ZktEK9x": {
    "bolum": "al-i-imran-169-abdullah-b-amr",
@@ -1081,8 +1120,8 @@
     "ig_reels_video_view_total_time": 113154,
     "reels_skip_rate": 40
    },
-   "olcum_zamani": "2026-12-24T16:47:10Z",
-   "olcum_sayisi": 47
+   "olcum_zamani": "2026-12-25T16:56:24Z",
+   "olcum_sayisi": 48
   },
   "yEt60jv": {
    "bolum": "tahrim-1-bal-serbeti",
@@ -1112,8 +1151,8 @@
     "ig_reels_video_view_total_time": 529323,
     "reels_skip_rate": 62.5
    },
-   "olcum_zamani": "2026-12-24T14:56:51Z",
-   "olcum_sayisi": 47
+   "olcum_zamani": "2026-12-25T15:16:42Z",
+   "olcum_sayisi": 48
   },
   "54t5R0o": {
    "bolum": "mucadele-1-havle",
@@ -1143,8 +1182,8 @@
     "ig_reels_video_view_total_time": 551014,
     "reels_skip_rate": 54.5
    },
-   "olcum_zamani": "2026-12-24T12:36:46Z",
-   "olcum_sayisi": 47
+   "olcum_zamani": "2026-12-25T12:55:55Z",
+   "olcum_sayisi": 48
   },
   "dztLbOb": {
    "bolum": "malik-b-dinar-ve-kizi",
@@ -1174,8 +1213,8 @@
     "ig_reels_video_view_total_time": 212101,
     "reels_skip_rate": 66.7
    },
-   "olcum_zamani": "2026-12-24T10:15:30Z",
-   "olcum_sayisi": 47
+   "olcum_zamani": "2026-12-25T10:35:37Z",
+   "olcum_sayisi": 48
   },
   "PvtVaPe": {
    "bolum": "uc-aylar-sahih-ibadet-zikir",
@@ -1237,8 +1276,8 @@
     "ig_reels_video_view_total_time": 654887,
     "reels_skip_rate": 58.3
    },
-   "olcum_zamani": "2026-12-24T08:15:36Z",
-   "olcum_sayisi": 48
+   "olcum_zamani": "2026-12-25T08:25:10Z",
+   "olcum_sayisi": 49
   },
   "6MtyKaR": {
    "bolum": "ahzab-23-enes-b-nadr",
@@ -1330,8 +1369,8 @@
     "ig_reels_video_view_total_time": 251377,
     "reels_skip_rate": 53.8
    },
-   "olcum_zamani": "2026-12-24T13:33:35Z",
-   "olcum_sayisi": 46
+   "olcum_zamani": "2026-12-25T13:53:09Z",
+   "olcum_sayisi": 47
   },
   "6MtM2eW": {
    "bolum": "sakik-i-belhi-ve-kole",
@@ -1361,8 +1400,8 @@
     "ig_reels_video_view_total_time": 188159,
     "reels_skip_rate": 70
    },
-   "olcum_zamani": "2026-12-24T13:33:35Z",
-   "olcum_sayisi": 48
+   "olcum_zamani": "2026-12-25T13:53:09Z",
+   "olcum_sayisi": 49
   },
   "8WtqJol": {
    "bolum": "nur-22-ebu-bekir-mistah",
@@ -1392,8 +1431,8 @@
     "ig_reels_video_view_total_time": 536370,
     "reels_skip_rate": 72.7
    },
-   "olcum_zamani": "2026-12-24T12:34:00Z",
-   "olcum_sayisi": 49
+   "olcum_zamani": "2026-12-25T12:53:20Z",
+   "olcum_sayisi": 50
   },
   "xltkayx": {
    "bolum": "tevbe-118-kab-b-malik",
@@ -1423,8 +1462,8 @@
     "ig_reels_video_view_total_time": 641630,
     "reels_skip_rate": 52.6
    },
-   "olcum_zamani": "2026-12-24T12:34:00Z",
-   "olcum_sayisi": 50
+   "olcum_zamani": "2026-12-25T12:53:20Z",
+   "olcum_sayisi": 51
   },
   "Yytnj0w": {
    "bolum": "ahkaf-24-hud-ve-ad",
@@ -1454,8 +1493,8 @@
     "ig_reels_video_view_total_time": 509971,
     "reels_skip_rate": 47.6
    },
-   "olcum_zamani": "2026-12-24T14:53:57Z",
-   "olcum_sayisi": 52
+   "olcum_zamani": "2026-12-25T15:14:51Z",
+   "olcum_sayisi": 53
   },
   "2xtvVla": {
    "bolum": "sabit-b-kays",
@@ -1485,8 +1524,8 @@
     "ig_reels_video_view_total_time": 364509,
     "reels_skip_rate": 45.5
    },
-   "olcum_zamani": "2026-12-24T14:13:33Z",
-   "olcum_sayisi": 55
+   "olcum_zamani": "2026-12-25T14:31:59Z",
+   "olcum_sayisi": 56
   },
   "dztZ05K": {
    "bolum": "ebu-talha",
@@ -1516,8 +1555,8 @@
     "ig_reels_video_view_total_time": 456799,
     "reels_skip_rate": 52.4
    },
-   "olcum_zamani": "2026-12-24T13:52:18Z",
-   "olcum_sayisi": 53
+   "olcum_zamani": "2026-12-25T14:12:56Z",
+   "olcum_sayisi": 54
   },
   "dztZ1Yd": {
    "bolum": "abese-1-ibn-ummi-mektum",
@@ -1547,8 +1586,8 @@
     "ig_reels_video_view_total_time": 891944,
     "reels_skip_rate": 27.3
    },
-   "olcum_zamani": "2026-12-24T14:52:19Z",
-   "olcum_sayisi": 58
+   "olcum_zamani": "2026-12-25T15:14:10Z",
+   "olcum_sayisi": 59
   }
  }
 }
