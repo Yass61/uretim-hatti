@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       film: { description: "anime/<ad>-film.json ve kareler <ad>-kare", required: true }
+      gonder: { description: "Telegram'a gönder", type: boolean, default: false }
 permissions: { contents: write }
 jobs:
   film:
@@ -16,15 +17,16 @@ jobs:
       - run: |
           echo "$AD" | grep -Eq '^[a-z0-9-]{1,40}$'
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; pip install -q -r requirements.txt; python3 -c "import cv2" 2>/dev/null || pip install -q opencv-python-headless
-          mkdir -p /tmp/k /tmp/s; git fetch -q origin anime-kare && git archive origin/anime-kare "kare/$AD-kare" | tar x -C /tmp/k
-          python3 -u blender/seslendir.py "anime/$AD-film.json" /tmp/s
-          python3 -u anime/canli.py /tmp/s/film.json "/tmp/k/kare/$AD-kare" /tmp/s/sessiz.mp4
+          mkdir -p /tmp/k /tmp/s; git fetch -q origin anime-kare && git archive origin/anime-kare | tar x -C /tmp/k
+          SES_BELLEK="/tmp/k/ses/$AD" python3 -u blender/seslendir.py "anime/$AD-film.json" /tmp/s
+          python3 -u anime/canli.py /tmp/s/film.json "/tmp/k/kare/$(python3 -c "import json;print(json.load(open('anime/$AD-film.json')).get('kareler','$AD-kare'))")" /tmp/s/sessiz.mp4
           python3 anime/bitir.py /tmp/s/sessiz.mp4 /tmp/s/film.json /tmp/s/ses.wav /tmp/s/film.mp4
       - uses: actions/upload-artifact@v4
         with: { name: film, path: /tmp/s/film.mp4, retention-days: 14 }
       - name: Kontrol kareleri (küçük) ayrı dala
         run: |
           ffmpeg -y -v error -i /tmp/s/film.mp4 -vf "fps=2,scale=200:-1,tile=12x7" -frames:v 1 /tmp/s/kontrol.jpg
-          cd /tmp && rm -rf d && git clone -q --depth 1 -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d && mkdir -p kontrol && cp /tmp/s/kontrol.jpg "kontrol/$AD.jpg" && cp /tmp/s/film.json "kontrol/$AD.json"
+          cd /tmp && rm -rf d && git clone -q --depth 1 -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d && mkdir -p kontrol ses && cp -r /tmp/k/ses/. ses/ 2>/dev/null; cp /tmp/s/ses.wav /tmp/s/a.wav && ffmpeg -y -v error -i /tmp/s/a.wav -c:a libopus -b:a 64k "kontrol/$AD.ogg"; ffmpeg -y -v error -i /tmp/s/film.mp4 -vf scale=540:-2 -crf 26 -c:a copy "kontrol/$AD.mp4"; cp /tmp/s/kontrol.jpg "kontrol/$AD.jpg" && cp /tmp/s/film.json "kontrol/$AD.json"
           git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"; git add -A; git commit -qm "kontrol $AD" && git push -q || true
-      - run: python -c "import telegram,json; telegram.video('/tmp/s/film.mp4', json.load(open('/tmp/s/film.json'))['ad'] + '. Yayın değildir; görüşünü sohbete yaz.')"
+      - if: inputs.gonder
+        run: python -c "import telegram,json; telegram.video('/tmp/s/film.mp4', json.load(open('/tmp/s/film.json'))['ad'] + '. Yayın değildir; görüşünü sohbete yaz.')"

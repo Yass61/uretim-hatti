@@ -92,6 +92,18 @@ def ciz(film, kok, cikti, tek=None):
     if tek: return Cekim(F["cekimler"][tek[0]], kok).kare(tek[1])
     p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-pix_fmt", "yuv420p", cikti], stdin=subprocess.PIPE)
     for c in F["cekimler"]:
+        if c.get("video"):                                           # hazır klip (video modeli ya da poz levhası): kesimden kısaysa yavaşlatılır
+            v = cv2.VideoCapture(os.path.join(kok, c["video"])); K = []
+            while True:
+                ok_, a = v.read()
+                if not ok_: break
+                K.append(a)
+            b0 = round(c.get("vbas", 0) * FPS); K = K[b0:round(c["vson"] * FPS) if c.get("vson") else None]; n = round(c["sure"] * FPS); hz = min(1.0, len(K) / n); k = c.get("kirp", [0, 0, 1, 1])
+            assert hz > .5, f"{c['ad']}: klip kısa ({len(K)} kare, {n} gerekli)"
+            for i in range(n):
+                a = K[min(len(K) - 1, int(i * hz))]; h, w = a.shape[:2]; a = a[int(k[1] * h):int(k[3] * h), int(k[0] * w):int(k[2] * w)]; h, w = a.shape[:2]; o = max(W / w, H / h); a = cv2.resize(a, None, fx=o + 1e-4, fy=o + 1e-4, interpolation=cv2.INTER_LANCZOS4); h, w = a.shape[:2]; a = a[(h - H) // 2:(h - H) // 2 + H, (w - W) // 2:(w - W) // 2 + W]
+                p.stdin.write(cv2.cvtColor(cv2.addWeighted(a, 1.3, cv2.GaussianBlur(a, (0, 0), 2), -.3, 0), cv2.COLOR_BGR2RGB).tobytes())
+            print(c["ad"], n, "klip hızı", round(hz, 2), flush=True); continue
         q = Cekim(c, kok); n = round(c["sure"] * FPS); o = c.get("esas", c["sure"]) / c["sure"]
         for i in range(n): p.stdin.write(q.kare(i / FPS * o).tobytes())
         print(c.get("ad", c["kare"]), n, flush=True)
