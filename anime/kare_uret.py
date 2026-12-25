@@ -19,7 +19,7 @@ for i, g in enumerate(L):
     y = f"{K}/{g['ad']}.jpg"
     if (yalniz and g["ad"] not in yalniz) or (not yalniz and os.path.exists(y)): continue
     if g.get("levha"):  # poz levhası: aynı kişinin 4 ardışık pozu tek görselde (2x2), yeşil zemin, tam boy saklanır
-        im = ciz(g["istem"], [f"{K}/{r}.jpg" for r in g["levha"]], True, g.get("oran", "9:16"), "4K")
+        im = ciz(g["istem"], [f"{K}/{r}.jpg" for r in g["levha"]], True, g.get("oran", "9:16"), g.get("boyut", "2K"))  # 4K görsel 0,113 $, 2K 0,050 $
         if im: im.save(y, quality=93); n += 1; print(y, im.size)
         continue
     im = ciz(g["istem"], [f"{K}/{g['duzen']}.jpg"], True) if g.get("duzen") else ciz(g["istem"], [ana] if i and g.get("ref", True) else [])

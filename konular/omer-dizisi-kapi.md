@@ -1,0 +1,33 @@
+# «Kapı» — Hz. Ömer (r.a.) mini dizisi (öneri 25.12.2026; metin onayı bekleniyor, üretim yok)
+
+**Omurga.** Kılıçla bir kapıya giden adam, sonunda bir kapıda izin bekler. Açılış cümlesinin («yanına defnedilecekti») karşılığı son bölümde gelir. Her bölümde bir kapı vardır.
+
+| # | Ad | Olay | Kaynak | Bölümü bitiren an |
+|---|---|---|---|---|
+| 1 | Kılıç | Ümmü Abdullah'ın (r.anhâ) göçü; yola çıkış; Nuaym (r.a.) | İbn Hişâm 342-344 | kız kardeşin kapısı, içeriden Tâhâ |
+| 2 | Sayfa | kız kardeş, yara, yıkanma, sayfa | İbn Hişâm 344-345 | kılıcını yeniden kuşanır, Safâ'ya yürür |
+| 3 | İçeridekiler | kapı aralığı, Hz. Hamza (r.a.), Peygamberimizin karşılaması | İbn Hişâm 345-346; Tirmizî 3681 | içerideki tekbir |
+| 4 | Üç Soru, Üç Sükût | Hudeybiye itirazı; yolda cevapsız kalması; «hakkımda âyet iner» korkusu | Buhârî 2731, 4833 | inen Fetih sûresidir |
+| 5 | Ayakları Taşımadı | vefat günü; Hz. Ebû Bekir'in (r.a.) okuduğu Âl-i İmrân 144 | Buhârî 1241, 3667, 4454 | yere çöker |
+| 6 | Sırtındaki Çuval | kuraklık yılı; yağ ve et yememesi; Ebû Hüreyre (r.a.) anlatır | İbn Sa'd (kütüphane s. 905-907) | gece duası: «Ümmetin helâkini benim elimle kılma» |
+| 7 | Kırılacak Kapı | «Yolunda şehadet, Resûlünün şehrinde ölüm»; Hz. Hafsa'nın (r.anhâ) «nasıl olur?»u; Huzeyfe (r.a.): kapı kırılacak | Buhârî 1890, 525; İbn Sa'd s. 920 | «Kapı Ömer'dir» |
+| 8 | İzin | sabah namazı; Hz. Âişe'den (r.anhâ) izin; «ölünce bir daha sor» | Buhârî 3700 | kapıda son izin |
+
+Dikkat: 1-3. bölümün omurgasını İbn İshak «bana ulaştığına göre» diye verir (senedsiz siyer rivayeti); ekranda «İbn Hişâm, es-Sîre» yazılır. 6. bölümün çoğu Vâkıdî yoluyla; «İbn Sa'd aktarıyor» denir. Tencere kaynatan kadın kıssası kütüphanede bulunamadı, alınmadı.
+İbn Hişâm'da kılıç «kuşanılmış»tır, çekilmiş değildir: «öldürmek için çekildi» yerine «öldürmek için evden çıktı».
+
+## Anlatım kuralları (araştırmadan)
+1. Gerilim soruyla değil BİLGİ FARKIYLA: izleyici, sahnedekinin bilmediğini bilir (Nuaym gizli müslüman; içeridekiler kılıcı görür, niyeti bilmez). Anlatıcı «peki ne oldu?» demez.
+2. Her bölüm bir şeyi geri dönülmez biçimde değiştirir ve bir şeyi çözer; bitiş yeni bir EYLEM, soru değil.
+3. İki söz birbirine «sonra» ile değil «ama / bu yüzden» ile bağlanır.
+4. Sabit eşya: kılıç/el, kapı, sayfa. Aynı el kılıcı sıkar, sayfayı tutar, çuval taşır, izin bekler.
+5. Bilgi sahnenin içinde verilir; ders cümlesi yalnız son bölümde.
+6. Saygı: ilk geçişte ve ekranda daima Hz. Ömer (r.a.); (s.a.v.) seslendirilir. Yüz gösterilmez. Peygamberimiz hiçbir biçimde çizilmez. Mushaf/sayfa yerde ya da kılıç yanında durmaz. Kız kardeşin yaralanması gösterilmez. Tilavetin altında başka ses olmaz.
+
+## Hareket (video modeli yok): poz levhası
+Tek görselde aynı kişinin 4 ardışık duruşu, yeşil zemin (`kare_uret.py` `levha`), `anime/poz.py` ile sahneye basılır; duruş saniyede 8, kamera 24. Kanıt: `anime/hareket_dene.py` (yürüyüş: 4 duruş + aynası = tam döngü; kılıç: iki hücre iç içe kayar; el: 4 duruş).
+Sınırlar: konuşan yüz, dövüş, kalabalık yok; el sahnesinde duruşlar arası kayma kesmeyle örtülür. Video modeli (Wan 3.0, en çok 3 $) yalnız bununla olmayan çekim için, onay verildi.
+Maliyet: 2K görsel 0,050 $, 4K 0,113 $.
+
+## 1. Bölüm metni: Kılıç (taslak 1)
+Bkz. sohbet 25.12.2026; onaydan sonra buraya işlenir.
