@@ -38,5 +38,20 @@
  {
   "ad": "k10",
   "istem": "Japanese anime film still, clean ink outlines, cel shading with two tone shadows, richly hand-painted background, cinematic dramatic lighting, deep navy night and warm amber firelight, 7th century Arabian desert town, vertical composition, no text, no letters, no watermark. High angle still life: a steel arabian sword lying abandoned on a woven palm mat on the floor beside a softly glowing old blank parchment sheet, golden light reflecting on the blade, dark room, nobody in frame."
+ },
+ {
+  "ad": "k03b",
+  "duzen": "k03",
+  "istem": "Edit this image: remove the man, his cloak and his sword (keep the dark shadow on the ground). Paint in the background that was hidden behind it, continuing the same walls, planks, stones, light and drawing style. Everything else must stay exactly the same: same framing, same lines, same colours. No people."
+ },
+ {
+  "ad": "k05b",
+  "duzen": "k05",
+  "istem": "Edit this image: remove the legs, feet, sandals, trousers and the whole cloak. Paint in the background that was hidden behind it, continuing the same walls, planks, stones, light and drawing style. Everything else must stay exactly the same: same framing, same lines, same colours. No people."
+ },
+ {
+  "ad": "k08b",
+  "duzen": "k08",
+  "istem": "Edit this image: remove the hand, arm and sleeve, and also the shadow of the hand on the door. Paint in the background that was hidden behind it, continuing the same walls, planks, stones, light and drawing style. Everything else must stay exactly the same: same framing, same lines, same colours. No people."
  }
 ]

@@ -2,6 +2,7 @@
 Çekim = {kare, sure, etki: [...]}; ölçüler görüntü genişliği/yüksekliğine oranlı (0-1), zaman saniye.
 Etkiler:
   it      yumuşak kukla bükmesi: yer, yari [rx, ry], yol [[t, dx, dy, derece, ölçek]]
+  kes     kişi/nesne arka plandan kesilir ve tek başına oynar: cokgen [[x, y]...] (kabaca çevresi), mil, yol; arkası doldurulur
   kumas   gezen dalga: yer, yari, guc, hiz, yon
   alev    sıcak bölgelerin titremesi: guc, (yer, yari)
   isik    bir bölgenin ışığı zamanla: yer, yari, renk, yol [[t, güç]]
@@ -24,13 +25,17 @@ def maske(e, us=2.2):
     u, v = dx * math.cos(a) + dy * math.sin(a), -dx * math.sin(a) + dy * math.cos(a); return np.exp(-((np.abs(u) / (rx * W)) ** us + (np.abs(v) / (ry * H)) ** us)).astype(np.float32)
 def renk(h): return np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], np.float32) / 255
 class Cekim:
-    def __init__(s, c, kok):
-        s.c = c; im = cv2.cvtColor(cv2.imread(os.path.join(kok, c["kare"])), cv2.COLOR_BGR2RGB); k = c.get("kirp")
+    def oku(s, ad):
+        c = s.c; im = cv2.cvtColor(cv2.imread(os.path.join(s.kok, ad)), cv2.COLOR_BGR2RGB); k = c.get("kirp")
         if k: h, w = im.shape[:2]; im = im[int(k[1] * h):int(k[3] * h), int(k[0] * w):int(k[2] * w)]
         h, w = im.shape[:2]; o = max(W / w, H / h); im = cv2.resize(im, None, fx=o, fy=o, interpolation=cv2.INTER_LANCZOS4); h, w = im.shape[:2]; im = im[(h - H) // 2:(h - H) // 2 + H, (w - W) // 2:(w - W) // 2 + W]
-        b = cv2.GaussianBlur(im, (0, 0), 1.6); s.im = cv2.addWeighted(im, 1.35, b, -.35, 0); s.e = [dict(e) for e in c.get("etki", [])]; r = np.random.default_rng(c.get("tohum", 3))
+        return cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0)
+    def __init__(s, c, kok):
+        s.c, s.kok = c, kok; s.im = s.oku(c["kare"]); s.e = [dict(e) for e in c.get("etki", [])]; r = np.random.default_rng(c.get("tohum", 3))
         for e in s.e:
             t = e["tur"]
+            if t == "kes": e["kat"], e["arka"] = s.kesik(e)
+            if t in ("it", "kes"): e["yol"] = [(list(q) + [0, 1])[:5] if len(q) == 4 else list(q) + [0, 1][len(q) - 3:] if len(q) < 5 else q for q in e["yol"]]
             if t in ("it", "kumas", "isik", "golge"): e["m"] = maske(e, e.get("us", 2.2))
             if t == "alev":
                 f = s.im.astype(np.float32) / 255; sicak = np.clip((f[..., 0] - f[..., 2]) * 1.6, 0, 1) * np.clip(f.max(2) * 1.5 - .35, 0, 1); e["m"] = cv2.GaussianBlur(sicak, (0, 0), 14) * (maske(e) if "yer" in e else 1)
@@ -39,15 +44,28 @@ class Cekim:
                 g = np.zeros((H // 4, W // 4), np.float32)
                 for q in (5, 9, 17): g += cv2.resize(r.random((q * 2, q)).astype(np.float32), (W // 4, H // 4), interpolation=cv2.INTER_CUBIC) / q * 5
                 e["g"] = np.clip((g - g.mean()) / g.std() * .35 + .3, 0, 1); e["m"] = maske(e) if "yer" in e else np.ones((H, W), np.float32)
+    def kesik(s, e):
+        """Çokgenin içinde GrabCut ile nesneyi bulur; (RGBA katman, doldurulmuş arka plan)."""
+        f = 4; k = cv2.resize(s.im, (W // f, H // f), interpolation=cv2.INTER_AREA); p = (np.array(e["cokgen"]) * (W // f, H // f)).astype(np.int32); m = np.full(k.shape[:2], cv2.GC_BGD, np.uint8); ic = np.zeros_like(m); cv2.fillPoly(ic, [p], 1)
+        m[ic > 0] = cv2.GC_PR_FGD; cek = cv2.erode(ic, np.ones((3, 3), np.uint8), iterations=e.get("cekirdek", 14)); m[cek > 0] = cv2.GC_FGD; m[(ic > 0) & (cv2.erode(ic, np.ones((3, 3), np.uint8), iterations=2) == 0)] = cv2.GC_PR_BGD
+        if e.get("tam"): a = ic.astype(np.uint8)
+        else: cv2.setRNGSeed(1); cv2.grabCut(cv2.cvtColor(k, cv2.COLOR_RGB2BGR), m, None, np.zeros((1, 65)), np.zeros((1, 65)), 6, cv2.GC_INIT_WITH_MASK); a = ((m == 1) | (m == 3)).astype(np.uint8); a = cv2.morphologyEx(cv2.morphologyEx(a, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)), cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); n, l, st, _ = cv2.connectedComponentsWithStats(a); a = (l == 1 + st[1:, 4].argmax()).astype(np.uint8) if n > 1 else a
+        gen = 9 if e.get("arka_kare") else 2; ark = cv2.resize(s.oku(e["arka_kare"]), (W, H)) if e.get("arka_kare") else cv2.inpaint(k, cv2.dilate(a, np.ones((5, 5), np.uint8), iterations=2), 5, cv2.INPAINT_TELEA); g = cv2.dilate(a, np.ones((5, 5), np.uint8), iterations=gen).astype(np.float32); g = cv2.GaussianBlur(cv2.resize(g, (W, H)), (0, 0), 3 if gen == 2 else 14)[..., None]
+        al = np.clip((cv2.GaussianBlur(cv2.resize(a.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC), (0, 0), 3.5) - .3) / .4, 0, 1); return np.dstack([s.im.astype(np.float32), al * 255]), (s.im * (1 - g) + cv2.resize(ark, (W, H), interpolation=cv2.INTER_CUBIC) * g).astype(np.uint8)
     def kare(s, t):
         t2 = math.floor(t * 12) / 12; mx, my = X.copy(), Y.copy(); hareket = False       # çizgi film duygusu: öğe 12, ışık 24 kare/sn
         for e in s.e:
             if e["tur"] == "it":
-                dx, dy, a, o = (list(egri(e["yol"], t2)) + [0, 1])[:4] if len(e["yol"][0]) < 5 else egri(e["yol"], t2); cx, cy = (e.get("mil") or e["yer"])[0] * W, (e.get("mil") or e["yer"])[1] * H; a = -math.radians(a); ux, uy = X - cx - dx * W, Y - cy - dy * H
+                dx, dy, a, o = egri(e["yol"], t2); cx, cy = (e.get("mil") or e["yer"])[0] * W, (e.get("mil") or e["yer"])[1] * H; a = -math.radians(a); ux, uy = X - cx - dx * W, Y - cy - dy * H
                 hx, hy = (ux * math.cos(a) - uy * math.sin(a)) / o + cx, (ux * math.sin(a) + uy * math.cos(a)) / o + cy; mx += (hx - X) * e["m"]; my += (hy - Y) * e["m"]; hareket = True
             if e["tur"] == "kumas":
                 a = math.radians(e.get("yon", 0)); f = (X * math.cos(a) + Y * math.sin(a)) / W * 9; g = e["guc"] * W * e["m"]; q = t2 * e.get("hiz", 3.2); mx += g * np.sin(f - q); my += .5 * g * np.sin(f * .7 - q * 1.2 + 1); hareket = True
-        im = (cv2.remap(s.im, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT) if hareket else s.im).astype(np.float32) / 255
+        tab = next((e["arka"] for e in s.e if e["tur"] == "kes"), s.im); im = (cv2.remap(tab, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT) if hareket else tab).astype(np.float32) / 255
+        for e in s.e:
+            if e["tur"] != "kes": continue
+            dx, dy, a, o = egri(e["yol"], t2); c = (np.array(e["mil"]) * (W, H)).tolist(); M = cv2.getRotationMatrix2D(c, -a, o); M[:, 2] += (dx * W, dy * H); kt = e["kat"]
+            if e.get("dalga"): q = e["dalga"]; b = maske(q) if "m2" not in e else e["m2"]; e["m2"] = b; kt = cv2.remap(kt, X + q["guc"] * W * b * np.sin(Y / H * 14 - t2 * q.get("hiz", 5)), Y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+            L = cv2.warpAffine(kt, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE if e.get("tasma") else cv2.BORDER_CONSTANT); al = L[..., 3:] / 255; im = im * (1 - al) + L[..., :3] / 255 * al
         for e in s.e:
             k = e["tur"]
             if k == "alev": g = e["guc"] * (.6 * math.sin(t * 9.1) + .4 * math.sin(t * 17.3 + 1) + .3 * math.sin(t * 5.3 + 2)); im *= 1 + (g * e["m"])[..., None]
@@ -65,7 +83,7 @@ class Cekim:
         im = np.clip(im, 0, 1.6); z, cx, cy = (egri(s.c["kamera"], t) if s.c.get("kamera") else np.array([1.02, .5, .5])); sx = sy = 0
         for e in s.e:
             if e["tur"] == "sars" and t >= e["t"]: g = e["guc"] * W * math.exp(-(t - e["t"]) * 9); sx, sy = g * math.sin(t * 70), g * math.cos(t * 83)
-        b = cv2.resize(cv2.GaussianBlur(cv2.resize(np.clip(im - .62, 0, 1), (W // 4, H // 4)), (0, 0), 12), (W, H)); im = im + .55 * b
+        b = cv2.resize(cv2.GaussianBlur(cv2.resize(np.clip(im - .62, 0, 1), (W // 4, H // 4)), (0, 0), 12), (W, H)); im = im + .32 * b
         if z != 1 or sx: im = cv2.warpAffine(im, np.float32([[z, 0, W / 2 - z * cx * W + sx], [0, z, H / 2 - z * cy * H + sy]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         return (np.clip(im, 0, 1) * 255).astype(np.uint8)
 def ciz(film, kok, cikti, tek=None):
