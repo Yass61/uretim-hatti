@@ -163,11 +163,6 @@
   "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change: the man in the dark blue cloak and white turban now wears a plain light brown robe and a beige head cloth, so that nobody in the group wears dark blue."
  },
  {
-  "ad": "h05",
-  "duzen": "g05",
-  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the standing man: he now faces toward the viewer and toward the kneeling woman, we see the front of his dark blue-grey cloak and robe with a leather belt, arms hanging heavy at his sides; the camera cuts him at the shoulders, his neck and head are completely outside the top edge of the picture. No sword. The white sun glares beside his shoulder."
- },
- {
   "ad": "h09",
   "duzen": "g09",
   "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the seated man: he wears a plain ochre-brown robe and a simple beige head cloth, he is thinner and smaller; no dark blue cloak, no white turban."
@@ -176,5 +171,13 @@
   "ad": "h13",
   "duzen": "g13",
   "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change: remove the big black block-shaped shadow in the lower foreground and paint the dusty stone ground there; give the man one soft natural long shadow connected to both feet, falling toward the viewer. Both feet firmly on the ground."
+ },
+ {
+  "ad": "g14",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no visible faces. Bright harsh daylight in a dusty street. Over-the-shoulder shot: in the left foreground, seen from directly behind, a woman standing upright, fully covered in a brown veil and cloak. Facing her two steps away stands the tall broad man in the dark blue-grey cloak, frontal, shown from the waist up; the blazing white sun is exactly behind his head, so his whole head is lost inside an overexposed white glare, only the soft outline of the white turban is guessed, absolutely no facial features, no eyes, no beard. Tied travel bundles beside the woman."
+ },
+ {
+  "ad": "g15",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no visible faces. Bright harsh daylight, ground-level shot: in the foreground a tied bundle and rope on the sand; behind it the hem of a woman's long brown cloak on the left, and facing it on the right two big feet in simple leather sandals under the hem of a dark blue-grey cloak, his long black shadow stretching across the sand over the bundle. Only feet and hems, frame cuts at the knees."
  }
 ]
