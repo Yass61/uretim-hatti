@@ -1,5 +1,7 @@
 # Üç Aldanış (Fâtır 5-10) · tek video, 25.12.2026
 
+Film: `blender/film/uc-aldanis.json` (Yasin 25.12: "sen üret getir bakalım", yeni yönteme dair soru işaretleri var).
+
 Yasin tek video olmasını seçti (25.12). Görsel tarz Havle filmine vereceği cevaba bağlı. `ayni-duada-iki-isim.md` bunun içine alındı.
 
 | Ses | Metin | Kaynak |

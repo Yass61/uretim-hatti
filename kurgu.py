@@ -16,6 +16,7 @@ from __future__ import annotations
 import gzip
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -50,6 +51,8 @@ def ayet_oku(sure: int, ayet: int) -> dict:
         for satir in f:
             d = json.loads(satir)
             if (d["sure"], d["ayet"]) == (sure, ayet):
+                # veri tenvinden sonraki elifi ayrı yazıyor (حَسَنࣰ ا); ekranda bitişik olmalı (25.12.2026)
+                d["arapca"] = re.sub("([\u08f0-\u08f2]) \u0627(?=[\\s\u06d6-\u06ed]|$)", "\\1\u0627", d["arapca"])
                 return d
     raise SystemExit(f"ayet bulunamadı: {sure}:{ayet}")
 

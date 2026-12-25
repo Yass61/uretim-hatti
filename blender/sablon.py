@@ -179,7 +179,9 @@ def kisi(ad, t, k, durus):
             boru(f"{A}sarik{i}", [B(V((R * math.cos(a), R * 1.08 * math.sin(a), h + eg1 * R * math.cos(a) + eg2 * R * math.sin(a)))) for a in [2 * math.pi * j / 48 for j in range(49)]], rr, ort, kok, 14, uc=False, bas_uc=False)
         boru(A + "kusak", [govde(V((.293 * math.cos(a), .236 * math.sin(a), .985 + .012 * math.sin(a)))) for a in [2 * math.pi * j / 48 for j in range(49)]], .034, mat("altin"), kok, 14, uc=False, bas_uc=False)
         for x in (-.11, .11): kure(f"{A}ayak{x}", (x, -.33, .035), .06, mat("ahsap", "ahsap"), kok, (.8, 1.7, .6))
-    om = 1.30 if kadin else 1.40; g = .195 if kadin else .245
+    if D("kilic"):                                                 # belde kın
+        boru(A + "kin", [govde(V((.27, .02 + .10 * i, 1.0 - .20 * i))) for i in range(5)], .026, mat("#3a2215", "sakal"), kok, 14); boru(A + "kabza", [govde(V((.27, -.02, 1.02))), govde(V((.27, -.13, 1.16)))], .018, mat("altin"), kok, 12)
+    om = 1.30 if kadin else 1.355; g = .195 if kadin else .228
     for i, (yn, tz, av) in enumerate(((-1, "sag", "sag_avuc"), (1, "sol", "sol_avuc"))):
         h = V(D(tz, [.20 * yn, -.26, 1.0])); kol(f"{A}{i}", govde(V((g * yn, 0, om))), govde(h), cub, ten, kok, D(av, [-yn, 0, .3]), D("dirsek", [yn * .8, .45, -.7]) if "dirsek" in durus else [yn * .8, .45, -.7], .078, D("parmak", .25), D(tz + "_yon", None), not kadin)
     return kok
@@ -260,6 +262,10 @@ def huzme(xy, boy):
     h = orgu("huzme", v, izgara(M, N, False), m, duz=False); k = h.data.color_attributes.new("a", "FLOAT_COLOR", "POINT"); [setattr(k.data[i], "color", (x, x, x, 1)) for i, x in enumerate(c)]; h.visible_shadow = False
 MEKAN = {"oda": oda, "avlu": avlu, "sehir": sehir}
 
+def mekan(ad):
+    if ad in MEKAN: return MEKAN[ad]
+    import importlib; return getattr(importlib.import_module("mekanlar"), ad)
+
 # ---------- film ----------
 class Film:
     def __init__(s, yol): s.f = json.load(open(yol, encoding="utf-8")); s.kurulu = None; s.sure = sum(c["sure"] for c in s.f["cekimler"])
@@ -270,12 +276,13 @@ class Film:
     def kur(s, t, tek=False):
         i, c, y = s.bul(t)
         if s.kurulu != i:
-            bpy.ops.wm.read_factory_settings(use_empty=True); MEKAN[c["mekan"]](); s.kurulu = i
+            bpy.ops.wm.read_factory_settings(use_empty=True); s.an = mekan(c["mekan"])(**c.get("secenek", {})); s.kurulu = i
             k = bpy.data.cameras.new("kamera"); k.sensor_fit = "VERTICAL"; k.sensor_height = 36; o = bpy.data.objects.new("kamera", k); bpy.context.scene.collection.objects.link(o); bpy.context.scene.camera = o
         sc = bpy.context.scene; kt = math.floor(y * 12) / 12                         # kişiler ikişer kare
         for ad, d in c.get("kisiler", {}).items(): kisi(ad, kt, s.f["kisiler"][ad], {k: egri(v, kt) if isinstance(v, list) and v and isinstance(v[0], list) else v for k, v in d.items()})
         cam, kd = sc.camera, c["kamera"]; p, h = V(egri(kd["yer"], y)), V(egri(kd["bak"], y)); cam.location = p; cam.rotation_euler = (h - p).to_track_quat("-Z", "Y").to_euler(); cam.data.lens = egri(kd["mercek"], y) if isinstance(kd["mercek"], list) else kd["mercek"]
         if kd.get("net"): cam.data.dof.use_dof = True; cam.data.dof.focus_distance = (V(kd["net"]) - p).length; cam.data.dof.aperture_fstop = kd.get("diyafram", 2.8)
+        if s.an: s.an(y, t)
         tt = t * 7
         for o in bpy.data.objects:                                                    # kandil titrer
             if o.name.startswith("alev_isik"): o.data.energy = 24 * (1 + .09 * math.sin(tt * 1.7) + .06 * math.sin(tt * 3.1 + 1))

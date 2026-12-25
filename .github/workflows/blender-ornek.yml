@@ -41,8 +41,9 @@ jobs:
   kare:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 340
     strategy:
+      max-parallel: 17
       matrix: { bas: "${{ fromJSON(needs.plan.outputs.parca) }}" }
     steps:
       - uses: actions/checkout@v4
