@@ -6,7 +6,7 @@
   "anlatici": {
    "ses": "Enceladus",
    "ad": "",
-   "tempo": 1.12,
+   "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
   },
   "nuaym": {
@@ -18,6 +18,7 @@
   "ummu": {
    "ses": "Sulafat",
    "ad": "Ümmü Abdullah (r.anhâ)",
+   "tempo": 1.12,
    "stil": "Aşağıdaki cümleyi Türkçe, kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:"
   },
   "omer": {
@@ -37,7 +38,12 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Bu kılıç, Allah Resûlü'nü (s.a.v.) öldürmek için evden çıktı."
+     "metin": "Bu kılıç, Allah Resûlü'nü (s.a.v.) öldürmek için evden çıktı.",
+     "bol": [
+      "Bu kılıç,",
+      "Allah Resûlü'nü (s.a.v.)",
+      "öldürmek için evden çıktı."
+     ]
     }
    ],
    "efekt": [
@@ -108,7 +114,12 @@
     {
      "kim": "anlatici",
      "metin": "Onu taşıyan adam, bir gün O'nun yanına defnedilecekti.",
-     "stil": "Aşağıdaki cümleyi Türkçe, çok sakin, alçak ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:"
+     "stil": "Aşağıdaki cümleyi Türkçe, çok sakin, alçak ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Onu taşıyan adam,",
+      "bir gün O'nun yanına",
+      "defnedilecekti."
+     ]
     }
    ],
    "etki": [
@@ -144,9 +155,9 @@
   {
    "ad": "baslik",
    "kare": "g02.jpg",
-   "sure": 2.9,
+   "sure": 2.7,
    "gerilim": 0.9,
-   "baslik": "KAPI · 1. Bölüm: Kılıç",
+   "baslik": "KAPI\n1. Bölüm · Kılıç",
    "etki": [
     {
      "tur": "alev",
@@ -194,7 +205,12 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Mekke. Müslümanlar evlerini bırakıp Habeşistan'a gidiyor."
+     "metin": "Mekke. Müslümanlar evlerini bırakıp Habeşistan'a gidiyor.",
+     "bol": [
+      "Mekke.",
+      "Müslümanlar evlerini bırakıp",
+      "Habeşistan'a gidiyor."
+     ]
     }
    ]
   },
@@ -214,7 +230,11 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Ümmü Abdullah (r.anhâ) yol hazırlığındaydı."
+     "metin": "Ümmü Abdullah (r.anhâ) yol hazırlığındaydı.",
+     "bol": [
+      "Ümmü Abdullah (r.anhâ)",
+      "yol hazırlığındaydı."
+     ]
     },
     {
      "kim": "anlatici",
@@ -232,7 +252,12 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.). O gün henüz Müslüman değildi. Onlara çok eziyet etmişti."
+     "metin": "Hz. Ömer (r.a.). O gün henüz Müslüman değildi. Onlara çok eziyet etmişti.",
+     "bol": [
+      "Hz. Ömer (r.a.).",
+      "O gün henüz Müslüman değildi.",
+      "Onlara çok eziyet etmişti."
+     ]
     }
    ],
    "efekt": [
@@ -310,7 +335,11 @@
    "soz": [
     {
      "kim": "ummu",
-     "metin": "Evet, vallahi. Bize eziyet ettiniz."
+     "metin": "Evet, vallahi. Bize eziyet ettiniz.",
+     "bol": [
+      "Evet, vallahi.",
+      "Bize eziyet ettiniz."
+     ]
     }
    ],
    "etki": [
@@ -364,7 +393,12 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Dönüp gitti. Ümmü Abdullah onda ilk kez bir yumuşaklık gördü."
+     "metin": "Dönüp gitti. Ümmü Abdullah onda ilk kez bir yumuşaklık gördü.",
+     "bol": [
+      "Dönüp gitti.",
+      "Ümmü Abdullah onda ilk kez",
+      "bir yumuşaklık gördü."
+     ]
     }
    ]
   },
@@ -378,7 +412,12 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Kocasına anlattı. Kocası inanmadı: O adam Müslüman olmazdı."
+     "metin": "Kocasına anlattı. Kocası inanmadı: O adam Müslüman olmazdı.",
+     "bol": [
+      "Kocasına anlattı.",
+      "Kocası inanmadı:",
+      "O adam Müslüman olmazdı."
+     ]
     }
    ],
    "etki": [
@@ -421,7 +460,11 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Bir gün, Hz. Ömer (r.a.) kılıcını kuşandı."
+     "metin": "Bir gün, Hz. Ömer (r.a.) kılıcını kuşandı.",
+     "bol": [
+      "Bir gün, Hz. Ömer (r.a.)",
+      "kılıcını kuşandı."
+     ]
     }
    ],
    "etki": [
@@ -442,14 +485,14 @@
    "kamera": [
     [
      0,
-     1.6,
-     0.8,
-     0.62
+     1.5,
+     0.66,
+     0.6
     ],
     [
      3.6,
-     1.7,
-     0.8,
+     1.6,
+     0.68,
      0.6
     ]
    ],
@@ -471,7 +514,12 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Safâ'nın yanında bir evde, Allah Resûlü (s.a.v.) ve kırka yakın mümin toplanmıştı."
+     "metin": "Safâ'nın yanında bir evde, Allah Resûlü (s.a.v.) ve kırka yakın mümin toplanmıştı.",
+     "bol": [
+      "Safâ'nın yanında bir evde,",
+      "Allah Resûlü (s.a.v.)",
+      "ve kırka yakın mümin toplanmıştı."
+     ]
     }
    ],
    "etki": [
@@ -574,7 +622,11 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Yolda Nuaym (r.a.) çıktı karşısına."
+     "metin": "Yolda Nuaym (r.a.) çıktı karşısına.",
+     "bol": [
+      "Yolda Nuaym (r.a.)",
+      "çıktı karşısına."
+     ]
     }
    ],
    "efekt": [
@@ -600,7 +652,11 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "O da Müslümandı ama bunu gizliyordu."
+     "metin": "O da Müslümandı ama bunu gizliyordu.",
+     "bol": [
+      "O da Müslümandı",
+      "ama bunu gizliyordu."
+     ]
     }
    ],
    "etki": [
@@ -861,6 +917,7 @@
    "sure": 4.4,
    "bas": 0.5,
    "son": 2.4,
+   "en_az": 4.9,
    "gerilim": 0.8,
    "soz": [
     {

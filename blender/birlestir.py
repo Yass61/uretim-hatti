@@ -6,25 +6,30 @@ from PIL import Image, ImageDraw
 def altyazilar(F, K):
     """Her söz için öbekler: konuşanın adı (altın) + en çok iki satır. → [(png, bas, bit)]"""
     from kurgu import ALTIN, F_KLASIK, F_KLASIK_I, F_ORTA, KREM, _golgeli, altyazi_klasik, parcala_klasik, yazi
+    from okunus import okunus
     o = []
     for i, s in enumerate(F.get("konusma", [])):
-        p = parcala_klasik(s["metin"], 46); top = sum(map(len, p)); t = s["bas"]
+        p = s.get("bol") or parcala_klasik(s["metin"], 46); uz = [len(okunus(m)) for m in p]; top = sum(uz); t = s["bas"]
         for j, m in enumerate(p):
-            b = t + (s["bit"] - s["bas"]) * len(m) / top; im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); im.alpha_composite(altyazi_klasik(m), (0, 70))
-            if s["ad"]: a = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(a).text((540, 45), s["ad"], font=yazi(F_ORTA, 38), fill=ALTIN, anchor="mm"); im = Image.alpha_composite(im, _golgeli(a))
+            b = t + (s["bit"] - s["bas"]) * uz[j] / top; im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); im.alpha_composite(altyazi_klasik(m), (0, 70))
+            if s["ad"]: a = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(a).text((540, 45), s["ad"], font=yazi(F_ORTA, 42), fill="#ffd98a", anchor="mm"); im = Image.alpha_composite(im, _golgeli(a))
             y = f"{K}/alt{i}_{j}.png"; im.save(y); o.append((y, max(0, t - .05), b + (.25 if j == len(p) - 1 else -.06), 1230)); t = b
     for i, s in enumerate(F.get("ust", [])):                         # bölüm başlığı ve kaynak, sahnenin üstünde
-        im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); a = Image.new("RGBA", im.size, (0, 0, 0, 0)); b_ = s["tur"] == "baslik"; ImageDraw.Draw(a).text((540, 170), s["metin"], font=yazi(F_KLASIK if b_ else F_KLASIK_I, 58 if b_ else 32), fill=ALTIN if b_ else KREM, anchor="mm")
+        im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); a = Image.new("RGBA", im.size, (0, 0, 0, 0)); b_ = s["tur"] == "baslik"
+        if "\n" in s["metin"]:                                       # dizi adı büyük, bölüm adı altında
+            im = Image.new("RGBA", (1080, 460), (0, 0, 0, 0)); a = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(a); x, y_ = s["metin"].split("\n"); d.text((540, 170), "\u2009".join(x), font=yazi(F_KLASIK, 190), fill=ALTIN, anchor="mm"); d.text((540, 345), y_, font=yazi(F_KLASIK, 62), fill=KREM, anchor="mm")
+            y = f"{K}/ust{i}.png"; _golgeli(_golgeli(a)).save(y); o.append((y, s["bas"], s["bit"], 330)); continue
+        ImageDraw.Draw(a).text((540, 170), s["metin"], font=yazi(F_KLASIK if b_ else F_KLASIK_I, 58 if b_ else 38), fill=ALTIN if b_ else KREM, anchor="mm")
         y = f"{K}/ust{i}.png"; _golgeli(_golgeli(_golgeli(a)) if b_ else a).save(y); o.append((y, s["bas"], s["bit"], 150 if b_ else 1490))
     if F.get("ayet"): y = f"{K}/ayet.png"; ayet_yazisi(F["ayet"]).save(y); o.append((y, F["ayet"]["bas"], F["ayet"]["bit"], 0))
     return o
 def ayet_yazisi(a):
     """Âyetin Arapçası ve meali tek sayfada, göğün üstünde."""
     from kurgu import ALTIN, F_KLASIK, F_KURAN, KREM, _golgeli, satirla, yazi
-    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im); kw = dict(direction="rtl", language="ar"); f, g = yazi(F_KURAN, 52), yazi(F_KLASIK, 38); y = 230
-    for s in satirla(d, a["arapca"].replace("\u200f", "").strip().split(), f, 860, **kw): d.text((540, y), s, font=f, fill=ALTIN, anchor="ma", **kw); y += 98
+    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im); kw = dict(direction="rtl", language="ar"); kisa = len(a["arapca"]) < 110; f, g = yazi(F_KURAN, 70 if kisa else 52), yazi(F_KLASIK, 48 if kisa else 38); y = 230
+    for s in satirla(d, a["arapca"].replace("\u200f", "").strip().split(), f, 860, **kw): d.text((540, y), s, font=f, fill=ALTIN, anchor="ma", **kw); y += 130 if kisa else 98
     y += 80
-    for s in satirla(d, (a["meal"].rstrip(".") + ".").split(), g, 840): d.text((540, y), s, font=g, fill=KREM, anchor="ma"); y += 54
+    for s in satirla(d, (a["meal"] if a["meal"].endswith(")") else a["meal"].rstrip(".") + ".").split(), g, 840): d.text((540, y), s, font=g, fill=KREM, anchor="ma"); y += 66 if kisa else 54
     assert y < 1500, f"âyet yazısı taştı: {y}"
     o = np.zeros((1920, 1080, 4), np.uint8); o[..., :3] = (6, 12, 34); r = np.arange(1920); o[..., 3] = (150 * np.clip((r - 40) / 160, 0, 1) * np.clip((y + 190 - r) / 190, 0, 1)).astype(np.uint8)[:, None]
     return Image.alpha_composite(Image.fromarray(o), _golgeli(im))

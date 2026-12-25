@@ -5,7 +5,7 @@ from PIL import Image, ImageFilter
 from birlestir import altyazilar
 s, fy, w, c = sys.argv[1:5]; F = json.load(open(fy, encoding="utf-8")); A = altyazilar(F, os.path.dirname(os.path.abspath(c))); g = ["-i", s]; f = ["[0:v]noise=alls=3:allf=t[v0]"]; sure = sum(x["sure"] for x in F["cekimler"])
 for y, *_ in A:                                                   # parlak zeminde okunsun: yazının arkasına yumuşak karartı
-    im = Image.open(y); a = im.getchannel("A").filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(26)).point(lambda v: int(v * .72)); z = Image.new("RGBA", im.size, (6, 8, 18, 0)); z.putalpha(a); Image.alpha_composite(z, im).save(y)
+    im = Image.open(y); a = im.getchannel("A").filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(26)).point(lambda v: min(215, int(v * 1.15))); z = Image.new("RGBA", im.size, (6, 8, 18, 0)); z.putalpha(a); Image.alpha_composite(z, im).save(y)
 for i, (y, b, e, u) in enumerate(A): g += ["-i", y]; f.append(f"[v{i}][{i + 1}:v]overlay=0:{u}:enable='between(t,{b:.3f},{e:.3f})'[v{i + 1}]")
 subprocess.run(["ffmpeg", "-y", "-v", "error", *g, "-i", w, "-filter_complex", ";".join(f), "-map", f"[v{len(A)}]", "-map", f"{len(A) + 1}:a", "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{sure:.3f}", "-movflags", "+faststart", c], check=True)
 print(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_name,width,height,duration", "-of", "csv=p=0", c], capture_output=True, text=True).stdout)
