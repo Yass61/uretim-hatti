@@ -201,6 +201,12 @@
   {
    "ad": "yuk",
    "video": "../../video/omer-video/v04.mp4",
+   "kirp": [
+    0.07,
+    0.13,
+    0.94,
+    1
+   ],
    "sure": 5,
    "bas": 0.25,
    "son": 0.55,
@@ -276,12 +282,12 @@
   {
    "ad": "gidiyorsunuz",
    "video": "../../video/omer-video/v05.mp4",
-   "vbas": 1.8,
+   "vbas": 1.6,
    "kirp": [
-    0.18,
-    0.05,
-    0.88,
-    0.75
+    0.44,
+    0.0,
+    1,
+    0.56
    ],
    "sure": 2,
    "bas": 0.35,
