@@ -40,3 +40,6 @@ Dersler: başlangıç karesindeki kusur (kütle gölge) klibe taşınır, önce 
 
 **25.12.2026 22:55 · 1. bölüm üretimi (Yasin onayladı, tavan 4 $):** Gemini ön ödemeli bakiyesi bitti (402); hiçbir yeni kare çizilmedi, harcama yok. Hazır olanlar: `anime/kapi-1-film.json` (23 söz, 26 çekim), `omer-kare.json` g01-g13, `omer-video.json` v01-v13, `klip/` (anime-kare dalı).
 Bakiye gelince sıra: "Anime kareleri" (omer-kare, g01-g11 g13) → gözle denetle → "Anime kareleri video modeliyle" (v01 v03 v04 v05 v07 v08 v12 v13) → kare kare denetle → "Anime filmi" (kapi-1, gonder=false) → denetle → gonder=true.
+
+**25.12.2026 23:45 · 1. bölüm bitti, Telegram'a gitti (yayın kararı Yasin'de).** 119 sn, 26 çekim, ≈3,2 $ (18 kare, 31 sn klip, ses). Tarif `anime/kapi-1-film.json`; tekrar üretim ücretsiz (sesler `ses/kapi-1` belleğinde), ~8 dk.
+Dersler: ibareler (s.a.v./r.a.) süreyi ~8 sn uzatır, metin 75-80 sn tahmin edilirken 119 çıktı → sonraki metin ~140 sözcük. «Başı kadraj dışında» istemi BAŞSIZ kişi çizdirir: yerine ayak/etek, el, sırt ya da ışık. Yan kişiler başka renk giyer (lacivert pelerin + beyaz sarık yalnız Hz. Ömer (r.a.)). Diz çökmüş kişi + ayakta kişi kadrajı kullanılmaz. Altyazı `bol` alanıyla elle bölünür; ibare addan ayrılmaz.
