@@ -156,5 +156,25 @@
  {
   "ad": "g13",
   "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no visible faces. Night: the same tall man in the dark cloak and white turban, sword at his hip, seen from directly behind, stands close in front of an old closed wooden plank door in a mudbrick wall; bright golden light leaks through the cracks of the door and under it, falling on the ground around his feet."
+ },
+ {
+  "ad": "h03",
+  "duzen": "g03",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change: the man in the dark blue cloak and white turban now wears a plain light brown robe and a beige head cloth, so that nobody in the group wears dark blue."
+ },
+ {
+  "ad": "h05",
+  "duzen": "g05",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the standing man: he now faces toward the viewer and toward the kneeling woman, we see the front of his dark blue-grey cloak and robe with a leather belt, arms hanging heavy at his sides; the camera cuts him at the shoulders, his neck and head are completely outside the top edge of the picture. No sword. The white sun glares beside his shoulder."
+ },
+ {
+  "ad": "h09",
+  "duzen": "g09",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the seated man: he wears a plain ochre-brown robe and a simple beige head cloth, he is thinner and smaller; no dark blue cloak, no white turban."
+ },
+ {
+  "ad": "h13",
+  "duzen": "g13",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change: remove the big black block-shaped shadow in the lower foreground and paint the dusty stone ground there; give the man one soft natural long shadow connected to both feet, falling toward the viewer. Both feet firmly on the ground."
  }
 ]
