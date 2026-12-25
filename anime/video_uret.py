@@ -15,7 +15,9 @@ for g in L:
             "input": [{"type": "image", "data": uri.split(",", 1)[1], "mime_type": "image/jpeg"}, {"type": "text", "text": "<FIRST_FRAME> " + g["istem"] + " Single continuous shot. No dialogue, no music."}],
             "generation_config": {"video_config": {"task": "image_to_video"}}, "response_format": {"type": "video", "aspect_ratio": g.get("oran", "9:16"), "resolution": "720p", "duration": f"{s}s"}})
         j = r.json() if r.ok else {}; vd = [c for a in j.get("steps", []) if a.get("type") == "model_output" for c in a.get("content", []) if c.get("type") == "video" and c.get("data")]
-        if not vd: print(g["ad"], r.status_code, r.text[:500]); hata = 1; continue
+        if not vd: print(g["ad"], r.status_code, r.text[:500]); hata = 1
+        if not vd and r.status_code == 402: sys.exit("Gemini bakiyesi bitti")
+        if not vd: continue
         open(f"{C}/{g['ad']}.mp4", "wb").write(base64.b64decode(vd[0]["data"])); print(g["ad"], m, "tamam", round(time.time() - t), "sn"); continue
     v = {"start_image_url": uri, "prompt": g["istem"]}
     v.update({"duration": s, "resolution": g.get("cozunurluk", "720p"), "aspect_ratio": g.get("oran", "9:16"), "audio": False, "enable_prompt_expansion": False} if m == "wan" else {"duration": str(s), "generate_audio": False, "cfg_scale": .5})

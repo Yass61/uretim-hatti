@@ -37,3 +37,6 @@ Bkz. sohbet 25.12.2026; onaydan sonra buraya işlenir.
 ## Hareket, güncel: Gemini Omni (`anime/video_uret.py`, "Anime kareleri video modeliyle")
 `gemini-omni-1.2-flash`, 720p, 0,07 $/sn, çizimlerle aynı hesap (fal anahtarı bu depoda geçersiz, 401). Klip 5 sn'de ~20 sn'de gelir. İyi kareler: w2 (ayak), w4 (yürüyüş), w5 (karşılaşma).
 Dersler: başlangıç karesindeki kusur (kütle gölge) klibe taşınır, önce kare düzeltilir. «Başını çevir» denirse yüz açılır: Hz. Ömer (r.a.) klibinde baş dönüşü istenmez, «yüz hiç görünmez, başını çevirmez» yazılır. Her klip kare kare denetlenmeden gönderilmez.
+
+**25.12.2026 22:55 · 1. bölüm üretimi (Yasin onayladı, tavan 4 $):** Gemini ön ödemeli bakiyesi bitti (402); hiçbir yeni kare çizilmedi, harcama yok. Hazır olanlar: `anime/kapi-1-film.json` (23 söz, 26 çekim), `omer-kare.json` g01-g13, `omer-video.json` v01-v13, `klip/` (anime-kare dalı).
+Bakiye gelince sıra: "Anime kareleri" (omer-kare, g01-g11 g13) → gözle denetle → "Anime kareleri video modeliyle" (v01 v03 v04 v05 v07 v08 v12 v13) → kare kare denetle → "Anime filmi" (kapi-1, gonder=false) → denetle → gonder=true.
