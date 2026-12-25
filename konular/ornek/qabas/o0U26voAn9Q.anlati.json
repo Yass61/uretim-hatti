@@ -1,0 +1,213 @@
+{
+ "ozet": "Hz. Ömer'in Peygamberimizin tavsiyesi üzerine Yemenli Veysel Karani'yi arayıp bulmasını ve onun duasını almasını konu edinen video, ihlas ve anne hakkını anlatır. Hikaye, günümüz insanının şöhret tutkusu ile Veysel Karani'nin tevazu ve gizlilik tercihi arasındaki tezadı işleyerek son bulur.",
+ "sure_sn": 1042,
+ "kanca": {
+  "ilk_kare": "Gece vakti dağ yamacında ellerini açmış dua eden Veysel Karani silüeti.",
+  "ilk_10sn": "Dağda dua eden adam gösterilirken dış ses duası kabul olan ve Hz. Ömer'in aradığı bu adamın kim olduğunu sorar.",
+  "soru": "Peygamberin övdüğü ve koca İslam halifesi Hz. Ömer'in ısrarla aradığı bu gizemli adam kimdir?",
+  "soru_kac_sn": 2,
+  "cevap_kac_sn": 46
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 48,
+   "islev": "kanca",
+   "ne_olur": "Gizemli şahsiyet tanıtılır, merak unsurları sıralanır ve başlık girer.",
+   "duygu": "Merak ve huşu"
+  },
+  {
+   "bas": 49,
+   "bit": 238,
+   "islev": "kuruluş",
+   "ne_olur": "Veysel Karani'nin Yemen'deki yoksul hayatı, deri hastalığı ve annesine fedakarca bakışı anlatılır.",
+   "duygu": "Şefkat ve hüzün"
+  },
+  {
+   "bas": 239,
+   "bit": 418,
+   "islev": "kuruluş",
+   "ne_olur": "Medine dönemi, Hz. Peygamber ve Hz. Ömer'in adaleti ile heybeti tanıtılır.",
+   "duygu": "Hürmet ve ciddiyet"
+  },
+  {
+   "bas": 419,
+   "bit": 620,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Hz. Peygamber ashabına Veysel Karani'nin vasıflarını bildirir ve Hz. Ömer'e ondan af dilemesini söyler.",
+   "duygu": "Beklenti ve hayranlık"
+  },
+  {
+   "bas": 621,
+   "bit": 828,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Hz. Ömer halife olur; her Yemen kafilesinde bizzat Veysel Karani'yi arar fakat bulamaz.",
+   "duygu": "Sabır ve arayış"
+  },
+  {
+   "bas": 829,
+   "bit": 1045,
+   "islev": "doruk",
+   "ne_olur": "Hz. Ömer sonunda Veysel'i bulur, işaretleri teyit eder ve ondan istiğfar duası alır.",
+   "duygu": "Duygusal rahatlama ve tevazu"
+  },
+  {
+   "bas": 1046,
+   "bit": 1447,
+   "islev": "dönüm",
+   "ne_olur": "Veysel Kûfe'ye gider; hacdan dönen bir Kûfeliye sırrı açılınca tanınmaktan kaçıp kaybolur.",
+   "duygu": "Hüzün ve hayret"
+  },
+  {
+   "bas": 1448,
+   "bit": 1655,
+   "islev": "ders",
+   "ne_olur": "Modern zamanlardaki sosyal medya şöhreti ile Veysel'in gizli ameli ve anneye itaati karşılaştırılır.",
+   "duygu": "Sorgulama ve ibret"
+  }
+ ],
+ "merak_zinciri": [
+  "Hz. Ömer'in aradığı kişi kim? (0 sn - 46 sn)",
+  "Hastalığı nasıl geçti ve dirhem büyüklüğündeki leke neden kaldı? (115 sn - 142 sn)",
+  "Peygamberi görmeden nasıl bu dereceye ulaştı? (325 sn - 530 sn)",
+  "Hz. Ömer gelen onca kafile arasında Veysel'i bulabilecek mi? (720 sn - 855 sn)",
+  "Kûfeliler kim olduğunu öğrenince Veysel ne yapacak? (1415 sn - 1445 sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 85,
+  "diyalog_payi_yuzde": 10,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 2,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta, net ve anlaşılır cümleler.",
+  "zaman_kipi": "Geçmiş zaman (hikaye kipi) ve şimdiki zaman.",
+  "dil_ozellikleri": [
+   "00:01 - Retorik soru ile açılış",
+   "02:18 - Kur'an ayeti iktibası",
+   "08:12 - Vasıfların tane tane sayılması",
+   "14:50 - Geçmiş ile günümüz arasında tezat kurulumu"
+  ],
+  "didaktik_mi": "Ders 14:48 sonrasında açıkça sosyal medya, ihlas ve anneye hürmet kıyaslamasıyla doğrudan verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Ağırbaşlı, hikaye anlatıcı, sakin ve etkileyici tonda.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Hüzünlü ve epik yaylılar/ney",
+    "islev": "Tarihsel atmosfer ve merak hissi sağlama"
+   },
+   {
+    "sn": 830,
+    "tur": "Duygusal yaylılar ve vokal dokuları",
+    "islev": "Kavuşma anının manevi ağırlığını yükseltme"
+   },
+   {
+    "sn": 1450,
+    "tur": "Modern ve tempolu dramatik ton",
+    "islev": "Günümüz eleştirisine geçişte zihinsel uyanış yaratma"
+   }
+  ],
+  "sessizlik_anlari": [
+   "08:52 - Veysel Karani'nin evet dediği an öncesi kısa duraklama",
+   "10:30 - Duanın yükseldiği anlardaki mikser düşüşü"
+  ],
+  "efektler": [
+   "Su sıçraması ve ayak sesi (00:17)",
+   "İp bağlama sürtünme sesi (00:26)",
+   "Kandil alevi hışırtısı (01:23)",
+   "Su akma sesi (02:29)",
+   "Rüzgar ve çöl uğultusu (04:15)",
+   "Yağmur damlaları (07:50)",
+   "Kumda yürüyüş adımları (08:34)",
+   "Telefon dokunma ve bildirim hissi (16:22)"
+  ],
+  "kuran_tilaveti": "02:17'de İsra Suresi 24. ayeti ve 16:42'de Hucurat Suresi 13. ayeti tecvitli olarak okunur."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Japon anime estetiğinde 2D dijital illüstrasyon ve arka plan sanatı.",
+  "renk_paleti": "Çöl ve Yemen sahnelerinde sıcak toprak, kum ve sarı tonlar; modern kısımda nötr gri ve mavi tonlar.",
+  "isik": "Doğal güneş ışığı, altın saat ışıması ve gece sahnelerinde kandil aydınlatması.",
+  "arka_plan_ayrintisi": "Teraslı tarım arazileri, taş yapılar, kerpiç evler ve modern şehir sokakları detaylı çizilmiştir.",
+  "karakter_tasarimi": "Arap yarımadası geleneksel giysileri, sarıklar, örtüler; modern sahnede gündelik kıyafetler.",
+  "karakter_tutarliligi": "Veysel Karani'nin gözleri ve yüz örtüsü ile Hz. Ömer'in silüeti video boyunca tutarlıdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber ve Hz. Ömer'in yüzleri parlak beyaz nur ile örtülü, silüet olarak gösterilir.",
+  "yazi_kullanimi": "00:48'de İngilizce bölüm başlığı, Kur'an ayetlerinde Arapça hat ve son jenerikte logo kullanımı."
+ },
+ "teknik": {
+  "hareket_turu": "Yüzde 60 durağan katman kaydırma/kamera hareketi, yüzde 40 sınırlı 2D karakter animasyonu.",
+  "yapay_zeka_izleri": [
+   "15:05 - Kübik nesnelerin parçalanışında stil uyumsuzluğu",
+   "16:45 - Güvercinlerin ve arka plan dokusunun yer yer tutarsız katmanlaşması"
+  ],
+  "dudak_senkronu": "Sadece belirli diyalog karelerinde sınırlı 2-3 karelik ağız açıp kapama mevcuttur.",
+  "ortalama_klip_sn": 4.2,
+  "yontem_tahmini": "Dijital çizim yazılımlarında 2D illüstrasyon katmanları hazırlanıp After Effects benzeri kurgu araçlarıyla parallax ve sınırlı animasyon verilmiştir."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 46,
+   "ne": "Veysel'in ağlayan gözlerinin yakın planı",
+   "neden_etkili": "Karakterin iç dünyasındaki hüznü ve samimiyeti doğrudan hissettirir."
+  },
+  {
+   "sn": 850,
+   "ne": "Hz. Ömer ile Veysel'in ilk karşılaşması",
+   "neden_etkili": "Yıllar süren sabırlı arayışın sade bir görsel dille noktalanması."
+  },
+  {
+   "sn": 1028,
+   "ne": "Veysel'in ellerini kaldırıp Hz. Ömer için dua etmesi",
+   "neden_etkili": "Halife ile yoksul zat arasındaki manevi hiyerarşiyi tersine çeviren güçlü an."
+  },
+  {
+   "sn": 1440,
+   "ne": "Veysel'in şöhretten kaçarak çölde tek başına yürümesi",
+   "neden_etkili": "İhlas temasını görsel bir yalnızlık metaforuyla somutlaştırır."
+  },
+  {
+   "sn": 1622,
+   "ne": "Modern gencin telefonu bırakıp annesine dönmesi",
+   "neden_etkili": "Tarihi kıssayı doğrudan izleyicinin vicdanına bağlar."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 30,
+   "ne": "Kasaba içindeki kaçış sahnesinde kare hızının düşüklüğü"
+  },
+  {
+   "sn": 720,
+   "ne": "Hz. Ömer'in koşuş hareket döngüsündeki mekanik tekrar"
+  },
+  {
+   "sn": 1055,
+   "ne": "Harita üzerindeki rota animasyonunun grafiksel sadeliği"
+  },
+  {
+   "sn": 1505,
+   "ne": "Altın ve cam küplerin parçalanma sahnesindeki soyutluk ve tema kopukluğu"
+  },
+  {
+   "sn": 1600,
+   "ne": "Merdivenlerden inen gencin animasyonundaki perspektif esnemesi"
+  }
+ ],
+ "kapanis": "Son 30 saniyede çölde yürüyen Veysel'in ayak izlerinin rüzgarla silinmesi gösterilir, ardından teşekkür ve kanal jeneriği girer.",
+ "izleten_3_neden": [
+  "Merak unsurunun son ana kadar diri tutulduğu dengeli senaryo kurgusu.",
+  "Peygamber ve sahabe sevgisini anime estetiğiyle birleştiren özgün anlatım dili.",
+  "Tarihi bir olayı çağımızın sosyal medya zaaflarıyla yüzleştiren etkili ahlaki mesaj."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Soruyu ilk 15 saniyede sorup cevabı geciktirerek merakı koru.",
+  "Kutsal şahsiyetleri doğrudan çizmek yerine nur/ışık efektiyle estetik sınırları koru.",
+  "Dramatik kırılma anlarında ortam ses efektlerini kısıp müziği öne çıkar.",
+  "Ayet ve hadis iktibaslarını hikayenin doğal akışına yedir.",
+  "Karakterin duygusunu göz odaklı yakın planlarla aktar.",
+  "Renk paletini coğrafya ve duygu değişimine göre bilinçli olarak farklılaştır.",
+  "Sınırlı bütçeli animasyonda tam hareket yerine etkili kamera kaydırmaları (pan/tilt) kullan.",
+  "Tarihsel anlatıyı izleyicinin güncel yaşam pratikleriyle temas ettir.",
+  "Diyalogları kısa ve öz tutarak dış sesin ağırlığını koru.",
+  "Sahne geçişlerinde metaforik objeler (su damlası, kandil, ayak izi) kullan."
+ ]
+}

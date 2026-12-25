@@ -1,0 +1,185 @@
+{
+ "ozet": "Hz. Peygamber tarafından cennetlik olduğu müjdelenen bir sahabinin sırrını çözmek isteyen genç, üç gece onun evinde kalarak ibadetlerini gözlemler. Sıra dışı bir amel bulamayınca gerçeği sorar ve asıl faziletin kalpte kimseye karşı kin veya haset beslememek olduğunu öğrenir.",
+ "sure_sn": 234,
+ "kanca": {
+  "ilk_kare": "Karanlık bir odada kandil ışığı altında oturan uyanık genç ve uyuyan yaşlı adam.",
+  "ilk_10sn": "Genç adam uyuyan yaşlıyı gözetlerken dış ses, bu kişinin cennet ehlinden sayılma sebebini sorgular.",
+  "soru": "Sıradan görünen bu adamı cennetlik kılan gizli amel nedir?",
+  "soru_kac_sn": 15,
+  "cevap_kac_sn": 208
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 18,
+   "islev": "kanca",
+   "ne_olur": "Geceleri uyumayan gencin gözlem yaptığı an ve başlık kartı sunulur.",
+   "duygu": "Merak ve gizem"
+  },
+  {
+   "bas": 19,
+   "bit": 60,
+   "islev": "kurulus",
+   "ne_olur": "Mescitte peygamber müjdesi tekrarlanır, adam üç gün üst üste içeri girer.",
+   "duygu": "Huşu ve beklenti"
+  },
+  {
+   "bas": 61,
+   "bit": 137,
+   "islev": "yukselen_gerilim",
+   "ne_olur": "Genç bahane bularak adamın evine misafir olur, geceleri fazladan bir ibadet arar ama bulamaz.",
+   "duygu": "Şaşkınlık ve merak"
+  },
+  {
+   "bas": 138,
+   "bit": 204,
+   "islev": "donum",
+   "ne_olur": "Genç ayrılmadan önce gerçeği itiraf eder; adam kalbinde kin ve haset tutmadığını açıklar.",
+   "duygu": "Aydınlanma"
+  },
+  {
+   "bas": 205,
+   "bit": 234,
+   "islev": "ders",
+   "ne_olur": "Modern çağdaki insanın gece telefonla haset üretmesi ile sahabinin kalp temizliği karşılaştırılır.",
+   "duygu": "İçsel muhasebe ve sükunet"
+  }
+ ],
+ "merak_zinciri": [
+  "Adamı cennetlik yapan amel nedir? (00:15 - 03:28)",
+  "Üç gün üst üste gelen kişi aynı kişi mi olacak? (00:28 - 00:54)",
+  "Evdeki gecelerde gizli bir ibadet çıkacak mı? (01:19 - 01:36)",
+  "Ayrılırken adam gence ne açıklayacak? (02:04 - 02:16)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 60,
+  "diyalog_payi_yuzde": 25,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 15,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta veciz cümleler",
+  "zaman_kipi": "Geçmiş zaman ve şimdiki zaman",
+  "dil_ozellikleri": [
+   "Üçleme anlatımı (3 gün, 3 gece)",
+   "Zıtlık karşılaştırması (gece ibadeti vs temiz kalp)",
+   "Geçmiş sahabe hayatı ile modern insan tezatı (03:07)"
+  ],
+  "didaktik_mi": "Ders 03:07'den itibaren doğrudan modern hayat, akıllı telefon ve kalp haseti üzerinden verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Sakin, bilge ve etkileyici",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Loş ambiyans ve ney benzeri tınılar",
+    "islev": "Gizem ve derinlik katma"
+   },
+   {
+    "sn": 140,
+    "tur": "Duygusal yaylılar ve etnik ezgiler",
+    "islev": "Açıklama anının ağırlığını artırma"
+   }
+  ],
+  "sessizlik_anlari": [
+   "01:13 - 01:15",
+   "02:00 - 02:03"
+  ],
+  "efektler": [
+   "00:16 kandil çıtırtısı",
+   "00:36 sakaldan damlayan su sesi",
+   "00:38 çıplak ayak adımları",
+   "01:03 koşma adım sesleri",
+   "01:32 su dökülme sesi",
+   "01:43 kase tutuş sürtünmesi",
+   "02:24 fidan sulama şırıltısı",
+   "03:16 telefonun masaya bırakılış sesi"
+  ],
+  "kuran_tilaveti": "02:40 ve 03:35 anlarında Haşr ve Hicr surelerinden ilgili ayetler makamla tilavet edilmektedir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Modern 2D anime/webtoon tarzı dijital illüstrasyon",
+  "renk_paleti": "Gece sahnelerinde koyu lacivert ve sıcak sarı; gündüzleri çöl sarısı ve toprak tonları",
+  "isik": "Kandil ışığı ve pencerelerden vuran sert güneş ışığı kontrastı",
+  "arka_plan_ayrintisi": "Kerpiç evler, hurma ağaçları ve sade iç mekanlar",
+  "karakter_tasarimi": "Arap coğrafyasına uygun geleneksel kıyafetler, sarık ve cübbeler",
+  "karakter_tutarliligi": "Karakter modelleri sahne boyunca tutarlı korunmuştur",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber doğrudan çizilmemiş, nur şeklinde bir ışık hüzmesiyle temsil edilmiştir (00:20, 00:48)",
+  "yazi_kullanimi": "Girişte İngilizce bölüm başlığı, sağ üstte kanal amblemi ve sonda web sitesi linki"
+ },
+ "teknik": {
+  "hareket_turu": "Sınırlı animasyon ve durağan resim üzerine 2.5D kamera kaydırmaları ağırlıklı (yaklaşık %70 sınırlı/statik, %30 tam hareket)",
+  "yapay_zeka_izleri": [
+   "02:33 el parmaklarının netlik geçişi",
+   "03:39 el sıkışma sahnesindeki anatomik sertlik"
+  ],
+  "dudak_senkronu": "İngilizce dublaja göre kısmi eşleşmeli basit ağız döngüleri",
+  "ortalama_klip_sn": 4,
+  "yontem_tahmini": "Yapay zeka destekli arka plan/karakter tasarımları üzerine katmanlı 2D dijital kompozitleme"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 1,
+   "ne": "Kandil altında bekleyen uykusuz genç sahnesi",
+   "neden_etkili": "Kuvvetli kanca ve merak uyandırıcı atmosfer."
+  },
+  {
+   "sn": 28,
+   "ne": "Mescitteki nur hüzmesi ve sahabenin gelişi",
+   "neden_etkili": "Peygamberi hürmetle temsil eden minimalist ışık kullanımı."
+  },
+  {
+   "sn": 36,
+   "ne": "Islak sakaldan su damlarken yürüyüş",
+   "neden_etkili": "Abdestin tazeliğini aktaran başarılı görsel ve işitsel detay."
+  },
+  {
+   "sn": 208,
+   "ne": "Evin kapısında kalbinde kin olmadığını söylediği an",
+   "neden_etkili": "Öykünün can alıcı mesajının duyguyla buluştuğu doruk noktası."
+  },
+  {
+   "sn": 310,
+   "ne": "Modern odada elinde telefonla yatan adam tezatı",
+   "neden_etkili": "Tarihi kıssayı doğrudan izleyicinin vicdanına bağlayan güçlü geçiş."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 104,
+   "ne": "Sokakta koşan gencin animasyon çevrimindeki mekanik adım döngüsü."
+  },
+  {
+   "sn": 111,
+   "ne": "İngilizce konuşma ile Arapça ortam arasındaki doku uyuşmazlığı."
+  },
+  {
+   "sn": 136,
+   "ne": "Hurma tabağı ikram edilirken ellerin durağan ve yapay kalması."
+  },
+  {
+   "sn": 224,
+   "ne": "Ağacın dibine dökülen suyun fiziksel akışının zayıf canlandırılması."
+  },
+  {
+   "sn": 339,
+   "ne": "Tokalaşma planında ellerin birleşimindeki anatomik katılık."
+  }
+ ],
+ "kapanis": "Modern insanın telefon ekranından başkalarının hayatına bakıp haset üretmesi eleştirilir, kalbi temiz tutarak uyumanın önemi vurgulanır ve cennet ehlini öven ayetle son bulur.",
+ "izleten_3_neden": [
+  "Merak unsurunu baştan sona diri tutan soru-cevap kurgusu",
+  "Peygamberi doğrudan çizmeden ışıkla hissettiren saygılı görsel dil",
+  "Klasik menkıbeyi günümüz sosyal medya ve haset problemine bağlayan çarpıcı ahlaki ders"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Hikayeyi en baştan çözülmesi gereken net bir soruyla açın.",
+  "Kutsal şahsiyetleri doğrudan çizmek yerine ışık ve simgelerle temsil edin.",
+  "Ayrıntı efektlerini (su damlası, adım) atmosfer kurmak için öne çıkarın.",
+  "Geçmiş zaman sahneleri ile ders kısmındaki modern zamanı renk paletiyle ayırın.",
+  "Diyalogları kısa ve öz tutup anlatıcı sesini bilge bir tonda konumlandırın.",
+  "Önemli hakikat açıklandığında müziği yükseltip sahneyi durağanlaştırın.",
+  "Karakter mimiklerinde tebessüm ve şaşkınlık gibi temel duyguları net çizin.",
+  "Kıssayı doğrudan günümüz insanının gündelik zaaflarıyla yüzleştirin.",
+  "Ayet ve dini referansları anlatının doğal doruk noktalarına yerleştirin.",
+  "Görsel hareketi sınırlı tutsanız dahi kamera açılarını dinamik ölçekleyin."
+ ]
+}

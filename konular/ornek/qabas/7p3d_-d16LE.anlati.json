@@ -1,0 +1,215 @@
+{
+ "ozet": "İslam'ın ilk müezzini Bilal-i Habeşi'nin kölelik ve ağır işkenceler altındaki sarsılmaz tevhid mücadelesi, Mekke'nin fethinde Kabe'nin üzerine çıkarak ezan okumasına kadar uzanan tarihi zaferiyle anlatılmaktadır. Video, tarihi anlatıyı modern çağda toplum baskısı ve yalnızlık altında ezilen genç bir Müslümanın içsel direnişiyle bağlayarak evrensel bir iman dersine dönüştürür.",
+ "sure_sn": 1066,
+ "kanca": {
+  "ilk_kare": "Kızgın kumlar üzerinde yürüyen ayakların ve Mekke'nin yakıcı güneşinin yakın planı.",
+  "ilk_10sn": "Kızgın kumlar üzerinde zincirlenmiş Bilal'in göğsüne devasa bir kaya konulmakta ve işkenceye rağmen tek bir söz söylediği anlatılmaktadır.",
+  "soru": "Üzerine devasa kaya konulan ve ölümün eşiğine gelen bu köle, efendisine boyun eğecek mi ve kaderi nasıl değişecek?",
+  "soru_kac_sn": 15,
+  "cevap_kac_sn": 45
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 62,
+   "islev": "kanca",
+   "ne_olur": "Bilal'in göğsündeki kaya işkencesi ve 'Ahad, Ahad' haykırışıyla gelecekte Kabe'nin üstüne çıkacağının tezatı verilir, başlık logosu girer.",
+   "duygu": "Gerilim ve merak"
+  },
+  {
+   "bas": 63,
+   "bit": 250,
+   "islev": "kuruluş",
+   "ne_olur": "Cahiliye Mekkesi, putperestlik, Bilal'in kölelik günleri ve İslam'ın tebliğini duyup ilk Müslümanlar arasına katılması aktarılır.",
+   "duygu": "Hüzün ve umut"
+  },
+  {
+   "bas": 251,
+   "bit": 609,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Müşriklerin savunmasız Müslümanlara ve özellikle Bilal'e uyguladığı ağır kaya işkencesi, Bilal'in tavizsiz direnişi ve Kuran ayetleri eşliğinde anlatılır.",
+   "duygu": "Acı, dehşet ve azim"
+  },
+  {
+   "bas": 610,
+   "bit": 798,
+   "islev": "dönüm",
+   "ne_olur": "Hz. Ebubekir'in Bilal'i satın alarak azat etmesi, Medine'ye hicret ve rüyada gösterilen ezanla Bilal'in İslam'ın ilk müezzini seçilmesi.",
+   "duygu": "Ferahlık, onur ve sevinç"
+  },
+  {
+   "bas": 799,
+   "bit": 1337,
+   "islev": "doruk",
+   "ne_olur": "Bedir Savaşı'nda zalim Ümeyye'nin son bulması ve Mekke'nin fethinde Bilal'in putların yıkıldığı Kabe'nin üstünde ezan okuması.",
+   "duygu": "Zafer ve huşu"
+  },
+  {
+   "bas": 1338,
+   "bit": 1617,
+   "islev": "sonuç",
+   "ne_olur": "Hz. Peygamber'in vefatı sonrası Bilal'in Medine'den ayrılışı, Şam'a gidişi ve son nefesinde sevdiğine kavuşma sevinci.",
+   "duygu": "Duygusal hüzün ve teslimiyet"
+  },
+  {
+   "bas": 1618,
+   "bit": 1746,
+   "islev": "ders",
+   "ne_olur": "Modern lise koridorunda akran zorbalığı ve toplum baskısını 'sırtındaki kayalar' olarak hisseden gencin ezanla kendini bulması ve safa katılması.",
+   "duygu": "İlham ve kararlılık"
+  }
+ ],
+ "merak_zinciri": [
+  "Bilal göğsündeki kayaya ve işkencelere ne kadar dayanabilecek? (45. sn'de 'Ahad' diyerek boyun eğmeyeceği anlaşılır)",
+  "Bilal bu zalim efendinin elinden nasıl kurtulacak? (420. sn'de Hz. Ebubekir'in gelip onu satın almasıyla çözülür)",
+  "Müslümanlar serbestçe ibadet edebilecek ve namaza nasıl çağrılacak? (515. sn'de Abdullah b. Zeyd'in rüyası ve Bilal'in ezan okumasıyla çözülür)",
+  "Zalim Ümeyye'nin akıbeti ne olacak? (755. sn'de Bedir Savaşı'nda öldürülmesiyle çözülür)",
+  "Bilal'in çektiği acıların tarihteki en büyük karşılığı ne olacak? (810. sn'de Kabe'nin üstünde ezan okumasıyla doruğa ulaşır)",
+  "Bu tarihi kıssa günümüz insanı ve gençleri için ne anlama geliyor? (980. sn'de modern dünyadaki psikolojik baskı ve ezan çağrısıyla bağ kurulur)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 65,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 20,
+  "konusan_ses_sayisi": 5,
+  "cumle_uzunlugu": "Kısa, ritmik, belgesel-drama tarzında edebi ve etkileyici cümleler",
+  "zaman_kipi": "Geçmiş zaman (-di'li geçmiş) ve hikaye geniş zamanı",
+  "dil_ozellikleri": [
+   "Tekrarlar ('Ahad, Ahad' vurgusu)",
+   "Zıtlıklar (kumda ezilen köle ile Kabe'nin üstündeki müezzin tezatı)",
+   "Kısa ve vurucu nitelemeler ('tarihin ilk şehidesi', 'küfrün başı')",
+   "Dramatik beklemeler ve nefes alışverişleri"
+  ],
+  "didaktik_mi": "Ders doğrudan son bölümde (16:18-17:37) modern bir gencin sırtına sembolik taşların yüklenmesi ve cemaatle namaza durması üzerinden metaforik olarak verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Epik, vakur, hüzünlü ve derinlikli bir belgesel-tiyatro seslendirmesi",
+  "muzik": [
+   {
+    "sn": 2,
+    "tur": "Yaylılar ve perküsyon eşliğinde dramatik çöl tınıları",
+    "islev": "İşkencenin ağırlığını ve atmosferin yakıcılığını hissettirmek"
+   },
+   {
+    "sn": 330,
+    "tur": "Kuran-ı Kerim tilaveti makamı eşliğinde hüzünlü yaylılar",
+    "islev": "İşkence altındaki müminlerin manevi sabrını pekiştirmek"
+   },
+   {
+    "sn": 548,
+    "tur": "Ezan sesi ve yükselen orkestral ney/yaylı melodisi",
+    "islev": "Manevi kurtuluş ve İslam'ın izzetini temsil etmek"
+   },
+   {
+    "sn": 670,
+    "tur": "Hızlı tempolu savaş davulları ve epik koro vokalleri",
+    "islev": "Bedir Savaşı'nın gerilimini ve adalet anını yansıtmak"
+   },
+   {
+    "sn": 980,
+    "tur": "Modern piyano ve ambient yaylı tınıları",
+    "islev": "Tarihten günümüz gençliğinin iç dünyasına geçişi sağlamak"
+   }
+  ],
+  "sessizlik_anlari": [
+   "00:44 (Bilal'in parmağını kaldırıp 'Ahad' fısıldadığı an)",
+   "07:05 (Kayayı kaldıran kollar ve Bilal'in nefes sesi)",
+   "16:16 (Vefat anındaki sessizlik ve modern okula geçiş öncesi siyah ekran)"
+  ],
+  "efektler": [
+   "Kızgın kum üzerinde sürüklenen ayak sesleri (00:03)",
+   "Kızgın demir ve tenin cızırtılı yanma sesi (00:07)",
+   "Ağır kayanın kumlara gömülüş gümbürtüsü (00:12)",
+   "Kupanın yere düşüp dökülme sesi (10:55)",
+   "Kılıçların kalkanlara çarpma metalik tınlaması (11:23)",
+   "Putların kırılıp yere çarpma yankısı (13:07)",
+   "Ahşap merdiven gıcırtısı (13:22)",
+   "Sırtına düşen taşların blok sesleri (16:27)"
+  ],
+  "kuran_tilaveti": "Var; Ankebut Suresi 2-3 (05:29) ve Leyl Suresi 17-21 (07:33) tilavetle Arapça seslendirilmiştir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Japon anime estetiğinde, temiz çizgiler ve yüksek detaylı 2D elle çizilmiş dijital animasyon",
+  "renk_paleti": "Çöl sarısı, kavurucu beyaz-gri tonlar, akşam kızıllığı ve Kabe'nin siyah örtüsüyle koyu lacivert gökyüzü",
+  "isik": "Çöl sahnelerinde tepeden vuran kör edici sert güneş; Medine ve iç mekanlarda huzurlu altın saat ve fener ışıkları",
+  "arka_plan_ayrintisi": "Mekke'nin taş-kerpiç evleri, hurma bahçeleri, çöl vadileri ve modern okul/şehir detayları oldukça yüksek",
+  "karakter_tasarimi": "Klasik tarihi Arap ve Habeşli fiziksel özellikleri, kumaş kıvrımları ve yüz anatomisi detaylı işlenmiş",
+  "karakter_tutarliligi": "Bilal'in gençliği, işkence dönemi, Medine yılları ve yaşlılığı arasındaki yüz hatları son derece tutarlı",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber ve Hz. Ebubekir yüz hatları gösterilmeksizin parlak beyaz nur/ışık hareleriyle veya arkadan/silüet şeklinde tasvir edilmiştir.",
+  "yazi_kullanimi": "Bölüm aralarında el yazması harita grafikleri, tarihi tarihler (622 CE, 624 CE) ve İngilizce başlık kartları kullanılmıştır."
+ },
+ "teknik": {
+  "hareket_turu": "Karışık; %70 tam kare kare 2D karakter animasyonu, %30 sinematik pan/zoom ve paraks katman kaydırmaları",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Arapça dublaja uyumlu olarak modellenmiş kaliteli ağız senkronu",
+  "ortalama_klip_sn": 3.8,
+  "yontem_tahmini": "Profesyonel dijital 2D animasyon yazılımları (Toon Boom Harmony / Clip Studio / After Effects) ile geleneksel anime stüdyosu boru hattında üretilmiştir."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 28,
+   "ne": "Bilal'in zincirli elinin parmağını tekbir için kaldırarak tevhidi ikrar etmesi",
+   "neden_etkili": "Fiziksel acının zirvesinde bile imanın tek bir parmak hareketiyle sembolize edilmesi muazzam bir dramatik güç taşır."
+  },
+  {
+   "sn": 428,
+   "ne": "Kayanın Bilal'in göğsüne bırakıldığı an ve çevredeki insanların yüzlerini çevirmesi",
+   "neden_etkili": "Toplumsal duyarsızlık ile zulmün ağırlığını çarpıcı bir görsel kontrastla seyirciye hissettirir."
+  },
+  {
+   "sn": 709,
+   "ne": "Hz. Ebubekir'in elini uzatarak Bilal'i ayağa kaldırması ve zincirlerin boşta kalması",
+   "neden_etkili": "Esaretten özgürlüğe geçişin ve İslam kardeşliğinin en saf görsel metaforudur."
+  },
+  {
+   "sn": 810,
+   "ne": "Bilal'in Kabe'nin çatısında ezan okurken gözünden yaş süzülmesi",
+   "neden_etkili": "Geçmişte sürüklendiği vadiye tepeden bakarak tevhidin nihai zaferini ilan ettiği zirve anıdır."
+  },
+  {
+   "sn": 1022,
+   "ne": "Modern gencin sırtındaki taşların yere dökülmesi ve ezan sesine doğru dönmesi",
+   "neden_etkili": "Tarihi anlatıyı doğrudan izleyicinin kendi hayatına ve psikolojik yüklerine bağlayan başarılı bir çağdaş uyarlama."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 110,
+   "ne": "Bazı kalabalık sahne figüranlarının tekrar eden ve sınırlı döngüsel yürüyüş hareketleri"
+  },
+  {
+   "sn": 680,
+   "ne": "Bedir Savaşı çatışma anlarında bazı silüet animasyonlarının kısa tutularak geçiştirilmesi"
+  },
+  {
+   "sn": 799,
+   "ne": "Harita infografiklerinin anime görsel diliyle üslup olarak tam örtüşmemesi"
+  },
+  {
+   "sn": 950,
+   "ne": "Modern bölüme geçişteki ton değişiminin ilk birkaç saniyede izleyicide yarattığı ani şaşkınlık"
+  },
+  {
+   "sn": 1055,
+   "ne": "Son sahnedeki cami cemaatinin durağan çizim hissinin hareketli sahnelere kıyasla daha belirgin olması"
+  }
+ ],
+ "kapanis": "Son 30 saniyede günümüz dünyasının farklı şehirlerinden ezan sesleri yükselir; modern genç cami girişinde ayakkabılarını çıkarıp safa girer ve Hucurat Suresi'nin 'şüphesiz Allah katında en üstün olanınız en takvalı olanınızdır' mealindeki ayetiyle video nihayete erer.",
+ "izleten_3_neden": [
+  "Evrensel düzeyde yüksek kaliteli Japon anime estetiğinde dini bir biyografinin ilk kez bu kadar akıcı işlenmesi.",
+  "Ağır işkence sahneleri ile nihai zafer arasındaki duygusal dalgalanmanın seyirciyi sürekli empati halinde tutması.",
+  "Tarihi bir kıssayı sadece geçmişte bırakmayıp modern gencin gündelik baskılarına ve manevi yalnızlığına köprü kurması."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Dini şahsiyetlerin yüzünü tasvir etmeden nur/silüet kullanarak saygılı ve estetik bir çözüm üretin.",
+  "Tarihi biyografileri mutlaka günümüz izleyicisinin içsel çatışmalarıyla eşleşen metaforlarla güncelleyin.",
+  "Ana karakterin direncini tek bir somut motifle (parmak kaldırma, 'Ahad' kelimesi) ikonlaştırın.",
+  "Büyük acı anlarını takip eden bölümlerde Kuran tilavetiyle duygu tonunu derinleştirin.",
+  "Mekan geçişlerinde harita ve infografik kullanarak tarihi coğrafyayı berraklaştırın.",
+  "Sessizlik ve nefes seslerini orkestral müzik kadar güçlü bir anlatım aracı olarak kullanın.",
+  "Işık tasarımında zıtlıklardan yararlanın; zulüm sahnelerinde kavurucu beyaz çöl güneşi, hidayette altın huzur ışığı verin.",
+  "Karakterin gelişim evrelerini (kölelik, özgürlük, müezzinlik, yaşlılık) kostüm ve bakış olgunluğuyla kademelendirin.",
+  "Diyalogları asgari düzeyde tutup görsel hareket ve mimiklerle anlatımı öne çıkarın.",
+  "Kapanışı sadece bir sonla değil, izleyiciyi harekete geçirecek ritüel bir çağrıyla (namaz safı) mühürleyin."
+ ]
+}

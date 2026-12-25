@@ -1,0 +1,214 @@
+{
+ "ozet": "Hz. Peygamber'in sadaka çağrısı üzerine Hz. Ömer, nihayet Hz. Ebu Bekir'i geride bırakma ümidiyle malının tam yarısını getirir. Ancak Hz. Ebu Bekir geride yalnızca Allah ve Resulü'nü bırakarak tüm malını bağışlayınca, aralarındaki rekabetin hasede değil gıptaya ve derin bir sevgiye dayalı olduğu anlaşılır.",
+ "sure_sn": 184,
+ "kanca": {
+  "ilk_kare": "Sırtında çuval taşıyan, yüzü nurla örtülü Hz. Ömer'in kerpiç duvar boyunca yürüyüşü.",
+  "ilk_10sn": "Hz. Ömer'in çok güçlü bir adam olduğu ancak her hayır yarışında onu daima geçen bir kişinin bulunduğu söylenirken, sokakta fakirlere yardım eden beyaz giyimli zat gösterilir.",
+  "soru": "Hz. Ömer bu defa o kişiyi geride bırakmayı başarabilecek mi?",
+  "soru_kac_sn": 20,
+  "cevap_kac_sn": 152
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 25,
+   "islev": "kanca",
+   "ne_olur": "Hz. Ömer'in gücü ve onu daima geçen gizemli yol arkadaşı tanıtılır, bölüm başlığı girer.",
+   "duygu": "Merak ve saygı"
+  },
+  {
+   "bas": 25,
+   "bit": 40,
+   "islev": "kuruluş",
+   "ne_olur": "Mescitte Peygamber Efendimiz sadaka çağrısı yapar, sahabeler imkânlarınca bağış getirir.",
+   "duygu": "Huşu ve teslimiyet"
+  },
+  {
+   "bas": 40,
+   "bit": 107,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Hz. Ömer evindeki parayı ikiye böler, devasa bir çuval dolusu malı sevinçle mescide taşır.",
+   "duygu": "Heyecan ve zafer beklentisi"
+  },
+  {
+   "bas": 107,
+   "bit": 130,
+   "islev": "dönüm",
+   "ne_olur": "Peygamber Ömer'e ailesine ne bıraktığını sorar; yarısını bıraktığını söyleyen Ömer arkasına bakar ve Ebu Bekir'in geldiğini görür.",
+   "duygu": "Gergin bekleyiş"
+  },
+  {
+   "bas": 130,
+   "bit": 159,
+   "islev": "doruk",
+   "ne_olur": "Hz. Ebu Bekir küçük bir kese getirir; 'Aileme Allah ve Resulünü bıraktım' diyerek tüm varlığını verdiğini açıklar.",
+   "duygu": "Hayranlık ve sarsıntı"
+  },
+  {
+   "bas": 159,
+   "bit": 218,
+   "islev": "sonuç",
+   "ne_olur": "Hz. Ömer onu hiçbir zaman geçemeyeceğini kabullenir; sahabi cemaati duygulanır.",
+   "duygu": "Tevazu ve kabulleniş"
+  },
+  {
+   "bas": 218,
+   "bit": 245,
+   "islev": "ders",
+   "ne_olur": "İki dost birbirine sarılır; aralarındaki yarışın kıskançlık değil cennet yarışı olduğu vurgulanır.",
+   "duygu": "Kardeşlik ve sevgi"
+  },
+  {
+   "bas": 245,
+   "bit": 304,
+   "islev": "kapanis",
+   "ne_olur": "İlgili ayet-i kerime tilaveti eşliğinde Medine genel planı ve uygulama tanıtım jeneriği gösterilir.",
+   "duygu": "Düşünsel derinlik ve dinginlik"
+  }
+ ],
+ "merak_zinciri": [
+  "00:05'te açılan 'Ömer'i daima geçen kimdir?' sorusu 00:46'da Ebu Bekir adının anılmasıyla netleşir.",
+  "00:46'da açılan 'Ömer malının yarısını vererek bu kez Ebu Bekir'i geçebilecek mi?' sorusu 01:52'de Ebu Bekir'in tüm malını verdiğini söylemesiyle 'hayır' olarak cevaplanır.",
+  "01:59'da açılan 'Ebu Bekir evinde gerçekten hiçbir şey bırakmadı mı?' sorusu siyah-beyaz boş sandık karesiyle (02:01) onaylanır.",
+  "02:10'da açılan 'Ömer bu mağlubiyete nasıl tepki verecek, haset edecek mi?' sorusu 02:25'te kardeşçe kucaklaşmayla çözülür."
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 65,
+  "diyalog_payi_yuzde": 20,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 15,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "Kısa, duru ve edebi Arapça anlatım cümleleri",
+  "dil_ozellikleri": [
+   "Karşıtlık: Ömer'in büyük çuvalı ile Ebu Bekir'in küçük kesesi arasındaki zıtlık (01:05 ve 01:39)",
+   "İç monolog/yemin: 'Vallahi onu hiçbir şeyde asla geçemem' ikrarı (02:11)",
+   "Hitap tekrarı: Peygamber'in her iki sahabeye de aynı kalıp soruyla yönelmesi (01:11 ve 01:46)"
+  ],
+  "didaktik_mi": "Ders doğrudan sözel vaaz yerine hikâyenin dramatik çatışmasıyla verildikten sonra, 02:33-02:45 arasında anlatıcı tarafından 'onlar dünya için değil cennet için yarışıyordu' denilerek pekiştiriliyor."
+ },
+ "ses": {
+  "anlatici_tonu": "Vakar sahibi, destansı, sıcak ve masalsı bir belgesel/kıssa anlatıcı tonu.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Ney ve yaylılar eşliğinde hüzünlü ve mistik Ortadoğu teması",
+    "islev": "Dönemin atmosferine ve manevi iklime sokma"
+   },
+   {
+    "sn": 40,
+    "tur": "Ritim ve vuruşların eklendiği tempolu ezgi",
+    "islev": "Hz. Ömer'in kararlılığını ve tatlı yarış telaşını hissettirme"
+   },
+   {
+    "sn": 130,
+    "tur": "Yavaşlayan, vuruculuğu artan duygusal yaylılar",
+    "islev": "Hz. Ebu Bekir'in fedakarlığının manevi ağırlığını vurgulama"
+   },
+   {
+    "sn": 245,
+    "tur": "Müziksiz, çıplak Kur'an tilaveti",
+    "islev": "Hikâyeyi ilahi referansla mühürleme ve huşu sağlama"
+   }
+  ],
+  "sessizlik_anlari": [
+   "01:43-01:46 Ebu Bekir'in keseyi bıraktığı andaki kısa ambiyans duraklaması",
+   "02:09-02:11 Ömer'in yumruğunu sıktığı andaki müzik nefeslenmesi"
+  ],
+  "efektler": [
+   "00:15 Madeni dirhemlerin hasır üzerine dökülme şıngırtısı",
+   "00:34 Hurma sepetinin ve kumaşın yere bırakılma sürtünme sesi",
+   "00:48 Paraların iki avuçla kararlı şekilde ikiye bölünme sesi",
+   "00:51 Kumaş çuvalın iple sıkıca boğulup bağlanma gıcırtısı",
+   "01:05 Ağır çuvalın kumlu zemine 'tok' oturuş sesi",
+   "01:24 Ahşap asanın zemine basış tıkırtısı",
+   "01:39 Küçük kesenin ve cüzdanın hafifçe yere konma sesi",
+   "02:26 İki dostun giysilerinin kucaklaşırken çıkardığı hışırtı"
+  ],
+  "kuran_tilaveti": "02:45-02:54 arasında Mü'minun Suresi 61. ayeti ('Ülaike yüsariune fil-hayrati...') tecvidli ve makamlı tilavetle okunmaktadır."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Japon anime estetiğiyle (seinen tarzı, Wit Studio/Mappa benzeri gerçekçi oranlar) harmanlanmış 2D dijital illüstrasyon.",
+  "renk_paleti": "Çöl sarısı, kerpiç beji, toprak kahvesi, hurma yeşili ve gökyüzü mavisi gibi sıcak doğal tonlar; geriye dönüşte desatüre gri/siyah-beyaz.",
+  "isik": "Yumuşak çöl güneşi, kapı aralıklarından süzülen hüzmeler ve kutsal şahsiyetlerin yüzlerinden yayılan sıcak beyaz nur ışığı.",
+  "arka_plan_ayrintisi": "Medine mimarisi, palmiyeler, taş/kum dokusu, mescit sazlık tavanı ve kerpiç çatlakları son derece detaylı el çizimi kalitesinde.",
+  "karakter_tasarimi": "Arap yarımadası giyim kuşamı, sarıklar, cübbeler, kırışıklıklar ve sakal dokuları anatomik olarak oldukça gerçekçi.",
+  "karakter_tutarliligi": "Sahabe yüzleri, giysiler ve aksesuarlar tüm planlarda stilize ve tutarlı; herhangi bir model kayması görülmüyor.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber tam ortada boydan boya beyaz parlak bir ışık sütunuyla; Hz. Ömer ve Hz. Ebu Bekir ise bedenleri görünür halde fakat yüzleri parlak beyaz nur aurasıyla kaplanarak tasvir ediliyor.",
+  "yazi_kullanimi": "00:21'de şık bir serif yazı tipiyle İngilizce 'The Race of ABU BAKR AND UMAR' başlığı ve sağ üstte şeffaf kanal filigranı haricinde gereksiz yazı yok."
+ },
+ "teknik": {
+  "hareket_turu": "Karışık: %40 tam/sınırlı karakter animasyonu (yürüme, para ayırma, bağlama), %60 detaylı çizilmiş durağan planlara dinamik kamera kaydırması ve hafif rüzgâr/gölge hareketi.",
+  "yapay_zeka_izleri": [
+   "Klasik animasyon hattı korunmuş, jeneratif yapay zekaya özgü el deformasyonu veya doku erimesi görülmüyor; tamamen profesyonel anime iş hattı izlenimi veriyor."
+  ],
+  "dudak_senkronu": "Yüzü nurla kaplı karakterlerde dudak görünmüyor; diğer sahabelerde ise konuşma anında sınırlı/minimal ağız açıp kapama tekniği kullanılmış.",
+  "ortalama_klip_sn": 3.8,
+  "yontem_tahmini": "Clip Studio Paint / Toon Boom / After Effects tabanlı 2D anime prodüksiyonu; 3D kamera yerleşimleri üzerinde 2D dijital arka plan boyamaları ve katmanlı kompozitleme."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 49,
+   "ne": "Hz. Ömer'in iki eliyle madeni para yığınını tam ortadan iki eşit parçaya ayırması",
+   "neden_etkili": "Adalet ve kararlılık hissini tek bir jestle mükemmel görselleştiriyor."
+  },
+  {
+   "sn": 105,
+   "ne": "Ağır sadaka çuvalının mescit zeminine konuluşu ve Ömer'in ellerini çuvala koyuşu",
+   "neden_etkili": "Fiziksel ağırlık ile niyetin büyüklüğünü dokunsal olarak hissettiriyor."
+  },
+  {
+   "sn": 141,
+   "ne": "Ebu Bekir'in devasa çuvalın yanına mütevazı küçücük keseyi koyması ve geri çekilen eli",
+   "neden_etkili": "Nicelik ile nitelik arasındaki tezadı kadrajda güçlü bir kontrastla kuruyor."
+  },
+  {
+   "sn": 201,
+   "ne": "Ebu Bekir'in evindeki tamamen boş ahşap sandık karesi",
+   "neden_etkili": "Siyah-beyaz renk tercihiyle 'hiçbir şey bırakmama' fedakarlığını dramatize ediyor."
+  },
+  {
+   "sn": 226,
+   "ne": "Hz. Ömer ile Hz. Ebu Bekir'in yüzleri nurlu halde birbirine sarılması",
+   "neden_etkili": "Müminler arasındaki gıpta ve muhabbetin hasetsiz yüceliğini zirveye taşıyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 27,
+   "ne": "Peygamber meclisindeki sahabelerin tepkisiz ve donuk oturma pozları"
+  },
+  {
+   "sn": 85,
+   "ne": "Ömer mescide girerken arkadaki cemaatin döngüsel/tekrarlayan bakışları"
+  },
+  {
+   "sn": 182,
+   "ne": "Dinleyen sahabelerin şaşkınlık ifadelerinin anime kalıplarına (iri göz açılması) fazla kayması"
+  },
+  {
+   "sn": 231,
+   "ne": "Ayakların kumda yürüyüş planında adım hareketinin biraz kayar gibi (sliding) görünmesi"
+  },
+  {
+   "sn": 257,
+   "ne": "Uygulama reklamı geçişinin sanatsal atmosferi aniden kesmesi"
+  }
+ ],
+ "kapanis": "Son 30 saniyede Medine sokaklarının genel planı üzerine Kur'an-ı Kerim tilaveti yankılanır, ardından yapımcı platformun '10 dilde izleyin' başlıklı afiş galerisi ve logosu ekrana gelir.",
+ "izleten_3_neden": [
+  "İslam tarihinin en bilinen kıssalarından birini yüksek kaliteli anime estetiğiyle taze ve çekici kılması.",
+  "Büyük çuval ile küçük kese arasındaki görsel tezat üzerinden kurulan kusursuz ritim ve merak duygusu.",
+  "Dini hassasiyetlere saygı göstererek yüzleri nurla örtme kuralını sanatsal bir ışık tasarımına dönüştürmesi."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Dramatik zıtlığı nesneler üzerinden kur (büyük çuval vs. küçük kese).",
+  "Kutsal figürlerin yüzünü estetik ışık ve kompozisyon aurasıyla kapatırken vücut dilini hiper-anlatıcı yap.",
+  "Ses tasarımında madeni para, kumaş, kum adımı gibi organik foley seslerini öne çıkar.",
+  "Karakterin iç dünyasını kelimeler yerine ellerin hareketiyle (ör. yumruk sıkma, parayı ikiye yarma) göster.",
+  "Merak unsurunu sahnenin başında net bir soruyla aç ve çözümü en kritik ana sakla.",
+  "Renk paletini tarihsel coğrafyayla uyumlu toprak tonlarında tut, flashback sahnelerinde siyah-beyaz kontrast uygula.",
+  "Arka planlarda statik çizimleri kamera kaydırma ve paralaks derinliğiyle canlı hissettir.",
+  "Didaktik mesajı sahabelerin yüz ifadelerindeki hayranlık ve tefekkür tepkileriyle organik olarak aktar.",
+  "Doruk noktasında müziği kısıp ambiyans ve diyalog ağırlığına alan aç.",
+  "Kapanışı hikâyenin manevi özünü özetleyen özgün bir ayet tilavetiyle taçlandır."
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "ozet": "Halid bin Velid'in çocukluktan itibaren savaşçı olarak yetişmesi, Uhud Savaşı'nda Müslümanlara karşı kazandığı taktiksel hamle ve ardından İslam'ı kabul edip Mute Savaşı'nda İslam ordusunu yok olmaktan kurtararak 'Seyfullah' unvanını alış süreci anlatılmaktadır. Hikaye, savaş dehasının şirkten imana ve Allah yolunda mücadeleye evrilmesini tarihsel ve taktiksel canlandırmalarla sunar.",
+ "sure_sn": 2022,
+ "kanca": {
+  "ilk_kare": "Çocuk Halid'in mızrakla kum torbasını deldiği dinamik antrenman sahnesi.",
+  "ilk_10sn": "Küçük bir çocuğun çöl şartlarında kum torbasını deşmesi, ata binmesi ve akranlarını kılıçla alt etmesi gösterilirken dış ses 'Kimdir bu çocuk?' sorusunu sorar.",
+  "soru": "Uhud'da bir hamleyle savaşı tersine çeviren ve 3 bin kişiyle 200 bin kişilik orduyu atlatan, Peygamber'in 'Allah'ın Kılıcı' dediği bu dahi kimdir ve nasıl hidayete ermiştir?",
+  "soru_kac_sn": 45,
+  "cevap_kac_sn": 52
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 52,
+   "islev": "kanca",
+   "ne_olur": "Halid'in hayatından en çarpıcı kesitler (çocukluğu, Uhud, Mute, unvan) montajlanarak merak uyandırılır ve jenerik girer.",
+   "duygu": "merak, coşku"
+  },
+  {
+   "bas": 53,
+   "bit": 405,
+   "islev": "kuruluş",
+   "ne_olur": "Mekke'de Mahzumoğulları kabilesi, babası Velid bin Mugire'nin zenginliği, Halid'in bedevi çölünde büyümesi ve küçük yaşta dövüş sanatlarında üstünleşmesi gösterilir.",
+   "duygu": "hayranlık, ciddiyet"
+  },
+  {
+   "bas": 406,
+   "bit": 705,
+   "islev": "yükselen gerilim",
+   "ne_olur": "İslam'ın gelişi, Velid'in Kur'an karşısındaki tereddüdü ve inkarı, Bedir hezimeti ve Halid'in süvari komutanı olarak öne çıkışı işlenir.",
+   "duygu": "gerilim, çatışma"
+  },
+  {
+   "bas": 706,
+   "bit": 1445,
+   "islev": "doruk",
+   "ne_olur": "Uhud Savaşı: Okçuların tepeyi terk etmesi, Halid'in durumu fark edip arkadan dolaşarak Müslümanları kuşatması ve savaşın seyrini değiştirmesi detaylandırılır.",
+   "duygu": "şok, hüzün, askeri hayranlık"
+  },
+  {
+   "bas": 1446,
+   "bit": 2239,
+   "islev": "dönüm",
+   "ne_olur": "Hendek Savaşı ve Hudeybiye sonrası Halid'in iç sorgulamaları, kardeşinin mektubu, rüyası ve Medine'ye gidip Peygamber'e biat ederek Müslüman olması.",
+   "duygu": "iç huzur, pişmanlık, teslimiyet"
+  },
+  {
+   "bas": 2240,
+   "bit": 3060,
+   "islev": "doruk",
+   "ne_olur": "Mute Savaşı: Üç komutanın ardı ardına şehit düşmesi, sancağın Halid'e geçmesi, orduyu gece taktiğiyle yeniden düzenleyip Bizans'a karşı imha olmadan geri çekmeyi başarması.",
+   "duygu": "kahramanlık, epik heyecan, hüzün"
+  },
+  {
+   "bas": 3061,
+   "bit": 3224,
+   "islev": "sonuç",
+   "ne_olur": "Peygamber'in Medine'de Mute'yi gaybdan haber vermesi, orduyu 'firar edenler değil tekrar dönecek erler' diye savunması ve Halid'e 'Seyfullah' unvanı verilmesi.",
+   "duygu": "teselli, yücelik"
+  },
+  {
+   "bas": 3225,
+   "bit": 3341,
+   "islev": "ders",
+   "ne_olur": "Gelecek bölüm tanıtımı (Yemame, Irak, Yermuk) ve Halid'in hiçbir savaşı kaybetmeyen ömrünün hülasası.",
+   "duygu": "beklenti, huşu"
+  }
+ ],
+ "merak_zinciri": [
+  "0-52 sn: Bu yenilmez çocuk kim ve hangi hamleyle tarihe geçti? (52. sn'de adı açıklanır)",
+  "53-405 sn: Zenginlik içinde doğan Halid neden dövüş sanatlarına ve yalnızlığa adandı? (240. sn'de savaş yeteneğiyle yanıtlanır)",
+  "406-600 sn: Babası Velid Kur'an'ı duyup etkilendiği halde iman edecek mi? (512. sn'de inkarıyla yanıtlanır)",
+  "706-1100 sn: Uhud'da okçular tepeyi bırakınca Halid ne yapacak? (1112. sn'de arkadan saldırısıyla kapanır)",
+  "1446-1800 sn: Uhud fatihi Halid neden İslam'a karşı zaferlerinden sonra boşluk hissetti? (1805. sn'de mektup ve rüya ile kapanır)",
+  "2240-2700 sn: Mute'de 3 komutan düşünce 3 bin kişilik orduyu kim kurtaracak? (2703. sn'de Halid'in sancağı almasıyla kapanır)",
+  "2800-3000 sn: 200 bin kişilik devasa Bizans ordusunu 3 bin kişi nasıl püskürtecek? (2815. sn gece taktiği ve 2948. sn düzenli geri çekilme ile kapanır)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 65,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 20,
+  "konusan_ses_sayisi": 8,
+  "cumle_uzunlugu": "Kısa, ritmik, destansı ve vurucu cümleler",
+  "zaman_kipi": "Geçmiş zaman (hikaye kipi / di'li ve miş'li geçmiş)",
+  "dil_ozellikleri": [
+   "Tekrarlayan retorik sorular (00:01, 00:15, 00:40)",
+   "Zıtlık vurgusu: 3 bin vs 200 bin, küfür vs iman, yenilgi vs zafer",
+   "Kısa ve keskin fiil cümleleri ('Yere düşer, tekrar biner', 'Bekler, sonra tek hamle')",
+   "Tarihsel kronolojiyi belirten geçişler ('Bir yıl sonra', 'Uhud'dan iki yıl sonra')"
+  ],
+  "didaktik_mi": "Ders doğrudan nasihatle değil, olayların sonuçlarıyla ve araya giren Kur'an ayetleriyle verilir (Uhud'daki okçuların dünyaya meyletmesi Ali İmran 152 ile; Velid'in kibri Müddessir ile; düşmanların dost olması Mümtehine 7 ile verilir)."
+ },
+ "ses": {
+  "anlatici_tonu": "Derin, tok, epik, masalsı ama vakur bir belgesel/drama tonu",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gerilim ve ritmik vuruşlar",
+    "islev": "Aksiyon ve merak hissi uyandırma"
+   },
+   {
+    "sn": 53,
+    "tur": "Geleneksel oryantal ney ve yaylılar",
+    "islev": "Eski Mekke ve çöl atmosferi kurma"
+   },
+   {
+    "sn": 745,
+    "tur": "Hızlı savaş tamtamları ve yaylı tansiyon",
+    "islev": "Uhud Savaşı çarpışma temposunu yükseltme"
+   },
+   {
+    "sn": 1800,
+    "tur": "Hüzünlü ve mistik yaylılar",
+    "islev": "Halid'in vicdani uyanışı ve hidayet süreci"
+   },
+   {
+    "sn": 2500,
+    "tur": "Koral vokalli epik orkestra",
+    "islev": "Mute Savaşı'nda komutanların şehadeti ve sancağın devri"
+   }
+  ],
+  "sessizlik_anlari": [
+   "10:05 (Halid'in okçulara bakıp fırsat kolladığı an)",
+   "18:10 (Halid'in mektubu okurken elini ateşe yaklaştırdığı an)",
+   "27:23 (Halid'in kılıçlarının kırılıp elinde tek kılıç kaldığı an)",
+   "30:04 (Şehitlerin ardından Halid'in ufka baktığı an)"
+  ],
+  "efektler": [
+   "00:01 Kum torbasının yırtılma ve kum dökülme sesi",
+   "00:14 Ok vızıltıları ve hedefe saplanma sesleri",
+   "05:00 Ahşap kapı çalınması ve yankısı",
+   "07:08 Örs üzerinde dövülen demir ve kıvılcım çınlaması",
+   "10:06 Nalların kuru toprakta ani dönüş sesi",
+   "14:48 Kazma darbeleri ve taş kırılması",
+   "25:21 Kılıç çarpışmaları ve kalkan kırılmaları",
+   "27:38 Ağır balta darbesi ve ahşap yarılması"
+  ],
+  "kuran_tilaveti": "Var; Müddessir Suresi (05:26), Ali İmran Suresi (12:49), Mümtehine Suresi (21:55) ve Ali İmran Suresi 169-170 (30:57) profesyonel kıraat ile uygun bağlamlarda okunmaktadır."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Klasik 2D Japon anime/seinen estetiği (Attack on Titan / Vinland Saga benzeri çizgi kalitesi, tarama gölgeleri ve yarı-gerçekçi anatomi)",
+  "renk_paleti": "Çöl sarısı, koyu toprak tonları, pas kırmızısı, gece mavisi ve kriz anlarında kan kırmızısı/siyah kontrastı",
+  "isik": "Doğal çöl güneşi, sert gölgeler, gece kamp ateşleri ve kandil ışıklarının sıcak sarı aydınlatması",
+  "arka_plan_ayrintisi": "Mekke mimarisi, çadırlar, taşlık tepeler ve taktik harita krokilerinde sadeleştirilmiş minimalist ama net detaylar",
+  "karakter_tasarimi": "Halid: Sürekli siyah peçeli, keskin gözlü, sol yanağında çiçek bozuğu izleri olan atletik savaşçı. Sahabeler beyaz sarıklı ve cübbeli.",
+  "karakter_tutarliligi": "Halid'in yüz yapısı, göz formu ve yanağındaki yara izleri tüm yaş dönemlerinde (çocukluk, gençlik, olgunluk) son derece tutarlıdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber fiziksel olarak çizilmemiş; sadece beyaz, nurani, hafifçe dalgalanan bir ışık silüeti olarak betimlenmiştir (Örn: 20:53, 21:30).",
+  "yazi_kullanimi": "Bölüm adı 'The Sword of Allah', haritalarda taktik hareket yönlendirme okları, minimal ve şık yazı tipleri."
+ },
+ "teknik": {
+  "hareket_turu": "Karışık: Kritik aksiyon sahnelerinde tam 2D kare kare canlandırma (%40), diyalog ve geçişlerde durağan çizimlere kamera kaydırma ve pan (%40), kuşbakışı taktik harita animasyonları (%20).",
+  "yapay_zeka_izleri": null,
+  "dudak_senkronu": "Geleneksel anime tarzında basitleştirilmiş açık-kapalı ağız döngüleri (lip-flap), tam fonetik senkron aranmamış.",
+  "ortalama_klip_sn": 3.8,
+  "yontem_tahmini": "Geleneksel 2D dijital animasyon yazılımları (Toon Boom / Clip Studio) ve taktik krokiler için After Effects hareketli grafik teknikleri."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 1103,
+   "ne": "Halid'in at üzerinde tepedeki okçuların ayrılışını göz bebeğinden fark edip ata hamle yaptığı an.",
+   "neden_etkili": "Savaşın kırılma anını sessizlik, odaklanmış bakış ve tek bir taktik kararla dramatize eder."
+  },
+  {
+   "sn": 1802,
+   "ne": "Halid'in odasında yalnızken kardeşinin mektubunu okuyup gözyaşı dökmesi ve elini kandile uzatması.",
+   "neden_etkili": "Yenilmez bir savaşçının derin vicdani kırılganlığını ve İslam'ın şefkatli çağrısının gücünü gösterir."
+  },
+  {
+   "sn": 2555,
+   "ne": "Cafer bin Ebi Talib'in kolları kesilmesine rağmen sancağı göğsüne bastırıp yere düşürmemesi.",
+   "neden_etkili": "Aşırı yüksek duygusal yoğunluk ve fedakarlık zirvesi."
+  },
+  {
+   "sn": 2811,
+   "ne": "Halid'in gece vakti taşlarla kum üzerine taktik çizerek ordunun yerini değiştirmeyi planlaması.",
+   "neden_etkili": "Salt kaba kuvvet değil, saf askeri dehanın ve stratejinin görselleştirilmesi."
+  },
+  {
+   "sn": 2902,
+   "ne": "Halid'in dev cüsseli Bizans savaşçısıyla teke tek çarpışmada sıçrayıp tek hamlede işini bitirmesi.",
+   "neden_etkili": "Kırmızı-siyah kontrastlı stilize vuruş karesi ile zirve anime aksiyon estetiği."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 1546,
+   "ne": "Müslümanların kurbanlık develeri okşadığı sahne animasyon açısından biraz durağan kalmış."
+  },
+  {
+   "sn": 1940,
+   "ne": "Kureyş ileri gelenleriyle Halid'in sokak konuşmasında karakterlerin duruşu fazla statik."
+  },
+  {
+   "sn": 2246,
+   "ne": "Bizans elçisinin öldürülme sahnesi hızlı geçilmiş, olayın diplomatik vahameti tam hissettirilememiş."
+  },
+  {
+   "sn": 2417,
+   "ne": "Ma'an'daki istişare sahnesinde konuşmacıların jest ve mimikleri kısıtlı kalmış."
+  },
+  {
+   "sn": 3145,
+   "ne": "Medine'ye dönen ordunun karşılanmasında halkın taş atma tepkisi çok kısa gösterilmiş."
+  }
+ ],
+ "kapanis": "32:24 sonrasında ikinci bölüm fragmanı girer; Mekke'nin fethi, Yemame, Irak fetihleri ve Yermuk Savaşı'ndan sahneler gösterilerek Halid'in yatağında eceliyle ölürken vücudundaki yara izlerini hatırladığı hüzünlü ve merak uyandırıcı sahneyle biter.",
+ "izleten_3_neden": [
+  "Dini ve tarihi anlatıyı didaktik vaaz yerine 'Vinland Saga' tarzı yüksek kaliteli askeri strateji ve anime estetiğiyle birleştirmesi.",
+  "Karakterin iç çatışmasını, kibrini, sorgulamalarını ve teslimiyetini kusursuz bir psikolojik eğriyle işlemesi.",
+  "Savaş sahnelerinde taktiksel harita krokileri kullanarak izleyiciye savaşın mantığını satranç gibi anlatması."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Tarihi kahramanları kusursuz süpermen olarak değil, sorgulayan, hata yapabilen ve gelişen karakterler olarak kur.",
+  "Kutsal şahsiyetleri doğrudan çizmek yerine ışık ve saygılı bir silüetle gösterip ağırlığı koru.",
+  "Büyük savaşları anlatırken kuşbakışı şematik haritalarla askeri hamleleri izleyiciye anlaşılır kıl.",
+  "Aksiyonun ortasına mutlaka derin sessizlikler ve göz bebeği odaklı detay planlar ekleyerek gerilim yarat.",
+  "Dini mesajı karakterin ağzından doğrudan öğüt olarak değil, kriz anına denk gelen Kur'an tilaveti ve olay örgüsüyle aktar.",
+  "Renk paletini hikayenin ruh haline göre değiştir: Cahillik/şirk için soluk ve tekinsiz, uyanış anları için gece mavisi ve kandil sarısı, savaş için kan kırmızısı.",
+  "Dövüş koreografilerinde kaba şiddet yerine tekniği, çevikliği ve zeka hamlelerini öne çıkar.",
+  "Ses tasarımında kılıç şıngırtısı ve at nallarını müzikten daha öne alarak fiziksel gerçekçilik hissi ver.",
+  "Bölüm sonlarında bir sonraki dönüm noktasını soru işareti ve görsel ipuçlarıyla vadeden fragman kurgusu yap.",
+  "Diyalogları kısa, öz ve akılda kalıcı aforizmalar şeklinde tutarak epik tonu koru."
+ ]
+}
