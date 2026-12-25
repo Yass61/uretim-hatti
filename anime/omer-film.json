@@ -10,14 +10,14 @@
   ],
   "cekim": "kapi",
   "db": -5,
-  "ad": "Tâhâ Sûresi, 2",
-  "meal": "“Kuran'ı sana, sıkıntıya düşeşin diye değil, ancak Allah'tan korkanlara bir öğüt ve yeri ve yüce gökleri yaratanın katından bir Kitap olarak indirdik.”"
+  "ad": "Tâhâ, 2 · Elmalılı meali",
+  "meal": "“Kur'ân'ı sana sıkıntıya düşesin diye indirmedik.”"
  },
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
    "ad": "",
-   "tempo": 1.06,
+   "tempo": 1.15,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
   },
   "nuaym": {
@@ -52,10 +52,22 @@
      0.47
     ],
     [
-     3.4,
+     2.05,
      1.16,
      0.5,
      0.47
+    ],
+    [
+     2.06,
+     2.1,
+     0.5,
+     0.5
+    ],
+    [
+     3.4,
+     2.1,
+     0.52,
+     0.505
     ]
    ],
    "etki": [
@@ -1141,9 +1153,21 @@
      0.45
     ],
     [
-     3.6,
+     1.75,
      1.12,
      0.5,
+     0.45
+    ],
+    [
+     1.76,
+     2.0,
+     0.45,
+     0.44
+    ],
+    [
+     3.6,
+     2.0,
+     0.46,
      0.45
     ]
    ],
@@ -1454,13 +1478,13 @@
   {
    "ad": "kilic_yerde",
    "kare": "k10.jpg",
-   "sure": 6.2,
-   "bas": 0.5,
-   "son": 1.3,
+   "sure": 3.2,
+   "bas": 0.45,
+   "son": 0.35,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Ömer o eve öfkeyle girdi. Peki, oradan kim çıktı?"
+     "metin": "Ömer o eve öfkeyle girdi."
     }
    ],
    "kamera": [
@@ -1468,19 +1492,13 @@
      0,
      1.3,
      0.5,
-     0.62
+     0.61
     ],
     [
-     2.4,
-     1.3,
+     3.2,
+     1.18,
      0.5,
-     0.62
-    ],
-    [
-     6.2,
-     1.04,
-     0.5,
-     0.55
+     0.57
     ]
    ],
    "etki": [
@@ -1561,6 +1579,126 @@
      0.05,
      "kilic_dus",
      -12
+    ]
+   ]
+  },
+  {
+   "ad": "son",
+   "kare": "k07.jpg",
+   "sure": 3.6,
+   "bas": 0.45,
+   "son": 1.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Peki, oradan kim çıktı?"
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.55,
+     0.47,
+     0.55
+    ],
+    [
+     3.6,
+     1.75,
+     0.47,
+     0.55
+    ]
+   ],
+   "etki": [
+    {
+     "tur": "isik",
+     "yer": [
+      0.47,
+      0.5
+     ],
+     "yari": [
+      0.03,
+      0.26
+     ],
+     "yol": [
+      [
+       0,
+       0.15
+      ],
+      [
+       2.2,
+       0.5
+      ],
+      [
+       3.6,
+       1.1
+      ]
+     ]
+    },
+    {
+     "tur": "isik",
+     "yer": [
+      0.47,
+      0.55
+     ],
+     "yari": [
+      0.2,
+      0.3
+     ],
+     "yol": [
+      [
+       0,
+       0
+      ],
+      [
+       2.2,
+       0.05
+      ],
+      [
+       3.6,
+       0.55
+      ]
+     ]
+    },
+    {
+     "tur": "isik",
+     "yer": [
+      0.47,
+      0.73
+     ],
+     "yari": [
+      0.34,
+      0.07
+     ],
+     "yol": [
+      [
+       0,
+       0.05
+      ],
+      [
+       3.6,
+       0.4
+      ]
+     ]
+    },
+    {
+     "tur": "alev",
+     "guc": 0.14
+    },
+    {
+     "tur": "toz",
+     "n": 60,
+     "guc": 0.6,
+     "hiz": [
+      4,
+      -18
+     ]
+    }
+   ],
+   "efekt": [
+    [
+     2.5,
+     "vurus",
+     -9
     ]
    ]
   }

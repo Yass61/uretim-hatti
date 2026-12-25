@@ -12,7 +12,7 @@ def altyazilar(F, K):
         for j, m in enumerate(p):
             b = t + (s["bit"] - s["bas"]) * len(m) / top; im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); im.alpha_composite(altyazi_klasik(m), (0, 70))
             if s["ad"]: a = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(a).text((540, 45), s["ad"], font=yazi(F_ORTA, 38), fill=ALTIN, anchor="mm"); im = Image.alpha_composite(im, _golgeli(a))
-            y = f"{K}/alt{i}_{j}.png"; im.save(y); o.append((y, max(0, t - .05), b + (.25 if j == len(p) - 1 else 0), 1230)); t = b
+            y = f"{K}/alt{i}_{j}.png"; im.save(y); o.append((y, max(0, t - .05), b + (.25 if j == len(p) - 1 else -.06), 1230)); t = b
     for i, s in enumerate(F.get("ust", [])):                         # bölüm başlığı ve kaynak, sahnenin üstünde
         im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); a = Image.new("RGBA", im.size, (0, 0, 0, 0)); b_ = s["tur"] == "baslik"; ImageDraw.Draw(a).text((540, 170), s["metin"], font=yazi(F_KLASIK if b_ else F_KLASIK_I, 58 if b_ else 32), fill=ALTIN if b_ else KREM, anchor="mm")
         y = f"{K}/ust{i}.png"; _golgeli(_golgeli(_golgeli(a)) if b_ else a).save(y); o.append((y, s["bas"], s["bit"], 150 if b_ else 1490))
