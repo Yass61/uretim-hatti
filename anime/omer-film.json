@@ -5,16 +5,13 @@
   "ayet": [
    [
     20,
-    1
-   ],
-   [
-    20,
     2
    ]
   ],
   "cekim": "kapi",
-  "t": 2.3,
-  "db": -9
+  "db": -5,
+  "ad": "Tâhâ Sûresi, 2",
+  "meal": "“Kuran'ı sana, sıkıntıya düşeşin diye değil, ancak Allah'tan korkanlara bir öğüt ve yeri ve yüce gökleri yaratanın katından bir Kitap olarak indirdik.”"
  },
  "sesler": {
   "anlatici": {
@@ -1008,7 +1005,7 @@
    "kare": "k07.jpg",
    "sure": 4.0,
    "bas": 0.35,
-   "son": 0.5,
+   "son": 1.9,
    "soz": [
     {
      "kim": "anlatici",
@@ -1135,6 +1132,7 @@
    "kare": "k08.jpg",
    "sure": 3.6,
    "en_az": 3.6,
+   "ic_bekle": 1,
    "kamera": [
     [
      0,

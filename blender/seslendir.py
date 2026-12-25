@@ -41,13 +41,15 @@ def main():
             from kurgu import ayet_oku
             sr, ay = c["tilavet"]; m = f"{K}/tilavet.mp3"; tilavet.indir(json.load(open("ayar.json", encoding="utf-8"))["tilavet"]["okuyucu"], sr, ay, m); w = f"{K}/tilavet.wav"; _kirp(m, w); d = _sure(w); print("tilavet", round(d, 1), "sn")
             parca.append((w, t + y, None)); a = ayet_oku(sr, ay); F["ayet"] = {"bas": t + .3, "bit": t + y + d + .4, "arapca": a["arapca"], "meal": a["diyanet"]}; c["sure"] = y + d + c.get("son", .8)
+        if c.get("ic_bekle"): c["sure"] = max(c["sure"], F["ic_ses"]["bit"] - t + .35)      # tilavet bitmeden kesilmez
         c["sure"] = round(c["sure"] * 24) / 24; c["esas"] = eski
         for et, ad, db in c.get("efekt", []): parca.append((f"anime/efekt/{ad}.wav", t + et * c["sure"] / eski, f"volume={db}dB"))
         ic = F.get("ic_ses")
         if ic and ic["cekim"] == c.get("ad"):                        # kapının ardından gelen tilavet: âyetler tam okunur, boğuk duyulur
             import tilavet
-            ot = t + ic["t"]; ok = json.load(open("ayar.json", encoding="utf-8"))["tilavet"]["okuyucu"]
-            for sr, ay in ic["ayet"]: m = f"{K}/ic{sr}_{ay}.mp3"; w = m[:-3] + "wav"; tilavet.indir(ok, sr, ay, m); _kirp(m, w); parca.append((w, ot, f"loudnorm=I=-18:TP=-2,lowpass=f=1500,aecho=0.8:0.5:60|110:0.25|0.15,volume={ic['db']}dB")); ot += _sure(w) + .25
+            ot = konus[-1]["bit"] + .2; ok = json.load(open("ayar.json", encoding="utf-8"))["tilavet"]["okuyucu"]
+            for sr, ay in ic["ayet"]: m = f"{K}/ic{sr}_{ay}.mp3"; w = m[:-3] + "wav"; tilavet.indir(ok, sr, ay, m); _kirp(m, w); parca.append((w, ot, f"loudnorm=I=-18:TP=-2,lowpass=f=1500,aecho=0.8:0.5:60|110:0.25|0.15,volume={ic['db']}dB")); konus.append({"bas": ot, "bit": ot + _sure(w), "ad": ic.get("ad", ""), "metin": ic["meal"]}); ot += _sure(w) + .25
+            ic["bit"] = ot
             print("iç tilavet bitişi", round(ot, 2))
         if c.get("kaynak"): F.setdefault("ust", []).append({"bas": t + .2, "bit": t + c["sure"] - .15, "metin": c["kaynak"], "tur": "kaynak"})
         if c.get("baslik"): F.setdefault("ust", []).append({"bas": t + .15, "bit": t + min(c["sure"], 4.2) - .1, "metin": c["baslik"], "tur": "baslik"})
