@@ -1,0 +1,28 @@
+name: Örnek video çözümle
+on:
+  workflow_dispatch:
+    inputs:
+      klasor: { description: "konular/ornek altındaki ad", required: true }
+      kanal: { description: "kanal kimliği (tablo için, isteğe bağlı)", required: false }
+      videolar: { description: "boşlukla ayrılmış video kimlikleri", required: false }
+      bizim: { description: "kıyas için Blender filmi çalışma no (isteğe bağlı)", required: false }
+permissions: { contents: write, actions: read }
+concurrency: video-coz
+jobs:
+  coz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env: { GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GH_TOKEN: "${{ github.token }}", K: "konular/ornek/${{ inputs.klasor }}", KANAL: "${{ inputs.kanal }}", V: "${{ inputs.videolar }}", BIZIM: "${{ inputs.bizim }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests
+          if [ -n "$KANAL" ]; then python3 video_coz.py kanal "$KANAL" "$K" || true; fi
+          if [ -n "$BIZIM" ]; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+            gh run download "$BIZIM" -n film -D /tmp/f && ffmpeg -y -v error -i /tmp/f/film.mp4 -vf scale=360:-2 -crf 32 -b:a 48k /tmp/bizim-uc-aldanis.mp4 && python3 video_coz.py coz "$K" /tmp/bizim-uc-aldanis.mp4
+          fi
+          if [ -n "$V" ]; then python3 video_coz.py coz "$K" $V; fi
+      - run: |
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git add konular/ornek && git commit -qm "Örnek çözümleme: ${{ github.run_id }}" && git pull -q --rebase && git push -q || true
