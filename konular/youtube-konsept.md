@@ -27,3 +27,12 @@ Sonuç: üç kol (sahâbe · bir âyet neden indi · Kur'an kıssaları); «Yan�
 **Yeni ad önerisi: En Güzel Kıssa** (Yûsuf 3, ahsene'l-kasas; kasas = iz sürmek, anlatılan haber). Üç kolu da karşılar. İngilizcesi: The Best of Stories. «Yanındakiler» sahâbe kolunun oynatma listesi adı olur.
 Üç kol, eldeki malzeme: sahâbe (yol haritası 82 bölüm) · âyet neden indi (mucadele-1, abese-1, tahrim-1, nisa-95, tevbe-118, hasr-9, nur-22, bakara-158, bakara-187, nisa-11) · Kur'an kıssaları (kehf-dizisi, yusuf-dizisi, ahkaf-24 metinleri).
 Gelir ölçüsü: ay ~9 bölüm × 4 $ = 35 $ (yatayla ~52 $). Benzer Türkçe kanalların vidIQ aylık gelir tahmini 35-44 $ (Tarih ve Kur'an, Nötr). Reklam geliri eşiği: 1000 abone + 4000 saat (uzun video) ya da 90 günde 10 mn Shorts.
+
+## Konsept paketi (taslak 26.12.2026 17:00; ad kararı bekleniyor)
+**Tek cümle:** Kur'an'ın ve ilk Müslümanların hikâyeleri. Kısa, çizgi, kaynağıyla.
+**Biyografi (Instagram, TikTok, X):** «Kur'an'ın ve sahâbenin hikâyeleri. Mini diziler, kaynağıyla. Şimdi: KAPI · Hz. Ömer (r.a.)»
+**Hepsinde aynı:** ad, logo, kapak düzeni, biyografi, sabitlenen ilk 3 bölüm.
+**Platform:** Instagram, TikTok, YouTube Shorts: aynı dikey bölüm, aynı gün. YouTube: dizi bitince birleşik yatay film. X: en son.
+**Oynatma listeleri:** Kapı · Dua · Peygamberimizin hayatı · Peygamberler · Sebeb-i nüzul.
+**Kapak:** solda dizinin eşyası (kapı), büyük bölüm adı, küçük «Kapı · 4», yüz yok, tek renk ailesi.
+**Etiket kuralı:** en çok 5 (Instagram ve TikTok sınırı). 3 sabit: #hzömer #sahabe #siyer; 2 bölüme özel (4 #hicret, 5 #hudeybiye, 6 #hzebubekir, 7 #halife, 8 #adalet, 9 #kıtlıkyılı, 10 #kader, 11 #huzeyfe, 12 #hzaişe). #zaviye ve #keşfet yok. Açıklamanın ilk cümlesinde «Hz. Ömer» ve olayın adı düz yazıyla geçer.

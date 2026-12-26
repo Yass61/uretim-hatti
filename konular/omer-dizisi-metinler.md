@@ -358,11 +358,13 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 [âişe] Orayı kendim için istiyordum. Bugün onu kendime tercih ediyorum.
 [anlatıcı] Abdullah (r.a.) izin haberini getirdi.
 [ömer] Elhamdülillah. Benim için bundan önemli bir şey yoktu. Ölünce beni oraya götür, yeniden izin iste. Vermezse, Müslümanların mezarlığına götür.
-[anlatıcı] Vefat etti. Onu taşıdılar. Abdullah (r.a.) kapıda selam verdi:
+[anlatıcı] Vefat etti. Huzeyfe'nin (r.a.) haber verdiği kapı kırılmıştı.
+[anlatıcı] Onu taşıdılar. Abdullah (r.a.) selam verdi:
 [abdullah] Hattâb'ın oğlu Ömer izin istiyor.
 [âişe] Onu içeri alın.
-[anlatıcı] Bir gün bir kapıya kılıcıyla gelmişti. Son kapıda izin istedi.
-[anlatıcı] Ve Allah Resûlü'nün (s.a.v.) yanına defnedildi.
+[anlatıcı] Bir gün bir kapıya kılıcıyla gelmişti. Allah Resûlü (s.a.v.) “Ona izin verin” buyurmuştu.
+[anlatıcı] Yıllar sonra bir bahçe kapısına geldi. Allah Resûlü (s.a.v.) “Ona izin ver ve onu cennetle müjdele” buyurdu.
+[anlatıcı] Son kapıda izni kendisi istedi. Ve iki arkadaşının yanına defnedildi.
 
 **Sahneler**
 1. Mescid, şafak öncesi; safların arkadan görünen etekleri, tek kandil.
@@ -376,9 +378,9 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 9. Uzaktan, sokakta yavaş yürüyen birkaç kişi; omuzda sade tabut (kısa).
 10. Kapı eşiği: duran ayaklar, sessizlik.
 11. Örtü açılır, içeriden ışık vurur.
-12. 1. bölümün ikinci karesi (hücre) aynı kadrajla; ışık. Son yazı.
+12. Üç kapı arka arkaya, aynı kadraj: 3. bölümün kapısı ve kılıç · hurma dallı bahçe kapısı · örtülü son kapı, içeriden ışık. Son yazı.
 
-**Kaynak:** Buhârî 3700 (Amr b. Meymûn, olayın tanığı) ve 1392: «قد فقدوا صوت عمر» · «ولا تقل أمير المؤمنين، فإني لست اليوم للمؤمنين أميرا» · «كنت أريده لنفسي، ولأوثرن به اليوم على نفسي» · «ما كان من شيء أهم إلي من ذلك» · «يستأذن عمر بن الخطاب. قالت: أدخلوه. فأدخل، فوضع هنالك مع صاحبيه». Sahih.
+**Kaynak:** ilk kapı: İbn Hişâm 1/346 «ائذن له»; bahçe kapısı: Buhârî 3695 «ائذن له وبشره بالجنة»; vefat: Buhârî 3700 (Amr b. Meymûn, olayın tanığı) ve 1392: «قد فقدوا صوت عمر» · «ولا تقل أمير المؤمنين، فإني لست اليوم للمؤمنين أميرا» · «كنت أريده لنفسي، ولأوثرن به اليوم على نفسي» · «ما كان من شيء أهم إلي من ذلك» · «يستأذن عمر بن الخطاب. قالت: أدخلوه. فأدخل، فوضع هنالك مع صاحبيه». Sahih.
 
 **Emin olmadığım**
 - Saldırganın adı, kökeni ve sonu bilerek yok; halifelik için seçilen heyet de yok (tartışma alanı).

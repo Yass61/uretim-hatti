@@ -57,3 +57,5 @@ YouTube: 1-6 ve 7-12 iki tam bölüm (~10'ar dk).
 **Kural (26.12.2026):** metin Peygamberimizin (s.a.v.) bir fiilini (tutmak, vurmak, kalkmak) anlatırken karede hiçbir el, kol ya da başka kişi görünmez; izleyen O'nun sanır. Kapı karesinde kişi çerçeveden kısa çizilir.
 
 **Kural (26.12.2026):** âyet yazılan sayfa YAZISIZ ve ışıklı çizilir; model «silik çizgi» deyince Latin harfi uyduruyor.
+
+**Yasin 26.12.2026 16:49:** 12 bölüm kalıyor, 7 ve 8 çıkmıyor. Kapı metaforu finalde işlensin (12. bölüm yeniden yazıldı: üç kapı). Önce Kapı biter, sonraki diziler sonra. YouTube, TikTok vb. konsept hazır olmalı.
