@@ -17,5 +17,6 @@ Durma ölçüsü: ilk 6 bölümün ortalama izlenme süresi ve kaydetme sayısı
 ## Ad araştırması (26.12.2026)
 - **Zâviye:** YouTube @zaviye dolu (Urduca bir yazarın kanalı). «Zaviye Film» adlı reklam/yapım ajansı var. Ad tasavvufu çağrıştırır; sahâbe dizisini anlatmaz. Instagram'da kalsın.
 - **Öneri: Yanındakiler** (Fetih 29: «Muhammed Allah'ın Resûlü'dür; onunla beraber olanlar…»). @yanindakiler sayfası açılmadı (boş olabilir, kesin değil). İngilizcesi: Those With Him.
-- Yedek: İlk Nesil (@ilknesil bakılamadı). Elenen: Kırk Kapı (dernek), Suffe (dernek ve başka kanallar), Ashâb/Sahab (İngilizcede El Kaide'nin yayın kolu As-Sahab ile karışır).
+- **Doğrudan rakip: @ilknesil «İlk Nesil»** — anime üslubunda sahâbe, haftada bir hikâye, İbn Hişâm ve İbn Sa'd kaynaklı, Peygamberimiz (s.a.v.) çizilmiyor. Büyüklüğü ölçülmedi (30.12'de vidIQ kredisi yenilenince bak). Bu ad alınamaz.
+- Elenen: Kırk Kapı (dernek), Suffe (dernek ve başka kanallar), Ashâb/Sahab (İngilizcede El Kaide'nin yayın kolu As-Sahab ile karışır).
 - Marka tescili (TÜRKPATENT) bakılmadı.
