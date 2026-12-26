@@ -551,7 +551,8 @@
   },
   {
    "ad": "tilavet",
-   "kare": "b12.jpg",
+   "kare": "b11.jpg",
+   "ayet_yer": 1020,
    "sure": 14.375,
    "bas": 0.5,
    "son": 0.8,
@@ -579,15 +580,15 @@
    "kamera": [
     [
      0,
-     1.0,
+     1.15,
      0.5,
-     0.55
+     0.46
     ],
     [
      12,
-     1.12,
+     1.24,
      0.5,
-     0.55
+     0.46
     ]
    ],
    "esas": 12
@@ -826,7 +827,8 @@
   "bas": 61.15833333333334,
   "bit": 74.83916633333334,
   "arapca": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
-  "meal": "Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)"
+  "meal": "Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)",
+  "yer": 1020
  },
  "sessiz": [
   61.15833333333334,
