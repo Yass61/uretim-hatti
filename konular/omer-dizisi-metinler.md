@@ -15,13 +15,14 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 [ömer] Sabah orada olmayan yakalanmıştır. Diğerleri yola çıksın.
 [anlatıcı] Hz. Ömer (r.a.) yola çıktı. Hişâm (r.a.) Mekke'de kaldı.
 [anlatıcı] Onu alıkoymuşlardı. Dininden dönmesi için zorladılar. Sonunda dayanamadı.
+[anlatıcı] Artık bağlı değildi. Ama Medine'ye gitmedi.
 [anlatıcı] Medine'de, onun gibiler için şöyle deniyordu: “Allah onların tövbesini kabul etmez.” Hz. Ömer (r.a.) de böyle diyordu.
 [anlatıcı] Hişâm (r.a.) da kendisi için aynısını düşünüyordu.
 [anlatıcı] Sonra bir âyet indi.
 [TİLAVET: Zümer, 53]
 *Meal: De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)*
 [anlatıcı] Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı. Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.
-[anlatıcı] Hişâm (r.a.) okudu. Bir daha okudu. Anlayamadı.
+[anlatıcı] Hişâm (r.a.) onu Mekke'nin dışında, bir vadide okudu. Bir daha okudu. Anlayamadı.
 [hişâm] Allah'ım, bunu bana anlat.
 [anlatıcı] Sonra anladı. Âyet, onun gibiler için inmişti.
 [anlatıcı] Kapandı sandığı kapı açıktı.
@@ -31,6 +32,7 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 **Çıkanlar:** Ayyâş (r.a.), Ebû Cehil, anne yemini, deve. Üçüncü yolcunun adı söylenmez.
 **Kaynak:** İbn Hişâm 1/474-476. «فكنا نقول: ما الله بقابل ممن افتتن … توبة» (Hz. Ömer (r.a.) «derdik» der) · «وكانوا يقولون ذلك لأنفسهم» · «فكتبتها بيدي في صحيفة» · «أصعد بها فيه وأصوب ولا أفهمها» · «اللهم فهمنيها». «Kapandı sandığı kapı açıktı» bizim cümlemizdir, rivayet değil.
 **Görüntü:** eldeki kare ve klipler yeter; yeniden ses ve kurgu.
+**3. yazım (Yasin: «elleri bağlı değil mi, nasıl geldi?»):** «Artık bağlı değildi» çıkarımdır; dayanağı 1/476: sayfayı Zû Tuvâ vadisinde okur, devesine kendisi biner. Bağlı çizim de bizimdir, kaynakta «حبس» (alıkondu) yazar.
 **Emin olmadığım:** Hişâm'ın (r.a.) gelişi başka türlü de anlatılır (İbn Hişâm 1/476, Velîd b. Velîd (r.a.) ikisini kaçırır; İbn Sa'd Hendek'ten sonra der). Metne tarih konmadı. Üçüncü arkadaş sorulursa açıklamaya yazılır.
 
 ---

@@ -345,6 +345,50 @@
    ]
   },
   {
+   "ad": "cozuk",
+   "kare": "m20.jpg",
+   "sure": 6,
+   "bas": 0.4,
+   "son": 0.6,
+   "gerilim": 0.45,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Artık bağlı değildi.",
+     "ara": 0.45
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama Medine'ye gitmedi."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.4,
+     "hiz": [
+      2,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.55
+    ],
+    [
+     6,
+     1.1,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
    "ad": "tovbe",
    "kare": "m06.jpg",
    "sure": 8,
@@ -437,7 +481,7 @@
   },
   {
    "ad": "kendisi",
-   "kare": "m04.jpg",
+   "kare": "m20.jpg",
    "sure": 4.6,
    "bas": 0.25,
    "son": 1.0,
@@ -631,15 +675,20 @@
   {
    "ad": "okudu",
    "kare": "m16.jpg",
-   "sure": 6,
+   "sure": 8,
    "bas": 0.4,
    "son": 0.6,
    "gerilim": 0.3,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hişâm (r.a.) okudu.",
-     "ara": 0.4
+     "metin": "Hişâm (r.a.) onu Mekke'nin dışında, bir vadide okudu.",
+     "ara": 0.4,
+     "bol": [
+      "Hişâm (r.a.) onu",
+      "Mekke'nin dışında,",
+      "bir vadide okudu."
+     ]
     },
     {
      "kim": "anlatici",
