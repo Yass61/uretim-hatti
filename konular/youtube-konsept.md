@@ -20,3 +20,7 @@ Durma ölçüsü: ilk 6 bölümün ortalama izlenme süresi ve kaydetme sayısı
 - **Doğrudan rakip: @ilknesil «İlk Nesil»** — anime üslubunda sahâbe, haftada bir hikâye, İbn Hişâm ve İbn Sa'd kaynaklı, Peygamberimiz (s.a.v.) çizilmiyor. Büyüklüğü ölçülmedi (30.12'de vidIQ kredisi yenilenince bak). Bu ad alınamaz.
 - Elenen: Kırk Kapı (dernek), Suffe (dernek ve başka kanallar), Ashâb/Sahab (İngilizcede El Kaide'nin yayın kolu As-Sahab ile karışır).
 - Marka tescili (TÜRKPATENT) bakılmadı.
+
+## Kapsam (Yasin, 26.12.2026 12:24)
+«Biz insanlara bir şey öğretmeye çalışıyoruz. Sahâbe, sebeb-i nüzul ve kadim Kur'an hikâyelerini işleyeceğiz. Maddî beklenti: maliyeti karşılasın yeter.» İlk Nesil'e baktı: biraz benziyor, yolumuz farklı.
+Sonuç: üç kol (sahâbe · bir âyet neden indi · Kur'an kıssaları); «Yanındakiler» adı yalnız ilk kolu karşılar. Peygamber kıssalarında hiçbir peygamber çizilmez. Hedef ölçü: aylık gelir ≥ aylık üretim (~35-50 $).
