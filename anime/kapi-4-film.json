@@ -31,11 +31,11 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Sabah üç arkadaş buluşacaktı.",
+     "metin": "Sabah üç arkadaş gizlice buluşacaktı.",
      "ara": 0.5,
      "bol": [
       "Sabah üç arkadaş",
-      "buluşacaktı."
+      "gizlice buluşacaktı."
      ]
     },
     {
@@ -129,32 +129,37 @@
   {
    "ad": "soz",
    "kare": "m03.jpg",
-   "sure": 8.5,
+   "sure": 11,
    "bas": 0.2,
    "son": 0.3,
    "gerilim": 0.45,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Mekke'den Medine'ye göç edeceklerdi.",
+     "metin": "Müslümanlar Medine'ye göç ediyordu.",
      "ara": 0.3,
      "bol": [
-      "Mekke'den Medine'ye",
-      "göç edeceklerdi."
+      "Müslümanlar Medine'ye",
+      "göç ediyordu."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) de aralarındaydı.",
-     "ara": 0.3,
+     "metin": "Mekkeliler engel olduğu için gizlice çıkıyorlardı.",
+     "ara": 0.4,
      "bol": [
-      "Hz. Ömer (r.a.) de",
-      "aralarındaydı."
+      "Mekkeliler engel olduğu için",
+      "gizlice çıkıyorlardı."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Önceden sözleşmişlerdi:"
+     "metin": "Hz. Ömer (r.a.) ve iki arkadaşı sözleşmişti:",
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "ve iki arkadaşı",
+      "sözleşmişti:"
+     ]
     }
    ],
    "etki": [
@@ -171,8 +176,8 @@
      0.55
     ],
     [
-     8.5,
-     1.18,
+     11,
+     1.2,
      0.5,
      0.55
     ]
@@ -244,17 +249,27 @@
   {
    "ad": "kaldi",
    "kare": "m12.jpg",
-   "sure": 3.6,
+   "sure": 9,
    "bas": 0.2,
    "son": 0.5,
-   "gerilim": 0.65,
+   "gerilim": 0.7,
    "soz": [
     {
      "kim": "anlatici",
      "metin": "Hişâm (r.a.) Mekke'de kaldı.",
+     "ara": 0.4,
      "bol": [
       "Hişâm (r.a.)",
       "Mekke'de kaldı."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Babası ve kabilesi onu yakalamış, hapsetmişti.",
+     "bol": [
+      "Babası ve kabilesi",
+      "onu yakalamış,",
+      "hapsetmişti."
      ]
     }
    ],
@@ -273,14 +288,14 @@
     [
      0,
      1.05,
-     0.45,
-     0.55
+     0.3,
+     0.6
     ],
     [
-     3.6,
-     1.2,
-     0.45,
-     0.55
+     9,
+     1.35,
+     0.3,
+     0.6
     ]
    ],
    "efekt": [
@@ -301,21 +316,20 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Onu alıkoymuşlardı.",
-     "ara": 0.35
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Dininden dönmesi için zorladılar.",
-     "ara": 0.45,
+     "metin": "Müslümanlığı bıraksın diye onu zorladılar.",
+     "ara": 0.5,
      "bol": [
-      "Dininden dönmesi için",
-      "zorladılar."
+      "Müslümanlığı bıraksın diye",
+      "onu zorladılar."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Sonunda dayanamadı."
+     "metin": "Sonunda dayanamadı, boyun eğdi.",
+     "bol": [
+      "Sonunda dayanamadı,",
+      "boyun eğdi."
+     ]
     }
    ],
    "etki": [
@@ -347,19 +361,28 @@
   {
    "ad": "cozuk",
    "kare": "m20b.jpg",
-   "sure": 6,
+   "sure": 8,
    "bas": 0.4,
-   "son": 0.6,
+   "son": 0.7,
    "gerilim": 0.45,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Artık bağlı değildi.",
-     "ara": 0.45
+     "metin": "İstedikleri olunca onu bıraktılar.",
+     "ara": 0.45,
+     "bol": [
+      "İstedikleri olunca",
+      "onu bıraktılar."
+     ]
     },
     {
      "kim": "anlatici",
-     "metin": "Ama Medine'ye gitmedi."
+     "metin": "Artık gidebilirdi.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ama gitmedi."
     }
    ],
    "etki": [
@@ -377,13 +400,13 @@
     [
      0,
      1.0,
-     0.5,
+     0.55,
      0.55
     ],
     [
-     6,
-     1.1,
-     0.5,
+     8,
+     1.12,
+     0.55,
      0.55
     ]
    ]
@@ -482,7 +505,7 @@
   {
    "ad": "kendisi",
    "kare": "m20b.jpg",
-   "sure": 4.6,
+   "sure": 8,
    "bas": 0.25,
    "son": 1.0,
    "gerilim": 0.6,
@@ -490,10 +513,19 @@
     {
      "kim": "anlatici",
      "metin": "Hişâm (r.a.) da kendisi için aynısını düşünüyordu.",
+     "ara": 0.4,
      "bol": [
       "Hişâm (r.a.) da",
       "kendisi için",
       "aynısını düşünüyordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu yüzden Mekke'de kaldı.",
+     "bol": [
+      "Bu yüzden",
+      "Mekke'de kaldı."
      ]
     }
    ],
@@ -516,7 +548,7 @@
      0.6
     ],
     [
-     4.6,
+     8,
      1.5,
      0.62,
      0.6
@@ -697,7 +729,11 @@
     },
     {
      "kim": "anlatici",
-     "metin": "Anlayamadı."
+     "metin": "Kimi anlattığını anlayamadı.",
+     "bol": [
+      "Kimi anlattığını",
+      "anlayamadı."
+     ]
     }
    ],
    "etki": [

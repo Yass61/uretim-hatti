@@ -9,30 +9,47 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 
 ## 4. Bölüm: Gelmeyen (2. yazım, 26.12.2026; Yasin onayı bekleniyor)
 
-[anlatıcı] Sabah üç arkadaş buluşacaktı. İki kişi geldi.
+[anlatıcı] Sabah üç arkadaş gizlice buluşacaktı.
+[anlatıcı] İki kişi geldi.
 [anlatıcı] Gelmeyen, Hişâm'dı (r.a.).
-[anlatıcı] Mekke'den Medine'ye göç edeceklerdi. Hz. Ömer (r.a.) de aralarındaydı. Önceden sözleşmişlerdi:
-[ömer] Sabah orada olmayan yakalanmıştır. Diğerleri yola çıksın.
-[anlatıcı] Hz. Ömer (r.a.) yola çıktı. Hişâm (r.a.) Mekke'de kaldı.
-[anlatıcı] Onu alıkoymuşlardı. Dininden dönmesi için zorladılar. Sonunda dayanamadı.
-[anlatıcı] Artık bağlı değildi. Ama Medine'ye gitmedi.
-[anlatıcı] Medine'de, onun gibiler için şöyle deniyordu: “Allah onların tövbesini kabul etmez.” Hz. Ömer (r.a.) de böyle diyordu.
+[anlatıcı] Müslümanlar Medine'ye göç ediyordu.
+[anlatıcı] Mekkeliler engel olduğu için gizlice çıkıyorlardı.
+[anlatıcı] Hz. Ömer (r.a.) ve iki arkadaşı sözleşmişti:
+[ömer] Sabah orada olmayan yakalanmıştır.
+[ömer] Diğerleri yola çıksın.
+[anlatıcı] Hz. Ömer (r.a.) yola çıktı.
+[anlatıcı] Hişâm (r.a.) Mekke'de kaldı.
+[anlatıcı] Babası ve kabilesi onu yakalamış, hapsetmişti.
+[anlatıcı] Müslümanlığı bıraksın diye onu zorladılar.
+[anlatıcı] Sonunda dayanamadı, boyun eğdi.
+[anlatıcı] İstedikleri olunca onu bıraktılar.
+[anlatıcı] Artık gidebilirdi.
+[anlatıcı] Ama gitmedi.
+[anlatıcı] Medine'de, onun gibiler için şöyle deniyordu:
+[anlatıcı] “Allah onların tövbesini kabul etmez.”
+[anlatıcı] Hz. Ömer (r.a.) de böyle diyordu.
 [anlatıcı] Hişâm (r.a.) da kendisi için aynısını düşünüyordu.
+[anlatıcı] Bu yüzden Mekke'de kaldı.
 [anlatıcı] Sonra bir âyet indi.
 [TİLAVET: Zümer, 53]
 *Meal: De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)*
-[anlatıcı] Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı. Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.
-[anlatıcı] Hişâm (r.a.) onu Mekke'nin dışında, bir vadide okudu. Bir daha okudu. Anlayamadı.
+[anlatıcı] Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı.
+[anlatıcı] Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.
+[anlatıcı] Hişâm (r.a.) onu Mekke'nin dışında, bir vadide okudu.
+[anlatıcı] Bir daha okudu.
+[anlatıcı] Kimi anlattığını anlayamadı.
 [hişâm] Allah'ım, bunu bana anlat.
-[anlatıcı] Sonra anladı. Âyet, onun gibiler için inmişti.
+[anlatıcı] Sonra anladı.
+[anlatıcı] Âyet, onun gibiler için inmişti.
 [anlatıcı] Kapandı sandığı kapı açıktı.
-[anlatıcı] Devesine bindi. O sabah gelemeyen yolcu, Medine'ye vardı.
+[anlatıcı] Devesine bindi.
+[anlatıcı] O sabah gelemeyen yolcu, Medine'ye vardı.
 
 **Tek cümlede bölüm:** Tövbesi kabul edilmez sanılan arkadaşa, Hz. Ömer'in (r.a.) eliyle yazılmış bir âyet ulaşır.
 **Çıkanlar:** Ayyâş (r.a.), Ebû Cehil, anne yemini, deve. Üçüncü yolcunun adı söylenmez.
 **Kaynak:** İbn Hişâm 1/474-476. «فكنا نقول: ما الله بقابل ممن افتتن … توبة» (Hz. Ömer (r.a.) «derdik» der) · «وكانوا يقولون ذلك لأنفسهم» · «فكتبتها بيدي في صحيفة» · «أصعد بها فيه وأصوب ولا أفهمها» · «اللهم فهمنيها». «Kapandı sandığı kapı açıktı» bizim cümlemizdir, rivayet değil.
 **Görüntü:** eldeki kare ve klipler yeter; yeniden ses ve kurgu.
-**3. yazım (Yasin: «elleri bağlı değil mi, nasıl geldi?»):** «Artık bağlı değildi» çıkarımdır; dayanağı 1/476: sayfayı Zû Tuvâ vadisinde okur, devesine kendisi biner. Bağlı çizim de bizimdir, kaynakta «حبس» (alıkondu) yazar.
+**4. yazım (Yasin: «niye bağladılar, nasıl çözüldü, flu»):** kim/niye: İstîâb 4/1539 «فحبسه أبوه وقومه بمكة» (babası ve kavmi hapsetti); gizlice çıkış: İbn Sa'd 3/205 «وكنا إنما نخرج سرا». «İstedikleri olunca onu bıraktılar» ve «bu yüzden Mekke'de kaldı» çıkarımdır; dayanak: sayfayı Zû Tuvâ'da okuyup kendi devesiyle gitmesi ve «وكانوا يقولون ذلك لأنفسهم». Bağlı çizim bizimdir.
 **Emin olmadığım:** Hişâm'ın (r.a.) gelişi başka türlü de anlatılır (İbn Hişâm 1/476, Velîd b. Velîd (r.a.) ikisini kaçırır; İbn Sa'd Hendek'ten sonra der). Metne tarih konmadı. Üçüncü arkadaş sorulursa açıklamaya yazılır.
 
 ---
