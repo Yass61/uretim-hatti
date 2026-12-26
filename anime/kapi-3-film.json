@@ -564,7 +564,7 @@
   },
   {
    "ad": "anladi",
-   "video": "../../video/omer-video/c9.mp4",
+   "video": "../../video/omer-video/d1.mp4",
    "sure": 6,
    "bas": 0.1,
    "son": 0.7,
@@ -585,11 +585,186 @@
    ]
   },
   {
+   "ad": "hak",
+   "kare": "d02.jpg",
+   "sure": 9,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Rivayete göre hemen ardından sordu:",
+     "ara": 0.3,
+     "bol": [
+      "Rivayete göre",
+      "hemen ardından sordu:"
+     ]
+    },
+    {
+     "kim": "omer",
+     "metin": "Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?",
+     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli heybetli bir adam gibi, hürmetle, içten ve kararlı oku:",
+     "bol": [
+      "Yâ Resûlallah,",
+      "ölsek de yaşasak da",
+      "hak üzere değil miyiz?"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     9,
+     1.16,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "evet",
+   "kare": "f04.jpg",
+   "sure": 4.5,
+   "bas": 0.2,
+   "son": 0.4,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“Evet, hak üzeresiniz” buyurdu.",
+     "bol": [
+      "“Evet, hak üzeresiniz”",
+      "buyurdu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.35,
+     0.5,
+     0.42
+    ],
+    [
+     5,
+     1.45,
+     0.5,
+     0.42
+    ]
+   ]
+  },
+  {
+   "ad": "nicin",
+   "kare": "d02.jpg",
+   "sure": 4,
+   "bas": 0.15,
+   "son": 0.6,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "omer",
+     "metin": "Öyleyse niçin gizleniyoruz?",
+     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli heybetli bir adam gibi, hürmetli ama artık yerinde duramayan, kararlı ve yükselen bir sesle oku:",
+     "bol": [
+      "Öyleyse",
+      "niçin gizleniyoruz?"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.5,
+     0.55
+    ],
+    [
+     4,
+     1.62,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "ad": "saflar",
+   "video": "../../video/omer-video/d3.mp4",
+   "sure": 5,
+   "bas": 0.4,
+   "son": 0.5,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "İki saf hâlinde çıktılar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birinin başında Hz. Hamza (r.a.), birinin başında o.",
+     "bol": [
+      "Birinin başında Hz. Hamza (r.a.),",
+      "birinin başında o."
+     ]
+    }
+   ]
+  },
+  {
    "ad": "son",
-   "video": "../../video/omer-video/c10.mp4",
-   "sure": 7,
-   "bas": 0.6,
-   "son": 2.6,
+   "video": "../../video/omer-video/d4.mp4",
+   "sure": 6,
+   "bas": 0.5,
+   "son": 2.4,
    "gerilim": 0.5,
    "soz": [
     {
@@ -602,7 +777,7 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: İbn Hişâm, es-Sîre"
+   "kaynak": "Kaynak: İbn Hişâm, es-Sîre; Ebû Nuaym, Hilyetü'l-Evliyâ"
   }
  ]
 }

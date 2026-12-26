@@ -17,8 +17,12 @@ C=[
  dict(ad="birakti",video=V+"c7.mp4",sure=4,bas=.6,son=.7,gerilim=.2,soz=[z("O heybetli ses,|bu kez alçaktı:")]),
  dict(ad="iman",kare="c12.jpg",sure=7,bas=.6,son=1.7,gerilim=.05,soz=[z("Yâ Resûlallah…|Allah'a ve Resûlüne|iman etmeye geldim.","omer",stil=A+"gür sesli heybetli bir adamın gözleri dolmuş, titreyen, alçak ve teslim olmuş sesiyle, ağır ağır oku:")],etki=[al(.1),toz(.35,[4,-8])],kamera=kam(1.12,1.32,7,.5,.45)),
  dict(ad="tekbir",video=V+"c8.mp4",sure=4.2,bas=.35,son=.5,gerilim=.7,soz=[z("Allah Resûlü (s.a.v.)|tekbir getirdi.")],efekt=[[.05,"vurus",-3]]),
- dict(ad="anladi",video=V+"c9.mp4",sure=6,bas=.1,son=.7,gerilim=.45,soz=[z("Evdekiler o tekbirden anladı:"),z("Hz. Ömer (r.a.)|Müslüman olmuştu.")]),
- dict(ad="son",video=V+"c10.mp4",sure=7,bas=.6,son=2.6,gerilim=.5,soz=[z("Öldürmek için geldiği kapıdan,|kardeş olarak çıktı.",stil=A+"sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:")],kaynak="Kaynak: İbn Hişâm, es-Sîre"),
+ dict(ad="anladi",video=V+"d1.mp4",sure=6,bas=.1,son=.7,gerilim=.45,soz=[z("Evdekiler o tekbirden anladı:"),z("Hz. Ömer (r.a.)|Müslüman olmuştu.")]),
+ dict(ad="hak",kare="d02.jpg",sure=9,bas=.3,son=.5,gerilim=.35,soz=[z("Rivayete göre|hemen ardından sordu:",ara=.3),z("Yâ Resûlallah,|ölsek de yaşasak da|hak üzere değil miyiz?","omer",stil=A+"gür sesli heybetli bir adam gibi, hürmetle, içten ve kararlı oku:")],etki=[al(.12),toz(.3)],kamera=kam(1.0,1.16,9,.5,.5)),
+ dict(ad="evet",kare="f04.jpg",sure=4.5,bas=.2,son=.4,gerilim=.3,soz=[z("“Evet, hak üzeresiniz”|buyurdu.")],etki=[al(.12),toz(.3)],kamera=kam(1.35,1.45,5,.5,.42)),
+ dict(ad="nicin",kare="d02.jpg",sure=4,bas=.15,son=.6,gerilim=.6,soz=[z("Öyleyse|niçin gizleniyoruz?","omer",stil=A+"gür sesli heybetli bir adam gibi, hürmetli ama artık yerinde duramayan, kararlı ve yükselen bir sesle oku:")],etki=[al(.12),toz(.3)],kamera=kam(1.5,1.62,4,.5,.55)),
+ dict(ad="saflar",video=V+"d3.mp4",sure=5,bas=.4,son=.5,gerilim=.8,soz=[z("İki saf hâlinde çıktılar."),z("Birinin başında Hz. Hamza (r.a.),|birinin başında o.")]),
+ dict(ad="son",video=V+"d4.mp4",sure=6,bas=.5,son=2.4,gerilim=.5,soz=[z("Öldürmek için geldiği kapıdan,|kardeş olarak çıktı.",stil=A+"sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:")],kaynak="Kaynak: İbn Hişâm, es-Sîre; Ebû Nuaym, Hilyetü'l-Evliyâ"),
 ]
 yaz(3,"Kapı · 3. Bölüm: İçeridekiler",C,dict(
  gozcu=dict(ses="Zubenelgenubi",ad="",stil=A+"kapıdan korkuyla dönen, nefes nefese genç bir adam gibi, telaşlı ama hürmetli oku:"),
