@@ -52,3 +52,10 @@ Sonra kendilerinden sonrakiler için bir şey istediler:
 Ev tamamlandı. O elçinin gelmesine daha asırlar vardı.
 
 Taş taşıyan o genç, bu vadiye ilk geldiğinde kucakta bir bebekti. Ve vadide bir damla su yoktu.
+
+## Örnek inceleme: Asrı Saadetimiz, 1-5. bölüm (26.12.2026, Gemini YouTube'dan izledi; ham sökümler `konular/ornek/asrisaadetimiz/`, saniyeleri güvenilmez)
+Onların dizilişi: 1 Zemzem'in Sırrı (Şeybe'nin çocukluğu → rüya → kazı → çöl → hazine → adak) · 2 On oğul, kura, yüz deve · 3 Abdullah ile Âmine, vefat · 4 Fil · 5 Doğum. 11-17 dk; aynı bölümler parça parça Shorts.
+**Boş bıraktıkları:** Kâbe'nin inşası, Hâcer, kurban, Cürhüm ve ilk put ayrı bölüm değil. Bizim 1-5 burada.
+**Alınacak:** (a) adak, tek oğluyla yalnız bırakıldığı anın sonucudur (İbn Sa'd 1/71 «yardımcılarının azlığını görünce» dayanak) → 7. bölümün sonuna konur. (b) 6. bölüm ok atan çocukla açılır, «Ben Amr'ın oğluyum» (İbn Sa'd 1/66). (c) su bulununca vermeyenlere de su verir → 8'in doruğu. (d) her bölüm bir sonrakinin tehlikesiyle biter. (e) konuşma payı yüksek (1. bölüm ~yarı).
+**Alınmayacak:** kuranın 10-100 tek tek sayılması; anlatıcının vaazla araya girmesi; uydurma konuşma; kaynaksız anlatım; «iki kurbanlığın oğlu» sözü ve Kisrâ sarayı rivayetlerinin kesin gibi verilmesi; yüz gösterme.
+Bizde kaynak her bölümde ekranda, kahraman tek dua ipine bağlı.
