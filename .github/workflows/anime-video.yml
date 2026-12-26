@@ -11,7 +11,7 @@ jobs:
   video:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    env: { LISTE: "${{ inputs.liste }}", KARELER: "${{ inputs.kareler }}", YALNIZ: "${{ inputs.yalniz }}", FAL_KEY: "${{ secrets.FAL_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY || secrets.GEMINI_API_KEY }}", TAVAN_USD: "2.5" }
+    env: { LISTE: "${{ inputs.liste }}", KARELER: "${{ inputs.kareler }}", YALNIZ: "${{ inputs.yalniz }}", FAL_KEY: "${{ secrets.FAL_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY || secrets.GEMINI_API_KEY }}", TAVAN_USD: "3.2" }
     steps:
       - uses: actions/checkout@v4
       - run: |
