@@ -11,6 +11,13 @@ import telegram
 from hareket import Ayar, Hareket, HAREKETLER
 
 
+def test_is_akislari_gecerli():
+    import glob
+    try: import yaml
+    except ImportError: return
+    for p in glob.glob('.github/workflows/*.yml'): assert yaml.safe_load(open(p, encoding='utf-8'))['jobs'], p
+
+
 def test_onayli_ama_takvimsiz():
     import json, os, tempfile
     import paylas

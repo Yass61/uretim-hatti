@@ -339,7 +339,7 @@ def onayli_ama_takvimsiz(kok: str = KOK) -> list[str]:
             continue
         son = [json.loads(s) for s in open(k + "/kararlar.jsonl", encoding="utf-8") if s.strip()][-1]
         yayin = [json.loads(s) for s in open(k + "/yayin.jsonl", encoding="utf-8") if s.strip()] if os.path.exists(k + "/yayin.jsonl") else []
-        if son.get("karar") == "onay" and not [v for v in yayin if v.get("postproxy") and not v.get("iptal")]:
+        if son.get("karar") == "onay" and not yayin:   # iptal kaydı varsa bilerek kaldırılmıştır
             c.append(f"{os.path.basename(k)}: onaylandı ama takvime girmedi ({z[:16]})")
     return c
 
