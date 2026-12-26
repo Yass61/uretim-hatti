@@ -18,7 +18,7 @@ C=[
  dict(ad="temiz",kare="b03.jpg",sure=3.4,bas=.3,son=.7,gerilim=.25,soz=[z("Ona ancak temiz olan dokunur.","fatima")],etki=[al(.12)],kamera=kam(1.3,1.38,3.4,.5,.55)),
  dict(ad="yikandi",video=V+"b6.mp4",sure=4.5,bas=.3,son=.7,gerilim=.15,soz=[z("Mekke'nin çekindiği adam|kalktı, yıkandı.")]),
  dict(ad="aldi",kare="b11.jpg",sure=2.8,bas=.35,son=.6,gerilim=.08,soz=[z("Sayfayı eline aldı.")],etki=[al(.08),toz(.35,[4,-8])],kamera=kam(1.0,1.04,2.8)),
- dict(ad="tilavet",kare="b11.jpg",sure=12,bas=.5,son=.8,gerilim=0,tilavet=[20,14],meal="Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)",etki=[al(.08),toz(.35,[4,-8])],kamera=kam(1.04,1.16,12,.5,.55)),
+ dict(ad="tilavet",kare="b12.jpg",sure=12,bas=.5,son=.8,gerilim=0,tilavet=[20,14],meal="Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)",etki=[al(.08),toz(.35,[4,-8])],kamera=kam(1.0,1.12,12,.5,.55)),
  dict(ad="guzel",video=V+"b7.mp4",sure=5,bas=.6,son=.7,gerilim=.1,soz=[z("Bu söz ne güzel, ne yüce!","omer",stil=YUM)]),
  dict(ad="cikti",video="../../klip/perde-ters.mp4",sure=3.4,bas=.15,son=.35,gerilim=.2,soz=[z("Habbâb (r.a.)|saklandığı yerden çıktı.")]),
  dict(ad="dua",kare="b14.jpg",sure=6.5,bas=.3,son=.6,gerilim=.25,soz=[z("Dün Allah Resûlü'nü (s.a.v.) duydum.","habbab",ara=.25),z("Senin için dua ediyordu.","habbab")],etki=[al(.05),toz(.2,[3,-3])],kamera=kam(1.18,1.0,6.5,.5,.35,.5,.5)),
