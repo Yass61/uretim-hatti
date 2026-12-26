@@ -1,0 +1,221 @@
+{
+ "ozet": "Abdülmuttalib, on erkek evladı olursa birini kurban etme adağını yerine getirmek için Kâbe'de kura çeker ve ok en sevdiği oğlu Abdullah'a isabet eder. Kureyş'in ve dayılarının itirazı üzerine Yesrib ve Hayber'e gidip bir bilgeden yol öğrenir; Abdullah'ın canı yerine her kurada artırılan ve sonunda yüze ulaşan develer kurban edilerek adak tamamlanır.",
+ "sure_sn": 1001,
+ "kanca": {
+  "ilk_kare": "Abdülmuttalib gece vakti bir avluda, arkasında palmiyeler ve şehir silüeti varken oğullarının karşısında konuşma yaparken görülür.",
+  "ilk_10sn": "Dış ses 'Bir baba, on oğul ve Kâbe'nin önünde verilmiş bir söz' derken oklar ve Kâbe belirir; ardından Abdülmuttalib oğullarına Rabbine verdiği sözü ve içlerinden birini kurban edeceğini açıklar.",
+  "soru": "Kura oku hangi oğlun adını gösterecek ve kurban edilmekten kurtulabilecek mi?",
+  "soru_kac_sn": 12,
+  "cevap_kac_sn": 867
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 20,
+   "islev": "kanca",
+   "ne_olur": "Adak ve kurban meselesi özetlenir, ana gerilim sorusu sorulup jeneriğe girilir.",
+   "duygu": "Gerilim ve merak"
+  },
+  {
+   "bas": 21,
+   "bit": 145,
+   "islev": "kuruluş",
+   "ne_olur": "Zemzemin bulunuşundan 30 yıl sonrası, Abdülmuttalib'in 10 oğlunun yetiştiği ve Abdullah'ın alnındaki nur anlatılır.",
+   "duygu": "Dinginlik ve hayranlık"
+  },
+  {
+   "bas": 146,
+   "bit": 340,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Abdülmuttalib adağını hatırlar, oğullarını toplar; oğullar itiraz etmeden kabul eder ve adlarını oklara yazarlar.",
+   "duygu": "Teslimiyet ve hüzün"
+  },
+  {
+   "bas": 341,
+   "bit": 535,
+   "islev": "dönüm",
+   "ne_olur": "Kâbe'de Hübel putunun önünde kura çekilir ve ok en küçük ve sevgili oğlu Abdullah'a çıkar.",
+   "duygu": "Şok ve acı"
+  },
+  {
+   "bas": 536,
+   "bit": 698,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Abdullah kurban yerine götürülürken Mahzûmoğulları ve Kureyş ileri gelenleri itiraz ederek başka bir çare aranmasını ister.",
+   "duygu": "İsyan ve kaygı"
+  },
+  {
+   "bas": 699,
+   "bit": 870,
+   "islev": "dönüm",
+   "ne_olur": "Yesrib üzerinden Hayber'deki kadın kâhine gidilir; kadın bir insanın diyeti olan on deveyle kura çekip çıkmadıkça onar onar artırmalarını söyler.",
+   "duygu": "Umut ve arayış"
+  },
+  {
+   "bas": 871,
+   "bit": 900,
+   "islev": "doruk",
+   "ne_olur": "Kâbe önünde her kurada Abdullah çıktıkça deve sayısı 10'dan 100'e kadar çıkar; 100 devede nihayet ok develere çıkar ve tatmin olmak için 3 kez tekrarlanır.",
+   "duygu": "Zirveye çıkan heyecan ve ferahlama"
+  },
+  {
+   "bas": 901,
+   "bit": 1001,
+   "islev": "sonuç",
+   "ne_olur": "100 deve Safa ile Merve arasında kurban edilip halka ve hayvanlara dağıtılır; Abdullah kurtulur ve diyet geleneği sabitlenir.",
+   "duygu": "Şükür, minnet ve huzur"
+  }
+ ],
+ "merak_zinciri": [
+  "Abdülmuttalib'in on oğlundan hangisine kura oku isabet edecek? (12. sn açıldı - 306. sn kapandı)",
+  "Abdullah'a kura çıkınca gerçekten kurban edilecek mi, halk buna izin verecek mi? (307. sn açıldı - 510. sn kapandı)",
+  "Mahzûmoğulları ve Kureyş'in engellemesiyle Abdülmuttalib adağını nasıl bozmadan çözecek? (510. sn açıldı - 810. sn kapandı)",
+  "Hayber'deki kâhinin öğrettiği yöntemle deve kurası Abdullah'ı kurtarmaya yetecek mi, kaç devede develer çıkacak? (810. sn açıldı - 867. sn kapandı)",
+  "100 devede ok develere çıkınca Abdülmuttalib tatmin olup kurbanı tamamlayacak mı? (868. sn açıldı - 900. sn kapandı)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 65,
+  "diyalog_payi_yuzde": 30,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 9,
+  "cumle_uzunlugu": "Orta ve kısa tempolu, ritmik ve vurgulu cümleler.",
+  "zaman_kipi": "Görülen geçmiş zaman (-di/-dı) ve geniş zaman hikâyesi (-erdi/-ardı).",
+  "dil_ozellikleri": [
+   "Tekrarlanan sayım ritmi: '10 deve, yine Abdullah... 20, yine Abdullah... 50, yine Abdullah...'",
+   "Karakterler arası kesik ve dramatik iç monologlar/diyaloglar",
+   "Görsel üzeri isim etiketlemeleriyle öğretici anlatım (Abdülmuttalib, Abdullah, Hâris vb.)"
+  ],
+  "didaktik_mi": "İslamiyet öncesi Câhiliye döneminde adak, kâhinlik ve fal okları uygulamalarının nasıl olduğu aktarılırken, İslam'ın sonradan evlat kurban etmeyi, fal oklarını ve kâhinlere başvurmayı kesin olarak yasakladığı dış ses tarafından doğrudan belirtilir (178. ve 692. sn)."
+ },
+ "ses": {
+  "anlatici_tonu": "Destansı, ağırbaşlı, hikâye anlatıcısı ve dramatik ton.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Ney ve yaylılar eşliğinde hüzünlü ve gizemli doğu ezgileri",
+    "islev": "Giriş gerilimi ve merak oluşturma"
+   },
+   {
+    "sn": 146,
+    "tur": "Yavaş tempolu hüzünlü yaylılar",
+    "islev": "Babanın çaresizliği ve iç hesaplaşması"
+   },
+   {
+    "sn": 341,
+    "tur": "Ritmik gerilim davulları ve yaylılar",
+    "islev": "Kura çekimi ve bekleyiş"
+   },
+   {
+    "sn": 700,
+    "tur": "Çöl yolculuğu temalı hafif tempolu ezgi",
+    "islev": "Yolculuk ve arayış hissi"
+   },
+   {
+    "sn": 870,
+    "tur": "Giderek hızlanan ve görkemli bir ferahlamaya evrilen orkestral müzik",
+    "islev": "Doruk noktası ve kurtuluş sevinci"
+   }
+  ],
+  "sessizlik_anlari": [
+   171,
+   313,
+   517,
+   858
+  ],
+  "efektler": [
+   "00:10 - Sadaktan çekilen okun hışırtısı",
+   "02:44 - Kamış kalemin tahtaya kazıma sesi",
+   "02:51 - Kandil fitilinin cızırtısı",
+   "04:36 - Okların birbirine çarpma sesi",
+   "05:00 - Torba içinde karıştırılan ahşap okların takırtısı",
+   "07:04 - Bıçağın kından sıyrılma ve parlama sesi",
+   "14:48 - Torbadan hızla çekilen okun sürtünme sesi",
+   "15:27 - Kurban edilen develerin ve kalabalığın arka plan sesleri"
+  ],
+  "kuran_tilaveti": null
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D vektörel kesme (cut-out) animasyon tekniği; belirgin siyah konturlar, sade dolgu gölgelendirmeleri ve stilize figürler.",
+  "renk_paleti": "Çöl sarısı, koyu kum tonları, gece mavisi, tuğla kırmızısı ve toprak tonları ağırlıkta.",
+  "isik": "Gündüz sahnelerinde parlak çöl güneşi ve sert gölgeler; gece sahnelerinde meşale, kandil ve ay ışığı aydınlatması.",
+  "arka_plan_ayrintisi": "Kâbe, Mekke kerpiç evleri, hurmalıklar, çöl tepeleri ve çadırlar sadeleştirilmiş ama dönemi yansıtan mimari öğelerle çizilmiş.",
+  "karakter_tasarimi": "Arap yarımadası geleneksel kıyafetleri (cübbe, sarık, kufiye), sakallı erkek figürleri, belirgin göz ve kaş yapıları.",
+  "karakter_tutarliligi": "Karakterlerin modellemeleri sahne boyunca değişmeden tutarlı şekilde korunmaktadır; belirgin bir bozulma gözlenmez.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Peygamber Efendimiz bu bölümde henüz doğmamıştır; babası Abdullah ve dedesi Abdülmuttalib yüzleri açık, hürmetkâr ve nurani bir ifadeyle resmedilmiştir.",
+  "yazi_kullanimi": "Önemli şahıslar ekranda belirdiğinde üzerlerinde sarı zeminli isim etiketleri (Abdülmuttalib, Abdullah, Hâris, Ebû Tâlib, Muğîre vb.) ve harita üzerinde şehir isimleri yer alır."
+ },
+ "teknik": {
+  "hareket_turu": "Ağırlıklı olarak 2D cut-out (eklem tabanlı kukla) canlandırma (%70), durağan sahne üzeri kamera kaydırma ve yakınlaşma (%30).",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Sadeleştirilmiş açık/kapalı ağız çevrimi (loop), birebir ses-fonem senkronu değil genel konuşma ritmine dayalı.",
+  "ortalama_klip_sn": 5,
+  "yontem_tahmini": "Vektörel çizim yazılımlarında (Adobe Illustrator) hazırlanan katmanların Moho / After Effects ortamında kemik ve eklem sistemleriyle canlandırılmasıyla üretilmiştir."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 335,
+   "ne": "Abdülmuttalib'in sadaktaki okları tek tek sayarken Abdullah'ın okuna geldiğinde elinin donup kalması.",
+   "neden_etkili": "Hiçbir söz olmadan babalık sevgisi ve acı beklenti beden dili ve mikro hareketle çok güçlü aktarılmış."
+  },
+  {
+   "sn": 515,
+   "ne": "Kura memurunun elinden çekilen oku alan Abdülmuttalib'in okun üzerindeki Abdullah yazısını okuyup göğsüne bastırması.",
+   "neden_etkili": "Dramatik doruk noktası; müzik ve yakın plan gözyaşı ifadesiyle hüznün zirveye ulaştığı an."
+  },
+  {
+   "sn": 720,
+   "ne": "Abdullah'ın kurban edilmek üzereyken babasının titreyen eline bakıp 'Babamın eli titriyor ama ben korkmuyorum' demesi ve babasının 'Titreyen elim değil yüreğim' cevabı.",
+   "neden_etkili": "İsmailî teslimiyet ile baba şefkatinin kesiştiği duygu yüklü diyalog."
+  },
+  {
+   "sn": 860,
+   "ne": "Develerin sayısı yüze ulaştığında son okun çekilmesi ve nefeslerin tutulması.",
+   "neden_etkili": "Artan sayı sayacı ve kalabalığın gergin bekleyişi tempoyu en yüksek noktaya taşır."
+  },
+  {
+   "sn": 930,
+   "ne": "100 devede kura develere çıkınca Abdülmuttalib'in tatmin olmak için kurayı üç kez üst üste tekrarlatması.",
+   "neden_etkili": "Karakterin ciddiyetini, Rabbine olan bağlılığının yüzeysellikten uzak oluşunu vurgulayan psikolojik derinlik."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 28,
+   "ne": "Kalabalık sahnelerde arka plandaki figürlerin hareketlerinin fazlasıyla mekanik ve tekrarlı döngülerden ibaret olması."
+  },
+  {
+   "sn": 165,
+   "ne": "Karakterlerin yürüyüş döngülerinde ayakların zemine tam basmayıp hafif kayma hissi vermesi."
+  },
+  {
+   "sn": 605,
+   "ne": "Diyaloglardaki ağız hareketlerinin her harf için aynı açık-kapalı şekli tekrarlaması (basit dudak senkronu)."
+  },
+  {
+   "sn": 735,
+   "ne": "Develerin sayısının 10'ar 10'ar artışında sahne kurgusunun ritmik olarak monoton bir tekrar şablonuna dönüşmesi."
+  },
+  {
+   "sn": 810,
+   "ne": "Hayber'deki kâhinin odasındaki mistik duman efektinin vektörel estetikle tam bütünleşememesi."
+  }
+ ],
+ "kapanis": "Abdülmuttalib ile oğlu Abdullah Kâbe gölgesinde baş başa dururken baba oğluna sarılır ve 'Rabbim seni bana iki kez verdi' der; dış ses Abdullah'ın Hz. İsmail gibi kurtuluşunu ve onun soyundan gelecek Peygamber'in 'İki kurbanlığın oğluyum' hadisine işaret ettiğini belirterek sonraki bölüme kanca atar.",
+ "izleten_3_neden": [
+  "Siyer ve İslam tarihinin az bilinen veya derinlemesine işlenmeyen bu kritik dönüm noktasını akıcı bir kurguyla görselleştirmesi.",
+  "Babalık sevgisi ile verilen ilahi söz arasındaki trajik gerilimin yüksek duygusal empati oluşturması.",
+  "Çocuklar ve gençler için sade, anlaşılır ve eğitici bir anlatım diline sahip olması."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Karakterleri tanıtırken ilk göründükleri anda net ve okunaklı isim etiketleri kullanmak.",
+  "Geniş zaman ve görülen geçmiş zaman kiplerini profesyonel bir dış ses tonuyla harmanlamak.",
+  "Dramatik sahnelerde müziği aniden keserek sessizliğin ve ortam efektlerinin etkisini artırmak.",
+  "Tarihi olayları anlatırken dinin sonradan getirdiği hükümleri (hurafe ve yasaklar) parantez açarak dış sesle açıklığa kavuşturmak.",
+  "Duygusal zirvelerde karakterlerin göz bebekleri, titreyen eller ve mikro jestler üzerinden duygu vermek.",
+  "Coğrafi hareketlilik ve yolculuk içeren sahnelerde harita üzerinde rota animasyonları kullanarak mekânsal algıyı güçlendirmek.",
+  "Kura, yarış veya sayım içeren sekanslarda ekranda görsel sayaçlar (10, 20, 30...) kullanarak izleyicinin merakını diri tutmak.",
+  "Diyalogları kısa, felsefi ve vurucu cümlelerle yazarak didaktik havayı dramaya dönüştürmek.",
+  "Renk paletini olayın psikolojisine göre gündüz çöl sarısından gece laciverti ve şafak kızıllığına planlı geçirmek.",
+  "Bölüm sonlarında bir sonraki bölümün anahtar çatışmasını fısıldayan net bir kapanış kancası (merak sorusu) bırakmak."
+ ]
+}

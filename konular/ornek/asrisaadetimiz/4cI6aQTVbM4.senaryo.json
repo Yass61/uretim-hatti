@@ -1,0 +1,170 @@
+{
+ "tek_cumle": "Hz. Muhammed'in (s.a.v.) Mekke'de dünyaya gelişi, doğum gecesinde Medine'den İran'a kadar uzanan coğrafyada yaşanan olağanüstü hadiseler ve dedesi Abdülmuttalib'in torununa 'Muhammed' ismini vererek ziyafet düzenlemesi anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Abdülmuttalib ve Kureyşliler; Fil Vakası sonrasındaki belirsizlik ve manevi karanlıkta Kâbe'yi koruyan Rabbin göndereceği aydınlığı ve doğacak kutlu emaneti karşılamak istemektedir.",
+ "engel": "Babasının (Hz. Abdullah) doğumdan önce vefat etmiş olması, Mekke'deki şirk/putperestlik düzeni ve peygamberliğin İsrailoğullarından çıkmasını kabullenemeyen Yahudilerin endişesi.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Fil ordusunun dağılmasından 50 gün geçtiği, Kâbe'nin yüzlerce putla kuşatıldığı, zalimin elinde mazlumun inlediği karanlık bir dönemin tasviri yapılır.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 34,
+   "yer": "Mekke / Kâbe çevresi",
+   "kisiler": "Anlatıcı, Abdülmuttalib, Kureyş ileri gelenleri",
+   "ne_olur": "Mekke'nin karanlık durumu ve Ehl-i Kitab'ın son peygamber beklentisi anlatılır; Abdülmuttalib bu karanlığın bir nurla yarılacağını söyler.",
+   "ne_degisti": "Beklenen doğum öncesi Mekke'nin atmosferi ve ruh hali kurulur.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Doğum gecesi başlığıyla Beni Hâşim mahallesine geçilir."
+  },
+  {
+   "bas": 35,
+   "bit": 174,
+   "yer": "Beni Hâşim mahallesi, Şam yolu, Yesrib",
+   "kisiler": "Anlatıcı, Abdülmuttalib, Haris (oğlu), Hz. Âmine",
+   "ne_olur": "Hz. Abdullah'ın kervanla Şam'a gidişi ve dönüş yolunda Yesrib'de vefatı, Hz. Âmine'nin hamilelik süreci, gördüğü rüya ve doğum anındaki nurlar anlatılır.",
+   "ne_degisti": "Hz. Peygamber dünyayı teşrif eder; Doğu ile Batı arası nurla dolar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Doğum anında Kâbe'deki insanların ne gördüğüne odaklanılır."
+  },
+  {
+   "bas": 175,
+   "bit": 327,
+   "yer": "Kâbe çevresi ve Hz. Âmine'nin evi",
+   "kisiler": "Abdülmuttalib, Kureyş ileri gelenleri, Ebe Şifâ Hatun, Fatıma Hatun",
+   "ne_olur": "Mekke'de gökyüzünü kaplayan olağanüstü aydınlık Kâbe'dekiler tarafından fark edilir; evde Şifâ Hatun ve Fatıma Hatun mucizelere şahit olur; Kâbe'deki putlar devrilir.",
+   "ne_degisti": "Kureyşliler putların devrildiğini görüp paniğe kapılır; Abdülmuttalib ilahi bir işaret olduğunu sezer.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Sırttaki peygamberlik mührü açıklanarak uzak diyarlara geçilir."
+  },
+  {
+   "bas": 328,
+   "bit": 507,
+   "yer": "Yesrib ve Sasani Başkenti Medâin (İran)",
+   "kisiler": "Yesrib'deki Yahudi din adamı, Medineliler, çocuk Hassan bin Sâbit, Kisrâ Nûşirevân, muhafızlar, Mûbezân",
+   "ne_olur": "Yesrib'de 'Ahmed'in yıldızı' doğar ve bir Yahudi kaleden ilan eder; Medâin'de Kisrâ'nın sarayının 14 burcu çöker, 1000 yıldır yanan Mecusi ateşi söner, Sâve gölü kurur ve Semâve vadisini sel basar; Mûbezân gördüğü rüyayı anlatır.",
+   "ne_degisti": "İran hükümdarı dehşete düşer; Araplar arasında büyük bir hadisenin başladığını anlar ve Hîre'ye haber salar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Haberin Mekke'de nasıl karşılandığına dönülür."
+  },
+  {
+   "bas": 508,
+   "bit": 718,
+   "yer": "Mekke sokakları, Abdullah'ın evi, Hazvere Çarşısı",
+   "kisiler": "Müjdeci genç, Abdülmuttalib, Ebû Tâlib, Kureyşliler, Yahudi tüccar",
+   "ne_olur": "Doğum müjdesi Kâbe'ye ulaşır; Abdülmuttalib torununu kucaklar ve Ebû Tâlib'e emanet eder; Mekke'deki bir Yahudi tüccar sırtındaki mührü görünce peygamberliğin İsrailoğullarından çıktığını anlar; 7. gün ziyafeti verilerek 'Muhammed' ismi konur ve sütanne arayışı başlar.",
+   "ne_degisti": "Hz. Peygamber'e 'Muhammed' ismi verilir, Mekke halkı doğumu kutlar ve çöl havasında büyümesi için sütanne hazırlığına geçilir.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Bölüm sonu; gelecek bölüm olan sütanne arayışına çağrı yapılır."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 1,
+   "iddia": "Fil ordusunun dağılmasından 50 gün sonra Hz. Peygamber'in doğum gecesi yaklaşmıştır.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 47,
+   "iddia": "Hz. Abdullah evlendikten kısa süre sonra katıldığı Şam kervanından dönerken Yesrib'de hastalanıp vefat etmiştir.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 102,
+   "iddia": "Hz. Abdullah'ın geride bir ev, beş deve ve birkaç davar miras bıraktığı belirtilir.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 143,
+   "iddia": "Doğumun Rebiülevvel ayının 12. gecesi pazartesi günü gerçekleştiği ifade edilir.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 136,
+   "iddia": "Hz. Peygamber'in 'Ben atam İbrahim'in duası, İsa'nın müjdesi ve annemin gördüğü rüyayım' hadis-i şerifi aktarılır.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 319,
+   "iddia": "Doğum sırasında ebe olarak Abdurrahman bin Avf'ın annesi Şifâ Hatun ile Fâtıma Hatun'un bulunduğu söylenir.",
+   "kaynak_soyleniyor_mu": "Evet (isimleriyle belirtilir)"
+  },
+  {
+   "sn": 448,
+   "iddia": "Doğum gecesi Kâbe'deki putların pek çoğunun baş aşağı devrildiği belirtilir.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 515,
+   "iddia": "İki kürek kemiği arasında keklik yumurtası büyüklüğünde peygamberlik mührü olduğu, Saib bin Yezid'in bunu çocukken gördüğü aktarılır.",
+   "kaynak_soyleniyor_mu": "Evet (Saib bin Yezid r.a. rivayeti)"
+  },
+  {
+   "sn": 533,
+   "iddia": "Hz. Ali'nin 'Onun son peygamber olduğu kürekleri arasındaki o mühürden belliydi' sözü aktarılır.",
+   "kaynak_soyleniyor_mu": "Evet (Hz. Ali r.a.)"
+  },
+  {
+   "sn": 625,
+   "iddia": "Yesrib'de Yahudi'nin Ahmed yıldızı nidasını duyanlar arasında 8 yaşındaki Hassan bin Sabit'in bulunduğu belirtilir.",
+   "kaynak_soyleniyor_mu": "Evet (Hassan bin Sabit r.a.)"
+  },
+  {
+   "sn": 648,
+   "iddia": "Kisra Sarayı'nın 14 burcunun çöktüğü, Fars'ta 1000 yıllık Mecusi ateşinin söndüğü, Save gölünün kuruyup Semave vadisini sel bastığı anlatılır.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 956,
+   "iddia": "Mekke'deki bir Yahudi tüccarın peygamberlik mührünü görünce baygınlık geçirip peygamberliğin İsrailoğullarından gittiğini söylediği aktarılır.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 1034,
+   "iddia": "Doğumun 7. gününde Abdülmuttalib'in ziyafet verip bebeğe 'Muhammed' adını koyduğu ifade edilir.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 24,
+   "ne": "Kureyş ileri gelenlerinin Abdülmuttalib ile Fil Vakası'nın 50. gününde Kâbe dibinde yaptığı 'Bu sessizlik neyin habercisi?' sohbeti dramatize edilmiş kurgusal diyalogdur."
+  },
+  {
+   "sn": 200,
+   "ne": "Kâbe etrafındaki nöbetçilerle Abdülmuttalib'in 'Uyku tutmadı mı?' şeklindeki gece sohbeti."
+  },
+  {
+   "sn": 606,
+   "ne": "Yesrib sokaklarındaki halkın kaledeki Yahudi'ye 'Sabahın köründe neden bağırıyorsun?' tepkisi kurgusal dramatizasyondur."
+  },
+  {
+   "sn": 810,
+   "ne": "Kisrâ ile Mûbezân arasındaki rüya tabiri konuşmasındaki replikler sahneleştirilmiştir."
+  }
+ ],
+ "kaynak_gosterimi": "Sözlü rivayet eden sahabiler (Saib bin Yezid, Hz. Ali, Hassan bin Sabit) metin içinde anılmakta, ancak ekranda veya anlatımda yazılı bir kaynak künyesi/kitap referansı gösterilmemektedir.",
+ "onceki_sonraki_bolume_bag": "Önceki bölüm Fil Vakası'na doğrudan gönderme yapılarak ('Fil ordusu dağılalı 50 gün olmuştu') başlar; bölüm sonunda ise Hz. Muhammed'in çöl havasında büyümesi için sütannelere verilme geleneğine işaret edilerek bir sonraki bölüme köprü kurulur.",
+ "ders_nasil_veriliyor": "Doğrudan didaktik vaaz yerine; putların kendiliğinden devrilmesi, Kisra sarayının yıkılması ve bin yıllık ateşin sönmesi gibi olaylar üzerinden zulmün ve şirkin sonunun geldiği, ilahi adaletin tecelli ettiği anlatı içi sembolizm ve diyaloglarla hissettirilir.",
+ "son_30sn": "Mekke'de çocukların sağlam ve fasih yetişmesi için çöle sütanneye verilme âdeti özetlenir, 'Abdullah'ın emaneti nerede, kimlerin yanında büyüyecekti?' sorusuyla takip çağrısı yapılarak logo belirir.",
+ "gereksiz_uzayan_yerler": [
+  "06:33 - 07:10 arasındaki Kisra sarayı önünden atlı ulakların gelişi ve saray koridorunda yürüme sahneleri görsel olarak temposu düşük ve uzundur.",
+  "04:38 - 04:46 arasındaki Kureyşlilerin putların yanına doğru koşup kapıyı açma telaşı sahnesi biraz durağandır."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Aynı gece eşzamanlı olarak Mekke, Yesrib ve İran'da (Medâin) yaşanan olayların paralel kurguyla birbirine bağlanması evrensel çapı hissettiriyor.",
+  "Yesrib'deki olaya tanık olarak ileride peygamber şairi olacak 8 yaşındaki Hassan bin Sabit'in yerleştirilmesi tarihsel devamlılık açısından çok başarılı bir detay.",
+  "Putların devrilmesi ile Kisra sarayının burçlarının yıkılmasının ardı ardına verilerek şirk ve istibdadın sarsılışının eşgüdümlü gösterilmesi tematik gücü artırıyor."
+ ],
+ "zayif_3_nokta": [
+  "Karakter animasyonlarının ve yüz ifadelerinin oldukça sade/hareketsiz olması, böylesine mucizevi ve epik anlardaki duygu yoğunluğunu tam yansıtamıyor.",
+  "Bazı tarihi rivayetlerin (özellikle İran sarayındaki hadiselerin) zayıf/menkıbevi kaynaklara dayanmasına rağmen kesin tarihsel gerçeklik gibi sunulması eleştirel gözle bakıldığında zayıf kalıyor.",
+  "Doğum ânı ve odada geçen sahneler tamamen dışarıdan veya soyut ışık patlamalarıyla geçiştirildiği için dramatik odak bazen bölünmektedir."
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "ozet": "Abdülmuttalib gördüğü rüyalar doğrultusunda Kâbe yakınındaki kayıp Zemzem kuyusunu oğlu Haris ile birlikte gün yüzüne çıkarır. Kureyşlilerle kuyu mülkiyeti ve çıkan hazineler üzerine yaşanan gerilim, çölde mucizevi bir su kaynağının bulunması ve kura çekimiyle Abdülmuttalib lehine sonuçlanır.",
+ "sure_sn": 214,
+ "kanca": {
+  "ilk_kare": "Kâbe avlusunda bir şilte üzerinde uyuyan Abdülmuttalib ve soyut mavi ızgara zemin.",
+  "ilk_10sn": "Rüya, kazma ve tek başına Mekke'ye direnen adam vurgusuyla kayıp kuyunun gizemi aktarılır.",
+  "soru": "Yüzyıllardır kayıp olan bu kutsal kuyu nasıl bulunacak ve Kureyş'e karşı nasıl korunacak?",
+  "soru_kac_sn": 8,
+  "cevap_kac_sn": 205
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 35,
+   "islev": "kanca",
+   "ne_olur": "Gelecek olaylardan hızlı kesitler ve bölüm başlığı sunulur.",
+   "duygu": "Merak ve heyecan"
+  },
+  {
+   "bas": 36,
+   "bit": 102,
+   "islev": "kuruluş",
+   "ne_olur": "Şeybe'nin Yesrib'deki çocukluğu ve amcası Muttalib tarafından Mekke'ye getirilişi anlatılır.",
+   "duygu": "Nostalji ve aidiyet"
+  },
+  {
+   "bas": 103,
+   "bit": 268,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Dört gece üst üste görülen rüyalar sonucu Zemzem kuyusu aranıp bulunur, Kureyş hak iddia eder.",
+   "duygu": "Gerilim ve gizem"
+  },
+  {
+   "bas": 269,
+   "bit": 376,
+   "islev": "doruk",
+   "ne_olur": "Hakeme giderken çölde susuz kalınır; Abdülmuttalib'in devesinin altından su çıkarak Kureyş pes eder.",
+   "duygu": "Çaresizlik ve rahatlama"
+  },
+  {
+   "bas": 377,
+   "bit": 435,
+   "islev": "dönüm",
+   "ne_olur": "Kuyudan Cürhüm hazineleri çıkar; Kâbe'deki ok kurasıyla paylaşım Abdülmuttalib lehine sonuçlanır.",
+   "duygu": "Adalet ve zafer"
+  },
+  {
+   "bas": 436,
+   "bit": 476,
+   "islev": "sonuç",
+   "ne_olur": "Zemzem hacılara sunulur, 10 oğul sahibi olma adağı hatırlatılarak sonraki bölüme zemin hazırlanır.",
+   "duygu": "Huzur ve beklenti"
+  }
+ ],
+ "merak_zinciri": [
+  "Kayıp Zemzem kuyusu nerede? (08. saniyede soruldu, 204. saniyede işaretlerle bulundu)",
+  "Rüyadaki sesin bahsettiği isimler ne anlama geliyor? (199. saniyede soruldu, 245. saniyede Zemzem olduğu anlaşıldı)",
+  "Kureyş ile kuyunun mülkiyeti davası nasıl çözülecek? (335. saniyede soruldu, 400. saniyede çölde su çıkınca Kureyş çekildi)",
+  "Kuyudan çıkan altın ve silahlar kime kalacak? (450. saniyede soruldu, 470. saniyede kurayla Kâbe ve Abdülmuttalib'e pay edildi)",
+  "Abdülmuttalib'in kurban adağı hangi oğluna isabet edecek? (509. saniyede soruldu, cevabı 2. bölüme bırakıldı)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 45,
+  "diyalog_payi_yuzde": 50,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 7,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta, doğrudan eyleme odaklı.",
+  "zaman_kipi": "Görülen ve öğrenilen geçmiş zaman (-di, -miş).",
+  "dil_ozellikleri": [
+   "Başlangıçta üç nokta ve kısa kelime öbekleri (01-05. sn)",
+   "Karşıtlıklar: 'tek bir adam' ve 'bütün Mekke' (04. sn)",
+   "Tekrarlı rüya nidaları: 'Kalk... Tayyibe'yi kaz' (200-244. sn)"
+  ],
+  "didaktik_mi": "Ahlaki ve dini öğüt doğrudan verilmez; sabır, tevekkül ve cömertlik karakterin eylemleri üzerinden hissettirilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Destansı, sakin ve hikâye anlatıcı tonda.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gizemli ambient yaylılar",
+    "islev": "Merak uyandırma"
+   },
+   {
+    "sn": 36,
+    "tur": "Geleneksel Orta Doğu nefesli ve perküsyon",
+    "islev": "Mekân ve dönem hissi oluşturma"
+   },
+   {
+    "sn": 270,
+    "tur": "Dramatik ve gerilimli yaylılar",
+    "islev": "Çöldeki susuzluk tehlikesini vurgulama"
+   },
+   {
+    "sn": 350,
+    "tur": "Umut verici yükselen ezgi",
+    "islev": "Mucize anını kutlama"
+   }
+  ],
+  "sessizlik_anlari": [
+   "Kılıçların kınından çekildiği an öncesi kısa duraklama (188. sn)",
+   "Kura çekimi öncesi Hübel'in önünde gözlerin kilitlendiği an (462. sn)"
+  ],
+  "efektler": [
+   "Ok fırlatma ve hedefe çarpma sesi (48. sn)",
+   "Rüya geçişlerindeki mistik çınlama (200, 219, 237. sn)",
+   "Karga gaklaması ve kanat sesi (260. sn)",
+   "Kazmanın toprağa ve taşa vurma sesi (310, 317. sn)",
+   "Kılıç çekilme sesi (389. sn)",
+   "Topraktan fışkıran su sesi (353. sn)",
+   "Kuyudan kova çekme ve su dökme sesi (495. sn)",
+   "Demirci örsü ve çekiç vuruşları (488. sn)"
+  ],
+  "kuran_tilaveti": "Yok (Tarihsel ve edebi anlatım formatı kullanılmış)."
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D dijital vektör çizim, stilize ve düz hatlı karakter tasarımı.",
+  "renk_paleti": "Çöl sarısı, toprak tonları, gece için koyu lacivert ve altın sarısı vurgular.",
+  "isik": "Gündüz sert çöl ışığı, gece Kâbe çevresinde yumuşak meşale ve ay ışığı.",
+  "arka_plan_ayrintisi": "Minimalist ve şematik çöl binaları, Kâbe ve palmiyeler.",
+  "karakter_tasarimi": "Büyük gözlü, belirgin sakallı/başlıklı, sadeleştirilmiş oranlara sahip figürler.",
+  "karakter_tutarliligi": "Karakterlerin yaşlanma evreleri ve giysi tasarımları sahne boyunca tutarlı.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. İbrahim, Hz. Hacer ve Hz. İsmail gölge/siluet şeklinde yüzleri görünmeden aktarılmıştır (426-430. sn).",
+  "yazi_kullanimi": "Diyaloglar için alt yazı, yer/kişi tanıtım etiketleri ve rüya başlıkları grafiksel kutularla sunulur."
+ },
+ "teknik": {
+  "hareket_turu": "Ağırlıklı olarak 2D kukla/rig canlandırması, ara ara durağan görsellere kamera kaydırması (%80 canlandırma, %20 durağan hareket).",
+  "yapay_zeka_izleri": null,
+  "dudak_senkronu": "Temel açık-kapalı konuşma döngüsü kullanılmış, fonem bazlı senkronizasyon yok.",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Vektörel illüstrasyon programında çizilip After Effects veya benzeri 2D canlandırma yazılımında kemik/kukla sistemiyle üretilmiş."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 353,
+   "ne": "Devenin ayağının dibinden berrak suyun fışkırması.",
+   "neden_etkili": "Çaresizliğin zirvesinde gelen ani ferahlama anını görsel ve işitsel olarak iyi yansıtıyor."
+  },
+  {
+   "sn": 200,
+   "ne": "Kâbe arkasında soyut uzamda rüya sekansı.",
+   "neden_etkili": "Mistik atmosferi ve ilahi çağrıyı sade bir sembolizmle aktarıyor."
+  },
+  {
+   "sn": 427,
+   "ne": "Hacer validemizin Safa ve Merve arasındaki koşuşu.",
+   "neden_etkili": "Siluet kullanımıyla tarihsel derinliği kutsiyet sınırlarına dikkat ederek veriyor."
+  },
+  {
+   "sn": 389,
+   "ne": "Kureyşlilerin kılıçlarını çekmesi ve Abdülmuttalib'in sakinliği.",
+   "neden_etkili": "Kâbe hürmetini ve gerilimi yüksek tutuyor."
+  },
+  {
+   "sn": 472,
+   "ne": "Altın geyiklerin Kâbe kapısına monte edilmesi.",
+   "neden_etkili": "Hazine tartışmasının kutsal bir amaca bağlanışını somutlaştırıyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 48,
+   "ne": "Ok atma sahnesinde hedefin vurulma mekaniği yapay ve sert duruyor."
+  },
+  {
+   "sn": 78,
+   "ne": "Kervan yürüyüş döngülerinde ayak hareketleri zemine tam oturmuyor."
+  },
+  {
+   "sn": 277,
+   "ne": "Kureyşlilerin yürüyüş sahnelerinde kalabalık tekrarı fazla mekanik."
+  },
+  {
+   "sn": 338,
+   "ne": "Mezar kazma sahnelerinde derinleşme illüzyonu perspektif olarak yetersiz."
+  },
+  {
+   "sn": 444,
+   "ne": "Kureyş meclisindeki karakterlerin tepki jestleri kısıtlı kalmış."
+  }
+ ],
+ "kapanis": "Abdülmuttalib 10 oğluyla çevriliyken geçmişteki adağı hatırlatılır; gece vakti Kâbe önünde hangi oğlunu kurban edeceği sorusuyla merak dorukta bırakılır.",
+ "izleten_3_neden": [
+  "İslam öncesi dönemi merak uyandırıcı olay örgüleriyle ele alması",
+  "Karakterler arasındaki çıkar çatışması ve adalet arayışının iyi kurgulanması",
+  "Bölüm sonundaki ucu açık vaat ve adak düğümü"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Diyalogları ve anlatıcı sesini birbirini ezmeyecek dengede tutmak",
+  "Tarihsel kutsal şahsiyetleri siluetle canlandırarak saygıyı korumak",
+  "Olaylar arasındaki nedensellik bağını harita ve şemalarla pekiştirmek",
+  "Her sahneye somut bir hedef ve engel tanımlayarak tempoyu korumak",
+  "Görsel dili sade, stilize ve anlaşılır bir renk paletiyle sınırlamak",
+  "Mistik ve rüya sahnelerinde mekânı soyutlaştırarak algıyı yönlendirmek",
+  "Gerilimi fiziksel şiddete dökmeden diyalog ve jestlerle hissettirmek",
+  "Karakter gelişimini fiziksel değişimlerle (saç, sakal, yaş) desteklemek",
+  "Her 45-60 saniyede bir yeni bir merak unsuru açıp kapatmak",
+  "Bölüm sonlarını güçlü bir ahlaki ikilemle sonraki bölüme bağlamak"
+ ]
+}

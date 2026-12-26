@@ -1,0 +1,351 @@
+{
+ "tek_cumle": "Abdülmuttalib'in gördüğü rüyalar üzerine oğlu Hâris ile birlikte kayıp Zemzem kuyusunu ve Cürhüm hazinelerini bulması, Kureyş'in ortaklık baskısına direnip çölde yaşanan mucizevi su hadisesiyle kuyunun tek sahibi olması ve bu süreçte ettiği kurban adağı anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Abdülmuttalib (Şeybe); rüyasında emredilen Zemzem kuyusunu bulup açmak ve hacılara su hizmetini eksiksiz yerine getirmek istemektedir.",
+ "engel": "Kureyş kabilesinin kuyuya ve içinden çıkan hazinelere ortak olmak istemesi, Abdülmuttalib'i tek oğlu olduğu için güçsüz görüp kılıçla tehdit etmesi ve çölde susuzlukla sınanması.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Bölümün dramatik kırılma anlarından oluşan hızlı bir fragman montajı (rüya, kazma, Kureyş'in kılıç çekmesi, kayıp kuyu ve Şeybe'nin çocukluğu) gösterilir.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 29,
+   "yer": "Mekke / Çöl",
+   "kisiler": "Abdülmuttalib, Hâris, Kureyşliler",
+   "ne_olur": "Gelecek sahnelerden kesitlerle giriş ve jenerik öncesi kanca sunulur.",
+   "ne_degisti": "İzleyicide Zemzem'in bulunuşu ve adak krizine dair merak uyandırıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Jenerik ve bölüm başlığına geçiş."
+  },
+  {
+   "bas": 30,
+   "bit": 35,
+   "yer": "Grafik ekran",
+   "kisiler": "null",
+   "ne_olur": "Asr-ı Saadet başlığı ve 1. Bölüm: Zemzem'in Sırrı başlık kartı ekrana gelir.",
+   "ne_degisti": "Bölüm resmi olarak başladı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 1,
+   "sonraki_sahneye_bag": "Hikayenin başlangıç noktası olan Yesrib'e geçiş."
+  },
+  {
+   "bas": 36,
+   "bit": 101,
+   "yer": "Yesrib (Medine)",
+   "kisiler": "Şeybe (çocuk Abdülmuttalib), Yesribli çocuklar, Yolcu",
+   "ne_olur": "Şeybe ok atışındaki ustalığıyla dikkat çeker, Hâşim'in oğlu olduğunu söyler; yoldan geçen bir Mekkeli bunu fark eder.",
+   "ne_degisti": "Mekkeli yolcu Hâşim'in oğlunun Yesrib'de olduğunu öğrendi ve Mekke'ye haber götürmeye karar verdi.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Hâşim'in cömertliğini anlatan geriye dönüş (flashback)."
+  },
+  {
+   "bas": 102,
+   "bit": 134,
+   "yer": "Mekke / Şam Ticaret Yolu",
+   "kisiler": "Hâşim, Selma, Mekkeliler",
+   "ne_olur": "Hâşim'in kıtlıkta Mekkelilere ekmek ufalayıp tirit yedirmesi, adı alışı, Gazze yolunda vefatı ve Selma'nın Şeybe'yi büyütmesi özetlenir.",
+   "ne_degisti": "Şeybe'nin soyu ve babasının Mekke'deki itibarı temellendirildi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Yolcunun Mekke'ye varışına geçiş."
+  },
+  {
+   "bas": 135,
+   "bit": 200,
+   "yer": "Mekke / Muttalib'in evi",
+   "kisiler": "Yolcu, Muttalib (Hâşim'in kardeşi)",
+   "ne_olur": "Yolcu, Muttalib'e yeğeninin Yesrib'de olduğunu bildirir; Muttalib hemen yeğenini getirmek için yola çıkar.",
+   "ne_degisti": "Muttalib yeğenini almak üzere harekete geçti.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Yesrib'de anne Selma ile karşılaşmaya geçiş."
+  },
+  {
+   "bas": 201,
+   "bit": 217,
+   "yer": "Yesrib / Selma'nın evi",
+   "kisiler": "Muttalib, Selma, Şeybe",
+   "ne_olur": "Muttalib, Selma'dan çocuğu babasının yurduna götürmek için izin ister; Selma oğlunun rızasıyla izin verir.",
+   "ne_degisti": "Şeybe annesinden ayrılarak Mekke yolculuğuna çıktı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Mekke'ye varış sahnesine geçiş."
+  },
+  {
+   "bas": 218,
+   "bit": 255,
+   "yer": "Mekke sokakları",
+   "kisiler": "Muttalib, Şeybe, Mekkeli kadın ve erkekler",
+   "ne_olur": "Muttalib üstü başı toz içindeki yeğeniyle şehre girer; utancından 'kölem' der, sonra gerçeği açıklasa da çocuğun adı 'Abdülmuttalib' olarak kalır.",
+   "ne_degisti": "Şeybe'nin adı kalıcı olarak 'Abdülmuttalib' (Muttalib'in kölesi) olarak anılmaya başlandı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Yıllar sonrasına, liderlik dönemine geçiş."
+  },
+  {
+   "bas": 256,
+   "bit": 318,
+   "yer": "Kâbe çevresi (Hicr)",
+   "kisiler": "Abdülmuttalib (yaşlı), Hacılar",
+   "ne_olur": "Abdülmuttalib Mekke reisi olmuştur; hacılara uzaktan su taşımaktan yorulur, keşke Kâbe'nin dibinde su olsa der ve uykuya dalar.",
+   "ne_degisti": "Zemzem'e duyulan acil ihtiyaç belirlendi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Rüyalar serisine geçiş."
+  },
+  {
+   "bas": 319,
+   "bit": 407,
+   "yer": "Hicr / Rüya alemi",
+   "kisiler": "Abdülmuttalib, gaipten gelen ses",
+   "ne_olur": "Abdülmuttalib 4 gün üst üste rüya görür; ilk üçünde Tayyibe, Berre, Maznûne'yi kaz denir, dördüncüde 'Zemzem'i kaz' emri ve işaretler verilir.",
+   "ne_degisti": "Kuyunun adı (Zemzem) ve nerede aranacağı kesinleşti.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Oğlu Hâris ile konuşmasına geçiş."
+  },
+  {
+   "bas": 408,
+   "bit": 448,
+   "yer": "Abdülmuttalib'in evi",
+   "kisiler": "Abdülmuttalib, oğlu Hâris",
+   "ne_olur": "Abdülmuttalib oğluna rüyayı ve Cürhümoğullarının şehirden sürülürken kuyuyu ve hazineleri gömdüğü tarihini anlatır; kazmaya karar verirler.",
+   "ne_degisti": "Baba ve tek oğul kuyuyu kazma kararı aldı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Kazı alanına gidişe geçiş."
+  },
+  {
+   "bas": 449,
+   "bit": 525,
+   "yer": "Kâbe yanı (İsâf ve Nâile putları arası)",
+   "kisiler": "Abdülmuttalib, Hâris",
+   "ne_olur": "Rüyadaki alaca kanatlı karga ve karınca yuvasını bulurlar; kazmaya başlarlar ve kuyunun taş örgülü ağzına ulaşırlar.",
+   "ne_degisti": "Zemzem kuyusunun ağzı asırlar sonra gün yüzüne çıkarıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Kureyşli gözcünün olayı fark etmesine geçiş."
+  },
+  {
+   "bas": 526,
+   "bit": 547,
+   "yer": "Dârünnedve",
+   "kisiler": "Gözcü, Kureyş ileri gelenleri",
+   "ne_olur": "Gözcü meclise haber verir; Kureyş liderleri Zemzem olabileceğini anlayıp ayaklanır.",
+   "ne_degisti": "Kureyş kabilesi kuyuya müdahale etmek için toplandı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Kuyu başında yüzleşmeye geçiş."
+  },
+  {
+   "bas": 548,
+   "bit": 639,
+   "yer": "Kuyu başı (Kâbe yanı)",
+   "kisiler": "Abdülmuttalib, Hâris, Kureyş sözcüsü, Adiyy",
+   "ne_olur": "Kureyşliler kuyuya ortak olmak ister; Abdülmuttalib reddeder; Adiyy onu tek oğlu var diye aşağılar ve kılıçlar çekilir; Abdülmuttalib hakeme gitmeyi önerir.",
+   "ne_degisti": "Kan dökülmesi önlendi; anlaşmazlığı çözmek için Şam'daki hakeme gitme kararı alındı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in gece Kâbe kapısındaki duasına geçiş."
+  },
+  {
+   "bas": 640,
+   "bit": 733,
+   "yer": "Kâbe kapısı",
+   "kisiler": "Abdülmuttalib, Hâris",
+   "ne_olur": "Kimsesizliği yüzüne vurulan Abdülmuttalib Kâbe kapısında dua eder: 'Eğer bana 10 oğul verirsen, birini burada kurban edeceğim.'",
+   "ne_degisti": "Gelecek trajediyi başlatan adak adandı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Çöl yolculuğuna geçiş."
+  },
+  {
+   "bas": 734,
+   "bit": 848,
+   "yer": "Çöl (Şam yolu)",
+   "kisiler": "Abdülmuttalib, Hâris, akrabaları, Kureyş kafilesi",
+   "ne_olur": "Yolda Abdülmuttalib grubunun suyu biter; Kureyş su vermeyi reddeder; susuzluktan öleceklerini anlayıp kendilerine mezar kazarlar.",
+   "ne_degisti": "Abdülmuttalib ve yanındakiler ölümün eşiğine geldi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in ayağa kalkıp su arama kararına geçiş."
+  },
+  {
+   "bas": 849,
+   "bit": 945,
+   "yer": "Çöl",
+   "kisiler": "Abdülmuttalib, Hâris, Kureyş kafilesi",
+   "ne_olur": "Abdülmuttalib devesine biner binmez devesinin ayağının altından tatlı su fışkırır; düşmanlarına da su ikram eder; Kureyş boyun eğer ve Zemzem'i ona bırakır.",
+   "ne_degisti": "Hakeme gitmeye gerek kalmadı; Kureyş kuyunun Abdülmuttalib'e ait olduğunu kabul etti.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Mekke'ye dönüş ve kuyunun tamamen açılmasına geçiş."
+  },
+  {
+   "bas": 946,
+   "bit": 1039,
+   "yer": "Zemzem kuyusu içi ve başı",
+   "kisiler": "Abdülmuttalib, Hâris",
+   "ne_olur": "Kuyu daha derine kazılır; altından altın geyikler, kılıçlar ve zırhlar çıkar; ardından asıl Zemzem suyu fışkırır.",
+   "ne_degisti": "Cürhüm hazineleri ve Zemzem suyu tamamen çıkarıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Hazinelerin paylaşımı krizine geçiş."
+  },
+  {
+   "bas": 1040,
+   "bit": 1136,
+   "yer": "Kâbe içi / Hübel putu önü",
+   "kisiler": "Abdülmuttalib, Kureyşliler, Kur'acı",
+   "ne_olur": "Kureyş hazinelere ortak olmak ister; kur'a çekilir; altın geyikler Kâbe'ye, kılıç ve zırhlar Abdülmuttalib'e çıkar; Kureyş'e hiçbir şey çıkmaz.",
+   "ne_degisti": "Hazineler meşru kur'a ile paylaşıldı; Kureyş eli boş döndü.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Demirci atölyesine geçiş."
+  },
+  {
+   "bas": 1137,
+   "bit": 1204,
+   "yer": "Demirci atölyesi / Kâbe kapısı",
+   "kisiler": "Abdülmuttalib, Demirci usta",
+   "ne_olur": "Abdülmuttalib kılıçları levha yaptırıp altın geyiklerle birlikte Kâbe'nin kapısına kaplatır; bu Kâbe'yi süsleyen ilk altın olur.",
+   "ne_degisti": "Kâbe kapısı ilk kez altın ve maden levhalarla kaplandı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Zemzem havuzları ve yeni çatışmaya geçiş."
+  },
+  {
+   "bas": 1205,
+   "bit": 1241,
+   "yer": "Kâbe çevresi",
+   "kisiler": "Abdülmuttalib, Hâris, Kureyşli gençler",
+   "ne_olur": "Abdülmuttalib hacılar için havuzlar yaptırır; kıskanç Kureyşli gençler geceleri havuzları yıkar; Abdülmuttalib sabırla her sabah yeniden inşa eder.",
+   "ne_degisti": "Abdülmuttalib'in sabrı ve hizmet aşkı kabile kıskançlığını aştı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Yıllar sonrasına, adağın hatırlanmasına geçiş."
+  },
+  {
+   "bas": 1242,
+   "bit": 1317,
+   "yer": "Kâbe önü",
+   "kisiler": "Abdülmuttalib, Hâris, 10 oğul",
+   "ne_olur": "Yıllar geçer ve Abdülmuttalib'in tam 10 oğlu olur; Hâris artık kimsenin babasını aşağılayamayacağını söyler; Abdülmuttalib ise verdiği kurban sözünü hatırlar.",
+   "ne_degisti": "Sözün gereği olarak 10 oğuldan birinin kurban edilmesi zorunluluğu doğdu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "2. bölüm tanıtımına geçiş."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 41,
+   "iddia": "Şeybe doğuştan saçında beyaz bir tutamla doğduğu için bu adı almıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 110,
+   "iddia": "Hâşim'in asıl adı Amr olup, kıtlık yılında ekmeği ufalayıp Mekkelileri doyurduğu için 'ufalayan' manasında 'Hâşim' lakabını almıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 128,
+   "iddia": "Hâşim, Gazze ticaret yolculuğunda vefat etmiştir.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 231,
+   "iddia": "Muttalib yeğenini Mekke'ye getirirken utandığı için 'kölem' demiş, bu yüzden Şeybe 'Abdülmuttalib' olarak anılmıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 319,
+   "iddia": "Abdülmuttalib rüyasında sırasıyla Tayyibe, Berre, Maznûne ve en son Zemzem isimlerini duymuştur.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 415,
+   "iddia": "Zemzem kuyusu İsâf ve Nâile putları arasında, kurban artıklarının döküldüğü yerdedir.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 421,
+   "iddia": "Kuyunun yeri alaca kanatlı bir karganın eşelediği ve yanında karınca yuvası olan noktadır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 440,
+   "iddia": "Cürhümoğulları Mekke'den sürülürken Kâbe hazinelerini ve kılıçları Zemzem kuyusuna atıp üstünü örtmüştür.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 612,
+   "iddia": "Adiyy bin Nevfel, tek oğlu var diye Abdülmuttalib'i aşağılamıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 642,
+   "iddia": "Anlaşmazlığı çözmek için Şam'daki Sa'd bin Hüzeymoğullarının hakemine gitmeye karar verilmiştir.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 703,
+   "iddia": "Abdülmuttalib 10 oğlu olursa birini Kâbe yanında kurban edeceğini adamıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 904,
+   "iddia": "Çölde susuzluktan ölmek üzereyken Abdülmuttalib'in devesinin ayağının altından mucizevi su çıkmıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1004,
+   "iddia": "Kuyudan iki altın geyik, kılıçlar ve zırhlar çıkarılmıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1115,
+   "iddia": "Kur'a Kâbe'deki Hübel putunun önündeki fal oklarıyla çekilmiştir (ekranda Mâide 5/90 dipnotu verilmektedir).",
+   "kaynak_soyleniyor_mu": "evet"
+  },
+  {
+   "sn": 1157,
+   "iddia": "Kâbe'nin kapısı ilk kez kuyudan çıkan kılıçlardan dövülen levhalar ve altın geyiklerle kaplanmıştır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 44,
+   "ne": "Yesribli çocuğun Şeybe'ye 'Sıra sende ak saçlı, bakalım yay tutmayı biliyor musun?' diye sataşması dramatize edilmiş bir repliktir."
+  },
+  {
+   "sn": 1144,
+   "ne": "Demirci ustanın 'Kılıçları kapıya mı çakacaksın, kılıç savaş içindir' şeklindeki modern mantık yürüten diyalogu kurgudur."
+  },
+  {
+   "sn": 838,
+   "ne": "Yaşlı akrabanın 'Benimki bu kadar yeter, boyum sığsın yeter' diyerek mezarına yatması sahneleme gereği eklenmiş teatral bir ayrıntıdır."
+  }
+ ],
+ "kaynak_gosterimi": "Yalnızca fal oklarıyla kur'a çekme sahnesinde (11:15) ekranda 'Cahiliye adetiydi, İslam yasakladı (Mâide 5/90)' şeklinde ayet referansı verilmektedir; tarihi olaylar için siyer kaynağı (İbn İshak vb.) belirtilmemiştir.",
+ "onceki_sonraki_bolume_bag": "Bu ilk bölümdür, öncesi yoktur. Sonunda Abdülmuttalib'in 10 oğlunun büyümesi ve '10 oğuldan hangisi kurban edilecek?' sorusuyla 2. Bölüm olan 'Yüz Deve'ye doğrudan kanca atılır.",
+ "ders_nasil_veriliyor": "Abdülmuttalib'in düşmanlarına dahi su ikram etmesi üzerinden 'cömertlik ve affedicilik', Kureyş'in yıkımlarına karşı sabırla havuzları yeniden yapması üzerinden 'hizmette sebat', hakarete uğradığında isyan etmek yerine Allah'a sığınması üzerinden 'tevekkül' mesajları karakter eylemleriyle doğrudan veriliyor.",
+ "son_30sn": "13:06'da Abdülmuttalib gece Kâbe gölgesinde 10 oğlunu hayal eder, dış ses 'Bu söz 10 oğuldan hangisini bulacaktı?' diye sorar ve ardından kapanış jeneriği/sonraki bölüm (2. Bölüm - Yüz Deve) ekranı gelir.",
+ "gereksiz_uzayan_yerler": [
+  "7:44-8:47 arasındaki çölde susuzluk çekme ve herkesin mezarını kazıp beklemesi sekansı benzer repliklerle biraz fazla uzatılmıştır."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Abdülmuttalib'in kurban adağını körü körüne bir dindarlık yerine, Adiyy tarafından 'tek bir oğlun var' diye kimsesizlikle aşağılanıp gururunun kırıldığı duygusal çöküş anına bağlaması motivasyonu çok güçlendirmiş.",
+  "Zemzem'in bulunması ile Cürhüm hazinelerinin çıkışını iki ayrı gerilim aşaması (önce hakem krizi, sonra hazine paylaşımı kur'ası) olarak yapılandırması tempoyu yüksek tutmuş.",
+  "Açılıştaki ok atma sahnesinde çocuk Şeybe'nin 'Ben Hâşim'in oğluyum' sözü ile babasının Mekke'deki efsanevi mirasına yapılan hızlı geri dönüş (ekmek ufalama) karakterin köklerini çok iyi tanıtmış."
+ ],
+ "zayif_3_nokta": [
+  "Rüya anlatımlarının (Tayyibe, Berre, Maznûne) üç gün boyunca neredeyse aynı görsel şablonla art arda tekrar edilmesi kurgusal akıcılığı yavaşlatıyor.",
+  "Çöldeki su mucizesinde deveden su fışkırması sahnesi animasyon olarak çok ani ve çizgi filmvari çözülmüş, mucizenin ağırlığı görsel derinlikle tam yansıtılamamış.",
+  "Kureyşli gençlerin havuzları yıkıp Abdülmuttalib'in her sabah yeniden yapması sahnesi bölümün ana dramatik çatışmasının (adak krizi) temposunu bir anlığına düşürüyor."
+ ]
+}

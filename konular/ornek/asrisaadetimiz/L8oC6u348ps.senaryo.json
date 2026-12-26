@@ -1,0 +1,211 @@
+{
+ "tek_cumle": "Hz. Muhammed'in babası Abdullah'ın Hz. Âmine ile evlenişi, ticaret için Şam'a gidişi, dönüş yolunda Yesrib'de hastalanıp vefat edişi ve bu acı haberin Mekke'deki yankıları anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Abdullah ve Abdülmuttalib; helal bir evlilik kurup soylarını sürdürmek ve kervan ticaretiyle geçimlerini sağlamak istemektedirler.",
+ "engel": "Abdullah'ın Şam dönüşünde Yesrib'de ağır hastalanması ve genç yaşta vefat etmesi.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Yüz devenin kurban edildiği günün ardından Abdülmuttalib ile Abdullah'ın sokakta yürürken Varaka b. Nevfel'in kız kardeşi Rukiyye'nin yollarını kesmesi gösterilir.",
+  "zaman": "baştan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 60,
+   "yer": "Mekke sokakları",
+   "kisiler": "Anlatıcı, Abdülmuttalib, Abdullah, Rukiyye",
+   "ne_olur": "Rukiyye Abdullah'ın alnındaki nuru fark eder ve ona doğrudan evlilik teklifinde bulunur.",
+   "ne_degisti": "Abdullah teklifi reddederek helal olanı gözetir, nurun taşıyıcısı olduğu vurgulanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in oğlu için uygun eş arayışına geçilir."
+  },
+  {
+   "bas": 61,
+   "bit": 174,
+   "yer": "Beni Zühre / Vüheyb'in evi",
+   "kisiler": "Anlatıcı, Abdülmuttalib, Abdullah, Vüheyb",
+   "ne_olur": "Abdülmuttalib, Vüheyb'den yeğeni Âmine'yi Abdullah için ister; görülen müjdeli rüya da anlatılarak söz kesilir.",
+   "ne_degisti": "Abdullah ile Âmine'nin evliliği kararlaştırılır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Düğün merasimine ve akrabalık bağlarının gösterilmesine geçilir."
+  },
+  {
+   "bas": 175,
+   "bit": 255,
+   "yer": "Âmine'nin evi ve yeni ev",
+   "kisiler": "Anlatıcı, kabile üyeleri, Abdullah, Âmine",
+   "ne_olur": "Düğün yapılır, soy ağacı Kilâb'da birleşir, çift evlerine yerleşir ve Abdullah'ın alnındaki nur Âmine'ye geçer.",
+   "ne_degisti": "Peygamberlik nuru anneye intikal eder, Âmine hamile kalır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 1,
+   "sonraki_sahneye_bag": "Abdullah'ın geçim için kervana katılmasına geçilir."
+  },
+  {
+   "bas": 256,
+   "bit": 435,
+   "yer": "Mekke - Şam / Gazze ticaret yolu",
+   "kisiler": "Anlatıcı, Abdullah, kervandakiler, tüccarlar",
+   "ne_olur": "Kureyş'in kervan geleneği, Hâşim'in açtığı ticaret yolu ve Gazze'deki pazar anlatılır; kervan dönüşe geçer.",
+   "ne_degisti": "Ticaret tamamlanır ancak dönüşte Abdullah Yesrib'de hastalanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Abdullah'ın akrabalarının yanında kalma kararına bağlanır."
+  },
+  {
+   "bas": 436,
+   "bit": 546,
+   "yer": "Yesrib ve Mekke",
+   "kisiler": "Anlatıcı, Abdullah, Neccaroğulları, kervan heyeti, Abdülmuttalib",
+   "ne_olur": "Abdullah dayılarının yanında kalır, kervan Mekke'ye döner ve Abdülmuttalib oğlunun gelemeyip hasta kaldığını öğrenir.",
+   "ne_degisti": "Abdülmuttalib büyük oğlu Hâris'i Abdullah'ı getirmesi için Yesrib'e gönderir.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Hâris'in Yesrib yolculuğuna ve aile geçmişinin hatırlanmasına geçilir."
+  },
+  {
+   "bas": 547,
+   "bit": 743,
+   "yer": "Yesrib yolu ve Neccaroğulları yurdu",
+   "kisiler": "Anlatıcı, Hâris, Neccaroğulları büyükleri",
+   "ne_olur": "Hâris uzun çöl yolunu aşıp Yesrib'e varır; dayıların kapısında hüzünle karşılanır ve geç kaldığı söylenir.",
+   "ne_degisti": "Hâris kardeşinin vefat ettiğini anlar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Abdullah'ın son günlerinin ve kabrinin gösterilmesine geçilir."
+  },
+  {
+   "bas": 744,
+   "bit": 839,
+   "yer": "Yesrib / Nâbiğa'nın evi ve avlusu",
+   "kisiler": "Anlatıcı, Abdullah, Hâris",
+   "ne_olur": "Abdullah'ın bir ay süren hastalığı, dayılarının bakımı ve Hâris'in kabir başında döktüğü gözyaşları gösterilir.",
+   "ne_degisti": "Hâris acı haberi Mekke'ye ulaştırmak zorunda kalır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Hâris'in hüzünlü Mekke dönüşüne bağlanır."
+  },
+  {
+   "bas": 840,
+   "bit": 944,
+   "yer": "Mekke sokakları ve evler",
+   "kisiler": "Anlatıcı, Hâris, Abdülmuttalib, kardeşler, Âmine",
+   "ne_olur": "Hâris Mekke'ye kara haberi getirir; Abdülmuttalib ve kardeşler yasa boğulur, haber hamile Âmine'ye ulaşır.",
+   "ne_degisti": "Âmine genç yaşta dul kalır, doğacak çocuk yetim büyümeye mahkûm olur.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Âmine'nin yaktığı ağıda ve Abdullah'ın mirasına geçilir."
+  },
+  {
+   "bas": 945,
+   "bit": 1050,
+   "yer": "Mekke / Âmine'nin evi ve avlusu",
+   "kisiler": "Anlatıcı, Âmine, Bereke (Ümmü Eymen)",
+   "ne_olur": "Âmine'nin tarihi ağıdı seslendirilir; Abdullah'ın bıraktığı mütevazı miras (develer, kılıç, Bereke) sayılır.",
+   "ne_degisti": "Aile matemdedir ancak asıl emanetin doğacak çocuk olduğu vurgulanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in ve Mekke'nin üzerindeki yeni tehdide geçilir."
+  },
+  {
+   "bas": 1051,
+   "bit": 1142,
+   "yer": "Mekke ve San'a / Çöl",
+   "kisiler": "Anlatıcı, Abdülmuttalib, Ebrehe'nin ordusu",
+   "ne_olur": "Yemen Valisi Ebrehe'nin San'a'da yaptırdığı mabet, Kâbe'ye yönelen öfkesi ve fil ordusunun Mekke'ye doğru yola çıkışı gösterilir.",
+   "ne_degisti": "Bölüm sonraki Fil Vakası'na açık kapı bırakarak biter.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Sonraki bölümün konusu olan Fil Hadisesi'ne bağlanır."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 11,
+   "iddia": "Rukiyye bnt. Nevfel'in Tevrat ve İncil'i okuyup peygamberlik işaretlerini bildiği",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 49,
+   "iddia": "Rukiyye'nin Abdullah'a kendisi için kesilen 100 deve kadar deve teklif etmesi",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 140,
+   "iddia": "Âmine'nin annesinin rüyasında evlerine nur girdiğini görmesi",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 204,
+   "iddia": "Abdullah ile Âmine'nin soylarının dedeleri Kilâb'da birleşmesi",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 308,
+   "iddia": "Kureyş'in kışın Yemen'e, yazın Şam'a ticaret seferleri yapması ve bunun Kur'an'da anılması",
+   "kaynak_soyleniyor_mu": "evet (Kur'an anılmaktadır)"
+  },
+  {
+   "sn": 344,
+   "iddia": "Bizans'tan ticaret iznini ve kabile anlaşmalarını Abdülmuttalib'in babası Hâşim'in başlatması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 601,
+   "iddia": "Abdülmuttalib'in annesinin Neccaroğulları'ndan Selmâ olması ve 8 yaşına kadar Yesrib'de büyümesi",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 617,
+   "iddia": "Abdülmuttalib'in doğuştan ak saçlı olduğu için ilk adının Şeybe olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 809,
+   "iddia": "Abdullah'ın Yesrib'de Neccaroğulları'ndan Nâbiğa'nın evinin avlusuna defnedilmesi",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 942,
+   "iddia": "Hz. Âmine'nin yaktığı ağıdın 1400 yıldır kitaplarda yer alması",
+   "kaynak_soyleniyor_mu": "evet (tarih kitapları ima edilmekte, spesifik eser adı verilmemektedir)"
+  },
+  {
+   "sn": 1016,
+   "iddia": "Abdullah'ın mirası olarak 5 deve, birkaç koyun, bir kılıç, biraz gümüş ve cariye Bereke'nin kalması",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 52,
+   "ne": "Abdullah'ın sokak ortasında haram/helal ve şeref üzerine sarf ettiği kafiyeli ve edebi tirat replikleri"
+  },
+  {
+   "sn": 856,
+   "ne": "Hâris'in Mekke kapısında babasına 'Baba, yetişemedim' şeklindeki dramatik repliği"
+  },
+  {
+   "sn": 1115,
+   "ne": "Yemen'den gelen elçinin Kâbe ve mabet rekabetine dair doğrudan sarf ettiği dramatize diyaloglar"
+  }
+ ],
+ "kaynak_gosterimi": "Spesifik hadis veya siyer kitabı adı verilmiyor; yalnızca genel hatlarıyla Kur'an'a ve 'tarih kitaplarına' atıf yapılıyor.",
+ "onceki_sonraki_bolume_bag": "Önceki bölümdeki kurban fidyesi olan 100 deve olayına doğrudan bağlanarak açılıyor; bölüm sonunda ise Ebrehe ve Fil Ordusu gösterilerek Fil Vakası bölümüne köprü kuruluyor.",
+ "ders_nasil_veriliyor": "Abdullah'ın iffeti ve harama meyletmeyip helali seçmesi ahlaki fazilet olarak sunuluyor; ayrıca kaderin cilvesi ve yetimliğin mukadderatı duygu yüklü anlatımla hissettiriliyor.",
+ "son_30sn": "Ebrehe'nin devasa fil ordusuyla çölde çadırlar kurup Mekke ve Kâbe'ye doğru yürüyüşe geçtiği gösterilerek izleyiciye takip çağrısı yapılır.",
+ "gereksiz_uzayan_yerler": [
+  "Hâris'in çöl yolculuğu ve harita üzerindeki hareket animasyonları gereğinden uzun tutulmuş.",
+  "Abdülmuttalib'in Yesrib'deki çocukluk anıları ve Hâşim'in Bizans hükümdarıyla ticaret anlaşması kısımları ana akışı yavaşlatmış."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Peygamberlik nurunun Abdullah'tan Âmine'ye geçişinin görsel bir ışık metaforuyla somutlaştırılması.",
+  "Hâris'in Yesrib'e vardığında doğrudan ölümün söylenmeyip avludaki taze kabir üzerinden acının keşfettirilmesi.",
+  "Hüzünlü vefat sahnesinin hemen ardından Ebrehe'nin tehdidini sokarak tempoyu ve yaklaşan tehlike gerilimini yükseltmesi."
+ ],
+ "zayif_3_nokta": [
+  "Geriye dönüşler (flashback) arka arkaya gelerek asıl odak olan Abdullah'ın vefatının duygusal ritmini bölmektedir.",
+  "Diyaloglar çok kısıtlı tutulup neredeyse tüm hikâyenin dış ses anlatıcısına yüklenmesi dramatik etkiyi düşürmektedir.",
+  "Karakter mimikleri ve animasyon hareketleri trajik sahnelerdeki yoğun hüznü tam olarak yansıtamamaktadır."
+ ]
+}

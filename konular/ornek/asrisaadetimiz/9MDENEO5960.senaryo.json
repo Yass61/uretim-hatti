@@ -1,0 +1,238 @@
+{
+ "tek_cumle": "Abdülmuttalib'in on oğlu olursa birini kurban etme adağında kuranın en sevdiği oğlu Abdullah'a çıkması üzerine, halkın ve dayılarının engellemesiyle bir kahine danışılarak yüz deve fidyeyle Abdullah'ın kurtarılması anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Abdülmuttalib; Rabbine verdiği sözü yerine getirmek ile en sevdiği oğlu Abdullah'ı korumak arasındaki çaresizlik içinde meşru bir çıkış yolu bulmak istemektedir.",
+ "engel": "Kuranın üst üste Abdullah'a çıkması, adağın bağlayıcılığı ve Mekke halkı ile Mahzumoğulları'nın Abdullah'ın kurban edilmesine şiddetle karşı çıkması.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Bir baba, on oğul ve Kabe önünde verilmiş bir söz diyerek açılış yapılır; Abdülmuttalib'in çocuklarına adağını hatırlatması ve kura okları gösterilerek jeneriğe bağlanır.",
+  "zaman": "baştan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 20,
+   "yer": "Kabe önü ve soyut arka plan",
+   "kisiler": "Abdülmuttalib, oğulları, anlatıcı",
+   "ne_olur": "Bölümün konusu olan adak ve kura meselesi kısa bir fragmanla özetlenir, bölüm adı verilir.",
+   "ne_degisti": "Bölümün çatışması ve ana teması ilan edildi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Olayın başlangıç noktası olan 30 yıl sonrasına zaman atlaması yapılır."
+  },
+  {
+   "bas": 21,
+   "bit": 145,
+   "yer": "Mekke sokakları ve Kabe çevresi",
+   "kisiler": "Abdülmuttalib, Abdullah, Ebu Talib, Abdüluzza, Mekkeliler, ebe kadın",
+   "ne_olur": "Zemzem'in bulunmasından 30 yıl geçtiği, Abdülmuttalib'in 10 oğlunun büyüdüğü, Abdullah'ın alnındaki peygamberlik nuru ve kardeşleri tanıtılır.",
+   "ne_degisti": "Kurban edilme ihtimali olan Abdullah'ın özel konumu ve halkın ona olan sevgisi kuruldu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in adağını hatırlaması gereken geceye geçilir."
+  },
+  {
+   "bas": 146,
+   "bit": 250,
+   "yer": "Abdülmuttalib'in evi ve avlusu",
+   "kisiler": "Abdülmuttalib, Haris, Zübeyr, Ebu Talib, Abdullah ve diğer oğulları",
+   "ne_olur": "Abdülmuttalib Rabbine dua edip adağını hatırlar; gece oğullarını toplayıp durumu açıklar; oğulları babalarının sözünü tutması için oklarını hazırlayıp teslim olurlar.",
+   "ne_degisti": "Oğullar adağı itirazsız kabul etti, kura çekimi kararlaştırıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Kura çekimi için Kabe'deki put Hübel'in yanına gidilir."
+  },
+  {
+   "bas": 251,
+   "bit": 340,
+   "yer": "Kabe içi ve avlusu",
+   "kisiler": "Abdülmuttalib, Haris, Abdullah, kura memuru",
+   "ne_olur": "Cahiliye adeti olan fal okları açıklanır. Gece Kabe'de kura memuruna oklar verilir, Abdullah ağabeyine korkmadığını söyler.",
+   "ne_degisti": "Kura öncesi baba ve oğulların iç gerilimi ve teslimiyeti derinleşti.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Sabah tüm Mekke'nin Kabe'ye toplanmasına bağlanır."
+  },
+  {
+   "bas": 341,
+   "bit": 544,
+   "yer": "Kabe içi ve çevresi",
+   "kisiler": "Abdülmuttalib, Abdullah, kura memuru, Mekkeliler",
+   "ne_olur": "Sabah halk Kabe çevresine toplanır; memur kura oklarını çeker ve Abdullah çıkar; Abdülmuttalib kederle oku göğsüne bastırır.",
+   "ne_degisti": "Kurban edilecek kişinin kesinleştiği sanılır, babanın acısı zirveye çıkar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in kederle eve dönmesine geçilir."
+  },
+  {
+   "bas": 545,
+   "bit": 652,
+   "yer": "Abdülmuttalib'in evi ve Mekke sokakları",
+   "kisiler": "Abdülmuttalib, Abdullah, kardeşleri, Mekkeliler",
+   "ne_olur": "Baba eve dönüp sonucu bildirir; Abdullah tevekkülle karşılar; haber Mekke sokaklarına yayılır, halk hüzne boğulur.",
+   "ne_degisti": "Toplumda bu kurbana karşı ortak bir infial ve engel olma arzusu belirdi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Ertesi sabah kurban icrası anına bağlanır."
+  },
+  {
+   "bas": 653,
+   "bit": 955,
+   "yer": "Kabe önü, İsâf-Nâile putları ve Zemzem yanı",
+   "kisiler": "Abdülmuttalib, Abdullah, Muğire b. Abdullah (Mahzumoğulları), Haris, Mekkeliler",
+   "ne_olur": "Abdülmuttalib elinde bıçakla Abdullah'ı kurban etmeye götürürken Mahzumoğulları'ndan Muğire ve Kureyş ileri gelenleri önünü keser; bir kahine danışılması teklif edilir.",
+   "ne_degisti": "Kurban eylemi durduruldu, çözüm aramak üzere yolculuk kararı alındı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Kuzeye, Yesrib ve Hayber'e doğru yolculuğa çıkılır."
+  },
+  {
+   "bas": 956,
+   "bit": 1111,
+   "yer": "Çöl yolu, Yesrib hurmalıkları ve Hayber yolu",
+   "kisiler": "Abdülmuttalib, Abdullah, Yesribli akraba",
+   "ne_olur": "Baba-oğul 10 günlük yolculukla Yesrib'e varır; kahinin Hayber'de olduğunu öğrenip Hayber'e geçerler.",
+   "ne_degisti": "Kahinin yeri tespit edildi, arayış Hayber'e taşındı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Hayber'deki kahin kadının huzuruna varılır."
+  },
+  {
+   "bas": 1112,
+   "bit": 1240,
+   "yer": "Hayber (Kahin kadının evi) ve çöl gecesi",
+   "kisiler": "Kahin kadın, Abdülmuttalib, Abdullah",
+   "ne_olur": "Kahin kadın meseleyi dinler, ertesi gün insan diyetinin 10 deve olduğunu söyleyerek 10'ar deve artırılarak kura çekilmesini formül olarak önerir.",
+   "ne_degisti": "Abdullah'ı kurtarabilecek fidyeli kura yöntemi bulundu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Müjdeli formülle Mekke'ye dönüşe geçilir."
+  },
+  {
+   "bas": 1241,
+   "bit": 1309,
+   "yer": "Mekke sokakları",
+   "kisiler": "Abdülmuttalib, Abdullah, Ebu Talib, Mekke halkı",
+   "ne_olur": "Mekke'ye dönen baba-oğul sevinçle karşılanır; ertesi sabah için 10 deve hazırlanır.",
+   "ne_degisti": "Toplumda umutlu bir bekleyiş başladı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Kabe önündeki fidyeli kura çekimine geçilir."
+  },
+  {
+   "bas": 1310,
+   "bit": 1426,
+   "yer": "Kabe önü",
+   "kisiler": "Abdülmuttalib, Abdullah, kura memuru, Mekkeliler",
+   "ne_olur": "10 deveden başlanarak kura çekilir; 10, 20, 30, 40, 50, 60, 70, 80, 90 ve nihayet 100 deveye kadar her seferinde Abdullah çıkar.",
+   "ne_degisti": "Deve sayısı 100'e ulaştı ve gerilim tepe noktasına tırmandı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "100 devedeki kura sonucuna bağlanır."
+  },
+  {
+   "bas": 1427,
+   "bit": 1506,
+   "yer": "Kabe önü",
+   "kisiler": "Abdülmuttalib, kura memuru, Mekkeliler, Abdullah",
+   "ne_olur": "100 deveye ulaşıldığında kura develere çıkar; Abdülmuttalib kalbinin tatmin olması için kurayı art arda üç kez daha çektirir, üçünde de develer çıkar.",
+   "ne_degisti": "Abdullah kesin olarak kurban edilmekten kurtuldu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Kurbanların kesilmesine ve adağın ifasına geçilir."
+  },
+  {
+   "bas": 1507,
+   "bit": 1640,
+   "yer": "Safa-Merve arası ve Kabe çevresi",
+   "kisiler": "Abdülmuttalib, Abdullah, Mekkeliler, anlatıcı",
+   "ne_olur": "100 deve Safa ile Merve arasında kurban edilip insanlara ve hayvanlara dağıtılır; Arap diyet hukuku belirlenir; Abdullah'ın alnındaki nur hatırlatılarak sonraki bölüme pas atılır.",
+   "ne_degisti": "Adak yerine getirildi, insan diyeti 100 deve olarak tescillendi, Hz. Muhammed'in dedesi ve babası arasındaki bağ vurgulandı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Gelecek bölüme (Abdullah'ın evliliği ve nurun intikali) yönlendirme yapılır."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 21,
+   "iddia": "Zemzem kuyusunun bulunmasından sonra 30 yıl geçtiği ve Abdülmuttalib'in bu sürede 10 erkek evlada ulaştığı",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 103,
+   "iddia": "Abdullah doğduğunda babasının alnındaki peygamberlik nurunun Abdullah'ın alnına geçtiği ve ebenin bunu fark ettiği",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 414,
+   "iddia": "Hübel putunun yıllar önce Amr bin Luhay tarafından Şam'dan Mekke'ye getirildiği",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 654,
+   "iddia": "Abdullah'ın annesi Fatıma'nın Mahzumoğulları kabilesinden olduğu ve kurban girişimine ilk olarak dayısı Muğire b. Abdullah'ın karşı çıktığı",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1100,
+   "iddia": "Danışılan bilge kahin kadının Yesrib'de değil Hayber'de bulunduğu (Siccah/Kutbe adıyla bilinen kahin)",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1215,
+   "iddia": "O dönemde Araplar arasında bir insanın kan diyetinin 10 deve olduğu",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1443,
+   "iddia": "Abdülmuttalib'in kurayı kalbi mutmain olsun diye 3 defa art arda tekrarlattığı",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1526,
+   "iddia": "100 devenin Safa ile Merve arasında kurban edildiği ve etlerin insanlara, kurtlara, kuşlara bırakıldığı",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1541,
+   "iddia": "Bu olaydan sonra Araplarda ve İslam fıkhında bir insanın tam diyetinin 100 deve olarak belirlendiği",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 28,
+   "ne": "Sokaktaki iki Mekkelinin Abdülmuttalib'in arkasından yaptığı 'adağını unuttu mu sanıyorsun' şeklindeki dedikodu diyaloğu."
+  },
+  {
+   "sn": 310,
+   "ne": "Kuyunun başında Haris ile Abdullah arasında geçen 'Korkuyor musun Abdullah?' konuşması."
+  },
+  {
+   "sn": 720,
+   "ne": "Kurban anında Abdullah'ın 'Baba elim titriyor, ben korkmuyorum' sözüne babasının 'Titreyen elim değil yüreğim' şeklinde melodramatik karşılık vermesi."
+  },
+  {
+   "sn": 1025,
+   "ne": "Çöl kampında gece ateş başında İsmail kıssasını ve koçun inmesini detaylıca hatırlayıp konuşmaları."
+  }
+ ],
+ "kaynak_gosterimi": "Görsel veya sözlü hiçbir yazılı kaynak/eser/hadis referansı gösterilmemektedir; klasik siyer rivayetleri kurgusal diyaloglarla dramatize edilerek doğrudan aktarılmaktadır.",
+ "onceki_sonraki_bolume_bag": "Önceki bölümdeki Zemzem kuyusunun kazılması ve adak olayına doğrudan referans verilmekte; bölüm sonunda ise Abdullah'ın alnındaki nurun kime emanet edileceği ve Kabe'de yolunu kesecek kadın vurgulanarak bir sonraki bölüme (evlilik) bağlanmaktadır.",
+ "ders_nasil_veriliyor": "Cahiliye döneminde bile olsa verilen söze sadakat göstermenin erdemi övülürken; fal okları, putlara kurban ve kahinlere danışmanın İslam'da haram kılındığı anlatıcı tarafından araya girilerek doğrudan didaktik uyarılarla verilmektedir.",
+ "son_30sn": "Abdullah'ın alnındaki nur gösterilir, Kabe'de bir kadının onun yolunu keseceği ima edilir, 'Peki alnındaki o nur kime emanet edilecekti?' sorusuyla abone olma ve devamını izleme ekranına geçilir.",
+ "gereksiz_uzayan_yerler": [
+  "Kabe önündeki kura çekiminde 10'dan 100'e kadar her 10 deve artışının (10, 20, 30, 40, 50, 60, 70, 80, 90, 100) neredeyse tek tek görselleştirilip uzatılması.",
+  "Yesrib ve Hayber yolculuğundaki deve üstü seyahat sekanslarının harita ve animasyonla tekrarlı verilmesi."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Abdullah'ın teslimiyeti ile Hz. İsmail kıssası arasında görsel ve tematik paralellik kurularak 'İki Kurbanlığın Oğlu' hadisine zemin hazırlanması.",
+  "Babanın elindeki titreyen bıçak detayı üzerinden iç çatışmanın (inanç gereği sözü tutma arzusu vs. babalık şefkati) başarılı bir görsel metafora dönüştürülmesi.",
+  "Muğire b. Abdullah liderliğindeki Mahzumoğulları'nın akrabalık bağı üzerinden kurbana direnç göstermesinin toplumsal gerilimi yükseltmek için iyi kullanılması."
+ ],
+ "zayif_3_nokta": [
+  "10'dan 100 deveye kadar olan kura sayımının aşırı didaktik ve matematiksel bir şablonla tekrara düşerek ritmi düşürmesi.",
+  "Kahin kadın sekansında İslam'ın kahinliği yasakladığı uyarısının anlatıcı tarafından araya girilerek organik dramayı kesen vaaz tonunda verilmesi.",
+  "Karakter mimik ve animasyonlarının duygusal zirve anlarında (babanın ağlaması, kurban anı) donuk ve sınırlı kalması."
+ ]
+}

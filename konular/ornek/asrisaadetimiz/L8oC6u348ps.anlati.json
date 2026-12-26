@@ -1,0 +1,214 @@
+{
+ "ozet": "Abdullah ile Âmine'nin evliliğinin ardından Abdullah'ın kervanla Şam'a gidişi ve Yesrib'de hastalanıp vefat etmesi anlatılır. Geride hamile eşi Âmine, kederli babası Abdülmuttalib ve Mekke'ye yaklaşan Fil ordusunun tehdidi kalır.",
+ "sure_sn": 703,
+ "kanca": {
+  "ilk_kare": "Kâbe çevresinde toplanmış kalabalık ve yüz devenin kurban edilişi sonrası atmosfer.",
+  "ilk_10sn": "Yüz devenin kurban edildiği gün anlatılırken Abdülmuttalib ve arkasından gelen Abdullah sokakta yürür; bir kadın yollarını keser.",
+  "soru": "Abdullah'ın alnındaki gizemli nur kime geçecek ve Abdullah bu yolculuktan sağ dönebilecek mi?",
+  "soru_kac_sn": 31,
+  "cevap_kac_sn": 144
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 34,
+   "islev": "kanca",
+   "ne_olur": "Rukiyye'nin Abdullah'ın alnındaki peygamberlik nurunu görüp evlenme teklif etmesi.",
+   "duygu": "merak, gizem"
+  },
+  {
+   "bas": 35,
+   "bit": 105,
+   "islev": "kuruluş",
+   "ne_olur": "Abdullah'ın iffetli cevabı ve teklifi reddetmesi.",
+   "duygu": "erdem, saygı"
+  },
+  {
+   "bas": 106,
+   "bit": 229,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Âmine ile evlilik, nurun Âmine'ye geçişi ve hamilelik haberi.",
+   "duygu": "huzur, sevinç"
+  },
+  {
+   "bas": 230,
+   "bit": 435,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Abdullah'ın kervanla Gazze'ye ticarete gitmesi ve dönüş yolunda hastalanması.",
+   "duygu": "ayrılık, kaygı"
+  },
+  {
+   "bas": 436,
+   "bit": 546,
+   "islev": "dönüm",
+   "ne_olur": "Kervanın Mekke'ye Abdullah'sız dönmesi; Abdullah'ın Yesrib'de dayılarının yanında kalması.",
+   "duygu": "hüzün, endişe"
+  },
+  {
+   "bas": 547,
+   "bit": 857,
+   "islev": "doruk",
+   "ne_olur": "Hâris'in Yesrib'e gidip Abdullah'ın vefat ettiğini öğrenmesi ve mezarı başında ağlaması.",
+   "duygu": "yas, trajedi"
+  },
+  {
+   "bas": 858,
+   "bit": 1049,
+   "islev": "sonuç",
+   "ne_olur": "Kara haberin Mekke'ye ulaşması, Âmine'nin yaktığı ağıt ve Abdullah'tan kalan mütevazı miras.",
+   "duygu": "acı, kabulleniş"
+  },
+  {
+   "bas": 1050,
+   "bit": 703,
+   "islev": "ders",
+   "ne_olur": "Ebrehe'nin Kâbe'ye doğru yürüyen dev fil ordusunun görünmesi ve gelecek bölümün işaret edilmesi.",
+   "duygu": "tehdit, gerilim"
+  }
+ ],
+ "merak_zinciri": [
+  "Rukiyye Abdullah'ın alnında ne gördü? (7. sn -> 27. sn)",
+  "Abdullah Rukiyye'nin teklifini kabul edecek mi? (38. sn -> 56. sn)",
+  "Abdullah'ın alnındaki nur nereye kayboldu? (218. sn -> 224. sn)",
+  "Kervan döndüğünde Abdullah neden aralarında yok? (526. sn -> 530. sn)",
+  "Hâris kardeşini sağ salim getirebilecek mi? (646. sn -> 742. sn)",
+  "Bu yaklaşan dev ordu ve fil Mekke'ye ne yapacak? (725. sn -> kapanış)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 80,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 5,
+  "cumle_uzunlugu": "kısa ve orta uzunlukta epik cümleler",
+  "zaman_kipi": "görülen ve duyulan geçmiş zaman (-di, -mişti)",
+  "dil_ozellikleri": [
+   "Masalsı ve ritmik edebi anlatım",
+   "Karşıtlıklar (ölüm ile doğum, aydınlık ile karanlık)",
+   "Şiirsel ağıt dili (585-605. sn)"
+  ],
+  "didaktik_mi": "Ahlak, iffet ve kader bilinci doğrudan Abdullah'ın sözleri ve vefat sahnesindeki teslimiyet üzerinden hissettirilerek veriliyor."
+ },
+ "ses": {
+  "anlatici_tonu": "vakur, duygusal, masalsı ve hüzünlü",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Ortadoğu tınılı ney ve yaylılar",
+    "islev": "Tarihi ve kutsal atmosfer oluşturma"
+   },
+   {
+    "sn": 35,
+    "tur": "Daha tempolu geleneksel çalgılar",
+    "islev": "Diyalog ve sokak hareketliliği"
+   },
+   {
+    "sn": 548,
+    "tur": "Hüzünlü kaval ve yaylı ezgisi",
+    "islev": "Hastalık ve ölüm hüznünü artırma"
+   },
+   {
+    "sn": 720,
+    "tur": "Karanlık, bas ağırlıklı orkestral tema",
+    "islev": "Fil ordusu tehdidini vurgulama"
+   }
+  ],
+  "sessizlik_anlari": [
+   null
+  ],
+  "efektler": [
+   "Kervan çan/çıngırak sesi (176. sn)",
+   "Rüzgar ve çöl uğultusu (210. sn)",
+   "Kapı çalınma sesi (81. sn)",
+   "Kuyu makarası gıcırtısı (442. sn)",
+   "Kazma sesleri (402. sn)",
+   "Ağlama ve hıçkırık nefesi (502. sn)",
+   "Fil böğürmesi (726. sn)",
+   "Asanın yere düşme sesi (542. sn)"
+  ],
+  "kuran_tilaveti": "Yok (sözlü anlatım ve edebi ağıt var)"
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D vektörel çizgi film tarzı, temiz hatlar, stilize Arap yarımadası mimarisi",
+  "renk_paleti": "Kum sarısı, toprak tonları, gün batımı kırmızısı, lacivert gece tonları",
+  "isik": "Yumuşak gün batımı ve kutsal nurun parlak beyaz/altın aydınlatması",
+  "arka_plan_ayrintisi": "Kerpiç evler, hurma bahçeleri, kale-kuleler, kuyu başları ve çöl ufku",
+  "karakter_tasarimi": "Sade hatlı, geleneksel cübbeli ve sarıklı karakterler; yüz ifadeleri duyguya göre belirginleşen göz ve kaş yapısı",
+  "karakter_tutarliligi": "Karakterlerin kıyafet ve yüz yapıları baştan sona tutarlı",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Muhammed henüz doğmadı; Abdullah ve Âmine doğrudan yüzleri gösterilerek canlandırılmış, alınlarında beyaz ışık huzmesiyle nur simgelenmiş",
+  "yazi_kullanimi": "Karakterlerin ve mekânların üzerinde tanıtıcı etiketler (Rukiyye, Varaka, Yesrib, Gazze vb.) ve bölüm içi kitap/sahne numarası göstergeleri"
+ },
+ "teknik": {
+  "hareket_turu": "2D cutout animasyon, dijital kukla (rigging), durağan planlarda kamera kaydırmaları (%70 cutout, %30 pan/zoom)",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Temel ağız açıp kapama döngüsü, tam hece senkronu yok",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Moho veya Adobe Animate ile 2D vektörel rigging ve dijital çizim animasyonu"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 30,
+   "ne": "Abdullah'ın alnındaki nurun Rukiyye'nin gözünden gösterilmesi",
+   "neden_etkili": "Kutsal emanetin görselleştirilmesi merak uyandırıyor."
+  },
+  {
+   "sn": 224,
+   "ne": "Nurun Abdullah'ın alnından kaybolup Âmine'nin odasını aydınlatması",
+   "neden_etkili": "Peygamberlik müjdesinin anneden oğula intikalini sembolik ve zarif anlatıyor."
+  },
+  {
+   "sn": 502,
+   "ne": "Hâris'in Abdullah'ın mezarı başında gözyaşı dökmesi",
+   "neden_etkili": "Kardeş sevgisi ve geç kalmışlığın hüznü yüksek duyguyla aktarılmış."
+  },
+  {
+   "sn": 542,
+   "ne": "Abdülmuttalib'in acı haberi alınca asasını elinden düşürmesi",
+   "neden_etkili": "Kelimeler olmadan babanın yıkılışını anlatan güçlü bir metafor."
+  },
+  {
+   "sn": 725,
+   "ne": "Göz alabildiğine uzanan ordu ve dev filin ufukta belirmesi",
+   "neden_etkili": "Bölüm sonu için görkemli ve merak uyandırıcı bir eşik yaratıyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 35,
+   "ne": "Sokaktaki yürüyüş döngüsünün mekanik ve kayar gibi görünmesi"
+  },
+  {
+   "sn": 204,
+   "ne": "Düğün sahnesinde kalabalığın aynı basit ritmik hareketleri tekrarlaması"
+  },
+  {
+   "sn": 435,
+   "ne": "Deve üzerindeki Abdullah'ın sallanış animasyonunun çok sert olması"
+  },
+  {
+   "sn": 524,
+   "ne": "Abdülmuttalib'in kervandaki yüzleri ararken arka planın fazla sabit kalması"
+  },
+  {
+   "sn": 634,
+   "ne": "Ev içindeki koyunların animasyonsuz, donuk şekilde durması"
+  }
+ ],
+ "kapanis": "Abdullah'ın geride bıraktığı mirasın anlatılmasının ardından Yemen Valisi Ebrehe'nin yaptırdığı kiliseye ilgi çekemeyince Kâbe'yi yıkmak üzere hazırladığı devasa fil ordusuyla Mekke'ye yürüdüğü gösterilir.",
+ "izleten_3_neden": [
+  "Siyer anlatısını masalsı ve samimi bir 2D animasyon diliyle dramatize etmesi",
+  "Duygusal geçişlerin (evlilik sevinci -> kervan hüznü -> ölüm acısı) başarılı ritmi",
+  "Son sahnedeki dev fil ordusu ile yaratılan güçlü uçurum kancası (cliffhanger)"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Her bölümün ana temasını sembolize eden görsel bir motif (nur, asa, mezar taşı) kullan",
+  "Tarihi karakterleri tanıtırken ekran üzerinde sade ve net isim etiketleri yerleştir",
+  "Duygu patlamalarını söz yerine fiziksel nesnelerle göster (asasının düşmesi gibi)",
+  "Kervan ve yolculuk sahnelerinde harita animasyonları ile coğrafi algıyı pekiştir",
+  "Bölüm sonlarını her zaman yaklaşan daha büyük bir krizle bağla",
+  "Ağıt veya edebi metinleri doğrudan müzikle harmanlayarak anlatıcıya okut",
+  "Arka planlarda tarihi dokuyu hissettiren mimari ve geleneksel objeleri eksik etme",
+  "Diyalogları kısa ve öz tut, hikayeyi çoğunlukla güçlü bir üst sesle yürüt",
+  "Renk paletini sahnenin duygu durumuna göre gündüzden alacakaranlığa ve geceye ustaca kaydır",
+  "Ölüm ve yas sahnelerinde müziğin ritmini düşürüp ortamın doğal seslerini öne çıkar"
+ ]
+}

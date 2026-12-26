@@ -1,0 +1,206 @@
+{
+ "ozet": "Yemen Valisi Ebrehe, Kabe'ye yönelen hacıları Sana'daki Kulleys kilisesine çekemeyince dev fili Mahmut ve ordusuyla Kabe'yi yıkmak üzere yola çıkar. Mekkelilerin dağlara sığındığı sırada Ebabil kuşlarının taş yağmuruyla ordu hezimete uğrar ve Kabe korunur.",
+ "sure_sn": 700,
+ "kanca": {
+  "ilk_kare": "Sana'daki görkemli kilisenin vitraylı pencerelerinden süzülen ışık huzmeleri ve avizeler.",
+  "ilk_10sn": "Altın ve gümüşle süslü mabedin boşluğu gösterilirken, anlatıcı bu durumun bir adamın uykusunu kaçırdığını belirtir.",
+  "soru": "Ebrehe insanların Kabe yerine kendi yaptırdığı kiliseye gelmesini sağlayabilecek mi?",
+  "soru_kac_sn": 13,
+  "cevap_kac_sn": 126
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 26,
+   "islev": "kanca",
+   "ne_olur": "Ebrehe'nin görkemli tapınağının boş kalması ve duyduğu öfke aktarılır.",
+   "duygu": "Huzursuzluk ve hırs"
+  },
+  {
+   "bas": 27,
+   "bit": 206,
+   "islev": "kuruluş",
+   "ne_olur": "Kulleys inşa edilir, kirletilir ve Ebrehe Kabe'yi yıkma kararı alır.",
+   "duygu": "Kibir ve intikam"
+  },
+  {
+   "bas": 207,
+   "bit": 540,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Fil ordusu Mekke'ye yürür, elçi gönderilir, Abdülmuttalib develerini ister ve halk dağlara çekilir.",
+   "duygu": "Korku ve teslimiyet"
+  },
+  {
+   "bas": 541,
+   "bit": 845,
+   "islev": "dönüm",
+   "ne_olur": "Abdülmuttalib'in duası sonrası ordu hücuma geçer, fil Mahmut Kabe yönüne diz çöker ve yürümez.",
+   "duygu": "Şaşkınlık ve gerilim"
+  },
+  {
+   "bas": 846,
+   "bit": 612,
+   "islev": "doruk",
+   "ne_olur": "Ebabil kuşları orduyu pişmiş çamurdan taşlarla helak eder, sel geriye kalanları sürükler.",
+   "duygu": "Dehşet ve ilahi adalet"
+  },
+  {
+   "bas": 613,
+   "bit": 670,
+   "islev": "sonuç",
+   "ne_olur": "Mekkeliler vadideki yıkımı görür, Fil Suresi tilaveti eşliğinde zafer ve kurtuluş tescillenir.",
+   "duygu": "Huzur ve şükür"
+  },
+  {
+   "bas": 671,
+   "bit": 700,
+   "islev": "ders",
+   "ne_olur": "Kabe'nin korunuşunun ardından Peygamber'in doğumunu müjdeleyen nur Mekke'yi aydınlatır.",
+   "duygu": "Umut ve huşu"
+  }
+ ],
+ "merak_zinciri": [
+  "İnsanlar Kulleys'e mi gidecek yoksa Kabe'ye mi? (13. sn - 126. sn)",
+  "Kulleys'i kim kirletti ve Ebrehe nasıl tepki verecek? (139. sn - 203. sn)",
+  "Kabe'yi bu devasa fil ordusuna karşı kim koruyacak? (251. sn - 610. sn)",
+  "Ebrehe'nin çadırına giren Abdülmuttalib'e ne yapılacak? (539. sn - 640. sn)",
+  "Kabe'ye yürümeyen dev fil Mahmut kalkacak mı? (846. sn - 906. sn)",
+  "Deniz yönünden gelen karartı ve kuşlar ne getirecek? (915. sn - 960. sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 45,
+  "diyalog_payi_yuzde": 35,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 20,
+  "konusan_ses_sayisi": 7,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta epik cümleler.",
+  "zaman_kipi": "Geçmiş zaman (-dı, -ardı) ve şimdiki zaman.",
+  "dil_ozellikleri": [
+   "Karşıtlık: Altın/gümüş mabet ile boşluk tezadı (0:05)",
+   "Yineleme: 'Görürsün Ebrehe, görürsün' (1:43)",
+   "Kısa ritmik cümleler: 'Kaç gün?' (2:33), 'Çök Mahmut' (8:34)"
+  ],
+  "didaktik_mi": "Açık didaktik mesaj sonda Fil Suresi ve Abdülmuttalib'in duası üzerinden verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Epik, vakur ve masalsı bir belgesel tonu.",
+  "muzik": [
+   {
+    "sn": 2,
+    "tur": "Geleneksel Ortadoğu ney ve yaylı tınıları",
+    "islev": "Giriş ve atmosfer kurma"
+   },
+   {
+    "sn": 255,
+    "tur": "Epik savaş perküsyonu ve ritmik yaylılar",
+    "islev": "Ordu yürüyüşü ve gerilim artırma"
+   },
+   {
+    "sn": 638,
+    "tur": "Kuran tilaveti ve makamlı vokal",
+    "islev": "İlahi hüküm ve doruk noktası tescili"
+   }
+  ],
+  "sessizlik_anlari": [
+   541,
+   603,
+   828
+  ],
+  "efektler": [
+   "Ayak sesleri ve çöl adımları (0:35)",
+   "Kapı gıcırtısı ve kirlenme sesi (1:48)",
+   "Fil kükremesi ve adımları (2:28)",
+   "Zırh ve mızrak şıngırtıları (4:12)",
+   "Kuş kanat sesleri (9:19)",
+   "Düşen taş çarpma sesleri (9:45)",
+   "Fırtına ve sel uğultusu (10:10)",
+   "Kapı çalınması / tokmak sesi (11:18)"
+  ],
+  "kuran_tilaveti": "Var; 10:37-11:12 arasında Fil Suresi Arapça tilavet, Türkçe ve İngilizce altyazıyla verilir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D vektörel stilize çizim, düz renk dolguları ve belirgin konturlar.",
+  "renk_paleti": "Çöl sarısı, koyu mor, kum beji, gök mavisi ve kızıl tonlar.",
+  "isik": "Çöl güneşi kaynaklı sert tepe ışığı ve gece sahnelerinde meşale aydınlatması.",
+  "arka_plan_ayrintisi": "Minimalist çöl tepeleri, stilize kerpiç yapılar ve çadır ordugahı.",
+  "karakter_tasarimi": "Geometrik hatlara sahip geleneksel kıyafetli figürler, orantılı silüetler.",
+  "karakter_tutarliligi": "Karakter modelleri sahne boyunca yüksek düzeyde tutarlıdır; kırılma görülmez.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber doğrudan çizilmemiş; doğumu nur ışığıyla simgelenmiştir.",
+  "yazi_kullanimi": "Bölüm numaraları, yer adları (San'a, Mekke) ve ayet mealleri için temiz serif fontlar."
+ },
+ "teknik": {
+  "hareket_turu": "Cut-out kukla animasyonu ve kamera kaydırma karışımı; yaklaşık %60 kukla hareket, %40 kamera kaydırma.",
+  "yapay_zeka_izleri": [
+   "Yapay zeka tespit edilmedi, geleneksel 2D dijital animasyon"
+  ],
+  "dudak_senkronu": "Temel düzeyde iki aşamalı açık-kapalı ağız senkronu.",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Vektör çizim yazılımları (Illustrator/After Effects) ile 2D cut-out canlandırma tekniği."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 149,
+   "ne": "Nefel'in gece gizlice Kulleys'i pisletmesi",
+   "neden_etkili": "Çatışmayı başlatan eylemin gizemli atmosferi."
+  },
+  {
+   "sn": 315,
+   "ne": "Ufku kaplayan devasa fil ordusunun Mekke'ye yürüyüşü",
+   "neden_etkili": "Ölçek ve tehdit hissini güçlü yansıtması."
+  },
+  {
+   "sn": 612,
+   "ne": "Ebrehe ile Abdülmuttalib'in deve pazarlığı diyaloğu",
+   "neden_etkili": "Felsefi ve inanç temelli zıtlaşmanın zirvesi."
+  },
+  {
+   "sn": 845,
+   "ne": "Fil Mahmut'un Kabe yönüne diz çöküp kalkmaması",
+   "neden_etkili": "İlahi müdahalenin ilk somut işareti olması."
+  },
+  {
+   "sn": 943,
+   "ne": "Ebabil sürülerinin taş yağmuruyla orduyu dağıtması",
+   "neden_etkili": "Görsel ve işitsel doruk noktası."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 331,
+   "ne": "Askerlerin ve develerin mekanik döngüsel koşu animasyonu"
+  },
+  {
+   "sn": 546,
+   "ne": "Çadır içi karakter hareketlerinde sınırlı eklem esnekliği"
+  },
+  {
+   "sn": 649,
+   "ne": "Develerin uzaklaşma animasyonunda zemin kayması hissi"
+  },
+  {
+   "sn": 851,
+   "ne": "Filin kaldırılmaya çalışıldığı sahnede ip çekişinin yapay durması"
+  },
+  {
+   "sn": 999,
+   "ne": "Ebrehe'nin kaçış sahnesinde at döngüsünün tekrarı"
+  }
+ ],
+ "kapanis": "Ordu yok edildikten sonra Mekkeliler vadiye iner, Kabe'nin korunduğunu anlar ve doğum nuruyla video sonlanır.",
+ "izleten_3_neden": [
+  "Kuran'da geçen tarihsel bir olayın net ve sürükleyici kurgusu",
+  "Görsel tasarımın sade ve anlaşılır sembolizmi",
+  "Müzik, ses ve tilavetin anlatıya kattığı manevi güç"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Tarihsel mekan ve rota isimlerini harita animasyonuyla pekiştirin",
+  "Ana motivasyonu ilk 30 saniyede netleştirin",
+  "Gerilimi artırmak için ölçek farklarını (fil-insan) kullanın",
+  "Diyalogları kısa, felsefi ve vurucu repliklerle sınırlandırın",
+  "Kutsal figürleri tasvir etmeyip ışık ve mekan simgeleriyle yansıtın",
+  "Ses efektlerini kilit görsel hareketlerle senkronize edin",
+  "Doruk sahnesinden önce mutlaka ritmi yavaşlatıp sessizlik alanı bırakın",
+  "Renk paletini kriz anında karartıp sonuç anında aydınlatın",
+  "Metin ve altyazı tipografisini okunaklı ve tutarlı tutun",
+  "Epik anlatılarda metin anlatıcısı ile diyalog dengesini dengeli dağıtın"
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "ozet": "Video, Hz. Muhammed'in doğum gecesinde Mekke ve çevresinde gerçekleşen mucizevi olayları ve dönemin sosyo-kültürel atmosferini ele almaktadır. Kabe'deki putların devrilmesi, Kisra sarayının sarsılması ve gökte beliren işaretler eşliğinde doğum ve sonrasında yaşananlar anlatılmaktadır.",
+ "sure_sn": 698,
+ "kanca": {
+  "ilk_kare": "Gece vaktinde Mekke'de Kabe ve çevresindeki put heykelleri ile dolaşan figürler.",
+  "ilk_10sn": "Karanlık bir Mekke gecesinde Kabe'nin putlarla çevrili hali gösterilirken dış ses Fil vakasından sonraki karanlık dönemi ve putperestliği anlatır.",
+  "soru": "Mekke'yi ve dünyayı saran bu karanlık nasıl ve kimin gelişiyle aydınlanacak?",
+  "soru_kac_sn": 28,
+  "cevap_kac_sn": 150
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 34,
+   "islev": "kanca",
+   "ne_olur": "Cahiliye dönemi Mekke'si ve yaklaşan peygamber müjdesi sunulur.",
+   "duygu": "Beklenti"
+  },
+  {
+   "bas": 35,
+   "bit": 130,
+   "islev": "kuruluş",
+   "ne_olur": "Abdullah'ın vefatı ve Hz. Amine'nin hamilelik süreci aktarılır.",
+   "duygu": "Hüzün ve umut"
+  },
+  {
+   "bas": 131,
+   "bit": 254,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Doğum anı yaklaşırken Kabe çevresinde ve evde olağanüstü işaretler belirir.",
+   "duygu": "Gizem"
+  },
+  {
+   "bas": 255,
+   "bit": 435,
+   "islev": "doruk",
+   "ne_olur": "Doğum gerçekleşir, yeryüzü nurlanır ve Kabe'deki putlar devrilir.",
+   "duygu": "Huşu ve şaşkınlık"
+  },
+  {
+   "bas": 436,
+   "bit": 546,
+   "islev": "dönüm",
+   "ne_olur": "Medain'de Kisra sarayının burçları yıkılır ve Mecusilerin ateşi söner.",
+   "duygu": "Korku ve panik"
+  },
+  {
+   "bas": 547,
+   "bit": 630,
+   "islev": "sonuç",
+   "ne_olur": "Yesrib'deki Yahudi alimler yıldızın doğduğunu ilan eder, Mekke'de bebeğe isim verilir.",
+   "duygu": "Teslimiyet ve coşku"
+  },
+  {
+   "bas": 631,
+   "bit": 698,
+   "islev": "ders",
+   "ne_olur": "Çocuğun çöl havasında büyümesi gerektiği belirtilerek sütanne arayışı vurgulanır.",
+   "duygu": "Huzur"
+  }
+ ],
+ "merak_zinciri": [
+  "Abdullah'ın emaneti nasıl korunacak? (38. sn - 105. sn)",
+  "Kabe'nin gölgesinde bekleyenler seher vakti ne görecek? (252. sn - 299. sn)",
+  "Putları yerinden ne devirdi? (430. sn - 504. sn)",
+  "Kisra sarayındaki sarsıntının ve sönen ateşin sebebi ne? (645. sn - 812. sn)",
+  "Doğan çocuğun adı ne konulacak? (1032. sn - 1045. sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 60,
+  "diyalog_payi_yuzde": 35,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 7,
+  "cumle_uzunlugu": "Dengeli, kısa ve orta uzunlukta kurallı cümleler",
+  "zaman_kipi": "Görülen ve duyulan geçmiş zaman ağırlıklı hikaye kipi",
+  "dil_ozellikleri": [
+   "Karşıtlık kullanımı (karanlık - nur, 28. sn)",
+   "Retorik soru (498. sn)",
+   "Övgü ve sıfat tamlamaları (1046. sn)"
+  ],
+  "didaktik_mi": "Ahlaki ve dini öğütler doğrudan didaktik ders yerine tarihi anlatı ve diyalogların içine yedirilmiştir."
+ },
+ "ses": {
+  "anlatici_tonu": "Ağırbaşlı, anlatı temposu dengeli ve epik",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Ney ve yaylı temelli ambient",
+    "islev": "Dönem atmosferi ve gizem oluşturma"
+   },
+   {
+    "sn": 230,
+    "tur": "Görkemli yaylılar ve koro",
+    "islev": "Doğum anının vahametini hissettirme"
+   },
+   {
+    "sn": 635,
+    "tur": "Gerilimli yaylı ve perküsyon",
+    "islev": "Kisra sarayındaki yıkım ve tedirginliği yansıtma"
+   }
+  ],
+  "sessizlik_anlari": [
+   215,
+   428
+  ],
+  "efektler": [
+   "Kapı vurulması (37. sn)",
+   "Kervan ve çöl rüzgarı (44. sn)",
+   "Kuş kanadı hışırtısı (220. sn)",
+   "Karanlıkta fısıltı ve ilahi parıltı sesi (227. sn)",
+   "Gök gürültüsü ve saray sarsıntısı (640. sn)",
+   "Burçların çatırdama sesi (648. sn)",
+   "At nalı sesleri (708. sn)",
+   "Putların devrilme gürültüsü (429. sn)"
+  ],
+  "kuran_tilaveti": "Metin içerisinde doğrudan sesli tilavet yer almamakta, ayet ve hadis mealleri anlatıcı tarafından seslendirilmektedir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D vektörel, sadeleştirilmiş hatlar ve kesme animasyon (cut-out) üslubu",
+  "renk_paleti": "Gece sahnelerinde lacivert ve gri tonlar, gündüz ve saray sahnelerinde çöl sarısı, bej ve kiremit tonları",
+  "isik": "Doğum anında merkezden yayılan parlak nur ve gece gökyüzü yıldız parıltıları",
+  "arka_plan_ayrintisi": "Minimalist binalar, stilize dağlar, sadeleştirilmiş palmiyeler ve kentsel doku",
+  "karakter_tasarimi": "Belirgin konturlu, sade giyimli, geleneksel Ortadoğu kıyafetli figürler",
+  "karakter_tutarliligi": "Karakterlerin yüz hatları ve giysileri plan değişimlerinde genel hatlarıyla tutarlıdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber ve annesi doğrudan resmedilmemiş; beşik, parlak ışık hüzmeleri ve kapı arkası kompozisyonlarla temsil edilmiştir.",
+  "yazi_kullanimi": "Mekan ve kişi isimleri için sarı zeminli çerçevesiz kutucuklar ile bölüm geçiş kartları kullanılmıştır."
+ },
+ "teknik": {
+  "hareket_turu": "Ağırlıklı olarak 2D cut-out rigleme ve durağan katmanlara kamera kaydırması",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Temel düzeyde iki-üç aşamalı ağız açıp kapama",
+  "ortalama_klip_sn": 5,
+  "yontem_tahmini": "Vektör çizim programlarında hazırlanan varlıkların Moho veya After Effects ortamında 2D kukla animasyonuyla canlandırılması"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 235,
+   "ne": "Doğum anında Mekke'nin ve ufkun tamamen nurla kaplanması",
+   "neden_etkili": "Görsel aydınlanma ile müziğin uyumu güçlü bir tezat sunar."
+  },
+  {
+   "sn": 438,
+   "ne": "Kabe çevresindeki putların devrilmiş vaziyette bulunması",
+   "neden_etkili": "Statik putperest düzenin çöküşünü simgesel olarak aktarır."
+  },
+  {
+   "sn": 555,
+   "ne": "Yesrib'de kulenin tepesinden yıldızın gözlemlenmesi",
+   "neden_etkili": "Uzak coğrafyalardaki beklentiyi görselleştirir."
+  },
+  {
+   "sn": 648,
+   "ne": "Kisra Sarayı'nın 14 burcunun birbiri ardına çökmesi",
+   "neden_etkili": "Siyasi otoritenin sarsılışını mekanik yıkım efektiyle somutlaştırır."
+  },
+  {
+   "sn": 1018,
+   "ne": "Doğum şerefine tüm Mekke halkına ziyafet verilmesi",
+   "neden_etkili": "Toplumsal dayanışma ve sevinç atmosferini geniş planla yansıtır."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 45,
+   "ne": "Kervan yürüyüş animasyonunda develerin ayak hareketlerinin tekrara düşmesi"
+  },
+  {
+   "sn": 204,
+   "ne": "Karakter konuşurken dudak hareketinin mekanik kalması"
+  },
+  {
+   "sn": 430,
+   "ne": "Putların düşüş anının ekranda doğrudan gösterilmeyip sonrasının verilmesi"
+  },
+  {
+   "sn": 799,
+   "ne": "Nehirde koşan atların su etkileşiminin çok sade tutulması"
+  },
+  {
+   "sn": 904,
+   "ne": "Perde arkasından sızan ışığın basit opaklık maskesiyle çözülmesi"
+  }
+ ],
+ "kapanis": "Mekke'de ziyafet sürerken çocuğun çöl havasında büyümesi gerektiği açıklanır ve kervanların çöl yolculuğu gösterilerek izleyici devam bölümüne yönlendirilir.",
+ "izleten_3_neden": [
+  "İslam tarihinin kurucu olaylarını kronolojik ve anlaşılır bir akışla sunması",
+  "Dönemin farklı coğrafyalarındaki paralel gelişmeleri bağlantılı kurgulaması",
+  "Sade ve abartıdan uzak görsel diliyle her yaş grubuna hitap etmesi"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Dini şahsiyetlerin tasvirinde ışık ve sembolik açılar kullanın.",
+  "Bölüm içi geçişlerde harita animasyonları ile mekan bağlamını kurun.",
+  "Karakter adlarını ekranda sade etiketlerle belirterek karışıklığı önleyin.",
+  "Önemli dönüm noktalarında müziği yükseltip ortam sesini kısın.",
+  "Arka planlarda sade mimari formlar seçerek dikkati karaktere odaklayın.",
+  "Cut-out animasyonda yürüyüş döngülerini çeşitlendirerek monotonluğu kırın.",
+  "Farklı mekanlardaki olayları aynı zaman dilimi vurgusuyla kurgulayın.",
+  "Didaktik mesajları doğrudan anlatıcı yerine diyalog içi sorularla verin.",
+  "Duygusal geçişlerde renk paletini gece mavisinden gün ışığına evrilterek kullanın.",
+  "Bölüm sonlarını açık uçlu bir soru veya sonraki aşamayı işaret eden bir merak unsuruyla bağlayın."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "tek_cumle": "Ebrehe'nin Kâbe'yi yıkmak amacıyla çıktığı fil ordusu seferinin Mekke önlerinde ilahi bir müdahaleyle (Ebabil kuşları) hüsrana uğraması ve ardından Hz. Muhammed'in doğumuna giden sürecin başlangıcı anlatılır.",
+ "bas_kisi_ve_istegi": "Ebrehe; San'a'da yaptırdığı Kulleys kilisesine ilgiyi çekmek ve Kâbe'yi tamamen yıkarak hac merkezini Yemen'e kaydırmak istiyor.",
+ "engel": "Halkın Kâbe'ye bağlılığı, kılavuz Nüfeyl'in fil Mahmut'a telkini, filin Mekke yönüne ilerlemeyi reddetmesi ve gökten taş yağdıran Ebabil kuşları.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "San'a'da inşa edilen altın kubbeli gösterişli Kulleys mabedinin içinin boş kaldığı ve Yemen Valisi Ebrehe'nin bu duruma duyduğu öfke gösterilir.",
+  "zaman": "olayın başından"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 26,
+   "yer": "San'a, Kulleys Mabedi",
+   "kisiler": "Ebrehe, Anlatıcı",
+   "ne_olur": "Mabedin ihtişamı tanıtılır; Ebrehe insanların hâlâ Kâbe'ye gitmesine öfkelenir. Eşrem lakabı açıklanır ve jenerik girer.",
+   "ne_degisti": "Ebrehe'nin Kâbe'ye yönelik hırsı ve çatışmanın temel sebebi ortaya kondu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Hac mevsiminde insanların Mekke'ye akışını gösteren harita ve kervan sahnelerine geçiş."
+  },
+  {
+   "bas": 27,
+   "bit": 145,
+   "yer": "San'a ve çöl konaklama yerleri",
+   "kisiler": "Ebrehe, veziri/yardımcısı, Kinâne kabilesinden Nüfeyl, kabile üyeleri",
+   "ne_olur": "Ebrehe Kulleys'i tamamlatıp Necaşi'ye mektup yazar. Araplar kiliseyi sadece seyreder ama hac için Mekke'ye gitmeye devam eder. Kinâne kabilesinden Nüfeyl, Ebrehe'nin niyetine öfkelenir.",
+   "ne_degisti": "Kulleys'in Kâbe'nin yerini alamayacağı anlaşıldı; yerel Arapların tepkisi tetiklendi.",
+   "anlatici_mi_diyalog_mu": "ikisi de",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Nüfeyl'in gece gizlice mabede sızması."
+  },
+  {
+   "bas": 146,
+   "bit": 253,
+   "yer": "San'a (Kulleys Mabedi önü ve saray)",
+   "kisiler": "Nüfeyl, Ebrehe, veziri, katip",
+   "ne_olur": "Nüfeyl kiliseyi pislikle kirletip kaçar. Sabah bunu gören Ebrehe küplere biner, Kâbe'yi taş üstünde taş bırakmayacak şekilde yıkmaya yemin eder ve Necaşi'den Mahmut adlı dev fili ister.",
+   "ne_degisti": "Kriz askeri bir sefere ve intikam savaşına dönüştü.",
+   "anlatici_mi_diyalog_mu": "ikisi de",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Dev fil Mahmut'un San'a'ya gelişi ve ordunun Mekke'ye yürüyüşe geçmesi."
+  },
+  {
+   "bas": 254,
+   "bit": 358,
+   "yer": "Yemen - Mekke arası çöl yolu",
+   "kisiler": "Ebrehe, ordu mensupları, Nüfeyl bin Habib",
+   "ne_olur": "Ordu kuzeye ilerler. Karşı koymaya çalışan kabileler ezilir. Nüfeyl esir alınır ve canı karşılığında orduya kılavuzluk yapmayı kabul eder.",
+   "ne_degisti": "Mekke'ye giden yol açıldı, Ebrehe ordusu durdurulamaz bir güç olarak ilerledi.",
+   "anlatici_mi_diyalog_mu": "ikisi de",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Ordunun Mugammis mevkiinde konaklaması."
+  },
+  {
+   "bas": 359,
+   "bit": 436,
+   "yer": "Mugammis ve Mekke çevresi",
+   "kisiler": "Ebrehe, ordu komutanı/askerler, Abdülmuttalib, Kureyş ileri gelenleri",
+   "ne_olur": "Ebrehe Mekke çevresindeki sürülerin yağmalanmasını emreder; Abdülmuttalib'in 200 devesi de gasp edilir. Mekke'de endişeli bekleyiş başlar.",
+   "ne_degisti": "Tehdit doğrudan Mekke halkının mülküne ve kapısına dayandı.",
+   "anlatici_mi_diyalog_mu": "ikisi de",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Ebrehe'nin elçisinin Mekke'ye gelişi."
+  },
+  {
+   "bas": 437,
+   "bit": 540,
+   "yer": "Mekke (Kâbe meydanı) ve Mugammis ordugahı",
+   "kisiler": "Elçi Hunata, Abdülmuttalib, Mekkeliler",
+   "ne_olur": "Elçi Hunata, amaçlarının halkla savaşmak değil Kâbe'yi yıkmak olduğunu iletir. Abdülmuttalib savaşacak güçleri olmadığını, evin sahibinin onu koruyacağını söyler ve ordugaha gitmeye karar verir.",
+   "ne_degisti": "Mekke lideri savaş ilan etmedi, meseleyi doğrudan Kâbe'nin ilahi koruyuculuğuna havale etti.",
+   "anlatici_mi_diyalog_mu": "diyalog ağırlıklı",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in Ebrehe'nin çadırına girmesi."
+  },
+  {
+   "bas": 541,
+   "bit": 652,
+   "yer": "Ebrehe'nin çadırı",
+   "kisiler": "Ebrehe, Abdülmuttalib, hizmetkarlar",
+   "ne_olur": "Ebrehe heybetinden etkilendiği Abdülmuttalib'i yere inip ağırlar. Abdülmuttalib Kâbe yerine sadece 200 devesini geri isteyince Ebrehe hayal kırıklığına uğrar. Abdülmuttalib meşhur sözünü söyler: 'Ben develerin sahibiyim, evin de bir sahibi var.' Develer iade edilir.",
+   "ne_degisti": "İki lider arasındaki ahlaki ve manevi duruş farkı somutlaştı; teslimiyetin değil tevekkülün tavrı takınıldı.",
+   "anlatici_mi_diyalog_mu": "diyalog ağırlıklı",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Abdülmuttalib'in develeriyle Mekke'ye dönüşü."
+  },
+  {
+   "bas": 653,
+   "bit": 799,
+   "yer": "Mekke sokakları, Kâbe kapısı ve çevre dağlar",
+   "kisiler": "Abdülmuttalib, Mekke halkı",
+   "ne_olur": "Abdülmuttalib develeri Kâbe'ye kurban adayıp serbest bırakır. Halka dağlara çekilme emri verir. Gece Kâbe'nin kapı halkasına yapışarak Allah'a dua eder; halk dağlardan çaresizce bekler.",
+   "ne_degisti": "Şehir tamamen tahliye edildi, Kâbe fiziken savunmasız ve yalnız bırakıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Saldırı gününün sabahına (17 Muharrem) geçiş."
+  },
+  {
+   "bas": 800,
+   "bit": 914,
+   "yer": "Mekke önlerindeki vadi / ordugah",
+   "kisiler": "Ebrehe, vezir, Nüfeyl, fil Mahmut, askerler",
+   "ne_olur": "Saldırı emri verilir. Nüfeyl filin kulağına fısıldayıp dağa kaçar. Fil Mekke yönüne adım atmaz, çöker; başka yönlere çevrilince koşar. Ebrehe çileden çıkar.",
+   "ne_degisti": "Ordunun en büyük vurucu gücü olan fil saf dışı kaldı.",
+   "anlatici_mi_diyalog_mu": "ikisi de",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Deniz tarafından gelen gizemli karartı."
+  },
+  {
+   "bas": 915,
+   "bit": 1033,
+   "yer": "Mugammis / ordugah sahası",
+   "kisiler": "Ebrehe, askerler, Ebabil kuşları",
+   "ne_olur": "Deniz tarafından Ebabil sürüleri gelir; gagalarında ve pençelerinde taşıdıkları nohut/mercimek büyüklüğündeki taşları yağdırırlar. Ordu perişan olur, askerler kaçışır, Ebrehe yaralanır ve Yemen'e kaçarken ölür. Ardından sel kalıntıları denize sürükler.",
+   "ne_degisti": "Fil ordusu tamamen yok edildi; Ebrehe'nin kibri çöktü.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Dağdaki Mekkelilerin ordugaha inişi."
+  },
+  {
+   "bas": 1034,
+   "bit": 1111,
+   "yer": "Savaş alanı / Mekke",
+   "kisiler": "Abdülmuttalib, Kureyşliler, Anlatıcı",
+   "ne_olur": "Mekkeliler ordugahın bomboş ve yerle bir olduğunu görür; Mahmut'un sağ kaldığı fark edilir. Abdülmuttalib Allah'a hamdeder. Fil Suresi tilavet edilir ve Türkçe/İngilizce meali ekranda akar.",
+   "ne_degisti": "Kâbe korundu, Kureyş'in güveni tazelendi, olayın Kur'an'daki karşılığı tescillendi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve Kur'an tilaveti",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Olaydan 50 gün sonrasına, kutlu doğuma geçiş."
+  },
+  {
+   "bas": 1112,
+   "bit": 1141,
+   "yer": "Mekke, Hz. Âmine'nin evi civarı ve genel şehir manzarası",
+   "kisiler": "Kadınlar, Anlatıcı",
+   "ne_olur": "Fil vakasından yaklaşık 50 gün sonra bir pazartesi seherinde bir evin kapısında kadınlar toplanır, evden nurlu bir ışık yayılır; Mekke aydınlanır.",
+   "ne_degisti": "Fil Vakası'nın yarattığı koruma kalkanı ardında beklenen peygamberin doğum müjdesine bağlanıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Bölüm sonu; gelecek bölüm çağrısı."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 20,
+   "iddia": "Ebrehe'nin burnu ve dudağı yarık olduğu için 'Eşrem' lakabıyla anıldığı bilgisi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 58,
+   "iddia": "San'a'da inşa ettirilen kiliseye 'Kulleys' adı verildiği.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 137,
+   "iddia": "Kulleys'i kirleten kişinin Kinâne kabilesinden Nüfeyl (veya Nüfeyl bin Habib) olduğu.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 215,
+   "iddia": "Necaşi'den getirilen dev filin adının 'Mahmut' olduğu.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 334,
+   "iddia": "Has'am kabilesinden Nüfeyl bin Habib'in esir düşüp orduya kılavuzluk yaptığı.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 400,
+   "iddia": "Ordunun Mekke yakınındaki Mugammis mevkiinde konakladığı.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 422,
+   "iddia": "Gasp edilen develer arasında Abdülmuttalib'e ait 200 devenin bulunduğu.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 444,
+   "iddia": "Ebrehe'nin elçisinin Himyerli Hunata olduğu.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 800,
+   "iddia": "Hücumun Muharrem ayının 17'sine denk gelen bir pazar sabahı gerçekleştiği.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1037,
+   "iddia": "Olayın Fil Suresi'nde anlatıldığı.",
+   "kaynak_soyleniyor_mu": "evet (ekranda sure referansı: Fil 105/1-5 verilmektedir)"
+  },
+  {
+   "sn": 1113,
+   "iddia": "Olaydan yaklaşık 50 gün sonra bir pazartesi seherinde doğumun gerçekleştiği.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 834,
+   "ne": "Nüfeyl'in fil Mahmut'un kulağına fısıldadığı iddia edilen içten ve samimi monolog biçimindeki telkin cümleleri klasik rivayetlerin dramatize edilmiş edebi uyarlamasıdır."
+  },
+  {
+   "sn": 934,
+   "ne": "Sıradan askerlerin kuşları görünce 'ayaklarında taş mı var yoksa ben mi yanlış görüyorum' şeklindeki günlük konuşma replikleri dramatizasyon amacıyla kurgulanmıştır."
+  }
+ ],
+ "kaynak_gosterimi": "Yalnızca Fil Suresi ayetleri okunurken ekranda sure numarası ve ayet aralığı (Fil 105/1-5) kaynak olarak belirtilmiştir; anlatılan tarihi detaylar ve rivayetler için herhangi bir kaynak adı zikredilmemiştir.",
+ "onceki_sonraki_bolume_bag": "Girişte kitap-bölüm ikonografisi (Bölüm 4, Sahne 1 vb.) yer alır; finalde Fil Vakası doğrudan 50 gün sonra gerçekleşecek olan Hz. Peygamber'in doğumuna (Mevlid) bağlanarak bir sonraki bölüme köprü kurulur.",
+ "ders_nasil_veriliyor": "Kibirlenen, gücüne ve ordularına güvenen zalimlerin (Ebrehe) görünüşte zayıf olanlar (küçük taşlar taşıyan kuşlar) karşısında ilahi adaletle helak olduğu; Allah'ın evini korumak için kula muhtaç olmadığı tevekkül vurgusuyla dolaylı ve dramatik biçimde verilir.",
+ "son_30sn": "Fil ordusunun yok edilişinin ardından Mekke'nin üzerinde parlayan nur gösterilir, alemlere rahmet olacak müjdenin doğuş anına işaret edilir ve devamı için takip çağrısı yapılarak logo ile biter.",
+ "gereksiz_uzayan_yerler": [
+  "Fil Mahmut'un yönlere çevrilip koşturulduğu (Yemen, Şam, Doğu, Mekke) sahne tekrarı ritmi biraz düşürmektedir.",
+  "Abdülmuttalib'in ordugah çadırına yürüyüş sekansı anlatı temposuna göre biraz uzun tutulmuştur."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Abdülmuttalib ile Ebrehe arasındaki çadır karşılaşmasında 'Ben develerin sahibiyim, Kâbe'nin de bir sahibi var' repliğinin çatışmanın zirve diyalogu olarak korunması.",
+  "Fil Mahmut'un kişiselleştirilerek Mekke yönüne gitmeyi reddetmesi ve Nüfeyl ile arasındaki fısıldaşmanın bir kırılma anı olarak kurgulanması.",
+  "Bölümün Fil Suresi tilavetiyle ilahi boyuta taşınıp hemen ardından doğrudan Hz. Peygamber'in doğum seherine bağlanarak tarihsel misyonun tamamlanması."
+ ],
+ "zayif_3_nokta": [
+  "Nüfeyl'in San'a'ya kadar gidip koskoca korunan bir katedrali tek başına kirletip hiçbir nöbetçiye yakalanmadan çıkması inandırıcılık açısından çok hızlı geçiştirilmiş.",
+  "Kuşların taş yağdırma sahnesinde ordunun dağılışı görsel olarak fazla stilize ve kansız tutulduğu için ayetteki 'yenmiş ekin yaprağı' dehşeti tam yansıtılamamış.",
+  "Belirtilen kesin tarih (17 Muharrem pazar sabahı) gibi detayların nereden alındığına dair hiçbir dipnot veya açıklama sunulmaması akademik/belgesel güvenilirliğini zayıflatıyor."
+ ]
+}
