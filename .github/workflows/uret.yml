@@ -227,3 +227,7 @@ jobs:
           git add -A konular/
           git diff --cached --quiet || git commit -m "Sabit mesaj kimliği [skip ci]"
           git push || (git pull --rebase --autostash && git push) || true
+      - name: Onay işlenemediyse haber ver
+        if: failure() && github.event_name == 'repository_dispatch'
+        env: { TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}", TELEGRAM_CHAT_ID: "${{ secrets.TELEGRAM_CHAT_ID }}", KIMLIK: "${{ github.event.client_payload.kimlik }}" }
+        run: python3 -c "import os,telegram; telegram.mesaj('⚠️ Onayın işlenemedi, takvime girmedi: ' + os.environ['KIMLIK'])"

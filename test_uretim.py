@@ -11,6 +11,17 @@ import telegram
 from hareket import Ayar, Hareket, HAREKETLER
 
 
+def test_onayli_ama_takvimsiz():
+    import json, os, tempfile
+    import paylas
+    d = tempfile.mkdtemp(); k = d + "/bolumler/x"; os.makedirs(k)
+    json.dump({"yayin_zamani": "2099-01-01T19:00:00+03:00"}, open(k + "/bolum.json", "w"))
+    open(k + "/kararlar.jsonl", "w").write('{"karar": "onay"}\n')
+    assert len(paylas.onayli_ama_takvimsiz(d)) == 1
+    open(k + "/yayin.jsonl", "w").write('{"postproxy": "a"}\n')
+    assert paylas.onayli_ama_takvimsiz(d) == []
+
+
 def test_arapca_dizgi():
     # raqm yoksa Arapça harfler birleşmez; ayet kartı yanlış basılır
     assert features.check("raqm"), "Pillow raqm desteği yok: Arapça metin doğru dizilemez"

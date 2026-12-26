@@ -326,7 +326,22 @@ def takvim_denetle() -> list[str]:
     for saat, ids in saatler.items():
         if len(ids) > 1:
             sorun.append(f"aynı saate {len(ids)} gönderi: {saat} UTC ({', '.join(ids)})")
-    return sorun
+    return sorun + onayli_ama_takvimsiz()
+
+
+def onayli_ama_takvimsiz(kok: str = KOK) -> list[str]:
+    """Onaylandığı hâlde takvime girmemiş, yayın saati gelecekte olan bölümler (kapi-3, 26.12.2026)."""
+    c = []
+    for y in glob.glob(os.path.join(kok, "bolumler", "*", "bolum.json")):
+        k = os.path.dirname(y)
+        z = json.load(open(y, encoding="utf-8")).get("yayin_zamani")
+        if not z or datetime.fromisoformat(z) < datetime.now(timezone.utc) or not os.path.exists(k + "/kararlar.jsonl"):
+            continue
+        son = [json.loads(s) for s in open(k + "/kararlar.jsonl", encoding="utf-8") if s.strip()][-1]
+        yayin = [json.loads(s) for s in open(k + "/yayin.jsonl", encoding="utf-8") if s.strip()] if os.path.exists(k + "/yayin.jsonl") else []
+        if son.get("karar") == "onay" and not [v for v in yayin if v.get("postproxy") and not v.get("iptal")]:
+            c.append(f"{os.path.basename(k)}: onaylandı ama takvime girmedi ({z[:16]})")
+    return c
 
 
 if __name__ == "__main__":
