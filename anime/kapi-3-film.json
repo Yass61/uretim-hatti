@@ -357,7 +357,7 @@
   },
   {
    "ad": "karsiladi",
-   "kare": "c09.jpg",
+   "kare": "n01.jpg",
    "sure": 5,
    "bas": 0.2,
    "son": 0.3,
@@ -392,19 +392,19 @@
      0,
      1.0,
      0.5,
-     0.5
+     0.55
     ],
     [
      5,
-     1.05,
+     1.1,
      0.5,
-     0.5
+     0.55
     ]
    ]
   },
   {
    "ad": "cekti",
-   "video": "../../video/omer-video/c6.mp4",
+   "video": "../../video/omer-video/n2.mp4",
    "sure": 4,
    "bas": 0.15,
    "son": 0.3,
@@ -421,29 +421,93 @@
    ],
    "efekt": [
     [
-     1.7,
+     1.2,
      "adim",
      4
     ]
    ]
   },
   {
-   "ad": "sordu",
-   "kare": "c12.jpg",
-   "sure": 2.8,
-   "bas": 0.2,
-   "son": 0.6,
-   "gerilim": 0.5,
+   "ad": "diz",
+   "kare": "n06.jpg",
+   "sure": 5.5,
+   "bas": 0.35,
+   "son": 0.7,
+   "gerilim": 0.6,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Niçin geldiğini sordu."
+     "metin": "Rivayete göre Mekke'nin çekindiği adam dizlerinin üzerine çöktü.",
+     "bol": [
+      "Rivayete göre",
+      "Mekke'nin çekindiği adam",
+      "dizlerinin üzerine çöktü."
+     ]
     }
    ],
    "etki": [
     {
      "tur": "alev",
-     "guc": 0.1
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.5,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.5,
+     0.6
+    ],
+    [
+     5.5,
+     1.12,
+     0.5,
+     0.6
+    ]
+   ],
+   "efekt": [
+    [
+     0.1,
+     "vurus",
+     -4
+    ]
+   ]
+  },
+  {
+   "ad": "sordu",
+   "kare": "n04.jpg",
+   "sure": 6.5,
+   "bas": 0.2,
+   "son": 0.6,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Niçin geldiğini sordu.",
+     "ara": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O heybetli ses, bu kez alçaktı:",
+     "bol": [
+      "O heybetli ses,",
+      "bu kez alçaktı:"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
     },
     {
      "tur": "toz",
@@ -458,42 +522,24 @@
    "kamera": [
     [
      0,
-     1.4,
+     1.05,
      0.5,
-     0.42
+     0.5
     ],
     [
-     2.8,
-     1.46,
-     0.5,
+     6.5,
+     1.2,
+     0.45,
      0.42
     ]
    ]
   },
   {
-   "ad": "birakti",
-   "video": "../../video/omer-video/c7.mp4",
-   "sure": 4,
-   "bas": 0.6,
-   "son": 0.7,
-   "gerilim": 0.2,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "O heybetli ses, bu kez alçaktı:",
-     "bol": [
-      "O heybetli ses,",
-      "bu kez alçaktı:"
-     ]
-    }
-   ]
-  },
-  {
    "ad": "iman",
-   "kare": "c12.jpg",
-   "sure": 7,
-   "bas": 0.6,
-   "son": 1.7,
+   "kare": "n06.jpg",
+   "sure": 8,
+   "bas": 0.5,
+   "son": 1.5,
    "gerilim": 0.05,
    "soz": [
     {
@@ -510,7 +556,7 @@
    "etki": [
     {
      "tur": "alev",
-     "guc": 0.1
+     "guc": 0.08
     },
     {
      "tur": "toz",
@@ -525,15 +571,73 @@
    "kamera": [
     [
      0,
-     1.12,
+     1.4,
      0.5,
-     0.45
+     0.6
     ],
     [
-     7,
-     1.32,
+     8,
+     1.65,
      0.5,
-     0.45
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "gogus",
+   "kare": "n05.jpg",
+   "sure": 11,
+   "bas": 0.3,
+   "son": 0.9,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) elini üç kez onun göğsüne vurdu, dua etti:",
+     "ara": 0.35,
+     "bol": [
+      "Allah Resûlü (s.a.v.)",
+      "elini üç kez onun göğsüne vurdu,",
+      "dua etti:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Allah'ım, içindeki kini çıkar, yerine iman koy.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, dua eden, yumuşak, hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Allah'ım, içindeki kini çıkar,",
+      "yerine iman koy.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.16
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.4,
+     "hiz": [
+      3,
+      -9
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.5,
+     0.52
+    ],
+    [
+     11,
+     1.72,
+     0.5,
+     0.52
     ]
    ]
   },
@@ -778,7 +882,7 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: İbn Hişâm, es-Sîre; Ebû Nuaym, Hilyetü'l-Evliyâ"
+   "kaynak": "Kaynak: İbn Hişâm, Sîre; Ebû Nuaym, Hilye; İbn Abdilber, İstîâb"
   }
  ]
 }
