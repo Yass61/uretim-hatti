@@ -11,3 +11,4 @@ cikti/
 anahtar.json
 .env
 !varliklar/arkaplan/*.jpg
+!kapak/*.jpg
