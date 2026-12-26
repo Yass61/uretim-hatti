@@ -1,7 +1,7 @@
 """Herkese açık YouTube videosunu Gemini'ye bağlantıdan izletir (indirme yok), sabit sorularla çözümler.
   python3 video_coz.py kanal <kanal kimliği>                 → konular/ornek/<ad>/tablo.json (başlık, süre, izlenme)
   python3 video_coz.py coz <klasör> <video kimliği | yerel.mp4> [saniye]
-Her video iki kez sorulur: ANLATI (senaryo, ses, teknik) bütününe, SAHNE (çekim çizelgesi) ilk bölümüne, saniyede 2 kareyle.
+Her video üç kez sorulur: ANLATI (ses, teknik) ve SENARYO (sahne sahne kurgu, iddialar) bütününe, SAHNE (çekim çizelgesi) ilk bölümüne, saniyede 2 kareyle.
 Sözler aynen dökülmez; yalnız teknik çözümleme tutulur."""
 import base64, json, os, re, sys, time, requests
 KOK = "https://generativelanguage.googleapis.com/v1beta/models/"
@@ -17,6 +17,7 @@ ANLATI = GENEL + """{"ozet": "2 cümle", "sure_sn": 0,
 "teknik": {"hareket_turu": "tam canlandırma mı, durağan kareye kamera hareketi mi, karışık mı; oranları", "yapay_zeka_izleri": ["bozulan el, yüz, eriyen nesne, tutarsızlık (sn)"], "dudak_senkronu": "", "ortalama_klip_sn": 0, "yontem_tahmini": "nasıl üretilmiş, dayanağıyla"},
 "en_guclu_5_sahne": [{"sn": 0, "ne": "", "neden_etkili": ""}], "zayif_5": [{"sn": 0, "ne": ""}], "kapanis": "son 30 sn", "izleten_3_neden": [], "tekrarlanabilir_kurallar": ["bir ekibin bu düzeye çıkması için 10 somut kural"]}"""
 SAHNE = GENEL + """Her çekimi (kesmeden kesmeye) sırayla yaz, hiçbirini atlama: {"cekimler": [{"n": 1, "bas": 0.0, "bit": 0.0, "olcek": "çok geniş/geniş/orta/yakın/çok yakın", "aci": "göz/alt/üst/kuş/omuz üstü/öznel", "kamera": "sabit/ileri/geri/kaydırma/dönme/titrek", "hareket": "karede gerçekten ne hareket ediyor; yalnız kamera mı", "icerik": "kısa", "isik": "", "ses": "anlatıcı/diyalog/efekt/müzik/sessiz", "soz_goruntu": "görüntü sözü aynen mi gösteriyor, tamamlıyor mu, karşıt mı", "gecis": "kesme/eritme/karartma/benzer şekil"}], "ritim": "nerede hızlanıyor, nerede duruyor", "tekrar_eden_gorsel_motifler": []}"""
+SENARYO = GENEL + """Bu bir siyer bölümü. Senaryoyu bir senarist gibi sök: {"tek_cumle": "bölüm ne hakkında", "bas_kisi_ve_istegi": "", "engel": "", "acilis": {"ilk_soz_kimin": "anlatıcı/kişi", "ilk_15sn": "", "zaman": "olayın neresinden başlıyor (baştan/ortadan)"}, "sahneler": [{"bas": 0, "bit": 0, "yer": "", "kisiler": "", "ne_olur": "", "ne_degisti": "sahne sonunda ne değişti", "anlatici_mi_diyalog_mu": "", "gerilim_1_10": 0, "sonraki_sahneye_bag": ""}], "tarihi_iddialar": [{"sn": 0, "iddia": "tarih, sayı, isim, olay, rüya, diyalogdaki bilgi", "kaynak_soyleniyor_mu": ""}], "uydurma_gorunen_diyalog_ve_ayrinti": [{"sn": 0, "ne": ""}], "kaynak_gosterimi": "", "onceki_sonraki_bolume_bag": "", "ders_nasil_veriliyor": "", "son_30sn": "", "gereksiz_uzayan_yerler": [], "en_iyi_3_senaryo_hamlesi": [], "zayif_3_nokta": []}"""
 def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest"):
     p = {"inlineData": {"mimeType": "video/mp4", "data": base64.b64encode(open(video, "rb").read()).decode()}} if os.path.exists(video) else {"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + video, "mimeType": "video/mp4"}}
     m = {**({"startOffset": "0s", "endOffset": f"{ilk}s"} if ilk else {}), **({"fps": fps} if fps else {})}
@@ -34,7 +35,7 @@ def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest"):
     raise SystemExit("yanıt alınamadı")
 def coz(k, v, ilk=240):
     os.makedirs(k, exist_ok=True); ad = os.path.basename(v).replace(".mp4", "")
-    for tur, a in (("anlati", dict(soru=ANLATI)), ("sahne", dict(soru=SAHNE, ilk=ilk, fps=2))):
+    for tur, a in (("anlati", dict(soru=ANLATI)), ("senaryo", dict(soru=SENARYO)), ("sahne", dict(soru=SAHNE, ilk=ilk, fps=2))):
         y = f"{k}/{ad}.{tur}.json"
         if os.path.exists(y): continue
         try: s = sor(v, **a)
