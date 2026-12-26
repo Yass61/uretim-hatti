@@ -332,12 +332,12 @@
    ]
   },
   {
-   "ad": "pisman",
-   "video": "../../video/omer-video/b5.mp4",
+   "ad": "kan",
+   "kare": "b07.jpg",
    "sure": 5,
    "bas": 0.4,
-   "son": 0.6,
-   "gerilim": 0.25,
+   "son": 0.25,
+   "gerilim": 0.3,
    "soz": [
     {
      "kim": "anlatici",
@@ -346,7 +346,48 @@
       "Hz. Ömer (r.a.)",
       "kız kardeşinin yüzündeki kanı gördü."
      ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
     },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.45,
+     0.6
+    ],
+    [
+     5,
+     1.12,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "ad": "pisman",
+   "video": "../../video/omer-video/b5.mp4",
+   "vbas": 1.2,
+   "vson": 3.75,
+   "sure": 2.8,
+   "bas": 0.2,
+   "son": 0.7,
+   "gerilim": 0.2,
+   "soz": [
     {
      "kim": "anlatici",
      "metin": "Yaptığına pişman oldu."
@@ -385,15 +426,15 @@
    "kamera": [
     [
      0,
-     1.02,
+     1.18,
      0.5,
-     0.5
+     0.56
     ],
     [
      4,
-     1.1,
+     1.26,
      0.5,
-     0.5
+     0.56
     ]
    ]
   },
