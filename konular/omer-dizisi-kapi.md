@@ -43,3 +43,13 @@ Bakiye gelince sıra: "Anime kareleri" (omer-kare, g01-g11 g13) → gözle denet
 
 **25.12.2026 23:45 · 1. bölüm bitti, Telegram'a gitti (yayın kararı Yasin'de).** 119 sn, 26 çekim, ≈3,2 $ (18 kare, 31 sn klip, ses). Tarif `anime/kapi-1-film.json`; tekrar üretim ücretsiz (sesler `ses/kapi-1` belleğinde), ~8 dk.
 Dersler: ibareler (s.a.v./r.a.) süreyi ~8 sn uzatır, metin 75-80 sn tahmin edilirken 119 çıktı → sonraki metin ~140 sözcük. «Başı kadraj dışında» istemi BAŞSIZ kişi çizdirir: yerine ayak/etek, el, sırt ya da ışık. Yan kişiler başka renk giyer (lacivert pelerin + beyaz sarık yalnız Hz. Ömer (r.a.)). Diz çökmüş kişi + ayakta kişi kadrajı kullanılmaz. Altyazı `bol` alanıyla elle bölünür; ibare addan ayrılmaz.
+
+**26.12.2026:** Yasin 1. bölümü «harika» buldu, açılış cümlesi aynen kalıyor. 2 ve 3. bölümün metnini onayladı; yayın 28-29-30.12 19:00. 1. bölüm takvimde. 2-3 Telegram'da onay düğmesiyle.
+Tarifler `anime/tarif/kapi{1,2,3}.py` (ortak.py). `ayet_yer` âyet yazısını aşağı alır: **âyet yazısının gölgesi hiçbir kişinin başını örtmez.** Klipte kapıdan giren «siluet» istenmez (yüz seçiliyor, gölge kopuyor); kapı açılır, sonra ayak/sırt karesine kesilir. Metinde sahabe hanımı: saç, boyun, ağız hiç görünmez.
+
+## Dizinin tamamı (öneri, Yasin istedi: «baştan sona, bu kalitede»)
+12 bölüm, üç kısım; 9 bölüm yazılacak. Bölüm başına ~3-4 $.
+- **I. Kapı:** 1 Kılıç · 2 Sayfa · 3 İçeridekiler (hazır)
+- **II. Yanında:** 4 Gelmeyen (hicret sözleşmesi, Hişâm b. Âs; İbn Hişâm 474-476) · 5 Üç Soru, Üç Sükût (Hudeybiye; Buhârî 2731, 4833) · 6 Ayakları Taşımadı (vefat günü; Buhârî 1241, 3667, 4454)
+- **III. Emanet:** 7 Kral mı, Halife mi? (İbn Sa'd 901) · 8 Yüz Kırbacın Hesabı (İbn Sa'd 891) · 9 Sırtındaki Çuval (Ramâde; İbn Sa'd 905-907) · 10 Kaderden Kadere (veba; Buhârî 5729) · 11 Kırılacak Kapı (Buhârî 525, 1890, 3675) · 12 İzin (Buhârî 3700)
+YouTube: 1-6 ve 7-12 iki tam bölüm (~10'ar dk).

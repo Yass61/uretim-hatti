@@ -26,12 +26,12 @@ def altyazilar(F, K):
 def ayet_yazisi(a):
     """Âyetin Arapçası ve meali tek sayfada, göğün üstünde."""
     from kurgu import ALTIN, F_KLASIK, F_KURAN, KREM, _golgeli, satirla, yazi
-    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im); kw = dict(direction="rtl", language="ar"); kisa = len(a["arapca"]) < 110; f, g = yazi(F_KURAN, 70 if kisa else 52), yazi(F_KLASIK, 48 if kisa else 38); y = 230
+    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im); kw = dict(direction="rtl", language="ar"); kisa = len(a["arapca"]) < 110; f, g = yazi(F_KURAN, 70 if kisa else 52), yazi(F_KLASIK, 48 if kisa else 38); y = ust = a.get("yer", 230)
     for s in satirla(d, a["arapca"].replace("\u200f", "").strip().split(), f, 860, **kw): d.text((540, y), s, font=f, fill=ALTIN, anchor="ma", **kw); y += 130 if kisa else 98
     y += 80
     for s in satirla(d, (a["meal"] if a["meal"].endswith(")") else a["meal"].rstrip(".") + ".").split(), g, 840): d.text((540, y), s, font=g, fill=KREM, anchor="ma"); y += 66 if kisa else 54
-    assert y < 1500, f"âyet yazısı taştı: {y}"
-    o = np.zeros((1920, 1080, 4), np.uint8); o[..., :3] = (6, 12, 34); r = np.arange(1920); o[..., 3] = (150 * np.clip((r - 40) / 160, 0, 1) * np.clip((y + 190 - r) / 190, 0, 1)).astype(np.uint8)[:, None]
+    assert y < 1590, f"âyet yazısı taştı: {y}"
+    o = np.zeros((1920, 1080, 4), np.uint8); o[..., :3] = (6, 12, 34); r = np.arange(1920); o[..., 3] = (150 * np.clip((r - ust + 190) / 160, 0, 1) * np.clip((y + 190 - r) / 190, 0, 1)).astype(np.uint8)[:, None]
     return Image.alpha_composite(Image.fromarray(o), _golgeli(im))
 def main():
     k, c, F = sys.argv[1], sys.argv[2], json.load(open(sys.argv[3], encoding="utf-8")); ses = sys.argv[4] if len(sys.argv) > 4 else None; n = round(sum(x["sure"] for x in F["cekimler"]) * 24)

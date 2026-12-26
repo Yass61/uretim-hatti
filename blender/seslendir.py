@@ -44,7 +44,7 @@ def main():
             from kurgu import ayet_oku
             sr, ay = c["tilavet"]; ay = ay if isinstance(ay, list) else [ay]; okuyucu = json.load(open("ayar.json", encoding="utf-8"))["tilavet"]["okuyucu"]; T0 = t + y; ar = []
             for q in ay: m = f"{K}/tilavet{q}.mp3"; w = m[:-3] + "wav"; tilavet.indir(okuyucu, sr, q, m); _kirp(m, w); d = _sure(w); print("tilavet", q, round(d, 1), "sn"); parca.append((w, t + y, "loudnorm=I=-15:TP=-2")); y += d + .2; ar.append(ayet_oku(sr, q))
-            F["ayet"] = {"bas": t + .2, "bit": t + y + .3, "arapca": " ۝ ".join(x["arapca"].strip() for x in ar), "meal": c.get("meal") or ar[-1]["diyanet"]}; F["sessiz"] = [T0 - .3, t + y + .2]; c["sure"] = y + c.get("son", .8)
+            F["ayet"] = {"bas": t + .2, "bit": t + y + .3, "arapca": " ۝ ".join(x["arapca"].strip() for x in ar), "meal": c.get("meal") or ar[-1]["diyanet"], "yer": c.get("ayet_yer", 230)}; F["sessiz"] = [T0 - .3, t + y + .2]; c["sure"] = y + c.get("son", .8)
         if c.get("ic_bekle"): c["sure"] = max(c["sure"], F["ic_ses"]["bit"] - t + .35)      # tilavet bitmeden kesilmez
         c["sure"] = round(c["sure"] * 24) / 24; c["esas"] = eski
         for et, ad, db in c.get("efekt", []): parca.append((f"anime/efekt/{ad}.wav", t + et * c["sure"] / eski, f"volume={db}dB"))
