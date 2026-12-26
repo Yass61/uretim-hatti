@@ -20,13 +20,28 @@ jobs:
           mkdir -p /tmp/k /tmp/s; git fetch -q origin anime-kare && git archive origin/anime-kare | tar x -C /tmp/k
           SES_BELLEK="/tmp/k/ses/$AD" python3 -u blender/seslendir.py "anime/$AD-film.json" /tmp/s
           python3 -u anime/canli.py /tmp/s/film.json "/tmp/k/kare/$(python3 -c "import json;print(json.load(open('anime/$AD-film.json')).get('kareler','$AD-kare'))")" /tmp/s/sessiz.mp4
-          python3 anime/bitir.py /tmp/s/sessiz.mp4 /tmp/s/film.json /tmp/s/ses.wav /tmp/s/film.mp4
+          python3 anime/bitir.py /tmp/s/sessiz.mp4 /tmp/s/film.json /tmp/s/ses.wav /tmp/s/film.mp4; cp /tmp/s/film.mp4 /tmp/s/video.mp4
       - uses: actions/upload-artifact@v4
-        with: { name: film, path: /tmp/s/film.mp4, retention-days: 14 }
+        with: { name: "${{ inputs.film }}-${{ github.run_number }}", path: /tmp/s/video.mp4, retention-days: 30 }   # ad uret.yml'deki yayın adımıyla uyumlu
       - name: Kontrol kareleri (küçük) ayrı dala
         run: |
           ffmpeg -y -v error -i /tmp/s/film.mp4 -vf "fps=2,scale=200:-1,tile=12x7" -frames:v 1 /tmp/s/kontrol.jpg
           cd /tmp && rm -rf d && git clone -q --depth 1 -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d && mkdir -p kontrol ses && cp -r /tmp/k/ses/. ses/ 2>/dev/null; cp /tmp/s/ses.wav /tmp/s/a.wav && ffmpeg -y -v error -i /tmp/s/a.wav -c:a libopus -b:a 64k "kontrol/$AD.ogg"; ffmpeg -y -v error -i /tmp/s/film.mp4 -vf scale=540:-2 -crf 26 -c:a copy "kontrol/$AD.mp4"; cp /tmp/s/kontrol.jpg "kontrol/$AD.jpg" && cp /tmp/s/film.json "kontrol/$AD.json"
           git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"; git add -A; git commit -qm "kontrol $AD" && git push -q || true
-      - if: inputs.gonder
-        run: python -c "import telegram,json; telegram.video('/tmp/s/film.mp4', json.load(open('/tmp/s/film.json'))['ad'] + '. Yayın değildir; görüşünü sohbete yaz.')"
+      - name: Onaya gönder (bölüm kaydı varsa düğmeli; onaylanınca uret.yml yayınlar)
+        if: inputs.gonder
+        run: |
+          python3 - <<'PY'
+          import json, os, bekleyen, telegram
+          ad = os.environ["AD"]; k = f"bolumler/{ad}"; b = os.path.exists(k + "/bolum.json")
+          m = json.load(open("/tmp/s/film.json"))["ad"]
+          if b:
+              z = json.load(open(k + "/bolum.json")).get("yayin_zamani", ""); m += f"\nOnaylarsan yayın: {z[8:10]}.{z[5:7]}.{z[:4]} {z[11:16]}"
+          g = telegram.video("/tmp/s/film.mp4", m, f"v:{ad}" if b else None) or {}
+          mid = (g.get("result") or g).get("message_id")
+          if b:
+              o = bekleyen.son_video_mesaji(k); bekleyen.kayit_yaz(k, "video", "bekliyor", mid); bekleyen.karar_verildi(o)
+              if mid: bekleyen.sabitle(mid)
+          PY
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git add -A bolumler; git diff --cached --quiet || git commit -qm "Onay bekliyor: $AD [skip ci]"; git pull -q --rebase --autostash && git push -q
