@@ -9,7 +9,7 @@ C=[
  dict(ad="hamza",video=V+"c4.mp4",sure=5,bas=.3,son=.2,gerilim=.8,soz=[z("Hz. Hamza (r.a.) konuştu:",ara=.35),z("İzin ver, girsin.|Hayır için geldiyse hayır buluruz.","hamza")]),
  dict(ad="kabza",kare="c06.jpg",sure=4.5,bas=.15,son=.6,gerilim=.95,soz=[z("Şer için geldiyse,|onu kendi kılıcıyla öldürürüz.","hamza")],etki=[al(.12),toz(.2)],kamera=kam(1.02,1.14,4.5)),
  dict(ad="izin",kare="c08.jpg",sure=5,bas=.3,son=.4,gerilim=.45,soz=[z("Allah Resûlü (s.a.v.)|“Ona izin verin” buyurdu.")],etki=[al(.12),toz(.2)],kamera=kam(1.02,1.1,5)),
- dict(ad="acildi",video=V+"c5.mp4",sure=3.6,bas=1.4,son=.8,gerilim=.8,soz=[z("Kapı açıldı.")],efekt=[[.5,"kapi",0]]),
+ dict(ad="acildi",video=V+"c5.mp4",vson=1.95,sure=2.8,bas=1.0,son=.75,gerilim=.8,soz=[z("Kapı açıldı.")],efekt=[[.5,"kapi",0]]),
  dict(ad="karsiladi",kare="c12.jpg",sure=5,bas=.2,son=.3,gerilim=.55,soz=[z("Allah Resûlü (s.a.v.) ayağa kalktı,|onu karşıladı.")],etki=[al(.1),toz(.3)],kamera=kam(1.0,1.06,5)),
  dict(ad="cekti",video=V+"c6.mp4",sure=4,bas=.15,son=.3,gerilim=.8,soz=[z("Yakasından tuttu,|kuvvetle kendine çekti.")],efekt=[[1.7,"adim",4]]),
  dict(ad="sordu",kare="c12.jpg",sure=2.8,bas=.2,son=.6,gerilim=.5,soz=[z("Niçin geldiğini sordu.")],etki=[al(.1),toz(.3)],kamera=kam(1.4,1.46,2.8,.5,.42)),

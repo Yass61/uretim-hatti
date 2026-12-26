@@ -296,9 +296,10 @@
   {
    "ad": "acildi",
    "video": "../../video/omer-video/c5.mp4",
-   "sure": 3.6,
-   "bas": 1.4,
-   "son": 0.8,
+   "vson": 1.95,
+   "sure": 2.8,
+   "bas": 1.0,
+   "son": 0.75,
    "gerilim": 0.8,
    "soz": [
     {
