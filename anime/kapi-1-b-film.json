@@ -1,0 +1,937 @@
+{
+ "ad": "Kapı 1 · İKİNCİ BİÇİM: Hz. Ömer (r.a.) anlatıcıdan, diğerleri kendi sesiyle (yalnız dinlemek için)",
+ "kareler": "omer-kare",
+ "ugultu": true,
+ "sesler": {
+  "anlatici": {
+   "ses": "Enceladus",
+   "ad": "",
+   "tempo": 1.2,
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+  },
+  "nuaym": {
+   "ses": "Puck",
+   "ad": "Nuaym (r.a.)",
+   "tempo": 1.05,
+   "stil": "Aşağıdaki cümleyi Türkçe, endişeyle birini durduran genç bir adam gibi oku:"
+  },
+  "ummu": {
+   "ses": "Sulafat",
+   "ad": "Ümmü Abdullah (r.anhâ)",
+   "tempo": 1.12,
+   "stil": "Aşağıdaki cümleyi Türkçe, kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:"
+  }
+ },
+ "cekimler": [
+  {
+   "ad": "kilic",
+   "video": "../../klip/kilic.mp4",
+   "sure": 2.7,
+   "bas": 0.9,
+   "son": 1.0,
+   "gerilim": 0.55,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bu kılıç, Allah Resûlü'nü (s.a.v.) öldürmek için evden çıktı.",
+     "bol": [
+      "Bu kılıç,",
+      "Allah Resûlü'nü (s.a.v.)",
+      "öldürmek için evden çıktı."
+     ]
+    }
+   ],
+   "efekt": [
+    [
+     0.68,
+     "kilic",
+     -6
+    ]
+   ],
+   "sonra": [
+    {
+     "oran": 0.4,
+     "cekim": {
+      "ad": "kemer",
+      "kare": "k02.jpg",
+      "sure": 2,
+      "gerilim": 0.7,
+      "etki": [
+       {
+        "tur": "alev",
+        "guc": 0.12
+       },
+       {
+        "tur": "toz",
+        "n": 30,
+        "guc": 0.25,
+        "hiz": [
+         10,
+         -7
+        ]
+       }
+      ],
+      "kamera": [
+       [
+        0,
+        1.35,
+        0.55,
+        0.42
+       ],
+       [
+        2,
+        1.42,
+        0.55,
+        0.42
+       ]
+      ]
+     }
+    },
+    {
+     "oran": 0.68,
+     "cekim": {
+      "ad": "esik",
+      "video": "../../video/omer-video/v01.mp4",
+      "sure": 3,
+      "gerilim": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "ad": "hucre",
+   "kare": "g02.jpg",
+   "sure": 5,
+   "bas": 0.7,
+   "son": 0.8,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Onu taşıyan adam, bir gün O'nun yanına defnedilecekti.",
+     "stil": "Aşağıdaki cümleyi Türkçe, çok sakin, alçak ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Onu taşıyan adam,",
+      "bir gün O'nun yanına",
+      "defnedilecekti."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      5,
+      -6
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     5,
+     1.06,
+     0.5,
+     0.52
+    ]
+   ]
+  },
+  {
+   "ad": "baslik",
+   "kare": "g02.jpg",
+   "sure": 2.7,
+   "gerilim": 0.9,
+   "baslik": "KAPI\n1. Bölüm · Kılıç",
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      5,
+      -6
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.06,
+     0.5,
+     0.52
+    ],
+    [
+     2.9,
+     1.1,
+     0.5,
+     0.53
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -5
+    ]
+   ]
+  },
+  {
+   "ad": "mekke",
+   "video": "../../video/omer-video/v03.mp4",
+   "sure": 4,
+   "bas": 0.3,
+   "son": 0.35,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Mekke. Müslümanlar evlerini bırakıp Habeşistan'a gidiyor.",
+     "bol": [
+      "Mekke.",
+      "Müslümanlar evlerini bırakıp",
+      "Habeşistan'a gidiyor."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "yuk",
+   "video": "../../video/omer-video/v04.mp4",
+   "kirp": [
+    0.07,
+    0.13,
+    0.94,
+    1
+   ],
+   "sure": 5,
+   "bas": 0.25,
+   "son": 0.55,
+   "gerilim": 0.45,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Ümmü Abdullah (r.anhâ) yol hazırlığındaydı.",
+     "bol": [
+      "Ümmü Abdullah (r.anhâ)",
+      "yol hazırlığındaydı."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Başında biri durdu."
+    }
+   ]
+  },
+  {
+   "ad": "basinda",
+   "video": "../../video/omer-video/v05.mp4",
+   "sure": 4,
+   "bas": 0.2,
+   "son": 0.45,
+   "gerilim": 0.75,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.). O gün henüz Müslüman değildi. Onlara çok eziyet etmişti.",
+     "bol": [
+      "Hz. Ömer (r.a.).",
+      "O gün henüz Müslüman değildi.",
+      "Onlara çok eziyet etmişti."
+     ]
+    }
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -12
+    ]
+   ],
+   "sonra": [
+    {
+     "oran": 0.66,
+     "cekim": {
+      "ad": "ip",
+      "kare": "g06.jpg",
+      "sure": 2,
+      "gerilim": 0.7,
+      "etki": [
+       {
+        "tur": "toz",
+        "n": 30,
+        "guc": 0.2,
+        "hiz": [
+         10,
+         -7
+        ]
+       }
+      ],
+      "kamera": [
+       [
+        0,
+        1.12,
+        0.5,
+        0.5
+       ],
+       [
+        2,
+        1.16,
+        0.5,
+        0.5
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "ad": "gidiyorsunuz",
+   "video": "../../video/omer-video/v05.mp4",
+   "vbas": 1.6,
+   "kirp": [
+    0.44,
+    0.0,
+    1,
+    0.56
+   ],
+   "sure": 2,
+   "bas": 0.35,
+   "son": 0.5,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“Demek gidiyorsunuz” dedi."
+    }
+   ]
+  },
+  {
+   "ad": "evet",
+   "kare": "g06.jpg",
+   "sure": 3.6,
+   "bas": 0.25,
+   "son": 0.6,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "ummu",
+     "metin": "Evet, vallahi. Bize eziyet ettiniz.",
+     "bol": [
+      "Evet, vallahi.",
+      "Bize eziyet ettiniz."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.28,
+     0.5,
+     0.5
+    ],
+    [
+     3.6,
+     1.36,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "el",
+   "video": "../../video/omer-video/v07.mp4",
+   "sure": 3.4,
+   "bas": 1.1,
+   "son": 0.8,
+   "gerilim": 0.15,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“Allah yoldaşınız olsun” diye karşılık verdi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Allah yoldaşınız olsun”",
+      "diye karşılık verdi."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "gider",
+   "video": "../../video/omer-video/v08.mp4",
+   "sure": 5,
+   "bas": 0.4,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Dönüp gitti. Ümmü Abdullah onda ilk kez bir yumuşaklık gördü.",
+     "bol": [
+      "Dönüp gitti.",
+      "Ümmü Abdullah onda ilk kez",
+      "bir yumuşaklık gördü."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "aksam",
+   "kare": "h09.jpg",
+   "sure": 5.5,
+   "bas": 0.25,
+   "son": 0.6,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kocasına anlattı. Kocası inanmadı: O adam Müslüman olmazdı.",
+     "bol": [
+      "Kocasına anlattı.",
+      "Kocası inanmadı:",
+      "O adam Müslüman olmazdı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.16
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.03,
+     0.5,
+     0.5
+    ],
+    [
+     5.5,
+     1.08,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "ad": "kusandi",
+   "kare": "k02.jpg",
+   "sure": 3.6,
+   "bas": 0.3,
+   "son": 0.4,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir gün, Hz. Ömer (r.a.) kılıcını kuşandı.",
+     "bol": [
+      "Bir gün, Hz. Ömer (r.a.)",
+      "kılıcını kuşandı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.66,
+     0.6
+    ],
+    [
+     3.6,
+     1.6,
+     0.68,
+     0.6
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "kemer",
+     -6
+    ]
+   ]
+  },
+  {
+   "ad": "ev",
+   "kare": "g10.jpg",
+   "sure": 6.5,
+   "bas": 0.35,
+   "son": 0.45,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Safâ'nın yanında bir evde, Allah Resûlü (s.a.v.) ve kırka yakın mümin toplanmıştı.",
+     "bol": [
+      "Safâ'nın yanında bir evde,",
+      "Allah Resûlü (s.a.v.)",
+      "ve kırka yakın mümin toplanmıştı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      5,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     3.4,
+     1.03,
+     0.5,
+     0.5
+    ],
+    [
+     3.41,
+     1.7,
+     0.5,
+     0.62
+    ],
+    [
+     6.5,
+     1.76,
+     0.5,
+     0.62
+    ]
+   ]
+  },
+  {
+   "ad": "yurur",
+   "video": "../../video/omer-video/w4-yuruyus.mp4",
+   "kirp": [
+    0.06,
+    0.016,
+    0.94,
+    0.894
+   ],
+   "sure": 3.4,
+   "bas": 0.5,
+   "son": 1.3,
+   "gerilim": 0.9,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Oraya gidiyordu."
+    }
+   ],
+   "efekt": [
+    [
+     0.35,
+     "adim",
+     -4
+    ],
+    [
+     0.95,
+     "adim",
+     -4
+    ],
+    [
+     1.55,
+     "adim",
+     -5
+    ],
+    [
+     2.15,
+     "adim",
+     -6
+    ],
+    [
+     2.75,
+     "adim",
+     -7
+    ]
+   ]
+  },
+  {
+   "ad": "durur",
+   "video": "../../klip/w2-ayak.mp4",
+   "vbas": 0.4,
+   "sure": 3,
+   "bas": 0.15,
+   "son": 0.35,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Yolda Nuaym (r.a.) çıktı karşısına.",
+     "bol": [
+      "Yolda Nuaym (r.a.)",
+      "çıktı karşısına."
+     ]
+    }
+   ],
+   "efekt": [
+    [
+     0.6,
+     "adim",
+     0
+    ],
+    [
+     1.5,
+     "adim",
+     3
+    ]
+   ]
+  },
+  {
+   "ad": "gizli",
+   "kare": "g11.jpg",
+   "sure": 3.2,
+   "bas": 0.2,
+   "son": 0.4,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "O da Müslümandı ama bunu gizliyordu.",
+     "bol": [
+      "O da Müslümandı",
+      "ama bunu gizliyordu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "kumas",
+     "yer": [
+      0.5,
+      0.75
+     ],
+     "yari": [
+      0.45,
+      0.2
+     ],
+     "guc": 0.004,
+     "hiz": 3
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.04,
+     0.5,
+     0.5
+    ],
+    [
+     3.2,
+     1.1,
+     0.5,
+     0.47
+    ]
+   ]
+  },
+  {
+   "ad": "nereye",
+   "video": "../../video/omer-video/w5-karsilasma.mp4",
+   "sure": 4,
+   "bas": 0.3,
+   "son": 0.45,
+   "gerilim": 0.65,
+   "soz": [
+    {
+     "kim": "nuaym",
+     "metin": "Nereye, ey Ömer?",
+     "ara": 0.7
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Niyetini söyledi."
+    }
+   ]
+  },
+  {
+   "ad": "don",
+   "kare": "k12.jpg",
+   "sure": 2.6,
+   "bas": 0.7,
+   "son": 0.35,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "nuaym",
+     "metin": "Sen önce kendi evine dön.",
+     "stil": "Aşağıdaki cümleyi Türkçe, korkusunu bastırıp kararlı konuşan genç bir adam gibi, alçak sesle oku:"
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.1
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.7,
+     0.62,
+     0.52
+    ],
+    [
+     2.6,
+     1.78,
+     0.62,
+     0.52
+    ]
+   ]
+  },
+  {
+   "ad": "yumruk",
+   "video": "../../klip/yumruk.mp4",
+   "sure": 5,
+   "bas": 0.2,
+   "son": 0.9,
+   "gerilim": 1.0,
+   "soz": [
+    {
+     "kim": "nuaym",
+     "metin": "Enişten Saîd ve kız kardeşin Fâtıma…",
+     "ara": 0.45
+    },
+    {
+     "kim": "nuaym",
+     "metin": "Vallahi, ikisi de Müslüman oldu."
+    }
+   ],
+   "efekt": [
+    [
+     4.6,
+     "vurus",
+     -6
+    ]
+   ]
+  },
+  {
+   "ad": "donus",
+   "video": "../../video/omer-video/v12.mp4",
+   "sure": 2.6,
+   "gerilim": 0.9,
+   "efekt": [
+    [
+     0.6,
+     "adim",
+     2
+    ],
+    [
+     1.3,
+     "adim",
+     2
+    ],
+    [
+     2.0,
+     "adim",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "kapi",
+   "kare": "h13.jpg",
+   "sure": 5,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.55,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kız kardeşinin kapısına geldi.",
+     "ara": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "İçeriden bir ses geliyordu.",
+     "stil": "Aşağıdaki cümleyi Türkçe, fısıltıya yakın, merakla yavaşlayan bir hikâye anlatıcısı erkek sesiyle oku:"
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.5,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     2.51,
+     1.5,
+     0.5,
+     0.45
+    ],
+    [
+     5,
+     1.56,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "ad": "tilavet",
+   "kare": "k07.jpg",
+   "sure": 9,
+   "bas": 0.4,
+   "son": 0.5,
+   "gerilim": 0,
+   "tilavet": [
+    20,
+    [
+     1,
+     2
+    ]
+   ],
+   "meal": "Tâ-hâ. Kur'ân'ı sana sıkıntıya düşesin diye indirmedik. (Tâhâ, 1-2)",
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.35,
+     "hiz": [
+      4,
+      -8
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.55
+    ],
+    [
+     9,
+     1.18,
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "acar",
+   "video": "../../video/omer-video/v13.mp4",
+   "sure": 4.4,
+   "bas": 0.5,
+   "son": 2.4,
+   "en_az": 4.9,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kapıyı açtı."
+    }
+   ],
+   "efekt": [
+    [
+     1.2,
+     "kapi",
+     0
+    ]
+   ],
+   "kaynak": "Kaynak: İbn Hişâm, es-Sîre"
+  }
+ ]
+}

@@ -66,3 +66,4 @@ Kapaklar 1-3'e eklendi, etiketler yenilendi (26.12.2026).
 
 **Tek ses denemesi (Yasin, 26.12.2026 22:54: Hz. Ömer'in (r.a.) sesi rahatsız ediyor, hep anlatıcı olsa):** 4. bölüm bütünüyle anlatıcı sesiyle kuruldu. Beğenirse kural bütün diziye uygulanır; 1-3 takvimde ayrı sesli duruyor, kararı bekliyor.
 **İki deneme (Yasin, 26.12.2026 23:00: «acele etmeyelim, 4'ü iki şekilde deneyelim, beğendiğimiz formatta tüm seriyi üretiriz»):** A = kapi-4 (hep anlatıcı), B = kapi-4-b (peygamberler ve baş kahraman anlatıcıdan, diğerleri kendi sesiyle; düğmesiz gönderilir). Karardan önce 1-3 yeniden üretilmez.
+**26.12.2026 23:12:** Yasin 1-3'ü takvimden çektirdi (Postproxy'den silindi); 1. bölüm de ikinci biçimde denenir: kapi-1-b (düğmesiz).
