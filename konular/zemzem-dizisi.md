@@ -31,7 +31,9 @@ Yasin 26.12.2026: Kâbe'nin inşasından başlasın, zemzemin kaybı ve yeniden 
 ## Görüntü
 Hz. İbrâhim, Hz. İsmâil (a.s.) ve Peygamberimiz (s.a.v.) hiç çizilmez (el, gölge, bebek dahil). 1-3. bölüm: taş, duvar, su, ağaç, boş vadi, ışık. Hz. Hâcer çizilmez ya da yalnız çok uzaktan, örtülü. 4-11 Kapı tekniğiyle, yüzsüz.
 
-## 1. bölüm metni: Dua (taslak 1)
+**12 bölümün güncel metni: `konular/dua-dizisi-metinler.md`** (Yasin okuyacak, onay yok)
+
+## 1. bölüm metni: Dua (taslak 1, ESKİ)
 Bir baba ve oğlu, ıssız bir vadide bir ev yapıyordu. O evi yaparken bir dua ettiler. Duanın cevabı, asırlar sonra o evin yanı başında doğacaktı.
 
 Hz. İbrâhim (a.s.) vadiye geldiğinde, oğlu bir ağacın altında ok yontuyordu. Hasretle kavuştular.
