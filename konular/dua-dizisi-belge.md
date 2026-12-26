@@ -1,4 +1,5 @@
 # Dua: 12 bölümün metni
+Belge: https://claude.ai/artifact/WzscnztbUKiXGAZPPn3HVM
 
 Kâbe'nin inşasından Peygamberimizin (s.a.v.) doğumuna. 26 Aralık 2026, okuman için taslak. Üretim başlamadı, masraf yok.
 
