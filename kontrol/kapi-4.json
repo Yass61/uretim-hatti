@@ -14,12 +14,6 @@
    "ad": "Hz. Ömer (r.a.)",
    "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
   },
-  "ebucehil": {
-   "ses": "Algenib",
-   "ad": "Ebû Cehil",
-   "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, kalın sesli, kurnaz, tatlı dille kandıran orta yaşlı bir erkek gibi, sesini inceltmeden, alçak perdeden, yavaş oku:"
-  },
   "hisam": {
    "ses": "Umbriel",
    "ad": "Hişâm (r.a.)",
@@ -30,15 +24,19 @@
   {
    "ad": "sabah",
    "video": "../../video/omer-video/p1.mp4",
-   "sure": 4.625,
+   "sure": 4.958333333333333,
    "bas": 0.6,
    "son": 0.5,
    "gerilim": 0.5,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Sabah üç kişi buluşacaktı.",
-     "ara": 0.5
+     "metin": "Sabah üç arkadaş buluşacaktı.",
+     "ara": 0.5,
+     "bol": [
+      "Sabah üç arkadaş",
+      "buluşacaktı."
+     ]
     },
     {
      "kim": "anlatici",
@@ -88,16 +86,61 @@
    "esas": 2.8
   },
   {
+   "ad": "gelmeyen",
+   "kare": "m02.jpg",
+   "sure": 4.291666666666667,
+   "bas": 0.2,
+   "son": 0.6,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Gelmeyen, Hişâm'dı (r.a.).",
+     "bol": [
+      "Gelmeyen,",
+      "Hişâm'dı (r.a.)."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      8,
+      -2
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.4,
+     0.42
+    ],
+    [
+     3.4,
+     1.2,
+     0.4,
+     0.42
+    ]
+   ],
+   "esas": 3.4
+  },
+  {
    "ad": "soz",
    "kare": "m03.jpg",
-   "sure": 4.75,
+   "sure": 8.5,
    "bas": 0.2,
    "son": 0.3,
-   "gerilim": 0.5,
+   "gerilim": 0.45,
    "soz": [
     {
      "kim": "anlatici",
      "metin": "Mekke'den Medine'ye göç edeceklerdi.",
+     "ara": 0.3,
      "bol": [
       "Mekke'den Medine'ye",
       "göç edeceklerdi."
@@ -105,7 +148,16 @@
     },
     {
      "kim": "anlatici",
-     "metin": "Sözleşmişlerdi:"
+     "metin": "Hz. Ömer (r.a.) de aralarındaydı.",
+     "ara": 0.3,
+     "bol": [
+      "Hz. Ömer (r.a.) de",
+      "aralarındaydı."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Önceden sözleşmişlerdi:"
     }
    ],
    "etki": [
@@ -122,13 +174,13 @@
      0.55
     ],
     [
-     5,
-     1.12,
+     8.5,
+     1.18,
      0.5,
      0.55
     ]
    ],
-   "esas": 5
+   "esas": 8.5
   },
   {
    "ad": "kural",
@@ -177,419 +229,38 @@
    "esas": 6
   },
   {
-   "ad": "gelmedi",
-   "kare": "m02.jpg",
-   "sure": 2.75,
-   "bas": 0.2,
-   "son": 0.4,
-   "gerilim": 0.65,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hişâm (r.a.) gelmedi.",
-     "bol": [
-      "Hişâm (r.a.)",
-      "gelmedi."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      8,
-      -2
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.3,
-     0.4,
-     0.42
-    ],
-    [
-     3,
-     1.2,
-     0.4,
-     0.42
-    ]
-   ],
-   "esas": 3
-  },
-  {
-   "ad": "alikondu",
-   "kare": "m04.jpg",
-   "sure": 2.5833333333333335,
-   "bas": 0.15,
-   "son": 0.7,
-   "gerilim": 0.7,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Mekke'de alıkonmuştu."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.4,
-     "hiz": [
-      2,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.55,
-     0.55
-    ],
-    [
-     3.5,
-     1.14,
-     0.55,
-     0.55
-    ]
-   ],
-   "esas": 3.5
-  },
-  {
    "ad": "medine",
    "video": "../../video/omer-video/p5.mp4",
-   "sure": 5.958333333333333,
-   "bas": 0.2,
-   "son": 0.4,
-   "gerilim": 0.15,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.), Ayyâş'la (r.a.) Medine'ye vardı.",
-     "bol": [
-      "Hz. Ömer (r.a.),",
-      "Ayyâş'la (r.a.)",
-      "Medine'ye vardı."
-     ]
-    }
-   ],
-   "esas": 4.5
-  },
-  {
-   "ad": "golge",
-   "kare": "m06.jpg",
-   "sure": 7.583333333333333,
-   "bas": 0.25,
-   "son": 0.35,
-   "gerilim": 0.75,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Ama Ebû Cehil peşlerinden geldi.",
-     "bol": [
-      "Ama Ebû Cehil",
-      "peşlerinden geldi."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Ayyâş'ın (r.a.) ana bir kardeşiydi.",
-     "bol": [
-      "Ayyâş'ın (r.a.)",
-      "ana bir kardeşiydi."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.15,
-     "hiz": [
-      10,
-      -7
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     6,
-     1.1,
-     0.5,
-     0.5
-    ]
-   ],
-   "efekt": [
-    [
-     0.05,
-     "kapi",
-     -6
-    ]
-   ],
-   "esas": 6
-  },
-  {
-   "ad": "yemin",
-   "kare": "m07.jpg",
-   "sure": 9.125,
-   "bas": 0.2,
-   "son": 0.5,
-   "gerilim": 0.6,
-   "soz": [
-    {
-     "kim": "ebucehil",
-     "metin": "Annen yemin etti.",
-     "ara": 0.3
-    },
-    {
-     "kim": "ebucehil",
-     "metin": "Seni görmeden saçını taramayacak, gölgeye girmeyecek.",
-     "bol": [
-      "Seni görmeden",
-      "saçını taramayacak,",
-      "gölgeye girmeyecek."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      5,
-      -3
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.6
-    ],
-    [
-     7,
-     1.16,
-     0.5,
-     0.6
-    ]
-   ],
-   "esas": 7
-  },
-  {
-   "ad": "gitme",
-   "kare": "m08.jpg",
-   "sure": 7.583333333333333,
-   "bas": 0.2,
-   "son": 0.6,
-   "gerilim": 0.5,
-   "soz": [
-    {
-     "kim": "omer",
-     "metin": "Seni dininden döndürecekler.",
-     "ara": 0.35,
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, kardeşini uyarır gibi, kaygılı ve içten oku:"
-    },
-    {
-     "kim": "omer",
-     "metin": "Malımın yarısı senin olsun, gitme.",
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, kardeşine yalvarır gibi, içten ve alçak sesle oku:",
-     "bol": [
-      "Malımın yarısı senin olsun,",
-      "gitme."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "alev",
-     "guc": 0.06
-    },
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.3,
-     "hiz": [
-      10,
-      -7
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.62
-    ],
-    [
-     8,
-     1.2,
-     0.5,
-     0.62
-    ]
-   ],
-   "esas": 8
-  },
-  {
-   "ad": "kiyamadi",
-   "kare": "m08.jpg",
-   "sure": 3.6666666666666665,
-   "bas": 0.1,
-   "son": 0.4,
-   "gerilim": 0.45,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Ayyâş (r.a.) annesine kıyamadı.",
-     "bol": [
-      "Ayyâş (r.a.)",
-      "annesine kıyamadı."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "alev",
-     "guc": 0.06
-    },
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.3,
-     "hiz": [
-      10,
-      -7
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.5,
-     0.66,
-     0.66
-    ],
-    [
-     3.2,
-     1.6,
-     0.66,
-     0.66
-    ]
-   ],
-   "esas": 3.2
-  },
-  {
-   "ad": "deve",
-   "video": "../../video/omer-video/p9.mp4",
-   "sure": 7.625,
-   "bas": 0.15,
-   "son": 0.4,
-   "gerilim": 0.4,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) ona devesini verdi.",
-     "ara": 0.3,
-     "bol": [
-      "Hz. Ömer (r.a.)",
-      "ona devesini verdi."
-     ]
-    },
-    {
-     "kim": "omer",
-     "metin": "Şüphelenirsen buna bin, kurtul.",
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, alçak sesle, sıkı sıkı tembihler gibi oku:",
-     "bol": [
-      "Şüphelenirsen",
-      "buna bin, kurtul."
-     ]
-    }
-   ],
-   "esas": 6
-  },
-  {
-   "ad": "gidis",
-   "video": "../../video/omer-video/p10.mp4",
-   "sure": 4.5,
-   "gerilim": 0.65,
-   "esas": 4.5
-  },
-  {
-   "ad": "bagladi",
-   "kare": "m11b.jpg",
-   "sure": 3.2916666666666665,
-   "bas": 0.5,
-   "son": 1.0,
-   "gerilim": 0.9,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Yolda onu bağladılar."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.3,
-     "hiz": [
-      9,
-      -2
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.6
-    ],
-    [
-     3.6,
-     1.14,
-     0.5,
-     0.6
-    ]
-   ],
-   "efekt": [
-    [
-     0.05,
-     "vurus",
-     -3
-    ]
-   ],
-   "esas": 3.6
-  },
-  {
-   "ad": "zor",
-   "kare": "m12.jpg",
-   "sure": 4.916666666666667,
+   "sure": 4.333333333333333,
    "bas": 0.3,
    "son": 0.4,
-   "gerilim": 0.75,
+   "gerilim": 0.3,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Mekke'de ikisi de dininden dönmeye zorlandı, dayanamadı.",
+     "metin": "Hz. Ömer (r.a.) yola çıktı.",
      "bol": [
-      "Mekke'de ikisi de",
-      "dininden dönmeye zorlandı,",
-      "dayanamadı."
+      "Hz. Ömer (r.a.)",
+      "yola çıktı."
+     ]
+    }
+   ],
+   "esas": 4.5
+  },
+  {
+   "ad": "kaldi",
+   "kare": "m12.jpg",
+   "sure": 3.5416666666666665,
+   "bas": 0.2,
+   "son": 0.5,
+   "gerilim": 0.65,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hişâm (r.a.) Mekke'de kaldı.",
+     "bol": [
+      "Hişâm (r.a.)",
+      "Mekke'de kaldı."
      ]
     }
    ],
@@ -612,29 +283,183 @@
      0.55
     ],
     [
-     5.5,
+     3.6,
      1.2,
      0.45,
      0.55
     ]
    ],
-   "esas": 5.5
+   "efekt": [
+    [
+     0.05,
+     "kapi",
+     -6
+    ]
+   ],
+   "esas": 3.6
+  },
+  {
+   "ad": "zor",
+   "kare": "m04.jpg",
+   "sure": 8.166666666666666,
+   "bas": 0.2,
+   "son": 0.9,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Onu alıkoymuşlardı.",
+     "ara": 0.35
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Dininden dönmesi için zorladılar.",
+     "ara": 0.45,
+     "bol": [
+      "Dininden dönmesi için",
+      "zorladılar."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sonunda dayanamadı."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.4,
+     "hiz": [
+      2,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.55,
+     0.55
+    ],
+    [
+     8,
+     1.2,
+     0.55,
+     0.55
+    ]
+   ],
+   "esas": 8
   },
   {
    "ad": "tovbe",
+   "kare": "m06.jpg",
+   "sure": 7.208333333333333,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.55,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Medine'de, onun gibiler için şöyle deniyordu:",
+     "ara": 0.25,
+     "bol": [
+      "Medine'de,",
+      "onun gibiler için",
+      "şöyle deniyordu:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Allah onların tövbesini kabul etmez.”",
+     "bol": [
+      "“Allah onların tövbesini",
+      "kabul etmez.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.15,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     8,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 8
+  },
+  {
+   "ad": "omerde",
+   "kare": "d02.jpg",
+   "sure": 3.4583333333333335,
+   "bas": 0.15,
+   "son": 0.6,
+   "gerilim": 0.55,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) de böyle diyordu.",
+     "bol": [
+      "Hz. Ömer (r.a.) de",
+      "böyle diyordu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.6
+    ],
+    [
+     3.6,
+     1.08,
+     0.5,
+     0.6
+    ]
+   ],
+   "esas": 3.6
+  },
+  {
+   "ad": "kendisi",
    "kare": "m04.jpg",
-   "sure": 5.0,
-   "bas": 0.2,
-   "son": 0.9,
+   "sure": 5.5,
+   "bas": 0.25,
+   "son": 1.0,
    "gerilim": 0.6,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Müslümanlar, “Allah onların tövbesini kabul etmez” diyordu.",
+     "metin": "Hişâm (r.a.) da kendisi için aynısını düşünüyordu.",
      "bol": [
-      "Müslümanlar,",
-      "“Allah onların tövbesini",
-      "kabul etmez” diyordu."
+      "Hişâm (r.a.) da",
+      "kendisi için",
+      "aynısını düşünüyordu."
      ]
     }
    ],
@@ -657,13 +482,13 @@
      0.6
     ],
     [
-     5.5,
+     4.6,
      1.5,
      0.62,
      0.6
     ]
    ],
-   "esas": 5.5
+   "esas": 4.6
   },
   {
    "ad": "indi",
@@ -756,18 +581,18 @@
   {
    "ad": "yazdi",
    "video": "../../video/omer-video/p13.mp4",
-   "sure": 5.75,
+   "sure": 5.583333333333333,
    "bas": 0.4,
-   "son": 0.3,
+   "son": 0.4,
    "gerilim": 0.1,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) âyeti kendi eliyle bir sayfaya yazdı,",
+     "metin": "Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı.",
      "bol": [
       "Hz. Ömer (r.a.)",
-      "âyeti kendi eliyle",
-      "bir sayfaya yazdı,"
+      "bu âyeti kendi eliyle",
+      "bir sayfaya yazdı."
      ]
     }
    ],
@@ -776,15 +601,16 @@
   {
    "ad": "gonderdi",
    "kare": "m15.jpg",
-   "sure": 3.4583333333333335,
-   "bas": 0.1,
+   "sure": 5.416666666666667,
+   "bas": 0.15,
    "son": 0.5,
    "gerilim": 0.15,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hişâm'a (r.a.) gönderdi.",
+     "metin": "Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.",
      "bol": [
+      "Sayfayı Mekke'ye,",
       "Hişâm'a (r.a.)",
       "gönderdi."
      ]
@@ -809,29 +635,35 @@
      0.6
     ],
     [
-     3,
+     4,
      1.0,
      0.5,
      0.6
     ]
    ],
-   "esas": 3
+   "esas": 4
   },
   {
    "ad": "okudu",
    "kare": "m16.jpg",
-   "sure": 5.5,
+   "sure": 5.708333333333333,
    "bas": 0.4,
    "son": 0.6,
    "gerilim": 0.3,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hişâm (r.a.) okudu, anlayamadı.",
-     "bol": [
-      "Hişâm (r.a.) okudu,",
-      "anlayamadı."
-     ]
+     "metin": "Hişâm (r.a.) okudu.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir daha okudu.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Anlayamadı."
     }
    ],
    "etki": [
@@ -853,13 +685,13 @@
      0.6
     ],
     [
-     4.2,
-     1.14,
+     6,
+     1.16,
      0.5,
      0.6
     ]
    ],
-   "esas": 4.2
+   "esas": 6
   },
   {
    "ad": "anlat",
@@ -904,19 +736,23 @@
   {
    "ad": "anladi",
    "kare": "m17.jpg",
-   "sure": 4.708333333333333,
+   "sure": 5.833333333333333,
    "bas": 0.3,
    "son": 0.7,
    "gerilim": 0.05,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Sonra anladı:",
-     "ara": 0.3
+     "metin": "Sonra anladı.",
+     "ara": 0.4
     },
     {
      "kim": "anlatici",
-     "metin": "Âyet onlar için inmişti."
+     "metin": "Âyet, onun gibiler için inmişti.",
+     "bol": [
+      "Âyet, onun gibiler için",
+      "inmişti."
+     ]
     }
    ],
    "etki": [
@@ -942,44 +778,43 @@
      0.5
     ],
     [
-     5.5,
+     6,
      1.16,
      0.5,
      0.5
     ]
    ],
-   "esas": 5.5
+   "esas": 6
   },
   {
-   "ad": "ayna",
-   "kare": "b11.jpg",
-   "sure": 6.166666666666667,
-   "bas": 0.2,
-   "son": 0.4,
-   "gerilim": 0.1,
+   "ad": "kapi",
+   "kare": "m19.jpg",
+   "sure": 4.041666666666667,
+   "bas": 0.3,
+   "son": 1.0,
+   "gerilim": 0.05,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Bir sayfa, Hz. Ömer'in (r.a.) yolunu değiştirmişti.",
+     "metin": "Kapandı sandığı kapı açıktı.",
      "bol": [
-      "Bir sayfa,",
-      "Hz. Ömer'in (r.a.) yolunu",
-      "değiştirmişti."
+      "Kapandı sandığı kapı",
+      "açıktı."
      ]
     }
    ],
    "etki": [
     {
      "tur": "alev",
-     "guc": 0.08
+     "guc": 0.1
     },
     {
      "tur": "toz",
      "n": 30,
-     "guc": 0.35,
+     "guc": 0.3,
      "hiz": [
-      4,
-      -8
+      2,
+      -6
      ]
     }
    ],
@@ -987,66 +822,17 @@
     [
      0,
      1.0,
-     0.5,
-     0.5
+     0.3,
+     0.6
     ],
     [
-     4.5,
-     1.08,
-     0.5,
-     0.5
+     4.4,
+     1.18,
+     0.3,
+     0.6
     ]
    ],
-   "esas": 4.5
-  },
-  {
-   "ad": "yola",
-   "kare": "m17.jpg",
-   "sure": 5.333333333333333,
-   "bas": 0.15,
-   "son": 0.5,
-   "gerilim": 0.15,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Onun yazdığı sayfa da Hişâm'ı (r.a.) yola çıkardı.",
-     "bol": [
-      "Onun yazdığı sayfa da",
-      "Hişâm'ı (r.a.)",
-      "yola çıkardı."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "alev",
-     "guc": 0.16
-    },
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.45,
-     "hiz": [
-      3,
-      -9
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.3,
-     0.5,
-     0.45
-    ],
-    [
-     4.5,
-     1.2,
-     0.5,
-     0.45
-    ]
-   ],
-   "esas": 4.5
+   "esas": 4.4
   },
   {
    "ad": "son",
@@ -1077,47 +863,60 @@
  ],
  "ust": [
   {
-   "bas": 4.775,
-   "bit": 7.316666666666666,
+   "bas": 5.108333333333333,
+   "bit": 7.65,
    "metin": "KAPI\n4. Bölüm · Gelmeyen",
    "tur": "baslik"
   },
   {
-   "bas": 147.61666666666665,
-   "bit": 155.225,
+   "bas": 119.28333333333333,
+   "bit": 126.89166666666665,
    "metin": "Kaynak: İbn Hişâm, es-Sîre 1/474-476",
    "tur": "kaynak"
   }
  ],
  "ayet": {
-  "bas": 87.575,
-  "bit": 111.256833,
+  "bas": 63.575,
+  "bit": 87.256833,
   "arapca": "۞قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
   "meal": "De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)",
   "yer": 920
  },
  "sessiz": [
-  87.47500000000001,
-  111.156833
+  63.475,
+  87.156833
  ],
  "konusma": [
   {
    "bas": 0.6,
-   "bit": 2.5278329999999998,
+   "bit": 2.8722920000000003,
    "ad": "",
-   "metin": "Sabah üç kişi buluşacaktı.",
-   "bol": null
+   "metin": "Sabah üç arkadaş buluşacaktı.",
+   "bol": [
+    "Sabah üç arkadaş",
+    "buluşacaktı."
+   ]
   },
   {
-   "bas": 3.0278329999999998,
-   "bit": 4.108124999999999,
+   "bas": 3.3722920000000003,
+   "bit": 4.452584,
    "ad": "",
    "metin": "İki kişi geldi.",
    "bol": null
   },
   {
-   "bas": 7.616666666666666,
-   "bit": 10.341666666666667,
+   "bas": 7.95,
+   "bit": 11.4465,
+   "ad": "",
+   "metin": "Gelmeyen, Hişâm'dı (r.a.).",
+   "bol": [
+    "Gelmeyen,",
+    "Hişâm'dı (r.a.)."
+   ]
+  },
+  {
+   "bas": 12.241666666666667,
+   "bit": 14.966666666666667,
    "ad": "",
    "metin": "Mekke'den Medine'ye göç edeceklerdi.",
    "bol": [
@@ -1126,15 +925,25 @@
    ]
   },
   {
-   "bas": 10.691666666666666,
-   "bit": 11.878791666666666,
+   "bas": 15.266666666666667,
+   "bit": 18.48849966666667,
    "ad": "",
-   "metin": "Sözleşmişlerdi:",
+   "metin": "Hz. Ömer (r.a.) de aralarındaydı.",
+   "bol": [
+    "Hz. Ömer (r.a.) de",
+    "aralarındaydı."
+   ]
+  },
+  {
+   "bas": 18.788499666666667,
+   "bit": 20.246166666666667,
+   "ad": "",
+   "metin": "Önceden sözleşmişlerdi:",
    "bol": null
   },
   {
-   "bas": 12.316666666666666,
-   "bit": 16.523458666666667,
+   "bas": 20.691666666666666,
+   "bit": 24.898458666666667,
    "ad": "Hz. Ömer (r.a.)",
    "metin": "Sabah orada olmayan yakalanmıştır.",
    "bol": [
@@ -1143,245 +952,192 @@
    ]
   },
   {
-   "bas": 16.873458666666664,
-   "bit": 18.832583666666665,
+   "bas": 25.248458666666668,
+   "bit": 27.207583666666668,
    "ad": "Hz. Ömer (r.a.)",
    "metin": "Diğerleri yola çıksın.",
    "bol": null
   },
   {
-   "bas": 19.616666666666664,
-   "bit": 21.783541666666665,
+   "bas": 28.09166666666667,
+   "bit": 31.73166666666667,
    "ad": "",
-   "metin": "Hişâm (r.a.) gelmedi.",
-   "bol": [
-    "Hişâm (r.a.)",
-    "gelmedi."
-   ]
-  },
-  {
-   "bas": 22.316666666666663,
-   "bit": 24.068374666666664,
-   "ad": "",
-   "metin": "Mekke'de alıkonmuştu.",
-   "bol": null
-  },
-  {
-   "bas": 24.949999999999996,
-   "bit": 30.290207999999996,
-   "ad": "",
-   "metin": "Hz. Ömer (r.a.), Ayyâş'la (r.a.) Medine'ye vardı.",
-   "bol": [
-    "Hz. Ömer (r.a.),",
-    "Ayyâş'la (r.a.)",
-    "Medine'ye vardı."
-   ]
-  },
-  {
-   "bas": 30.95833333333333,
-   "bit": 33.62825033333333,
-   "ad": "",
-   "metin": "Ama Ebû Cehil peşlerinden geldi.",
-   "bol": [
-    "Ama Ebû Cehil",
-    "peşlerinden geldi."
-   ]
-  },
-  {
-   "bas": 33.97825033333333,
-   "bit": 37.95325033333333,
-   "ad": "",
-   "metin": "Ayyâş'ın (r.a.) ana bir kardeşiydi.",
-   "bol": [
-    "Ayyâş'ın (r.a.)",
-    "ana bir kardeşiydi."
-   ]
-  },
-  {
-   "bas": 38.49166666666667,
-   "bit": 40.815249666666666,
-   "ad": "Ebû Cehil",
-   "metin": "Annen yemin etti.",
-   "bol": null
-  },
-  {
-   "bas": 41.115249666666664,
-   "bit": 46.898666666666664,
-   "ad": "Ebû Cehil",
-   "metin": "Seni görmeden saçını taramayacak, gölgeye girmeyecek.",
-   "bol": [
-    "Seni görmeden",
-    "saçını taramayacak,",
-    "gölgeye girmeyecek."
-   ]
-  },
-  {
-   "bas": 47.61666666666667,
-   "bit": 50.13283366666667,
-   "ad": "Hz. Ömer (r.a.)",
-   "metin": "Seni dininden döndürecekler.",
-   "bol": null
-  },
-  {
-   "bas": 50.482833666666664,
-   "bit": 54.39670866666666,
-   "ad": "Hz. Ömer (r.a.)",
-   "metin": "Malımın yarısı senin olsun, gitme.",
-   "bol": [
-    "Malımın yarısı senin olsun,",
-    "gitme."
-   ]
-  },
-  {
-   "bas": 55.1,
-   "bit": 58.255167,
-   "ad": "",
-   "metin": "Ayyâş (r.a.) annesine kıyamadı.",
-   "bol": [
-    "Ayyâş (r.a.)",
-    "annesine kıyamadı."
-   ]
-  },
-  {
-   "bas": 58.81666666666666,
-   "bit": 62.08629166666666,
-   "ad": "",
-   "metin": "Hz. Ömer (r.a.) ona devesini verdi.",
+   "metin": "Hz. Ömer (r.a.) yola çıktı.",
    "bol": [
     "Hz. Ömer (r.a.)",
-    "ona devesini verdi."
+    "yola çıktı."
    ]
   },
   {
-   "bas": 62.386291666666665,
-   "bit": 65.89708366666666,
-   "ad": "Hz. Ömer (r.a.)",
-   "metin": "Şüphelenirsen buna bin, kurtul.",
-   "bol": [
-    "Şüphelenirsen",
-    "buna bin, kurtul."
-   ]
-  },
-  {
-   "bas": 71.29166666666666,
-   "bit": 73.07783366666666,
+   "bas": 32.325,
+   "bit": 35.157792,
    "ad": "",
-   "metin": "Yolda onu bağladılar.",
+   "metin": "Hişâm (r.a.) Mekke'de kaldı.",
+   "bol": [
+    "Hişâm (r.a.)",
+    "Mekke'de kaldı."
+   ]
+  },
+  {
+   "bas": 35.86666666666667,
+   "bit": 37.600291666666664,
+   "ad": "",
+   "metin": "Onu alıkoymuşlardı.",
    "bol": null
   },
   {
-   "bas": 74.38333333333333,
-   "bit": 78.62079133333333,
+   "bas": 37.950291666666665,
+   "bit": 41.005499666666665,
    "ad": "",
-   "metin": "Mekke'de ikisi de dininden dönmeye zorlandı, dayanamadı.",
+   "metin": "Dininden dönmesi için zorladılar.",
    "bol": [
-    "Mekke'de ikisi de",
-    "dininden dönmeye zorlandı,",
-    "dayanamadı."
+    "Dininden dönmesi için",
+    "zorladılar."
    ]
   },
   {
-   "bas": 79.2,
-   "bit": 83.111042,
+   "bas": 41.45549966666667,
+   "bit": 42.93929166666667,
    "ad": "",
-   "metin": "Müslümanlar, “Allah onların tövbesini kabul etmez” diyordu.",
+   "metin": "Sonunda dayanamadı.",
+   "bol": null
+  },
+  {
+   "bas": 44.133333333333326,
+   "bit": 47.71387533333333,
+   "ad": "",
+   "metin": "Medine'de, onun gibiler için şöyle deniyordu:",
    "bol": [
-    "Müslümanlar,",
+    "Medine'de,",
+    "onun gibiler için",
+    "şöyle deniyordu:"
+   ]
+  },
+  {
+   "bas": 47.96387533333333,
+   "bit": 50.53733333333333,
+   "ad": "",
+   "metin": "“Allah onların tövbesini kabul etmez.”",
+   "bol": [
     "“Allah onların tövbesini",
-    "kabul etmez” diyordu."
+    "kabul etmez.”"
    ]
   },
   {
-   "bas": 84.5,
-   "bit": 86.883292,
+   "bas": 51.19166666666666,
+   "bit": 53.89579166666666,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.) de böyle diyordu.",
+   "bol": [
+    "Hz. Ömer (r.a.) de",
+    "böyle diyordu."
+   ]
+  },
+  {
+   "bas": 54.75,
+   "bit": 59.009875,
+   "ad": "",
+   "metin": "Hişâm (r.a.) da kendisi için aynısını düşünüyordu.",
+   "bol": [
+    "Hişâm (r.a.) da",
+    "kendisi için",
+    "aynısını düşünüyordu."
+   ]
+  },
+  {
+   "bas": 60.5,
+   "bit": 62.883292,
    "ad": "",
    "metin": "Sonra bir âyet indi.",
    "bol": null
   },
   {
-   "bas": 112.275,
-   "bit": 117.30520800000001,
+   "bas": 88.275,
+   "bit": 93.060708,
    "ad": "",
-   "metin": "Hz. Ömer (r.a.) âyeti kendi eliyle bir sayfaya yazdı,",
+   "metin": "Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı.",
    "bol": [
     "Hz. Ömer (r.a.)",
-    "âyeti kendi eliyle",
-    "bir sayfaya yazdı,"
+    "bu âyeti kendi eliyle",
+    "bir sayfaya yazdı."
    ]
   },
   {
-   "bas": 117.725,
-   "bit": 120.57737499999999,
+   "bas": 93.60833333333333,
+   "bit": 98.39508333333333,
    "ad": "",
-   "metin": "Hişâm'a (r.a.) gönderdi.",
+   "metin": "Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.",
    "bol": [
+    "Sayfayı Mekke'ye,",
     "Hişâm'a (r.a.)",
     "gönderdi."
    ]
   },
   {
-   "bas": 121.48333333333333,
-   "bit": 125.97658333333334,
+   "bas": 99.275,
+   "bit": 101.345667,
    "ad": "",
-   "metin": "Hişâm (r.a.) okudu, anlayamadı.",
-   "bol": [
-    "Hişâm (r.a.) okudu,",
-    "anlayamadı."
-   ]
+   "metin": "Hişâm (r.a.) okudu.",
+   "bol": null
   },
   {
-   "bas": 126.88333333333333,
-   "bit": 130.32450033333333,
+   "bas": 101.745667,
+   "bit": 102.793875,
+   "ad": "",
+   "metin": "Bir daha okudu.",
+   "bol": null
+  },
+  {
+   "bas": 103.193875,
+   "bit": 103.983833,
+   "ad": "",
+   "metin": "Anlayamadı.",
+   "bol": null
+  },
+  {
+   "bas": 104.88333333333333,
+   "bit": 108.32450033333333,
    "ad": "Hişâm (r.a.)",
    "metin": "Allah'ım, bunu bana anlat.",
    "bol": null
   },
   {
-   "bas": 131.50833333333333,
-   "bit": 132.7147503333333,
+   "bas": 109.50833333333333,
+   "bit": 111.35866633333333,
    "ad": "",
-   "metin": "Sonra anladı:",
+   "metin": "Sonra anladı.",
    "bol": null
   },
   {
-   "bas": 133.01475033333332,
-   "bit": 135.21129233333332,
+   "bas": 111.75866633333332,
+   "bit": 114.33179133333333,
    "ad": "",
-   "metin": "Âyet onlar için inmişti.",
-   "bol": null
-  },
-  {
-   "bas": 136.11666666666665,
-   "bit": 141.66712466666664,
-   "ad": "",
-   "metin": "Bir sayfa, Hz. Ömer'in (r.a.) yolunu değiştirmişti.",
+   "metin": "Âyet, onun gibiler için inmişti.",
    "bol": [
-    "Bir sayfa,",
-    "Hz. Ömer'in (r.a.) yolunu",
-    "değiştirmişti."
+    "Âyet, onun gibiler için",
+    "inmişti."
    ]
   },
   {
-   "bas": 142.23333333333332,
-   "bit": 146.92545833333332,
+   "bas": 115.34166666666665,
+   "bit": 118.07320866666666,
    "ad": "",
-   "metin": "Onun yazdığı sayfa da Hişâm'ı (r.a.) yola çıkardı.",
+   "metin": "Kapandı sandığı kapı açıktı.",
    "bol": [
-    "Onun yazdığı sayfa da",
-    "Hişâm'ı (r.a.)",
-    "yola çıkardı."
+    "Kapandı sandığı kapı",
+    "açıktı."
    ]
   },
   {
-   "bas": 147.81666666666666,
-   "bit": 149.04649966666668,
+   "bas": 119.48333333333333,
+   "bit": 120.71316633333333,
    "ad": "",
    "metin": "Devesine bindi.",
    "bol": null
   },
   {
-   "bas": 149.44649966666665,
-   "bit": 152.96070766666665,
+   "bas": 121.11316633333333,
+   "bit": 124.62737433333332,
    "ad": "",
    "metin": "O sabah gelemeyen yolcu, Medine'ye vardı.",
    "bol": [
