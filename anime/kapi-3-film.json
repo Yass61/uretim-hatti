@@ -585,7 +585,7 @@
   },
   {
    "ad": "gogus",
-   "kare": "n05.jpg",
+   "kare": "n07.jpg",
    "sure": 11,
    "bas": 0.3,
    "son": 0.9,
@@ -597,7 +597,8 @@
      "ara": 0.35,
      "bol": [
       "Allah Resûlü (s.a.v.)",
-      "elini üç kez onun göğsüne vurdu,",
+      "elini üç kez",
+      "onun göğsüne vurdu,",
       "dua etti:"
      ]
     },
@@ -629,15 +630,15 @@
    "kamera": [
     [
      0,
-     1.5,
+     1.25,
      0.5,
-     0.52
+     0.55
     ],
     [
      11,
-     1.72,
+     1.5,
      0.5,
-     0.52
+     0.55
     ]
    ]
   },

@@ -53,3 +53,5 @@ Tarifler `anime/tarif/kapi{1,2,3}.py` (ortak.py). `ayet_yer` âyet yazısını a
 - **II. Yanında:** 4 Gelmeyen (hicret sözleşmesi, Hişâm b. Âs; İbn Hişâm 474-476) · 5 Üç Soru, Üç Sükût (Hudeybiye; Buhârî 2731, 4833) · 6 Ayakları Taşımadı (vefat günü; Buhârî 1241, 3667, 4454)
 - **III. Emanet:** 7 Kral mı, Halife mi? (İbn Sa'd 901) · 8 Yüz Kırbacın Hesabı (İbn Sa'd 891) · 9 Sırtındaki Çuval (Ramâde; İbn Sa'd 905-907) · 10 Kaderden Kadere (veba; Buhârî 5729) · 11 Kırılacak Kapı (Buhârî 525, 1890, 3675) · 12 İzin (Buhârî 3700)
 YouTube: 1-6 ve 7-12 iki tam bölüm (~10'ar dk).
+
+**Kural (26.12.2026):** metin Peygamberimizin (s.a.v.) bir fiilini (tutmak, vurmak, kalkmak) anlatırken karede hiçbir el, kol ya da başka kişi görünmez; izleyen O'nun sanır. Kapı karesinde kişi çerçeveden kısa çizilir.
