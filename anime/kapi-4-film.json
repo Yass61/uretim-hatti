@@ -13,11 +13,6 @@
    "ses": "Alnilam",
    "ad": "Hz. Ömer (r.a.)",
    "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
-  },
-  "hisam": {
-   "ses": "Umbriel",
-   "ad": "Hişâm (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, kalınca, pes sesli genç bir erkek gibi, dertli ve içten dua eder gibi, fısıldamadan, alçak perdeden, ağır oku:"
   }
  },
  "cekimler": [
@@ -186,25 +181,23 @@
   {
    "ad": "kural",
    "kare": "m03.jpg",
-   "sure": 6,
+   "sure": 7,
    "bas": 0.15,
    "son": 0.6,
    "gerilim": 0.6,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Sabah orada olmayan yakalanmıştır.",
+     "kim": "anlatici",
+     "metin": "“Sabah orada olmayan, yakalanmış demektir.",
      "ara": 0.35,
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, alçak sesle ve kesin oku:",
      "bol": [
-      "Sabah orada olmayan",
-      "yakalanmıştır."
+      "“Sabah orada olmayan,",
+      "yakalanmış demektir."
      ]
     },
     {
-     "kim": "omer",
-     "metin": "Diğerleri yola çıksın.",
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, alçak sesle ve kesin oku:"
+     "kim": "anlatici",
+     "metin": "Diğerleri yola çıksın.”"
     }
    ],
    "etki": [
@@ -221,7 +214,7 @@
      0.52
     ],
     [
-     6,
+     7,
      1.48,
      0.5,
      0.52
@@ -765,14 +758,18 @@
   {
    "ad": "anlat",
    "kare": "m16.jpg",
-   "sure": 3.4,
+   "sure": 4.5,
    "bas": 0.3,
    "son": 0.9,
    "gerilim": 0.15,
    "soz": [
     {
-     "kim": "hisam",
-     "metin": "Allah'ım, bunu bana anlat."
+     "kim": "anlatici",
+     "metin": "“Allah'ım, bunu bana anlat” diye dua etti.",
+     "bol": [
+      "“Allah'ım, bunu bana anlat”",
+      "diye dua etti."
+     ]
     }
    ],
    "etki": [
@@ -794,7 +791,7 @@
      0.68
     ],
     [
-     3.4,
+     4.5,
      1.6,
      0.5,
      0.68

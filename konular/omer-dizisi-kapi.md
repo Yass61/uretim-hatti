@@ -63,3 +63,5 @@ YouTube: 1-6 ve 7-12 iki tam bölüm (~10'ar dk).
 ## Sadelik kuralı (Yasin, 26.12.2026 20:16: «4 biraz karışık; konsept akılda kalıcı, takibi kolay mini dizi»)
 Her bölüm: tek olay · tek soru · yan kişi en çok 2 ad · bir cümlede özetlenebilir · yan hikâye yok. 4. bölüm buna göre yeniden yazıldı (Ayyâş (r.a.) hikâyesi çıktı). Aynı ölçüyle gözden geçirilecek: 7 (üç ayrı olay), 11 (dört ayrı sahne), 5 (iki olay).
 Kapaklar 1-3'e eklendi, etiketler yenilendi (26.12.2026).
+
+**Tek ses denemesi (Yasin, 26.12.2026 22:54: Hz. Ömer'in (r.a.) sesi rahatsız ediyor, hep anlatıcı olsa):** 4. bölüm bütünüyle anlatıcı sesiyle kuruldu. Beğenirse kural bütün diziye uygulanır; 1-3 takvimde ayrı sesli duruyor, kararı bekliyor.

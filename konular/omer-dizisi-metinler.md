@@ -15,8 +15,7 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 [anlatıcı] Müslümanlar Medine'ye göç ediyordu.
 [anlatıcı] Mekkeliler engel olduğu için gizlice çıkıyorlardı.
 [anlatıcı] Hz. Ömer (r.a.) ve iki arkadaşı sözleşmişti:
-[ömer] Sabah orada olmayan yakalanmıştır.
-[ömer] Diğerleri yola çıksın.
+[anlatıcı] “Sabah orada olmayan, yakalanmış demektir. Diğerleri yola çıksın.”
 [anlatıcı] Hz. Ömer (r.a.) yola çıktı.
 [anlatıcı] Hişâm (r.a.) Mekke'de kaldı.
 [anlatıcı] Babası ve kabilesi onu yakalamış, hapsetmişti.
@@ -38,7 +37,7 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 [anlatıcı] Hişâm (r.a.) onu Mekke'nin dışında, bir vadide okudu.
 [anlatıcı] Bir daha okudu.
 [anlatıcı] Kimi anlattığını anlayamadı.
-[hişâm] Allah'ım, bunu bana anlat.
+[anlatıcı] “Allah'ım, bunu bana anlat” diye dua etti.
 [anlatıcı] Sonra anladı.
 [anlatıcı] Âyet, onun gibiler için inmişti.
 [anlatıcı] Kapandı sandığı kapı açıktı.
