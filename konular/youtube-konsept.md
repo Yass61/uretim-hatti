@@ -13,3 +13,9 @@ YouTube kuralı (Temmuz 2026): kalıptan çıkma, seri üretim yapay zekâ video
 **YouTube düzeni:** kısa bölümler Shorts (3 dk'ya kadar); 6 bölüm birleşince ~10 dk yatay tam bölüm. Yatay için 4. bölümden itibaren kareler geniş çizilir, dikey ondan kesilir; hareketli klipler iki kez üretilir (+~2 $/bölüm, TAHMİN).
 **Sıra:** Hz. Ömer (r.a.) 12 bölüm → sonraki sezon sevilen sahâbî (Hz. Bilâl, Hz. Mus'ab, Selmân r.anhüm; Berâ b. Mâlik r.a. kayıtlı).
 Durma ölçüsü: ilk 6 bölümün ortalama izlenme süresi ve kaydetme sayısı, kartlarla karşılaştırılır; ancak ondan sonra İngilizce.
+
+## Ad araştırması (26.12.2026)
+- **Zâviye:** YouTube @zaviye dolu (Urduca bir yazarın kanalı). «Zaviye Film» adlı reklam/yapım ajansı var. Ad tasavvufu çağrıştırır; sahâbe dizisini anlatmaz. Instagram'da kalsın.
+- **Öneri: Yanındakiler** (Fetih 29: «Muhammed Allah'ın Resûlü'dür; onunla beraber olanlar…»). @yanindakiler sayfası açılmadı (boş olabilir, kesin değil). İngilizcesi: Those With Him.
+- Yedek: İlk Nesil (@ilknesil bakılamadı). Elenen: Kırk Kapı (dernek), Suffe (dernek ve başka kanallar), Ashâb/Sahab (İngilizcede El Kaide'nin yayın kolu As-Sahab ile karışır).
+- Marka tescili (TÜRKPATENT) bakılmadı.
