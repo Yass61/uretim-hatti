@@ -136,6 +136,38 @@ def sonraki_slot(yayin: dict, simdi: datetime | None = None) -> str | None:
     return None
 
 
+def kapak_adresi(ad: str) -> str | None:
+    """kapak/<bölüm>.jpg varsa herkese açık adresi (depo açık); yoksa None, Instagram kareyi kendi seçer."""
+    if not os.path.exists(os.path.join(KOK, "kapak", ad + ".jpg")):
+        return None
+    return f"https://raw.githubusercontent.com/Yass61/uretim-hatti/main/kapak/{ad}.jpg"
+
+
+def kapak_ekle(ad: str) -> None:
+    """Takvimde bekleyen gönderinin kapağını ve metnini/etiketlerini günceller; video ve saat değişmez."""
+    import requests
+
+    adres = kapak_adresi(ad)
+    if not adres:
+        raise SystemExit(f"kapak yok: {ad}")
+    klasor = os.path.join(KOK, "bolumler", ad)
+    bolum = json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8"))
+    kayit = [json.loads(s) for s in open(os.path.join(klasor, "yayin.jsonl"), encoding="utf-8") if s.strip()]
+    pid = next((k["postproxy"] for k in reversed(kayit) if k.get("postproxy") and not k.get("iptal")), None)
+    if not pid:
+        raise SystemExit(f"takvimde gönderi yok: {ad}")
+    b = {"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"}
+    once = requests.get(f"{API}/posts/{pid}", headers=b, timeout=60).json()
+    r = requests.patch(f"{API}/posts/{pid}", headers=b, timeout=120,
+                       json={"post": {"body": aciklama(bolum)}, "platforms": {"instagram": {"cover_url": adres}}})
+    if r.status_code >= 400:
+        raise SystemExit(f"Postproxy {r.status_code}: {r.text[:400]}")
+    son = requests.get(f"{API}/posts/{pid}", headers=b, timeout=60).json()
+    if son.get("scheduled_at") != once.get("scheduled_at") or len(son.get("media") or []) != len(once.get("media") or []):
+        raise SystemExit(f"DİKKAT: gönderi beklenmedik değişti: {json.dumps(son, ensure_ascii=False)[:600]}")
+    print("kapak eklendi:", ad, pid, son.get("scheduled_at"), json.dumps(son.get("platforms"), ensure_ascii=False)[:600])
+
+
 def form(bolum: dict, yayin: dict, zaman: str | None = None) -> list[tuple[str, str]]:
     alanlar = [("post[body]", aciklama(bolum)), ("platforms[instagram][format]", "reel"),
                ("platforms[instagram][made_with_ai]", "true")]       # Meta: gerçekçi yapay zekâ görüntü/ses etiketi
@@ -243,6 +275,8 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
         raise SystemExit("video yok: önce üretim gerekli")
     zaman = yayin_zamani(bolum, yayin)
     alanlar = form(bolum, yayin, zaman)
+    if kapak_adresi(os.path.basename(klasor)):
+        alanlar.append(("platforms[instagram][cover_url]", kapak_adresi(os.path.basename(klasor))))
     if deneme:
         return {"deneme": True, "alanlar": alanlar}
     if yayin.get("saglayici") == "zernio":
@@ -351,6 +385,9 @@ if __name__ == "__main__":
         if sorunlar and os.environ.get("TELEGRAM_BOT_TOKEN"):
             import telegram
             telegram.mesaj("⚠️ Yayın takvimi uyarısı:\n" + "\n".join("• " + s for s in sorunlar))
+        raise SystemExit(0)
+    if sys.argv[1] == "kapak":
+        kapak_ekle(sys.argv[2])
         raise SystemExit(0)
     if sys.argv[1] == "iptal":
         iptal(sys.argv[2], sys.argv[3])

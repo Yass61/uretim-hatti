@@ -1,4 +1,6 @@
-# YouTube ve profil konsepti (öneri 26.12.2026; Yasin kararı bekleniyor)
+# YouTube ve profil konsepti
+
+**KARAR (Yasin, 26.12.2026 19:14): ad ZÂVİYE kalıyor.** Güncel metinler en alttaki «Hesap metinleri» bölümünde; aradaki ad önerileri geçmiştir.
 
 **Öneri:** Kanal önce Türkçe, adı Zâviye. Görüntü dilsiz üretilir (yazısız ana kopya), 1. sezon tutarsa İngilizce ses eklenir ya da ayrı kanal açılır.
 
@@ -44,3 +46,13 @@ Gelir ölçüsü: ay ~9 bölüm × 4 $ = 35 $ (yatayla ~52 $). Benzer Türkçe k
 - Zâviye'nin ikinci anlamı «açı, bakış». Slogan: «Bildiğin kıssaya başka bir zâviyeden.» Görünen ad: «Zâviye · Sahâbe ve Peygamber Hikâyeleri». Adres adayları @zaviyetr, @zaviyehikayeler (YouTube sayfası açılmadı, boş olabilir; kesin değil).
 - Tek hesap: ikinci Instagram açılmaz; Kapı 1-3 sabitlenir; kartlar o haftanın dizisine bağlanır; eski videolar durur.
 - Facebook sayfası: içerikten para davetle, Türkiye listede; Yıldız 500 takipçi/30 gün. Instagram'daki bölüm aynı gün gider. Ad kararından sonra açılır.
+
+## Hesap metinleri (26.12.2026 akşam; sayfa ad kararından sonra)
+| Hesap | Görünen ad | Adres | Biyografi |
+|---|---|---|---|
+| Instagram | Zâviye · Sahâbe ve Peygamber Hikâyeleri | zaviye.tr (değişmez) | Bildiğin kıssaya başka bir zâviyeden. / Kur'an'ın ve sahâbenin hikâyeleri, kaynağıyla. / Şimdi: KAPI · Hz. Ömer (r.a.) dizisi |
+| TikTok | Zâviye · Sahâbe Hikâyeleri | zaviye.tr | Kur'an'ın ve sahâbenin hikâyeleri, kaynağıyla. Şimdi: KAPI · Hz. Ömer (r.a.) |
+| YouTube | Zâviye · Sahâbe ve Peygamber Hikâyeleri | zaviyetr | Kur'an'ın ve ilk Müslümanların hikâyeleri. Kısa, çizgi, kaynağıyla. Her bölümün kaynağı açıklamada yazar. Peygamberler hiçbir biçimde çizilmez; sahâbenin yüzü gösterilmez. |
+| Facebook sayfası | Zâviye · Sahâbe ve Peygamber Hikâyeleri | zaviyetr | Instagram ile aynı |
+
+**Kapak:** `kapak.py` + `kapak/liste.json` (1080x1920, yazı orta karede). Yayında `cover_url` ile gider; takvimdeki gönderiye `uret.yml asama=kapak bolum=kapi-1`. Kapaklar Yasin'in onayını bekliyor (1-3 takvimde, henüz eklenmedi).

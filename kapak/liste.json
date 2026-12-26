@@ -1,0 +1,6 @@
+[
+ {"bolum": "kapi-1", "dizi": "KAPI", "no": 1, "ad": "Kılıç", "alt": "Hz. Ömer (r.a.)", "kare": "k01", "isik": 1.15, "yakin": 1.12, "y": 1, "x": 0.35},
+ {"bolum": "kapi-2", "dizi": "KAPI", "no": 2, "ad": "Sayfa", "alt": "Hz. Ömer (r.a.)", "kare": "b11", "isik": 1.1},
+ {"bolum": "kapi-3", "dizi": "KAPI", "no": 3, "ad": "İçeridekiler", "alt": "Hz. Ömer (r.a.)", "kare": "c08", "isik": 1.2},
+ {"bolum": "kapi-4", "dizi": "KAPI", "no": 4, "ad": "Gelmeyen", "alt": "Hz. Ömer (r.a.)", "kare": "m01", "yakin": 1.08, "y": 1}
+]

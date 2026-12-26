@@ -14,7 +14,7 @@ on:
         required: true
         default: "tahmin"
         type: choice
-        options: [tahmin, senaryo, uret, yayinla, iptal, denetle]
+        options: [tahmin, senaryo, uret, yayinla, iptal, denetle, kapak]
       post:
         description: "iptal için: silinecek Postproxy gönderi kimliği"
         required: false
@@ -157,6 +157,11 @@ jobs:
           git add "bolumler/$BOLUM/yayin.jsonl"
           git commit -m "Takvimden silindi: $BOLUM $POST [skip ci]"
           for i in 1 2 3 4 5 6; do git pull --rebase --autostash && git push && break; [ "$i" = 6 ] && exit 1; sleep $((i*3)); done   # iki onay yan yana gelince itiş çakışıyordu
+      - name: Takvimdeki gönderiye kapak ekle
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.asama == 'kapak'
+        run: |
+          pip install -q requests
+          python3 paylas.py kapak "$GIRDI_BOLUM"
       - name: Yayınla (Postproxy)
         if: steps.is.outputs.asama == 'yayinla'
         env:
