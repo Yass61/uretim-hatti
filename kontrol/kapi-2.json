@@ -1,0 +1,1012 @@
+{
+ "ad": "Kapı · 2. Bölüm: Sayfa",
+ "kareler": "omer-kare",
+ "ugultu": true,
+ "sesler": {
+  "anlatici": {
+   "ses": "Enceladus",
+   "ad": "",
+   "tempo": 1.2,
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+  },
+  "omer": {
+   "ses": "Alnilam",
+   "ad": "Hz. Ömer (r.a.)",
+   "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
+  },
+  "said": {
+   "ses": "Iapetus",
+   "ad": "Saîd (r.a.)",
+   "stil": "Aşağıdaki cümleyi Türkçe, tehlikeyi sezmiş, sakin kalmaya çalışan genç bir adam gibi, alçak sesle oku:"
+  },
+  "fatima": {
+   "ses": "Kore",
+   "ad": "Hz. Fâtıma (r.anhâ)",
+   "tempo": 1.05,
+   "stil": "Aşağıdaki cümleyi Türkçe, korkmayan, dimdik duran, inancından emin genç bir kadın gibi, kararlı oku:"
+  },
+  "habbab": {
+   "ses": "Achird",
+   "ad": "Habbâb (r.a.)",
+   "tempo": 1.05,
+   "stil": "Aşağıdaki cümleyi Türkçe, müjde veren, heyecanını tutan samimi bir adam gibi, alçak sesle oku:"
+  }
+ },
+ "cekimler": [
+  {
+   "ad": "esik",
+   "video": "../../video/omer-video/b1.mp4",
+   "sure": 4.25,
+   "bas": 0.7,
+   "son": 0.9,
+   "gerilim": 0.9,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "İçerideki ses birden kesildi."
+    }
+   ],
+   "efekt": [
+    [
+     0.05,
+     "kapi",
+     0
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "baslik",
+   "kare": "e05.jpg",
+   "sure": 2.7083333333333335,
+   "gerilim": 0.9,
+   "baslik": "KAPI\n2. Bölüm · Sayfa",
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.2
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.7,
+     1.04,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -5
+    ]
+   ],
+   "esas": 2.7
+  },
+  {
+   "ad": "perde",
+   "video": "../../video/omer-video/b2.mp4",
+   "sure": 4.0,
+   "bas": 0.15,
+   "son": 0.25,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kur'ân öğreten Habbâb (r.a.) saklandı.",
+     "bol": [
+      "Kur'ân öğreten Habbâb (r.a.)",
+      "saklandı."
+     ]
+    }
+   ],
+   "esas": 3.5
+  },
+  {
+   "ad": "gizler",
+   "kare": "b03.jpg",
+   "sure": 4.416666666666667,
+   "bas": 0.15,
+   "son": 0.4,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Fâtıma (r.anhâ) sayfayı gizledi.",
+     "bol": [
+      "Hz. Fâtıma (r.anhâ)",
+      "sayfayı gizledi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "kumas",
+     "yer": [
+      0.5,
+      0.7
+     ],
+     "yari": [
+      0.45,
+      0.25
+     ],
+     "guc": 0.004,
+     "hiz": 2.5
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     3.5,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 3.5
+  },
+  {
+   "ad": "ses",
+   "kare": "e05.jpg",
+   "sure": 2.25,
+   "bas": 0.3,
+   "son": 0.35,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "omer",
+     "metin": "Neydi o duyduğum ses?"
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.2
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.25,
+     0.36,
+     0.45
+    ],
+    [
+     3,
+     1.32,
+     0.36,
+     0.45
+    ]
+   ],
+   "esas": 3
+  },
+  {
+   "ad": "duymadin",
+   "kare": "e05.jpg",
+   "sure": 2.125,
+   "bas": 0.2,
+   "son": 0.4,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "said",
+     "metin": "Bir şey duymadın."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.2
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.68,
+     0.55
+    ],
+    [
+     2.4,
+     1.56,
+     0.68,
+     0.55
+    ]
+   ],
+   "esas": 2.4
+  },
+  {
+   "ad": "duydum",
+   "kare": "e05.jpg",
+   "sure": 3.9583333333333335,
+   "bas": 0.15,
+   "son": 0.3,
+   "gerilim": 0.95,
+   "soz": [
+    {
+     "kim": "omer",
+     "metin": "Duydum. Siz Müslüman olmuşsunuz!",
+     "stil": "Aşağıdaki cümleyi Türkçe, öfkesi yükselen, gür ve sert sesli heybetli bir adam gibi oku:"
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.22
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.2,
+     0.36,
+     0.42
+    ],
+    [
+     4,
+     1.4,
+     0.36,
+     0.42
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "yurudu",
+   "video": "../../video/omer-video/b3.mp4",
+   "sure": 8.916666666666666,
+   "bas": 0.1,
+   "son": 0.35,
+   "gerilim": 1.0,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Saîd'in (r.a.) üzerine yürüdü."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Fâtıma (r.anhâ) araya girdi.",
+     "bol": [
+      "Hz. Fâtıma (r.anhâ)",
+      "araya girdi."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir el kalktı."
+    }
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "karanlik",
+   "kare": "siyah.jpg",
+   "sure": 1.7083333333333333,
+   "gerilim": 0,
+   "kamera": [
+    [
+     0,
+     1,
+     0.5,
+     0.5
+    ],
+    [
+     1.7,
+     1,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.02,
+     "vurus",
+     2
+    ]
+   ],
+   "esas": 1.7
+  },
+  {
+   "ad": "evet",
+   "video": "../../video/omer-video/b4.mp4",
+   "sure": 4.75,
+   "bas": 0.4,
+   "son": 0.8,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "fatima",
+     "metin": "Evet. Müslüman olduk. Ne istersen yap!",
+     "bol": [
+      "Evet. Müslüman olduk.",
+      "Ne istersen yap!"
+     ]
+    }
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "kan",
+   "kare": "b07.jpg",
+   "sure": 5.166666666666667,
+   "bas": 0.4,
+   "son": 0.25,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü.",
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "kız kardeşinin yüzündeki kanı gördü."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.45,
+     0.6
+    ],
+    [
+     5,
+     1.12,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "pisman",
+   "video": "../../video/omer-video/b5.mp4",
+   "vbas": 1.2,
+   "vson": 3.75,
+   "sure": 2.9583333333333335,
+   "bas": 0.2,
+   "son": 0.7,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Yaptığına pişman oldu."
+    }
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "ver",
+   "kare": "e08.jpg",
+   "sure": 3.6666666666666665,
+   "bas": 0.4,
+   "son": 0.5,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "omer",
+     "metin": "Şu okuduğunuz sayfayı bana ver.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sert sesli bir adamın öfkesi dinmiş, alçak ve mahcup sesiyle oku:"
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.18,
+     0.5,
+     0.56
+    ],
+    [
+     4,
+     1.26,
+     0.5,
+     0.56
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "temiz",
+   "kare": "b03.jpg",
+   "sure": 3.0,
+   "bas": 0.3,
+   "son": 0.7,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "fatima",
+     "metin": "Ona ancak temiz olan dokunur."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.5,
+     0.55
+    ],
+    [
+     3.4,
+     1.38,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 3.4
+  },
+  {
+   "ad": "yikandi",
+   "video": "../../video/omer-video/b6.mp4",
+   "sure": 4.583333333333333,
+   "bas": 0.3,
+   "son": 0.7,
+   "gerilim": 0.15,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Mekke'nin çekindiği adam kalktı, yıkandı.",
+     "bol": [
+      "Mekke'nin çekindiği adam",
+      "kalktı, yıkandı."
+     ]
+    }
+   ],
+   "esas": 4.5
+  },
+  {
+   "ad": "aldi",
+   "kare": "b11.jpg",
+   "sure": 2.5,
+   "bas": 0.35,
+   "son": 0.6,
+   "gerilim": 0.08,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Sayfayı eline aldı."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.35,
+     "hiz": [
+      4,
+      -8
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.04,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "tilavet",
+   "kare": "b11.jpg",
+   "sure": 14.375,
+   "bas": 0.5,
+   "son": 0.8,
+   "gerilim": 0,
+   "tilavet": [
+    20,
+    14
+   ],
+   "meal": "Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)",
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.35,
+     "hiz": [
+      4,
+      -8
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.04,
+     0.5,
+     0.55
+    ],
+    [
+     12,
+     1.16,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 12
+  },
+  {
+   "ad": "guzel",
+   "video": "../../video/omer-video/b7.mp4",
+   "sure": 5.083333333333333,
+   "bas": 0.6,
+   "son": 0.7,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "omer",
+     "metin": "Bu söz ne güzel, ne yüce!",
+     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hayranlık dolu, alçak sesiyle, ağır ağır oku:"
+    }
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "cikti",
+   "video": "../../klip/perde-ters.mp4",
+   "sure": 4.291666666666667,
+   "bas": 0.15,
+   "son": 0.35,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Habbâb (r.a.) saklandığı yerden çıktı.",
+     "bol": [
+      "Habbâb (r.a.)",
+      "saklandığı yerden çıktı."
+     ]
+    }
+   ],
+   "esas": 3.4
+  },
+  {
+   "ad": "dua",
+   "kare": "b14.jpg",
+   "sure": 6.625,
+   "bas": 0.3,
+   "son": 0.6,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "habbab",
+     "metin": "Dün Allah Resûlü'nü (s.a.v.) duydum.",
+     "ara": 0.25
+    },
+    {
+     "kim": "habbab",
+     "metin": "Senin için dua ediyordu."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.05
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      3,
+      -3
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.18,
+     0.5,
+     0.35
+    ],
+    [
+     6.5,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 6.5
+  },
+  {
+   "ad": "gotur",
+   "kare": "b12.jpg",
+   "sure": 3.75,
+   "bas": 0.6,
+   "son": 0.6,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "omer",
+     "metin": "Beni O'na götür.",
+     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hayranlık dolu, alçak sesiyle, ağır ağır oku:"
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.35,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.42,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "kusandi",
+   "kare": "k02.jpg",
+   "sure": 2.5416666666666665,
+   "bas": 0.2,
+   "son": 0.35,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Ve kılıcını yeniden kuşandı."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.66,
+     0.6
+    ],
+    [
+     3,
+     1.6,
+     0.66,
+     0.6
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "kemer",
+     -6
+    ]
+   ],
+   "esas": 3
+  },
+  {
+   "ad": "son",
+   "video": "../../video/omer-video/b8.mp4",
+   "sure": 4.583333333333333,
+   "gerilim": 0.95,
+   "kaynak": "Kaynak: İbn Hişâm, es-Sîre",
+   "efekt": [
+    [
+     0.4,
+     "adim",
+     -3
+    ],
+    [
+     1.1,
+     "adim",
+     -3
+    ],
+    [
+     1.8,
+     "adim",
+     -4
+    ],
+    [
+     2.5,
+     "adim",
+     -5
+    ],
+    [
+     3.2,
+     "adim",
+     -6
+    ]
+   ],
+   "esas": 4.6
+  }
+ ],
+ "ust": [
+  {
+   "bas": 4.4,
+   "bit": 6.858333333333334,
+   "metin": "KAPI\n2. Bölüm · Sayfa",
+   "tur": "baslik"
+  },
+  {
+   "bas": 97.82500000000002,
+   "bit": 102.05833333333334,
+   "metin": "Kaynak: İbn Hişâm, es-Sîre",
+   "tur": "kaynak"
+  }
+ ],
+ "ayet": {
+  "bas": 61.15833333333334,
+  "bit": 74.83916633333334,
+  "arapca": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+  "meal": "Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)"
+ },
+ "sessiz": [
+  61.15833333333334,
+  74.73916633333334
+ ],
+ "konusma": [
+  {
+   "bas": 0.7,
+   "bit": 3.357208,
+   "ad": "",
+   "metin": "İçerideki ses birden kesildi.",
+   "bol": null
+  },
+  {
+   "bas": 7.108333333333334,
+   "bit": 10.689916333333334,
+   "ad": "",
+   "metin": "Kur'ân öğreten Habbâb (r.a.) saklandı.",
+   "bol": [
+    "Kur'ân öğreten Habbâb (r.a.)",
+    "saklandı."
+   ]
+  },
+  {
+   "bas": 11.108333333333334,
+   "bit": 14.968750333333334,
+   "ad": "",
+   "metin": "Hz. Fâtıma (r.anhâ) sayfayı gizledi.",
+   "bol": [
+    "Hz. Fâtıma (r.anhâ)",
+    "sayfayı gizledi."
+   ]
+  },
+  {
+   "bas": 15.675,
+   "bit": 17.257792000000002,
+   "ad": "Hz. Ömer (r.a.)",
+   "metin": "Neydi o duyduğum ses?",
+   "bol": null
+  },
+  {
+   "bas": 17.825,
+   "bit": 19.367292,
+   "ad": "Saîd (r.a.)",
+   "metin": "Bir şey duymadın.",
+   "bol": null
+  },
+  {
+   "bas": 19.9,
+   "bit": 23.423375,
+   "ad": "Hz. Ömer (r.a.)",
+   "metin": "Duydum. Siz Müslüman olmuşsunuz!",
+   "bol": null
+  },
+  {
+   "bas": 23.808333333333334,
+   "bit": 27.251916333333334,
+   "ad": "",
+   "metin": "Saîd'in (r.a.) üzerine yürüdü.",
+   "bol": null
+  },
+  {
+   "bas": 27.60191633333333,
+   "bit": 30.887208333333334,
+   "ad": "",
+   "metin": "Hz. Fâtıma (r.anhâ) araya girdi.",
+   "bol": [
+    "Hz. Fâtıma (r.anhâ)",
+    "araya girdi."
+   ]
+  },
+  {
+   "bas": 31.23720833333333,
+   "bit": 32.26404133333333,
+   "ad": "",
+   "metin": "Bir el kalktı.",
+   "bol": null
+  },
+  {
+   "bas": 34.733333333333334,
+   "bit": 38.279333333333334,
+   "ad": "Hz. Fâtıma (r.anhâ)",
+   "metin": "Evet. Müslüman olduk. Ne istersen yap!",
+   "bol": [
+    "Evet. Müslüman olduk.",
+    "Ne istersen yap!"
+   ]
+  },
+  {
+   "bas": 39.483333333333334,
+   "bit": 44.00250033333334,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü.",
+   "bol": [
+    "Hz. Ömer (r.a.)",
+    "kız kardeşinin yüzündeki kanı gördü."
+   ]
+  },
+  {
+   "bas": 44.45,
+   "bit": 46.525667000000006,
+   "ad": "",
+   "metin": "Yaptığına pişman oldu.",
+   "bol": null
+  },
+  {
+   "bas": 47.608333333333334,
+   "bit": 50.389166333333336,
+   "ad": "Hz. Ömer (r.a.)",
+   "metin": "Şu okuduğunuz sayfayı bana ver.",
+   "bol": null
+  },
+  {
+   "bas": 51.175,
+   "bit": 53.162375,
+   "ad": "Hz. Fâtıma (r.anhâ)",
+   "metin": "Ona ancak temiz olan dokunur.",
+   "bol": null
+  },
+  {
+   "bas": 54.175,
+   "bit": 57.744625,
+   "ad": "",
+   "metin": "Mekke'nin çekindiği adam kalktı, yıkandı.",
+   "bol": [
+    "Mekke'nin çekindiği adam",
+    "kalktı, yıkandı."
+   ]
+  },
+  {
+   "bas": 58.80833333333334,
+   "bit": 60.34154133333334,
+   "ad": "",
+   "metin": "Sayfayı eline aldı.",
+   "bol": null
+  },
+  {
+   "bas": 75.93333333333334,
+   "bit": 79.72983333333333,
+   "ad": "Hz. Ömer (r.a.)",
+   "metin": "Bu söz ne güzel, ne yüce!",
+   "bol": null
+  },
+  {
+   "bas": 80.56666666666668,
+   "bit": 84.35158366666667,
+   "ad": "",
+   "metin": "Habbâb (r.a.) saklandığı yerden çıktı.",
+   "bol": [
+    "Habbâb (r.a.)",
+    "saklandığı yerden çıktı."
+   ]
+  },
+  {
+   "bas": 85.00833333333334,
+   "bit": 88.63450033333334,
+   "ad": "Habbâb (r.a.)",
+   "metin": "Dün Allah Resûlü'nü (s.a.v.) duydum.",
+   "bol": null
+  },
+  {
+   "bas": 88.88450033333335,
+   "bit": 90.74987533333335,
+   "ad": "Habbâb (r.a.)",
+   "metin": "Senin için dua ediyordu.",
+   "bol": null
+  },
+  {
+   "bas": 91.93333333333334,
+   "bit": 94.50037533333334,
+   "ad": "Hz. Ömer (r.a.)",
+   "metin": "Beni O'na götür.",
+   "bol": null
+  },
+  {
+   "bas": 95.28333333333335,
+   "bit": 97.28591633333335,
+   "ad": "",
+   "metin": "Ve kılıcını yeniden kuşandı.",
+   "bol": null
+  }
+ ]
+}
