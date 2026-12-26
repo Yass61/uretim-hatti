@@ -41,21 +41,27 @@ def coz(k, v, ilk=240):
         except (SystemExit, ValueError, KeyError) as h: print("ALINAMADI", ad, tur, str(h)[:300]); continue
         json.dump(s, open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 def kanal(kid, k):
-    h = requests.get(f"https://www.youtube.com/channel/{kid}/videos?hl=en", headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en", "Cookie": "SOCS=CAI"}, timeout=60).text; o = {}
-    m = re.search(r"var ytInitialData = (\{.*?\});</script>", h)
+    """Kanalın herkese açık Videolar ve Shorts sayfalarındaki liste. RSS beslemesi robots ile kapalı olduğundan kullanılmaz."""
+    o = {}
     def gez(x):
         if isinstance(x, dict):
             l = x.get("lockupViewModel")
             if l and l.get("contentId"): t = re.findall(r'"content": "([^"]+)"', json.dumps(l, ensure_ascii=False)); s = re.findall(r'"text": "(\d+:[\d:]+)"', json.dumps(l)); o[l["contentId"]] = {"baslik": t[0] if t else "", "izlenme": next(iter(re.findall(r"([\d.,]+[KM]?) views", json.dumps(l))), ""), "ne_zaman": next((q for q in t if "ago" in q), ""), "sure": s[0] if s else ""}
             v = x.get("videoRenderer")
             if v: o[v["videoId"]] = {"baslik": v["title"]["runs"][0]["text"], "izlenme": v.get("viewCountText", {}).get("simpleText", ""), "ne_zaman": v.get("publishedTimeText", {}).get("simpleText", ""), "sure": v.get("lengthText", {}).get("simpleText", "")}
-            [gez(q) for q in x.values()]
-        elif isinstance(x, list): [gez(q) for q in x]
-    if m: gez(json.loads(m.group(1)))
-    if not o:
-        r = requests.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={kid}", timeout=60).text
-        for e in r.split("<entry>")[1:]: o[re.search(r"<yt:videoId>(.*?)<", e).group(1)] = {"baslik": re.search(r"<title>(.*?)<", e).group(1), "izlenme": re.search(r'views="(\d+)"', e).group(1), "ne_zaman": re.search(r"<published>(.*?)<", e).group(1)}
+            h = x.get("shortsLockupViewModel")
+            if h:
+                m = re.search(r'"videoId": "([\w-]{11})"', json.dumps(h)); u = h.get("overlayMetadata", {})
+                if m: o[m.group(1)] = {"baslik": u.get("primaryText", {}).get("content", ""), "izlenme": u.get("secondaryText", {}).get("content", ""), "sure": "shorts"}
+            for q in x.values(): gez(q)
+        elif isinstance(x, list):
+            for q in x: gez(q)
+    for sekme in ("videos", "shorts"):
+        h = requests.get(f"https://www.youtube.com/channel/{kid}/{sekme}?hl=en", headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en", "Cookie": "SOCS=CAI"}, timeout=60)
+        m = re.search(r"var ytInitialData = (\{.*?\});</script>", h.text); print(sekme, h.status_code, bool(m))
+        if m: gez(json.loads(m.group(1)))
     os.makedirs(k, exist_ok=True); json.dump(o, open(f"{k}/tablo.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(len(o), "video")
+    for i, v in o.items(): print(i, "|", v["baslik"], "|", v["izlenme"], "|", v["sure"])
 if __name__ == "__main__":
     if sys.argv[1] == "kanal": kanal(sys.argv[2], sys.argv[3])
     else: [coz(sys.argv[2], v) for v in sys.argv[3:]]
