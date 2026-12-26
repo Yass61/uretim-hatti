@@ -1,17 +1,123 @@
-# Dua: 12 bölümün metni
+# Dua: 13 bölümün metni
 Belge: https://claude.ai/artifact/WzscnztbUKiXGAZPPn3HVM
 
-Kâbe'nin inşasından Peygamberimizin (s.a.v.) doğumuna. 26 Aralık 2026, okuman için taslak. Üretim başlamadı, masraf yok.
+Hz. İbrâhim'in (a.s.) yolculuğundan Peygamberimizin (s.a.v.) doğumuna. 26 Aralık 2026, okuman için taslak. Üretim başlamadı, masraf yok.
 
 **Dizinin ipi:** Hz. İbrâhim (a.s.) evi yaparken bir elçi ister. Son bölümde Peygamberimiz (s.a.v.) “Ben babam İbrâhim'in duasıyım” der. Aradaki her bölüm, bu dua cevabını beklerken evin, suyun ve ailenin başına gelenlerdir.
 
-**Uzunluk:** Bölüm başına yaklaşık 125-160 kelime, yani 2-2,5 dakika. On ikisi birlikte yaklaşık 25-30 dakikalık bir film eder.
+**Uzunluk:** Bölüm başına yaklaşık 125-160 kelime, yani 2-2,5 dakika. On üçü birlikte yaklaşık 27-32 dakikalık bir film eder.
 
-**Kaynak gücü:** 1-3 ile 11'in ana olayı Kur'an ve Buhârî'ye dayanır. 4-10 siyer rivayetidir, ekranda “rivayete göre” yazar.
+**Kaynak gücü:** 1-4 ile 12'nin ana olayı Kur'an ve Buhârî'ye dayanır. 5-11 siyer rivayetidir, ekranda “rivayete göre” yazar.
 
-## 1. Dua
+## 1. Yolcu
 
-Bir baba ile oğlu, ekin bitmeyen bir vadide bir ev yapıyordu. O evi yaparken bir dua ettiler. Duanın cevabı, asırlar sonra o evin yanı başında doğacaktı.
+Bir adamı, putlarını kırdığı için ateşe atmak istiyorlardı.
+
+Hz. İbrâhim (a.s.) putlara tapan bir halkın içinde yaşıyordu. Bir gün onlar yokken putları kırdı, yalnız en büyüğünü bıraktı. Döndüklerinde sordular:
+
+“Bunu sen mi yaptın?”
+
+“Belki şu büyükleri yapmıştır. Konuşabiliyorlarsa onlara sorun.”
+
+“Konuşamadıklarını sen de biliyorsun.”
+
+“Öyleyse size ne fayda ne zarar verebilen şeylere mi tapıyorsunuz?”
+
+Verecek cevapları kalmamıştı. Onu ateşe attılar. O, “Allah bize yeter, O ne güzel vekildir” diyordu.
+
+Ateşe bir emir geldi: “Ey ateş, İbrâhim'e serin ve selâmet ol.”
+
+Ateşten çıktı ve halkından ayrıldı:
+
+“Ben Rabbime gidiyorum. O bana yol gösterecek.”
+
+Yanında bir evladı yoktu. “Rabbim, bana salihlerden bir evlat ver,” diye dua etti. Yaşlılığında, Hz. Hâcer'den bir oğlu oldu: İsmâil.
+
+O kadar beklediği oğlu daha süt emerken Allah'tan bir emir aldı. Onu ve annesini alıp yola çıktı.
+
+Rivayete göre geçtikleri her yerde Cebrâil'e (a.s.) sordu: “Emredilen yer burası mı?”
+
+“Hayır, geç.”
+
+Sonunda dikenli ağaçların arasında, ekin bitmeyen bir vadiye vardılar.
+
+“Burası mı?”
+
+“Evet.”
+
+Orada ne ev vardı, ne insan, ne de su.
+
+**Kaynak:** Enbiyâ 57-69 (69 tilavet); Sâffât 99-101; İbrâhîm 39; Buhârî 4563; yol rivayeti: Taberî ve İbn Kesîr 1/434 (Mücâhid'den)
+
+**Görüntü:** Yerde kırık putlar, ayakta kalan tek put, yanan ama yakmayan ateş, uzun bir yol, arkada kalan şehirler. Kişi yok.
+
+## 2. Vadi
+
+Hz. İbrâhim (a.s.) eşini ve bebeğini bir ağacın altına bıraktı. Yanlarına bir torba hurma, bir kırba su koydu. Sonra dönüp yürüdü.
+
+Hz. Hâcer arkasından gitti.
+
+“Bizi bu kimsesiz vadide bırakıp nereye gidiyorsun?”
+
+Birkaç kez sordu. Cevap gelmedi.
+
+“Bunu sana Allah mı emretti?”
+
+“Evet.”
+
+“Öyleyse O bizi bırakmaz.”
+
+Ve geri döndü.
+
+Hz. İbrâhim (a.s.), onların göremeyeceği yere varınca durdu, ellerini kaldırdı:
+
+“Rabbimiz, ailemden bir kısmını ekin bitmeyen bir vadiye, senin kutsal evinin yanına yerleştirdim. Namazı kılsınlar diye. İnsanların gönüllerini onlara meylettir.”
+
+Su bitti. Bebek susuzluktan kıvranıyordu. Annesi Safâ'ya çıktı, kimse yoktu. İndi, koştu, Merve'ye çıktı. Yine kimse yoktu. Yedi kez gidip geldi.
+
+Sonuncusunda bir ses duydu. Zemzemin yerinde bir melek vardı. Toprağı eşeledi, su çıktı.
+
+“Kaybolup gitmekten korkmayın,” dedi melek. “Burada Allah'ın evi var. Onu bu çocuk ve babası yapacak. Allah kendi ehlini zayi etmez.”
+
+Bugün hacca ve umreye giden herkes, onun gidip geldiği yerde yürüyor.
+
+Çocuk büyüdü. Babasının yanında yürüyecek yaşa geldi. O günlerde babası bir rüya gördü.
+
+**Kaynak:** Buhârî 3364; İbrâhîm 37 (tilavet)
+
+**Görüntü:** Boş vadi, kuruyan kırba, kumdaki ayak izleri, iki tepe, topraktan sızan su. Hz. Hâcer gösterilmez, yalnız izleri görünür.
+
+## 3. Bıçak
+
+Yıllarca beklediği oğluydu. Onu bir kez, bebekken, ıssız bir vadide bırakmıştı. Şimdi oğlu yanında yürüyecek yaştaydı.
+
+Hz. İbrâhim (a.s.) ona şöyle dedi:
+
+“Yavrucuğum, rüyamda seni kurban ettiğimi görüyorum. Bak bakalım, sen ne dersin?”
+
+Peygamberlerin rüyası vahiydir.
+
+Oğlu cevap verdi:
+
+“Babacığım, sana emredileni yap. İnşallah beni sabredenlerden bulacaksın.”
+
+İkisi de teslim oldu. Baba, oğlunu yere yatırdı. O anda bir ses geldi:
+
+“Ey İbrâhim! Rüyana sadık kaldın.”
+
+Allah, oğlunun yerine büyük bir kurbanlık verdi. Ve buyurdu: “Bu, apaçık bir imtihandı.”
+
+Her kurban bayramında kesilen kurban, o günün hatırasıdır.
+
+Meleğin sözü ise hâlâ duruyordu: O vadide Allah'ın evini bu baba ile oğul yapacaktı.
+
+**Kaynak:** Sâffât 102-107 (102 tilavet); İbn Kesîr 7/27-28; İbn Mâce 3127; Buhârî 3364
+
+**Görüntü:** Yan yana iki asa, yolda ayak izleri, taşın üstünde duran bıçak, bir koç. Kişi yok, kurban anı gösterilmez.
+
+## 4. Dua
+
+Bir baba ile oğlu, ekin bitmeyen o vadide bir ev yaptı. Yaparken bir dua ettiler. Duanın cevabı, asırlar sonra o evin yanı başında doğacaktı.
 
 Hz. İbrâhim (a.s.) vadiye geldiğinde oğlu, zemzemin yakınında bir ağacın altında ok yontuyordu. Hasretle kavuştular.
 
@@ -39,77 +145,13 @@ Sonra kendilerinden sonra gelecekler için bir şey istediler:
 
 Ev tamamlandı. O elçinin gelmesine daha asırlar vardı.
 
-Taş taşıyan o genç, bu vadiye ilk geldiğinde bir bebekti. O gün vadide ne bir insan vardı ne de bir damla su.
+Yıllar geçti. Hz. İsmâil (a.s.) vefat etti. Evin ve suyun bakımı bir süre sonra başka bir kabileye geçti. O kabile suyu kaybettirecekti.
 
-**Kaynak:** Buhârî 3364; Bakara 127 (tilavet), 129
+**Kaynak:** Buhârî 3364; Bakara 127 (tilavet), 129; İbn Hişâm 1/111
 
 **Görüntü:** Taşlar, yükselen duvar, uzayan gölgeler, ok ve ağaç. Kişi yok.
 
-## 2. Vadi
-
-Bir anne, emzikteki bebeğiyle bomboş bir vadideydi. Yanında bir torba hurma, bir kırba su vardı.
-
-Hz. İbrâhim (a.s.) onları oraya bırakmış, dönüp gidiyordu. Hz. Hâcer arkasından yürüdü.
-
-“Bizi bu kimsesiz vadide bırakıp nereye gidiyorsun?”
-
-Birkaç kez sordu. Cevap gelmedi.
-
-“Bunu sana Allah mı emretti?”
-
-“Evet.”
-
-“Öyleyse O bizi bırakmaz.”
-
-Ve geri döndü.
-
-Su bitti. Bebek susuzluktan kıvranıyordu. Annesi ona bakmaya dayanamadı. En yakın tepeye, Safâ'ya çıktı. Kimse yoktu. İndi, koştu, Merve'ye çıktı. Orada da kimse yoktu. Yedi kez gidip geldi.
-
-Sonuncusunda bir ses duydu. Kendi kendine “Sus” dedi ve dinledi. Zemzemin yerinde bir melek vardı. Toprağı eşeledi, su çıktı.
-
-Hz. Hâcer suyun etrafını eliyle çevirdi, kırbasını doldurdu, çocuğunu emzirdi. Melek ona şöyle dedi:
-
-“Kaybolup gitmekten korkmayın. Burada Allah'ın evi var. Onu bu çocuk ve babası yapacak. Allah kendi ehlini zayi etmez.”
-
-Bugün hacca ve umreye giden herkes, onun gidip geldiği yerde yürüyor.
-
-O çocuk büyüdü. Babasının yanında yürüyecek yaşa geldi. Bir gece babası bir rüya gördü.
-
-**Kaynak:** Buhârî 3364; İbrâhîm 37 (tilavet, kısa)
-
-**Görüntü:** Boş vadi, kuruyan kırba, kumdaki ayak izleri, iki tepe, topraktan sızan su. Hz. Hâcer gösterilmez, yalnız izleri görünür.
-
-## 3. Bıçak
-
-Hz. İbrâhim (a.s.) Allah'tan salih bir evlat istemişti. Allah ona yumuşak huylu bir oğul verdi.
-
-Oğlu yanında yürüyecek yaşa gelince ona şöyle dedi:
-
-“Yavrucuğum, rüyamda seni kurban ettiğimi görüyorum. Bak bakalım, sen ne dersin?”
-
-Peygamberlerin rüyası vahiydir.
-
-Oğlu cevap verdi:
-
-“Babacığım, sana emredileni yap. İnşallah beni sabredenlerden bulacaksın.”
-
-İkisi de teslim oldu. Baba, oğlunu yere yatırdı. O anda bir ses geldi:
-
-“Ey İbrâhim! Rüyana sadık kaldın.”
-
-Allah, oğlunun yerine büyük bir kurbanlık verdi. Ve buyurdu: “Bu, apaçık bir imtihandı.”
-
-Her kurban bayramında kesilen kurban, o günün hatırasıdır.
-
-Allah'ın evini yapan baba ile oğul, işte bu ikisiydi.
-
-Yıllar geçti. Hz. İsmâil (a.s.) vefat etti. Evin ve suyun bakımı bir süre sonra başka bir kabileye geçti. O kabile suyu kaybettirecekti.
-
-**Kaynak:** Sâffât 100-107 (102 tilavet); İbn Kesîr 7/27-28; İbn Mâce 3127; İbn Hişâm 1/111
-
-**Görüntü:** Yan yana iki asa, yolda iki ayak izi, taşın üstünde duran bıçak, ağaca takılı koç. Kişi yok, kurban anı gösterilmez.
-
-## 4. Kayıp Kuyu
+## 5. Kayıp Kuyu
 
 Cürhüm kabilesi Mekke'ye misafir gelmişti. Kuşların bir yerin üstünde döndüğünü görmüş, suyu bulmuşlardı.
 
@@ -137,7 +179,7 @@ Su gitmişti. Sıra evdeydi. Mekke'den Şam'a giden bir adam, dönüşte yanınd
 
 **Görüntü:** Dönen kuşlar, kalabalıklaşan vadi, kuyuya inen altın ceylanlar, kapanan toprak, uzaklaşan kervan.
 
-## 5. İlk Put
+## 6. İlk Put
 
 Rivayete göre Mekke'de putlara giden yol, Kâbe sevgisiyle başladı.
 
@@ -157,7 +199,7 @@ Hacılar yine “Lebbeyk, senin ortağın yoktur” diyordu. Ama arkasına bir c
 
 Peygamberimiz (s.a.v.) onun için “İsmâil'in dinini ilk değiştiren odur” buyurdu.
 
-Yalnız Allah'a ibadet edilsin diye yapılan evin içinde artık bir put duruyordu.
+Putları kıran peygamberin yaptığı evin içinde artık bir put duruyordu.
 
 Asırlar geçti. Yesrib'de, saçında bir tutam akla bir çocuk doğdu.
 
@@ -165,7 +207,7 @@ Asırlar geçti. Yesrib'de, saçında bir tutam akla bir çocuk doğdu.
 
 **Görüntü:** Heybeye konan taş, taşın etrafındaki izler, kervanla gelen örtülü bir yük, evin kapısından içeri düşen gölge.
 
-## 6. Köle Sanılan Çocuk
+## 7. Köle Sanılan Çocuk
 
 Yesrib'de çocuklar ok yarışı yapıyordu. Biri her vuruşta aynı şeyi söylüyordu:
 
@@ -197,7 +239,7 @@ O çocuk büyüdü, Mekke'nin reisi oldu. Hacılara su vermek artık onun işiyd
 
 **Görüntü:** Hedefe saplanan oklar, ufalanan ekmek, terkide giden çocuk (arkadan), şehre giriş. Yüz yok.
 
-## 7. Dört Gece
+## 8. Dört Gece
 
 Abdülmuttalib, Kâbe'nin yanında uyuyordu. Rüyasında biri ona seslendi:
 
@@ -235,7 +277,7 @@ Ama önce davayı kazanması gerekiyordu. Hakem çölün öbür ucundaydı.
 
 **Görüntü:** Dört gece aynı ay, karga, karınca yuvası, kazma, toprağın içinden çıkan örgü taş, baba ile oğul (arkadan).
 
-## 8. Kendi Mezarları
+## 9. Kendi Mezarları
 
 Çölün ortasında bir grup adam, kendi mezarını kazıyordu.
 
@@ -273,7 +315,7 @@ Yıllar geçti. Hacılar yeniden Zemzem içiyordu. Abdülmuttalib'in de tam on o
 
 **Görüntü:** Kumda çukurlar, boş kırbalar, ayağa kalkan deve, kumda büyüyen su, uzatılan kırba. En güçlü kare: suyu düşmanına uzatan el.
 
-## 9. Oklar
+## 10. Oklar
 
 On oğul, on ok. Her okun üstünde bir isim.
 
@@ -307,7 +349,7 @@ Abdullah, Hz. İsmâil (a.s.) gibi babasına geri verilmişti. Ama bu geri veril
 
 **Görüntü:** Torbadaki oklar, sayısı artan develer, hiç değişmeyen tek ok, yere bırakılan bıçak. Saydırma yok, meydan dolarak anlatılır.
 
-## 10. Dönmeyen Kervan
+## 11. Dönmeyen Kervan
 
 Hz. Abdullah, Hz. Âmine ile evlendi. Bir süre sonra ticaret için bir kervanla Gazze'ye gitti.
 
@@ -337,7 +379,7 @@ O günlerde Yemen'de bir ordu hazırlanıyordu. Hedefinde, bir baba ile oğlunun
 
 **Görüntü:** Giden kervan, eksik dönen kervan, boş bir deve, eşiğe konmuş sandalet, yanan tek kandil. Hz. Abdullah ve Hz. Âmine'nin yüzü gösterilmez.
 
-## 11. Evin Sahibi
+## 12. Evin Sahibi
 
 Ebrehe, Yemen'de eşi görülmemiş bir kilise yaptırmıştı. Araplar artık Kâbe'ye değil, oraya gelsin istiyordu. Bir Arap gidip o kiliseyi kirletti. Ebrehe, Kâbe'yi yıkmaya yemin etti ve ordusuyla yola çıktı. Yanında bir fil vardı.
 
@@ -373,7 +415,7 @@ Ev yerinde duruyordu. O evin yanında bir çocuğun doğmasına elli küsur gece
 
 **Görüntü:** Boş kalan görkemli kilise, çöken fil, kapı halkasındaki el, boşalmış şehir, kararan gök. Kuşlardan sonra yalnız sessizlik ve ev.
 
-## 12. Cevap
+## 13. Cevap
 
 Rivayete göre Hz. Âmine'ye uyku ile uyanıklık arasında bir ses gelmişti:
 
@@ -405,10 +447,11 @@ Yıllar sonra sahâbîler Peygamberimize (s.a.v.) sordular:
 
 ## Bilerek yaptığım seçimler
 
-- **Sadeleştirme (9. bölüm):** İbn Hişâm'da on deveyle başlama yolunu Hayber'deki bir kâhin kadın söyler. İbn Sa'd'da ise bunu kızlarından biri önerir. Metinde “bir çıkış yolu aradılar” dedim.
-- **Kısaltma (8. bölüm):** Hakem, rivayette bir kâhindir. Kuyudan çıkan altın ceylanlar için çekilen kurayı da almadım, tempoyu bölüyor.
-- **Sıra (3. bölüm):** Kurban olayının evin yapılmasından önce olduğu Kur'an'da açıkça söylenmez. Metin de bunu kesin söylemiyor.
-- **Sıra (10-11. bölüm):** Kaynaklar Hz. Abdullah'ın vefatı ile fil olayının hangisinin önce olduğunu açıkça vermez. “O günlerde” dedim.
-- **Tarih (12. bölüm):** Gün pazartesi, bu sağlam. Rebîülevvel'in kaçı olduğunda ihtilaf var, en meşhuru 12. Metinde tarih vermedim.
+- **Sadeleştirme (10. bölüm):** İbn Hişâm'da on deveyle başlama yolunu Hayber'deki bir kâhin kadın söyler. İbn Sa'd'da ise bunu kızlarından biri önerir. Metinde “bir çıkış yolu aradılar” dedim.
+- **Kısaltma (9. bölüm):** Hakem, rivayette bir kâhindir. Kuyudan çıkan altın ceylanlar için çekilen kurayı da almadım, tempoyu bölüyor.
+- **Sıra (3-4. bölüm):** Kurban olayının evin yapılmasından önce olduğu Kur'an'da açıkça söylenmez. Yaş sırasına göre dizdim.
+- **Sıra (11-12. bölüm):** Kaynaklar Hz. Abdullah'ın vefatı ile fil olayının hangisinin önce olduğunu açıkça vermez. “O günlerde” dedim.
+- **Tarih (13. bölüm):** Gün pazartesi, bu sağlam. Rebîülevvel'in kaçı olduğunda ihtilaf var, en meşhuru 12. Metinde tarih vermedim.
+- **Yolculuğun sebebi (1. bölüm):** Kaynaklarda evdeki bir kırgınlıktan da söz edilir (Buhârî 3365). Hz. Sâre'ye saygıdan bunu almadım; asıl sebep zaten Allah'ın emri ve âyetteki “namazı kılsınlar” duası.
 - **Almadıklarım:** “İki kurbanlığın oğluyum” sözü, Kisrâ'nın sarayının yıkılması, Hz. Abdullah'ın yolunu kesen kadın.
 - **Görüntü:** Peygamberler, bebek ve doğum hiçbir biçimde çizilmez. Hz. Hâcer, Hz. Abdullah ve Hz. Âmine'nin yüzü görünmez.
