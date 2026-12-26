@@ -24,3 +24,6 @@ Durma ölçüsü: ilk 6 bölümün ortalama izlenme süresi ve kaydetme sayısı
 ## Kapsam (Yasin, 26.12.2026 12:24)
 «Biz insanlara bir şey öğretmeye çalışıyoruz. Sahâbe, sebeb-i nüzul ve kadim Kur'an hikâyelerini işleyeceğiz. Maddî beklenti: maliyeti karşılasın yeter.» İlk Nesil'e baktı: biraz benziyor, yolumuz farklı.
 Sonuç: üç kol (sahâbe · bir âyet neden indi · Kur'an kıssaları); «Yanındakiler» adı yalnız ilk kolu karşılar. Peygamber kıssalarında hiçbir peygamber çizilmez. Hedef ölçü: aylık gelir ≥ aylık üretim (~35-50 $).
+**Yeni ad önerisi: En Güzel Kıssa** (Yûsuf 3, ahsene'l-kasas; kasas = iz sürmek, anlatılan haber). Üç kolu da karşılar. İngilizcesi: The Best of Stories. «Yanındakiler» sahâbe kolunun oynatma listesi adı olur.
+Üç kol, eldeki malzeme: sahâbe (yol haritası 82 bölüm) · âyet neden indi (mucadele-1, abese-1, tahrim-1, nisa-95, tevbe-118, hasr-9, nur-22, bakara-158, bakara-187, nisa-11) · Kur'an kıssaları (kehf-dizisi, yusuf-dizisi, ahkaf-24 metinleri).
+Gelir ölçüsü: ay ~9 bölüm × 4 $ = 35 $ (yatayla ~52 $). Benzer Türkçe kanalların vidIQ aylık gelir tahmini 35-44 $ (Tarih ve Kur'an, Nötr). Reklam geliri eşiği: 1000 abone + 4000 saat (uzun video) ya da 90 günde 10 mn Shorts.
