@@ -368,7 +368,8 @@
  },
  {
   "ad": "m02",
-  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Dawn desert ground seen from slightly above: the long shadows of exactly two standing men stretch side by side over the smooth sand from the bottom edge, and next to them a clearly empty lit gap where a third shadow is missing; a few footprints of two people, the edge of a small pool. Only shadows, no people."
+  "istem": "Redraw this same place at the same dawn in exactly the same drawing style, but as an empty scene: remove both men and both camels completely. Only the old acacia tree, the small pool, the desert ground and the distant dark town at the foot of the black hills remain. On the sand in the foreground a clearly visible single trail of footprints is MISSING on the path from the town: the path from the distant town to the tree is smooth and untouched, nobody is coming. The sun is just rising behind the hills. No people, no animals.",
+  "duzen": "m01"
  },
  {
   "ad": "m03",
@@ -384,7 +385,7 @@
  },
  {
   "ad": "m06",
-  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Hot midday: the sunlit mudbrick wall and open wooden door of a house in an oasis town, palm leaves at the edge; across the ground and up the wall fall the long dark shadows of two men who have just arrived, one shadow with a tall pointed turban. Only shadows, no people."
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close view of a plain sunlit mudbrick wall with a closed wooden door in an oasis town at hot midday; the soft-edged dark shadows of two standing men in long robes and turbans fall side by side on the wall right next to the door, coming from the viewer's side. ONLY the two flat shadows on the wall are visible, nothing on the ground, no people, no shadow duplicates. A palm leaf shadow at the top."
  },
  {
   "ad": "m07",
@@ -428,10 +429,15 @@
  },
  {
   "ad": "m17",
-  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up from above: two young hands with faded brown sleeves hold an open sheet of tan parchment; a soft golden light glows from the sheet onto the fingers; the sheet shows only faint blurred unreadable strokes, no letters; dark blue night around. Exactly two hands, correct anatomy, no head."
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Seen from the reader's own point of view, looking down: two young hands with plain faded brown sleeves enter from the bottom left and bottom right edges and hold the lower corners of one small open sheet of tan parchment; a soft warm golden light glows out of the sheet so brightly that its surface is almost blank light; dark blue night and rocky ground blurred behind. Exactly two hands, natural thumbs on top, correct five-finger anatomy, no head, no body."
  },
  {
   "ad": "m18",
   "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Radiant sunrise over the desert: a young man in a plain faded brown robe and cream head cloth, seen strictly from behind, rides a single camel toward a distant green oasis town with palms and low houses, golden light, one line of camel tracks behind him in the sand. Exactly one rider, one camel."
+ },
+ {
+  "ad": "m11b",
+  "duzen": "m11",
+  "istem": "Edit this image. Keep everything identical, only remove the two slippers, the animal hoof at the bottom right edge and the footprints; the sand there is smooth. Only the leather reins and the coil of rope lie on the sand."
  }
 ]
