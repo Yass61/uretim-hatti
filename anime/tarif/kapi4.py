@@ -19,7 +19,7 @@ C=[
  dict(ad="zor",kare="m12.jpg",sure=5.5,bas=.3,son=.4,gerilim=.75,soz=[z("Mekke'de ikisi de|dininden dönmeye zorlandı,|dayanamadı.")],etki=[toz(.15)],kamera=kam(1.0,1.18,5.5,.35,.6)),
  dict(ad="tovbe",kare="m04.jpg",sure=5.5,bas=.2,son=.9,gerilim=.6,soz=[z("Müslümanlar,|“Allah onların tövbesini|kabul etmez” diyordu.")],etki=[toz(.4,[2,-5])],kamera=kam(1.35,1.5,5.5,.62,.6)),
  dict(ad="indi",kare="m14.jpg",sure=3,bas=.5,son=.5,gerilim=.1,soz=[z("Sonra bir âyet indi.")],etki=[al(.1),toz(.5,[2,-9])],kamera=kam(1.0,1.03,3,.5,.5)),
- dict(ad="tilavet",kare="m14.jpg",ayet_yer=830,sure=20,bas=.4,son=.9,gerilim=0,tilavet=[39,53],meal="De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)",etki=[al(.1),toz(.5,[2,-9])],kamera=kam(1.03,1.12,20,.5,.3)),
+ dict(ad="tilavet",kare="m14.jpg",ayet_yer=960,sure=20,bas=.4,son=.9,gerilim=0,tilavet=[39,53],meal="De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)",etki=[al(.1),toz(.5,[2,-9])],kamera=kam(1.03,1.09,20,.5,.5)),
  dict(ad="yazdi",video=V+"p13.mp4",sure=5,bas=.4,son=.3,gerilim=.1,soz=[z("Hz. Ömer (r.a.)|âyeti kendi eliyle|bir sayfaya yazdı,")]),
  dict(ad="gonderdi",kare="m15.jpg",sure=3,bas=.1,son=.5,gerilim=.15,soz=[z("Hişâm'a (r.a.)|gönderdi.")],etki=[toz(.25)],kamera=kam(1.12,1.0,3,.5,.6)),
  dict(ad="okudu",kare="m16.jpg",sure=4.2,bas=.4,son=.6,gerilim=.3,soz=[z("Hişâm (r.a.) okudu,|anlayamadı.")],etki=[toz(.2,[3,-3])],kamera=kam(1.0,1.14,4.2,.5,.6)),

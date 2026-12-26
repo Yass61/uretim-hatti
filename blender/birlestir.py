@@ -27,7 +27,7 @@ def ayet_yazisi(a):
     """Âyetin Arapçası ve meali tek sayfada, göğün üstünde."""
     from kurgu import ALTIN, F_KLASIK, F_KURAN, KREM, _golgeli, satirla, yazi
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im); kw = dict(direction="rtl", language="ar"); kisa = len(a["arapca"]) < 110; f, g = yazi(F_KURAN, 70 if kisa else 52), yazi(F_KLASIK, 48 if kisa else 38); y = ust = a.get("yer", 230)
-    for s in satirla(d, a["arapca"].replace("\u200f", "").strip().split(), f, 860, **kw): d.text((540, y), s, font=f, fill=ALTIN, anchor="ma", **kw); y += 130 if kisa else 98
+    for s in satirla(d, a["arapca"].replace("\u200f", "").replace("۞", "").strip().split(), f, 860, **kw): d.text((540, y), s, font=f, fill=ALTIN, anchor="ma", **kw); y += 130 if kisa else 98
     y += 80
     for s in satirla(d, (a["meal"] if a["meal"].endswith(")") else a["meal"].rstrip(".") + ".").split(), g, 840): d.text((540, y), s, font=g, fill=KREM, anchor="ma"); y += 66 if kisa else 54
     assert y < 1590, f"âyet yazısı taştı: {y}"
