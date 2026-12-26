@@ -706,7 +706,7 @@
   {
    "ad": "hak",
    "kare": "d02.jpg",
-   "sure": 9.791666666666666,
+   "sure": 11.083333333333334,
    "bas": 0.3,
    "son": 0.5,
    "gerilim": 0.35,
@@ -723,7 +723,7 @@
     {
      "kim": "omer",
      "metin": "Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli heybetli bir adam gibi, hürmetle, içten ve kararlı oku:",
+     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, hürmetle ve kararlı, sesini hiç yükseltmeden, alçak perdeden oku:",
      "bol": [
       "Yâ Resûlallah,",
       "ölsek de yaşasak da",
@@ -813,7 +813,7 @@
   {
    "ad": "nicin",
    "kare": "d02.jpg",
-   "sure": 3.1666666666666665,
+   "sure": 3.25,
    "bas": 0.15,
    "son": 0.6,
    "gerilim": 0.6,
@@ -821,7 +821,7 @@
     {
      "kim": "omer",
      "metin": "Öyleyse niçin gizleniyoruz?",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli heybetli bir adam gibi, hürmetli ama artık yerinde duramayan, kararlı ve yükselen bir sesle oku:",
+     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, hürmetle ve kararlı, sesini hiç yükseltmeden, alçak perdeden oku:",
      "bol": [
       "Öyleyse",
       "niçin gizleniyoruz?"
@@ -912,8 +912,8 @@
    "tur": "baslik"
   },
   {
-   "bas": 125.7,
-   "bit": 132.475,
+   "bas": 127.07499999999999,
+   "bit": 133.85,
    "metin": "Kaynak: İbn Hişâm, Sîre; Ebû Nuaym, Hilye; İbn Abdilber, İstîâb",
    "tur": "kaynak"
   }
@@ -1128,7 +1128,7 @@
   },
   {
    "bas": 104.69291699999998,
-   "bit": 110.56049999999998,
+   "bit": 111.83808399999998,
    "ad": "Hz. Ömer (r.a.)",
    "metin": "Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?",
    "bol": [
@@ -1138,8 +1138,8 @@
    ]
   },
   {
-   "bas": 111.24166666666666,
-   "bit": 113.88687466666666,
+   "bas": 112.53333333333332,
+   "bit": 115.17854133333331,
    "ad": "",
    "metin": "“Evet, hak üzeresiniz” buyurdu.",
    "bol": [
@@ -1148,8 +1148,8 @@
    ]
   },
   {
-   "bas": 114.44166666666666,
-   "bit": 116.86716666666666,
+   "bas": 115.73333333333332,
+   "bit": 118.24700033333332,
    "ad": "Hz. Ömer (r.a.)",
    "metin": "Öyleyse niçin gizleniyoruz?",
    "bol": [
@@ -1158,15 +1158,15 @@
    ]
   },
   {
-   "bas": 117.85833333333333,
-   "bit": 119.76312533333333,
+   "bas": 119.23333333333332,
+   "bit": 121.13812533333332,
    "ad": "",
    "metin": "İki saf hâlinde çıktılar.",
    "bol": null
   },
   {
-   "bas": 120.11312533333333,
-   "bit": 125.00400033333332,
+   "bas": 121.48812533333331,
+   "bit": 126.37900033333331,
    "ad": "",
    "metin": "Birinin başında Hz. Hamza (r.a.), birinin başında o.",
    "bol": [
@@ -1175,8 +1175,8 @@
    ]
   },
   {
-   "bas": 126.0,
-   "bit": 130.217458,
+   "bas": 127.37499999999999,
+   "bit": 131.592458,
    "ad": "",
    "metin": "Öldürmek için geldiği kapıdan, kardeş olarak çıktı.",
    "bol": [
