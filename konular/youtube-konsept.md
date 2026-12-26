@@ -1,0 +1,15 @@
+# YouTube ve profil konsepti (öneri 26.12.2026; Yasin kararı bekleniyor)
+
+**Öneri:** Kanal önce Türkçe, adı Zâviye. Görüntü dilsiz üretilir (yazısız ana kopya), 1. sezon tutarsa İngilizce ses eklenir ya da ayrı kanal açılır.
+
+Ölçülen örnekler (vidIQ, 26.12.2026):
+- Türkçe: Tarih ve Kur'an (28.10.2026'da açıldı, çizimli 1-3 dk kaynaklı kıssa) 14,6 bin abone, 4,8 mn izlenme, 113 video · kalbehuzurlu 21,8 bin, 14,5 mn, 56 video · Nötr (Şubat 2026) 6,6 bin, 4 mn · Sahife Studios (anime/ebru üslubu) 70,9 bin abone.
+- İngilizce: Guidance Pulse TV (1 yıl, 37 uzun video, ort. 22 dk) 47,5 bin, 3,2 mn · Islamic Stories 51,5 bin, 17 mn · Stories of the Prophets 1 mn abone (çocuk).
+Sınır: bunlar gözlem; nedenini göstermez. Kapanan/durgun kanallar da çok.
+
+YouTube kuralı (Temmuz 2026): kalıptan çıkma, seri üretim yapay zekâ videosu para kazanmaz; özgün metin ve kaynak şart. Yapay içerik beyanı açılır.
+
+**Profil:** ad ve logo aynı. Dizi merkeze gelir, kartlar arada kalır. Biyografi: «Sahâbe hikâyeleri, kaynağıyla. Dizi: KAPI · Hz. Ömer (r.a.)». İlk üç bölüm sabitlenir. Hepsinin kapağı aynı düzen.
+**YouTube düzeni:** kısa bölümler Shorts (3 dk'ya kadar); 6 bölüm birleşince ~10 dk yatay tam bölüm. Yatay için 4. bölümden itibaren kareler geniş çizilir, dikey ondan kesilir; hareketli klipler iki kez üretilir (+~2 $/bölüm, TAHMİN).
+**Sıra:** Hz. Ömer (r.a.) 12 bölüm → sonraki sezon sevilen sahâbî (Hz. Bilâl, Hz. Mus'ab, Selmân r.anhüm; Berâ b. Mâlik r.a. kayıtlı).
+Durma ölçüsü: ilk 6 bölümün ortalama izlenme süresi ve kaydetme sayısı, kartlarla karşılaştırılır; ancak ondan sonra İngilizce.
