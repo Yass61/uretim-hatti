@@ -36,3 +36,11 @@ Gelir ölçüsü: ay ~9 bölüm × 4 $ = 35 $ (yatayla ~52 $). Benzer Türkçe k
 **Oynatma listeleri:** Kapı · Dua · Peygamberimizin hayatı · Peygamberler · Sebeb-i nüzul.
 **Kapak:** solda dizinin eşyası (kapı), büyük bölüm adı, küçük «Kapı · 4», yüz yok, tek renk ailesi.
 **Etiket kuralı:** en çok 5 (Instagram ve TikTok sınırı). 3 sabit: #hzömer #sahabe #siyer; 2 bölüme özel (4 #hicret, 5 #hudeybiye, 6 #hzebubekir, 7 #halife, 8 #adalet, 9 #kıtlıkyılı, 10 #kader, 11 #huzeyfe, 12 #hzaişe). #zaviye ve #keşfet yok. Açıklamanın ilk cümlesinde «Hz. Ömer» ve olayın adı düz yazıyla geçer.
+
+## Ad kararı için ikinci araştırma (26.12.2026 akşam) — ÖNERİ DEĞİŞTİ: Zâviye kalsın
+- Sayfa bugün 16 takipçi; 40 videonun ortanca izlenmesi 16, 11 kartınki 131 (kart ortanca izleme 4,9 sn, video 20,8 sn). Ad değiştirmenin kaybı yok; ama asıl sorun ad değil erişim.
+- «En Güzel Kıssa» GERİ ÇEKİLDİ: YouTube'da Kuran Kıssaları, Kıssadan Sahneler, Çizgide Kıssa, Kısa Kıssa, Hikmetli Kıssalar Vakti var; ayrıca bizim Yûsuf dizimizin adı.
+- Rahle: My Rahle (Instagram 158 bin) var. Eşik: EŞİK kadın platformuyla karışır. Revak: Rize vakfı. Sahife: Sahife Studios. Yedek ad: Kervan (adres bakılmadı).
+- Zâviye'nin ikinci anlamı «açı, bakış». Slogan: «Bildiğin kıssaya başka bir zâviyeden.» Görünen ad: «Zâviye · Sahâbe ve Peygamber Hikâyeleri». Adres adayları @zaviyetr, @zaviyehikayeler (YouTube sayfası açılmadı, boş olabilir; kesin değil).
+- Tek hesap: ikinci Instagram açılmaz; Kapı 1-3 sabitlenir; kartlar o haftanın dizisine bağlanır; eski videolar durur.
+- Facebook sayfası: içerikten para davetle, Türkiye listede; Yıldız 500 takipçi/30 gün. Instagram'daki bölüm aynı gün gider. Ad kararından sonra açılır.
