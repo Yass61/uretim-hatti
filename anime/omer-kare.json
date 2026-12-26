@@ -279,5 +279,30 @@
  {
   "ad": "c15",
   "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no writing, no watermark, no blood, no visible faces. Seen from inside a dark mudbrick house looking out through the wide open door into a glorious golden sunrise over the desert town: the tall broad man in the dark blue-grey cloak and white turban and a powerful man in a deep rust-red cloak and grey head cloth walk out side by side, seen from directly behind, more men in sand and olive robes following, long warm light rays. Nobody except him wears dark blue or a white turban."
+ },
+ {
+  "ad": "e05",
+  "duzen": "b05",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the three figures: they must be pure flat dark brown-black shadows cast on the wall, without any inner detail, colour, face or outline drawing. Right group: the slim man's shadow wears a wrapped head cloth and a long robe, the woman's shadow is completely covered by a long veil from head to foot, both as solid silhouettes."
+ },
+ {
+  "ad": "e08",
+  "duzen": "b08",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the woman on the right: she is fully covered by a large brown veil that hides her hair, neck, chin and chest completely; the picture is cropped so that no hair, neck, chin or mouth is visible, only brown veil cloth, sleeves and hands holding the parchment. On the left man show no neck or beard, only the cloak."
+ },
+ {
+  "ad": "f04",
+  "duzen": "c04",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change the man in the dark blue cloak and white turban: he now wears a plain light sand-coloured robe and a beige head cloth like the others. Nobody wears dark blue. All men are seen strictly from behind, no face or beard visible."
+ },
+ {
+  "ad": "f05",
+  "duzen": "c05",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change: the seated man in the dark blue cloak and white turban now wears a plain light sand-coloured robe and a grey head cloth; nobody wears dark blue. All men are seen strictly from behind, turn the ones at the edges so that no face or beard is visible."
+ },
+ {
+  "ad": "f14",
+  "duzen": "c14",
+  "istem": "Edit this image. Keep the drawing style, light, framing and everything else identical. Only change: remove every visible face; all men are seen strictly from behind, only backs of head cloths and turbans, the man whose face is visible in the middle is hidden behind the others."
  }
 ]

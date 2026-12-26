@@ -56,7 +56,7 @@
   },
   {
    "ad": "baslik",
-   "kare": "b05.jpg",
+   "kare": "e05.jpg",
    "sure": 2.7,
    "gerilim": 0.9,
    "baslik": "KAPI\n2. Bölüm · Sayfa",
@@ -159,7 +159,7 @@
   },
   {
    "ad": "ses",
-   "kare": "b05.jpg",
+   "kare": "e05.jpg",
    "sure": 3,
    "bas": 0.3,
    "son": 0.35,
@@ -193,7 +193,7 @@
   },
   {
    "ad": "duymadin",
-   "kare": "b05.jpg",
+   "kare": "e05.jpg",
    "sure": 2.4,
    "bas": 0.2,
    "son": 0.4,
@@ -227,7 +227,7 @@
   },
   {
    "ad": "duydum",
-   "kare": "b05.jpg",
+   "kare": "e05.jpg",
    "sure": 4,
    "bas": 0.15,
    "son": 0.3,
@@ -355,7 +355,7 @@
   },
   {
    "ad": "ver",
-   "kare": "b08.jpg",
+   "kare": "e08.jpg",
    "sure": 4,
    "bas": 0.4,
    "son": 0.5,
