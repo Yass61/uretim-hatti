@@ -7,48 +7,31 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 
 ---
 
-## 4. Bölüm: Gelmeyen
+## 4. Bölüm: Gelmeyen (2. yazım, 26.12.2026; Yasin onayı bekleniyor)
 
-[anlatıcı] Sabah üç kişi buluşacaktı. İki kişi geldi.
-[anlatıcı] Mekke'den Medine'ye göç edeceklerdi. Sözleşmişlerdi:
+[anlatıcı] Sabah üç arkadaş buluşacaktı. İki kişi geldi.
+[anlatıcı] Gelmeyen, Hişâm'dı (r.a.).
+[anlatıcı] Mekke'den Medine'ye göç edeceklerdi. Hz. Ömer (r.a.) de aralarındaydı. Önceden sözleşmişlerdi:
 [ömer] Sabah orada olmayan yakalanmıştır. Diğerleri yola çıksın.
-[anlatıcı] Hişâm (r.a.) gelmedi. Mekke'de alıkonmuştu.
-[anlatıcı] Hz. Ömer (r.a.), Ayyâş'la (r.a.) Medine'ye vardı. Ama Ebû Cehil peşlerinden geldi. Ayyâş'ın (r.a.) ana bir kardeşiydi.
-[ebû cehil] Annen yemin etti. Seni görmeden saçını taramayacak, gölgeye girmeyecek.
-[ömer] Seni dininden döndürecekler. Malımın yarısı senin olsun, gitme.
-[anlatıcı] Ayyâş (r.a.) annesine kıyamadı. Hz. Ömer (r.a.) ona devesini verdi.
-[ömer] Şüphelenirsen buna bin, kurtul.
-[anlatıcı] Yolda onu bağladılar.
-[anlatıcı] Mekke'de ikisi de dininden dönmeye zorlandı, dayanamadı. Müslümanlar, “Allah onların tövbesini kabul etmez” diyordu.
+[anlatıcı] Hz. Ömer (r.a.) yola çıktı. Hişâm (r.a.) Mekke'de kaldı.
+[anlatıcı] Onu alıkoymuşlardı. Dininden dönmesi için zorladılar. Sonunda dayanamadı.
+[anlatıcı] Medine'de, onun gibiler için şöyle deniyordu: “Allah onların tövbesini kabul etmez.” Hz. Ömer (r.a.) de böyle diyordu.
+[anlatıcı] Hişâm (r.a.) da kendisi için aynısını düşünüyordu.
 [anlatıcı] Sonra bir âyet indi.
 [TİLAVET: Zümer, 53]
 *Meal: De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)*
-[anlatıcı] Hz. Ömer (r.a.) âyeti kendi eliyle bir sayfaya yazdı, Hişâm'a (r.a.) gönderdi.
-[anlatıcı] Hişâm (r.a.) okudu, anlayamadı.
+[anlatıcı] Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı. Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.
+[anlatıcı] Hişâm (r.a.) okudu. Bir daha okudu. Anlayamadı.
 [hişâm] Allah'ım, bunu bana anlat.
-[anlatıcı] Sonra anladı: Âyet onlar için inmişti.
-[anlatıcı] Bir sayfa Hz. Ömer'in (r.a.) yolunu değiştirmişti. Onun yazdığı sayfa da Hişâm'ı (r.a.) yola çıkardı.
+[anlatıcı] Sonra anladı. Âyet, onun gibiler için inmişti.
+[anlatıcı] Kapandı sandığı kapı açıktı.
 [anlatıcı] Devesine bindi. O sabah gelemeyen yolcu, Medine'ye vardı.
 
-**Sahneler**
-1. Şafak, çölde bir ağaç ve su birikintisi; iki deve, iki yolcunun sırtı.
-2. Üçüncü yer boş: kumda iki kişinin izi, ufuk çizgisi.
-3. Medine: kerpiç bir evin kapısına düşen iki gölge.
-4. Tarak ve örtü, güneş altında boş bir eşik (annenin yemini).
-5. Devenin yuları bir elden ötekine geçer (yakın plan).
-6. İki deve uzaklaşır; Hz. Ömer (r.a.) arkadan, lacivert pelerin, kıpırdamaz.
-7. Yere düşmüş yular, kum üstünde ip (bağlanma gösterilmez).
-8. Kandil ışığı, yazan el, sayfa (Arapça yazı okunur çizilmez).
-9. Tilavet: sayfa rahle üstünde, ışık.
-10. Mekke dışında bir vadi; sayfayı tutan iki el.
-11. Deve kalkar; ayak izleri Medine'ye uzanır.
-
-**Kaynak:** İbn Hişâm, es-Sîre, s. 474-476. Anahtar cümleler: «أينا لم يصبح عندها فقد حبس فليمض صاحباه» · «فلك نصف مالي ولا تذهب معهما» · «فكتبتها بيدي في صحيفة» · «اللهم فهّمنيها». Sened: İbn İshak > Nâfi' > İbn Ömer > Hz. Ömer (r.a.); İbn İshak «haddesenî» der. İbn Hacer aynı başlangıcı el-İsâbe'de (8971) İbnü's-Seken'den «sahih senedle» verir. 1-3. bölümden daha sağlam zemindedir.
-
-**Emin olmadığım**
-- Hişâm'ın (r.a.) Medine'ye gelişi başka türlü de anlatılır: İbn Hişâm s. 476, Velîd b. Velîd'in (r.a.) iki mahpusu Mekke'den kaçırdığını nakleder; İbn Sa'd s. 1281 (4/145) Hendek'ten sonra geldiğini yazar. Metne tarih konmadı.
-- «Dayanamadı», kaynaktaki «فتن فافتتن» karşılığıdır. Hassas bulunursa cümle «zorlandı» sözünde bitirilebilir; ama o zaman tövbe sözü havada kalır.
-- «Ana bir kardeş»: İbn Hişâm s. 475. Yanında öteki kardeş Hâris de vardı, sadelik için söylenmedi.
+**Tek cümlede bölüm:** Tövbesi kabul edilmez sanılan arkadaşa, Hz. Ömer'in (r.a.) eliyle yazılmış bir âyet ulaşır.
+**Çıkanlar:** Ayyâş (r.a.), Ebû Cehil, anne yemini, deve. Üçüncü yolcunun adı söylenmez.
+**Kaynak:** İbn Hişâm 1/474-476. «فكنا نقول: ما الله بقابل ممن افتتن … توبة» (Hz. Ömer (r.a.) «derdik» der) · «وكانوا يقولون ذلك لأنفسهم» · «فكتبتها بيدي في صحيفة» · «أصعد بها فيه وأصوب ولا أفهمها» · «اللهم فهمنيها». «Kapandı sandığı kapı açıktı» bizim cümlemizdir, rivayet değil.
+**Görüntü:** eldeki kare ve klipler yeter; yeniden ses ve kurgu.
+**Emin olmadığım:** Hişâm'ın (r.a.) gelişi başka türlü de anlatılır (İbn Hişâm 1/476, Velîd b. Velîd (r.a.) ikisini kaçırır; İbn Sa'd Hendek'ten sonra der). Metne tarih konmadı. Üçüncü arkadaş sorulursa açıklamaya yazılır.
 
 ---
 
