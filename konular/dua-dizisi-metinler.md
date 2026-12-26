@@ -368,21 +368,53 @@ O günlerde Yemen'de bir ordu hazırlanıyordu. Hedefinde, bir baba ile oğlunun
 
 **Görüntü:** Giden kervan, eksik dönen kervan, boş bir deve, eşiğe konmuş sandalet, yanan tek kandil. Hz. Abdullah ve Hz. Âmine'nin yüzü gösterilmez.
 
-## 12. Evin Sahibi
+## 12. Ebrehe
 
-Ebrehe, Yemen'de eşi görülmemiş bir kilise yaptırmıştı. Araplar artık Kâbe'ye değil, oraya gelsin istiyordu. Bir Arap gidip o kiliseyi kirletti. Ebrehe, Kâbe'yi yıkmaya yemin etti ve ordusuyla yola çıktı. Yanında bir fil vardı.
+Yemen'in hâkimi Ebrehe, eşi görülmemiş bir kilise yaptırdı. Habeş kralına şöyle yazdı:
 
-Mekke'ye yaklaşınca askerleri Abdülmuttalib'in iki yüz devesini aldı. Ebrehe haber gönderdi:
+“Arapların haccını buraya çevirmeden durmayacağım.”
+
+Bir Arap buna öfkelendi, gidip kiliseyi kirletti. Ebrehe duyunca yemin etti: Kâbe'yi yıkacaktı.
+
+Ordusunu topladı. Yanında dev bir fil vardı. Adı Mahmûd'du.
+
+Yemen'in ileri gelenlerinden Zû Nefer, Kâbe'yi korumak için önüne çıktı. Yenildi, esir düştü.
+
+Sonra Nüfeyl adında bir kabile reisi çıktı. O da yenildi. Öldürüleceği sırada, “Beni öldürme, sana yol göstereyim,” dedi.
+
+Tâifliler ise hiç savaşmadı:
+
+“Senin aradığın ev bizimki değil, Mekke'deki.”
+
+Yanına bir kılavuz verdiler.
+
+Ordu Mekke'nin yakınında durdu. Askerler çevredeki sürüleri topladı. Aralarında Abdülmuttalib'in iki yüz devesi de vardı.
+
+Mekkeliler savaşmayı düşündü, güçlerinin yetmeyeceğini gördü.
+
+Ebrehe'nin elçisi geldi:
 
 “Sizinle savaşmaya gelmedim. Şu evi yıkmaya geldim.”
 
-Abdülmuttalib karargâha gitti. Ebrehe onu görünce tahtından indi, yanına oturdu.
+Abdülmuttalib cevap verdi:
+
+“Buna karşı koyacak gücümüz yok. Burası Allah'ın evi, dostu İbrâhim'in evi. Onu koruyacaksa O korur.”
+
+Sonra elçiyle birlikte Ebrehe'nin karargâhına gitti.
+
+**Kaynak:** İbn Hişâm 1/43-49
+
+**Görüntü:** Görkemli ama boş kilise, mektup, ufukta uzanan ordu, tozun içinde filin gölgesi, yere düşen iki sancak, sürülen develer.
+
+## 13. Evin Sahibi
+
+Ebrehe, Abdülmuttalib'i görünce tahtından indi, onunla birlikte yere oturdu.
 
 “İsteğin nedir?”
 
-“Develerimi istiyorum.”
+“Develerimi geri istiyorum.”
 
-“Seni görünce hayran kalmıştım. Konuşunca gözümden düştün. Dininizin evini yıkmaya geldim, sen develeri soruyorsun.”
+“Seni görünce hayran kalmıştım. Konuşunca gözümden düştün. Senin ve atalarının dini olan evi yıkmaya geldim, sen develeri soruyorsun.”
 
 “Ben develerin sahibiyim. Evin de bir sahibi var, onu O korur.”
 
@@ -390,21 +422,33 @@ Abdülmuttalib karargâha gitti. Ebrehe onu görünce tahtından indi, yanına o
 
 “Orası seninle O'nun arasında.”
 
-Abdülmuttalib halkı dağlara çıkardı. Sonra Kâbe'nin kapı halkasına tutundu: “Allah'ım, kul kendi evini korur. Sen de kendi evini koru.”
+Ebrehe develeri geri verdi.
 
-Sabah ordu yürüdü. Fil çöktü. Vurdular, kalkmadı. Yemen'e çevirdiler, koştu. Mekke'ye çevirdiler, yine çöktü.
+Abdülmuttalib halkı dağlara çıkardı. Kâbe'nin kapı halkasına tutundu:
 
-Derken gökte kuşlar göründü.
+“Allah'ım, kul kendi evini korur. Sen de kendi evini koru.”
+
+Sonra halkayı bıraktı, o da dağa çıktı.
+
+Sabah fili Mekke'ye çevirdiler. Yol gösteren esir Nüfeyl yaklaştı, filin kulağını tuttu:
+
+“Çök Mahmûd. Ya da geldiğin yere sağ salim dön. Sen Allah'ın haram beldesindesin.”
+
+Kulağını bıraktı, dağa doğru koştu.
+
+Fil çöktü. Vurdular, kalkmadı. Yemen'e çevirdiler, koştu. Mekke'ye çevirdiler, yine çöktü.
+
+Derken deniz tarafından kuşlar göründü.
 
 *(Fîl sûresi, tilavet ve meal)*
 
 Ev yerinde duruyordu. O evin yanında bir çocuğun doğmasına elli küsur gece kalmıştı.
 
-**Kaynak:** Fîl 1-5; İbn Hişâm 1/43-54; İbn Sa'd 1/80
+**Kaynak:** Fîl 1-5; İbn Hişâm 1/49-54; İbn Sa'd 1/80
 
-**Görüntü:** Boş kalan görkemli kilise, çöken fil, kapı halkasındaki el, boşalmış şehir, kararan gök. Kuşlardan sonra yalnız sessizlik ve ev.
+**Görüntü:** Boş taht, kapı halkasındaki el, boşalmış şehir, çöken fil, kararan gök. Kuşlardan sonra yalnız sessizlik ve ev.
 
-## 13. Cevap
+## 14. Cevap
 
 Rivayete göre Hz. Âmine'ye uyku ile uyanıklık arasında bir ses gelmişti:
 

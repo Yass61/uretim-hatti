@@ -1,13 +1,13 @@
-# Dua: 13 bölümün metni
+# Dua: 14 bölümün metni
 Belge: https://claude.ai/artifact/WzscnztbUKiXGAZPPn3HVM
 
 Hz. İbrâhim'in (a.s.) yolculuğundan Peygamberimizin (s.a.v.) doğumuna. 26 Aralık 2026, okuman için taslak. Üretim başlamadı, masraf yok.
 
 **Dizinin ipi:** Hz. İbrâhim (a.s.) evi yaparken bir elçi ister. Son bölümde Peygamberimiz (s.a.v.) “Ben babam İbrâhim'in duasıyım” der. Aradaki her bölüm, bu dua cevabını beklerken evin, suyun ve ailenin başına gelenlerdir.
 
-**Uzunluk:** Bölüm başına yaklaşık 125-160 kelime, yani 2-2,5 dakika. On üçü birlikte yaklaşık 27-32 dakikalık bir film eder.
+**Uzunluk:** Bölüm başına yaklaşık 125-160 kelime, yani 2-2,5 dakika. On dördü birlikte yaklaşık 29-35 dakikalık bir film eder.
 
-**Kaynak gücü:** 1-4 ile 12'nin ana olayı Kur'an ve Buhârî'ye dayanır. 5-11 siyer rivayetidir, ekranda “rivayete göre” yazar.
+**Kaynak gücü:** 1-4 ile 13'ün ana olayı Kur'an ve Buhârî'ye dayanır. 5-12 siyer rivayetidir, ekranda “rivayete göre” yazar.
 
 ## 1. Yolcu
 
@@ -379,21 +379,53 @@ O günlerde Yemen'de bir ordu hazırlanıyordu. Hedefinde, bir baba ile oğlunun
 
 **Görüntü:** Giden kervan, eksik dönen kervan, boş bir deve, eşiğe konmuş sandalet, yanan tek kandil. Hz. Abdullah ve Hz. Âmine'nin yüzü gösterilmez.
 
-## 12. Evin Sahibi
+## 12. Ebrehe
 
-Ebrehe, Yemen'de eşi görülmemiş bir kilise yaptırmıştı. Araplar artık Kâbe'ye değil, oraya gelsin istiyordu. Bir Arap gidip o kiliseyi kirletti. Ebrehe, Kâbe'yi yıkmaya yemin etti ve ordusuyla yola çıktı. Yanında bir fil vardı.
+Yemen'in hâkimi Ebrehe, eşi görülmemiş bir kilise yaptırdı. Habeş kralına şöyle yazdı:
 
-Mekke'ye yaklaşınca askerleri Abdülmuttalib'in iki yüz devesini aldı. Ebrehe haber gönderdi:
+“Arapların haccını buraya çevirmeden durmayacağım.”
+
+Bir Arap buna öfkelendi, gidip kiliseyi kirletti. Ebrehe duyunca yemin etti: Kâbe'yi yıkacaktı.
+
+Ordusunu topladı. Yanında dev bir fil vardı. Adı Mahmûd'du.
+
+Yemen'in ileri gelenlerinden Zû Nefer, Kâbe'yi korumak için önüne çıktı. Yenildi, esir düştü.
+
+Sonra Nüfeyl adında bir kabile reisi çıktı. O da yenildi. Öldürüleceği sırada, “Beni öldürme, sana yol göstereyim,” dedi.
+
+Tâifliler ise hiç savaşmadı:
+
+“Senin aradığın ev bizimki değil, Mekke'deki.”
+
+Yanına bir kılavuz verdiler.
+
+Ordu Mekke'nin yakınında durdu. Askerler çevredeki sürüleri topladı. Aralarında Abdülmuttalib'in iki yüz devesi de vardı.
+
+Mekkeliler savaşmayı düşündü, güçlerinin yetmeyeceğini gördü.
+
+Ebrehe'nin elçisi geldi:
 
 “Sizinle savaşmaya gelmedim. Şu evi yıkmaya geldim.”
 
-Abdülmuttalib karargâha gitti. Ebrehe onu görünce tahtından indi, yanına oturdu.
+Abdülmuttalib cevap verdi:
+
+“Buna karşı koyacak gücümüz yok. Burası Allah'ın evi, dostu İbrâhim'in evi. Onu koruyacaksa O korur.”
+
+Sonra elçiyle birlikte Ebrehe'nin karargâhına gitti.
+
+**Kaynak:** İbn Hişâm 1/43-49
+
+**Görüntü:** Görkemli ama boş kilise, mektup, ufukta uzanan ordu, tozun içinde filin gölgesi, yere düşen iki sancak, sürülen develer.
+
+## 13. Evin Sahibi
+
+Ebrehe, Abdülmuttalib'i görünce tahtından indi, onunla birlikte yere oturdu.
 
 “İsteğin nedir?”
 
-“Develerimi istiyorum.”
+“Develerimi geri istiyorum.”
 
-“Seni görünce hayran kalmıştım. Konuşunca gözümden düştün. Dininizin evini yıkmaya geldim, sen develeri soruyorsun.”
+“Seni görünce hayran kalmıştım. Konuşunca gözümden düştün. Senin ve atalarının dini olan evi yıkmaya geldim, sen develeri soruyorsun.”
 
 “Ben develerin sahibiyim. Evin de bir sahibi var, onu O korur.”
 
@@ -401,21 +433,33 @@ Abdülmuttalib karargâha gitti. Ebrehe onu görünce tahtından indi, yanına o
 
 “Orası seninle O'nun arasında.”
 
-Abdülmuttalib halkı dağlara çıkardı. Sonra Kâbe'nin kapı halkasına tutundu: “Allah'ım, kul kendi evini korur. Sen de kendi evini koru.”
+Ebrehe develeri geri verdi.
 
-Sabah ordu yürüdü. Fil çöktü. Vurdular, kalkmadı. Yemen'e çevirdiler, koştu. Mekke'ye çevirdiler, yine çöktü.
+Abdülmuttalib halkı dağlara çıkardı. Kâbe'nin kapı halkasına tutundu:
 
-Derken gökte kuşlar göründü.
+“Allah'ım, kul kendi evini korur. Sen de kendi evini koru.”
+
+Sonra halkayı bıraktı, o da dağa çıktı.
+
+Sabah fili Mekke'ye çevirdiler. Yol gösteren esir Nüfeyl yaklaştı, filin kulağını tuttu:
+
+“Çök Mahmûd. Ya da geldiğin yere sağ salim dön. Sen Allah'ın haram beldesindesin.”
+
+Kulağını bıraktı, dağa doğru koştu.
+
+Fil çöktü. Vurdular, kalkmadı. Yemen'e çevirdiler, koştu. Mekke'ye çevirdiler, yine çöktü.
+
+Derken deniz tarafından kuşlar göründü.
 
 *(Fîl sûresi, tilavet ve meal)*
 
 Ev yerinde duruyordu. O evin yanında bir çocuğun doğmasına elli küsur gece kalmıştı.
 
-**Kaynak:** Fîl 1-5; İbn Hişâm 1/43-54; İbn Sa'd 1/80
+**Kaynak:** Fîl 1-5; İbn Hişâm 1/49-54; İbn Sa'd 1/80
 
-**Görüntü:** Boş kalan görkemli kilise, çöken fil, kapı halkasındaki el, boşalmış şehir, kararan gök. Kuşlardan sonra yalnız sessizlik ve ev.
+**Görüntü:** Boş taht, kapı halkasındaki el, boşalmış şehir, çöken fil, kararan gök. Kuşlardan sonra yalnız sessizlik ve ev.
 
-## 13. Cevap
+## 14. Cevap
 
 Rivayete göre Hz. Âmine'ye uyku ile uyanıklık arasında bir ses gelmişti:
 
@@ -450,8 +494,8 @@ Yıllar sonra sahâbîler Peygamberimize (s.a.v.) sordular:
 - **Sadeleştirme (10. bölüm):** İbn Hişâm'da on deveyle başlama yolunu Hayber'deki bir kâhin kadın söyler. İbn Sa'd'da ise bunu kızlarından biri önerir. Metinde “bir çıkış yolu aradılar” dedim.
 - **Kısaltma (9. bölüm):** Hakem, rivayette bir kâhindir. Kuyudan çıkan altın ceylanlar için çekilen kurayı da almadım, tempoyu bölüyor.
 - **Sıra (3-4. bölüm):** Kurban olayının evin yapılmasından önce olduğu Kur'an'da açıkça söylenmez. Yaş sırasına göre dizdim.
-- **Sıra (11-12. bölüm):** Kaynaklar Hz. Abdullah'ın vefatı ile fil olayının hangisinin önce olduğunu açıkça vermez. “O günlerde” dedim.
-- **Tarih (13. bölüm):** Gün pazartesi, bu sağlam. Rebîülevvel'in kaçı olduğunda ihtilaf var, en meşhuru 12. Metinde tarih vermedim.
+- **Sıra (11-13. bölüm):** Kaynaklar Hz. Abdullah'ın vefatı ile fil olayının hangisinin önce olduğunu açıkça vermez. “O günlerde” dedim.
+- **Tarih (14. bölüm):** Gün pazartesi, bu sağlam. Rebîülevvel'in kaçı olduğunda ihtilaf var, en meşhuru 12. Metinde tarih vermedim.
 - **Yolculuğun sebebi (1. bölüm):** Kaynaklarda evdeki bir kırgınlıktan da söz edilir (Buhârî 3365). Hz. Sâre'ye saygıdan bunu almadım; asıl sebep zaten Allah'ın emri ve âyetteki “namazı kılsınlar” duası.
 - **Almadıklarım:** “İki kurbanlığın oğluyum” sözü, Kisrâ'nın sarayının yıkılması, Hz. Abdullah'ın yolunu kesen kadın.
 - **Görüntü:** Peygamberler, bebek ve doğum hiçbir biçimde çizilmez. Hz. Hâcer, Hz. Abdullah ve Hz. Âmine'nin yüzü görünmez.
