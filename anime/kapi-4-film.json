@@ -18,12 +18,12 @@
    "ses": "Algenib",
    "ad": "Ebû Cehil",
    "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, kurnaz, tatlı dille kandıran orta yaşlı bir adam gibi, yavaş ve acındırarak oku:"
+   "stil": "Aşağıdaki cümleyi Türkçe, kalın sesli, kurnaz, tatlı dille kandıran orta yaşlı bir erkek gibi, sesini inceltmeden, alçak perdeden, yavaş oku:"
   },
   "hisam": {
    "ses": "Umbriel",
    "ad": "Hişâm (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, yalnız ve dertli genç bir adamın içten gelen fısıltıya yakın duasıyla, ağır oku:"
+   "stil": "Aşağıdaki cümleyi Türkçe, kalınca, pes sesli genç bir erkek gibi, dertli ve içten dua eder gibi, fısıldamadan, alçak perdeden, ağır oku:"
   }
  },
  "cekimler": [
@@ -318,9 +318,9 @@
     ],
     [
      6,
-     1.18,
-     0.68,
-     0.6
+     1.1,
+     0.5,
+     0.5
     ]
    ],
    "efekt": [
@@ -593,15 +593,15 @@
    "kamera": [
     [
      0,
-     1.0,
-     0.35,
-     0.6
+     1.05,
+     0.45,
+     0.55
     ],
     [
      5.5,
-     1.18,
-     0.35,
-     0.6
+     1.2,
+     0.45,
+     0.55
     ]
    ]
   },

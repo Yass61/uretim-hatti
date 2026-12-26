@@ -80,7 +80,7 @@ class Cekim:
                 k_ = np.zeros((H // 2, W // 2), np.float32); hx, hy = e.get("hiz", [14, -10])
                 for x, y, b, f in e["p"]: cv2.circle(k_, (int(((x + t * hx * b + 14 * math.sin(t * .8 + f)) % W) / 2), int(((y + t * hy * b) % H) / 2)), 1 if b < 1.1 else 2, .5 + .5 * math.sin(t * 1.7 + f), -1, cv2.LINE_AA)
                 im += cv2.resize(cv2.GaussianBlur(k_, (0, 0), 1.1), (W, H))[..., None] * renk(e.get("renk", "#ffd9a0")) * e.get("guc", .5)
-        im = np.clip(im, 0, 1.6); z, cx, cy = (egri(s.c["kamera"], t) if s.c.get("kamera") else np.array([1.02, .5, .5])); sx = sy = 0
+        im = np.clip(im, 0, 1.6); z, cx, cy = (egri(s.c["kamera"], t) if s.c.get("kamera") else np.array([1.02, .5, .5])); sx = sy = 0; z = max(z, 1.0); cx, cy = np.clip(cx, .5 / z, 1 - .5 / z), np.clip(cy, .5 / z, 1 - .5 / z)   # çerçeve resmin dışına taşmaz: kenar yansıması fazladan gölge/kişi üretiyordu
         for e in s.e:
             if e["tur"] == "sars" and t >= e["t"]: g = e["guc"] * W * math.exp(-(t - e["t"]) * 9); sx, sy = g * math.sin(t * 70), g * math.cos(t * 83)
         b = cv2.resize(cv2.GaussianBlur(cv2.resize(np.clip(im - .62, 0, 1), (W // 4, H // 4)), (0, 0), 12), (W, H)); im = im + .32 * b
