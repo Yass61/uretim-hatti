@@ -156,7 +156,7 @@ B[13]=("Kırılacak Kapı",[
  k("sir","y08",[z("Huzeyfe (r.a.),|kimsenin bilmediği|bir sır taşıyordu.")],1.05,1.3,.35,.55,ger=.5,son=.7),
  bas(13,"y02","Kırılacak Kapı"),
  k("munafik","y04",[z("Allah Resûlü (s.a.v.),|münafıkların adlarını|yalnız ona söylemişti.",ara=.45),z("Münafık, inanmadığı hâlde|Müslüman görünen kişiydi.")],1.0,1.14,ger=.45,e=[al(.12)]),
- k("cenaze","g1b",[z("Hz. Ömer (r.a.)|şüphelendiği birinin cenazesinde|önce Huzeyfe'ye (r.a.) bakardı.",ara=.4),z("O namazı kılmıyorsa,|kendisi de kılmazdı.")],1.0,1.16,ger=.4),
+ k("cenaze","g1c",[z("Hz. Ömer (r.a.)|şüphelendiği birinin cenazesinde|önce Huzeyfe'ye (r.a.) bakardı.",ara=.4),z("O namazı kılmıyorsa,|kendisi de kılmazdı.")],1.0,1.16,ger=.4),
  k("benmi","y04",[z("Bir gün ona sordu:|“Allah için söyle,|ben de onlardan mıyım?”",stil=SOZ)],1.16,1.32,.4,.5,ger=.65,son=.8,e=[al(.12)]),
  k("hayir","y04",[z("Huzeyfe (r.a.),|“Hayır” dedi.",ara=.5),z("“Ama senden sonra|bunu kimseye söylemem.”")],1.3,1.4,.65,.5,ger=.2,son=.7,e=[al(.12)]),
  k("fitne","y01b",[z("Huzeyfe (r.a.),|ileride çıkacak fitneleri de|biliyordu.",ara=.45),z("Hz. Ömer (r.a.) bir gün|onlardan birini sordu:")],1.0,1.14,ger=.5,e=[al(.12)]),
