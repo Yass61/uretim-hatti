@@ -1,20 +1,25 @@
-# Furkan · Bedir dizisi (taslak iskelet, 27.12.2026)
-Yasin'in isteği: Peygamberimiz (s.a.v.) dönemi savaşları; önce Bedir, inen âyetlerle. Ad: Enfâl 41'de Bedir'e "furkan günü" denir.
-Kalıp: tek olay → tek soru → âyetin tilaveti. Tek anlatıcı, Kapı'nın ses düzeni. Hz. Peygamber (s.a.v.) ve melekler çizilmez; kan ve yara yok (toz, gölge, ses); düşmanla alay yok.
+# Furkan · Bedir dizisi (2. taslak, 27.12.2026; kaynaklar asıl Arapça metinden okundu)
+Yasin'in isteği: savaşlar, önce Bedir, inen âyetler + hadis + tefsir. Ad: Enfâl 41 "furkan günü". Tek anlatıcı; Hz. Peygamber (s.a.v.) ve melekler çizilmez; kan yok; düşmanla alay yok; tek olay tek soru, sonunda âyet.
+Ana iplik: 1. bölümde Mekke'de inen "O topluluk bozulacak" (Kamer 45) sorusu, 8. bölümde Bedir sabahı cevap bulur.
 
-| No | Ad | Olay | Âyet | Kaynak (kütüphanede görüldü) |
-|---|---|---|---|---|
-| 1 | Kervan | Kervanı bekliyorlardı, karşılarına ordu çıktı | Enfâl 7 | Taberî 13/398; İbn Hişâm 3/250 |
-| 2 | Verilen Söz | Huzeyfe (r.a.) ve babası Bedir'e katılamadı: Mekkelilere söz vermişlerdi, söz tutuldu | (âyetsiz) | Müslim 1787 |
-| 3 | Deniz | Mikdâd (r.a.) ve Sa'd b. Muâz (r.a.): "Denize dalsan seninle dalarız" | Enfâl 5-6 | Buhârî 3952; İbn Hişâm 3/258 |
-| 4 | Yağmur | Savaştan önceki gece: uyku ve yağmur | Enfâl 11 | Taberî 13/423 |
-| 5 | Düşen Rida | O gecenin/sabahın duası, Hz. Ebû Bekir (r.a.) | Enfâl 9 | Müslim 1763 |
-| 6 | Üçe Üç | Mübâreze | Hac 19 | Buhârî 3965 |
-| 7 | İki Genç | Ebû Cehil'i soran iki delikanlı | Kamer 45 (BAK: Buhârî) | Buhârî 3141 |
-| 8 | Bir Avuç Toprak | | Enfâl 17 | Taberî 13/443 |
-| 9 | Ganimet | Zaferden sonra çıkan anlaşmazlık | Enfâl 1 | İbn Hişâm 3/283 (Ubâde) |
-| 10 | Esirler | Fidye istişaresi; parası olmayan okuma yazma öğretti | Enfâl 67-70 | Müslim 1763; İbn Sa'd 2/16; Buhârî 4017-4018 (Abbas) |
-| 11 | Zehirli Kılıç | Umeyr b. Vehb öldürmeye geldi, Müslüman oldu | Âl-i İmrân 123 (kapanış; bu olay için inmedi) | İbn Hişâm 3/302 |
+| No | Ad | Olay | Âyet | Kaynak | Not |
+|---|---|---|---|---|---|
+| 1 | Hangi Topluluk? | Mekke'de zayıfken âyet iner; Hz. Ömer (r.a.): "Hangi topluluk?" | Kamer 45 | Taberî 22/602; İbn Kesîr 7/481 | İkrime'den, zincir kopuk: "rivayete göre" |
+| 2 | Kervan | Silahsız kervanı istediler, ordu çıktı | Enfâl 7 | Taberî 13/398; Buhârî 3951 | |
+| 3 | Kura | Baba Hayseme ile oğlu Sa'd: "Cennet olmasaydı sana bırakırdım"; kura oğula çıktı, şehit oldu | - | İbn Sa'd 3/367 | siyer rivayeti |
+| 4 | Verilen Söz | Huzeyfe (r.a.) ve babası; düşmana verilen söz tutulur | - | Müslim 1787 | |
+| 5 | En İyi Deve | Ümeyye öldürüleceğini duydu, kaçmak için en iyi deveyi aldı; Bedir'de Bilâl (r.a.) onu gördü | - | Buhârî 3950, 2301 | |
+| 6 | Deniz | Mikdâd (r.a.), Sa'd b. Muâz (r.a.) | Enfâl 5-6 | Buhârî 3952; İbn Hişâm 3/258 | |
+| 7 | Yağmur | Uyku ve yağmur; İbn Mes'ûd: savaşta uyku emniyettir | Enfâl 11 | Taberî 13/423; İbn Kesîr 2/144 | Kuşeyrî 1/606: su dışı, itminan içi yıkadı |
+| 8 | Düşen Örtü | Dua; Hz. Ebû Bekir (r.a.) örtüyü geri koyar; çadırdan Kamer 45'i okuyarak çıkılır; Hz. Ömer anlar | Enfâl 9 + Kamer 45 | Müslim 1763; Buhârî 3953, 4875 | 24 Şubat = 17 Ramazan'a denk getir |
+| 9 | Üçe Üç | Mübâreze | Hac 19 | Buhârî 3965-3969 | |
+| 10 | Kendi Duası | Ebû Cehil: "Hangimiz akrabalık bağını daha çok koparıyorsa onu helâk et" → iki genç | Enfâl 19 | İbn Hişâm 1/628; Taberî 13/454; Esbâb 1/234; Buhârî 3141, 3988 | |
+| 11 | Bir Avuç Toprak | "Ben öldürdüm" övünmesi; âyet eli çeker | Enfâl 17 | Taberî 13/443; Kuşeyrî 1/609; İbn Acîbe 2/314 | |
+| 12 | Ganimet | Ubâde (r.a.): "Bizim hakkımızda indi, ahlâkımız bozulunca" | Enfâl 1 | İbn Hişâm 3/283 | |
+| 13 | Kolye | Hz. Zeyneb (r.anhâ) eşinin fidyesi için annesi Hz. Hatice'nin (r.anhâ) kolyesini yollar | - | İbn Hişâm 1/653; İbn Sa'd 8/26 | |
+| 14 | Gizli Altın | Hz. Abbas (r.a.) "param yok" der; gece eşine bıraktığı altın sorulur | Enfâl 70 | Esbâb 1/241; Taberî 14/74 | altın ayrıntısı Kelbî'den: "rivayete göre" |
+| 15 | Sökülmeyen Diş | Hz. Ömer (r.a.) hatip Süheyl'in dişini sökmek ister; "Bir gün öyle bir yerde durur ki..." Yıllar sonra Mekke'yi o tutar | - | İbn Hişâm 1/649, 2/666; İsâbe 3/213 | Kapı 7'ye bağlanır |
 
-Sonraki savaşlar: Uhud (Âl-i İmrân 121-179) · Hendek (Ahzâb 9-27) · Mekke'nin fethi (Nasr) · Huneyn (Tevbe 25-26) · Tebük (Tevbe 117-118). Hudeybiye Kapı 5'te işlendi.
-Takvim fikri: Bedir 17 Ramazan'da oldu; 2027'de yaklaşık 24 Şubat (Diyanet takviminden doğrula). Kapı 12 Şubat'ta bitiyor.
+Yedekler: Zehirli Kılıç (Umeyr b. Vehb, İbn Hişâm 3/302; Kapı 1'e çok benziyor) · "Yetmiş mi yüz mü?" (Enfâl 44, İbn Kesîr 2/18) · Hârise'nin annesi (Buhârî 3982) · Mus'ab (r.a.) ve esir kardeşi (İbn Hişâm 3/287) · Üç kişiye bir deve (Beyhakî 3/39) · 313 ve Tâlût (Buhârî 3957) · Esirlerin okuma yazma öğretmesi (İbn Sa'd 2/16) · Esirler istişaresi (Enfâl 67, Müslim 1763; hassas) · Hicret etmeyen gençler (Nisâ 97, İbn Kesîr 2/389) · Hz. Rukiyye'nin (r.anhâ) hastalığı (İbn Sa'd 3/41).
+Sonraki savaşlar: Uhud (Âl-i İmrân 121-179) · Hendek (Ahzâb 9-27) · Mekke'nin fethi · Huneyn (Tevbe 25-26) · Tebük (Tevbe 117-118).
+Takvim: 15 Şubat - 8 Mart (Ramazan 8 Şubat'ta başlıyor, bayram 9 Mart; Diyanet).
