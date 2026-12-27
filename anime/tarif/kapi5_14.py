@@ -51,7 +51,8 @@ B[6]=("Müjde",[
  k("osman","q05b",[z("Üçüncü gelen,|Hz. Osman'dı (r.a.).",ara=.4),z("O da müjdelendi,|başına gelecek bir belayla|birlikte.")],1.0,1.12,ger=.3),
  k("yer","q02",[z("Kuyunun o yanında|yer kalmamıştı.",ara=.4),z("Hz. Osman (r.a.)|karşılarına oturdu.")],1.3,1.18,ger=.1),
  k("yordu","q06",[z("Büyük âlim|Saîd bin Müseyyeb,|bu oturuşu|kabirlerine yordu:",ara=.45),z("İkisi O'nun yanında,|Hz. Osman (r.a.) ayrı.")],1.0,1.14,ger=.15,son=.8),
- v("son","q06k",[z("Hz. Ömer (r.a.) o gün|O'nun yanına oturmuştu.",ara=.6,stil=SAKIN),z("Bir gün, yine O'nun yanı için|izin isteyecekti.",stil=SAKIN)],5,ger=.1,son=2.2,kaynak="Kaynak: Buhârî 3674, 3693, 3695")])
+ k("oturdu","q06",[z("Hz. Ömer (r.a.) o gün|O'nun yanına oturmuştu.",stil=SAKIN)],1.14,1.24,ger=.1),
+ v("son","q06k",[z("Bir gün, yine O'nun yanı için|izin isteyecekti.",stil=SAKIN)],5,ger=.1,son=2.2,kaynak="Kaynak: Buhârî 3674, 3693, 3695")])
 B[7]=("Ayakları Taşımadı",[
  v("olmedi","s01k",[z("“Allah Resûlü (s.a.v.)|ölmedi!”",ara=.4,stil=SOZ)],4,ger=.8,son=.8),
  k("soyleyen","s01b",[z("Medine'de bunu söyleyen,|Hz. Ömer'di (r.a.).")],1.2,1.35,.5,.42,ger=.7),

@@ -741,17 +741,16 @@
    ]
   },
   {
-   "ad": "son",
-   "video": "../../video/omer-video/q06k.mp4",
-   "sure": 5,
-   "bas": 0.3,
-   "son": 2.2,
+   "ad": "oturdu",
+   "kare": "q06.jpg",
+   "sure": 4.7,
+   "bas": 0.25,
+   "son": 0.5,
    "gerilim": 0.1,
    "soz": [
     {
      "kim": "anlatici",
      "metin": "Hz. Ömer (r.a.) o gün O'nun yanına oturmuştu.",
-     "ara": 0.6,
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
      "bol": [
       "Hz. Ömer (r.a.) o gün",
@@ -762,7 +761,42 @@
       "Hz. Ömer o gün",
       "O'nun yanına oturmuştu."
      ]
-    },
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.14,
+     0.5,
+     0.5
+    ],
+    [
+     4.7,
+     1.24,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "son",
+   "video": "../../video/omer-video/q06k.mp4",
+   "sure": 5,
+   "bas": 0.3,
+   "son": 2.2,
+   "gerilim": 0.1,
+   "soz": [
     {
      "kim": "anlatici",
      "metin": "Bir gün, yine O'nun yanı için izin isteyecekti.",
