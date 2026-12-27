@@ -1079,5 +1079,23 @@
  {
   "ad": "g1c",
   "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. View from behind and slightly above at dawn on an open ground: three straight rows of men in plain brown and beige robes and turbans stand in a Muslim funeral prayer, ALL with their backs to the viewer, facing away from us; in the far distance in front of the first row, in the centre, a small low bier with a plain white covered form lies on the ground, so everyone faces it. In the left foreground, apart from the rows, the very tall man in the dark blue-grey cloak stands and waits, also with his back to us. No faces."
+ },
+ {
+  "ad": "f1y",
+  "duzen": "f1b",
+  "oran": "16:9",
+  "istem": "Extend this exact vertical image into a wide 16:9 cinematic film frame. Keep every person, costume, pose, place, light and the drawing style exactly as they are; the original stays in the middle at natural size, and the same scene simply continues naturally to the left and to the right with matching hand-painted background. Do not add any new person. All people stay seen strictly from behind. No faces visible, no text, no letters, no borders, no split panels."
+ },
+ {
+  "ad": "y09y",
+  "duzen": "y09",
+  "oran": "16:9",
+  "istem": "Extend this exact vertical image into a wide 16:9 cinematic film frame. Keep every person, costume, pose, place, light and the drawing style exactly as they are; the original stays in the middle at natural size, and the same scene simply continues naturally to the left and to the right with matching hand-painted background. Do not add any new person. All people stay seen strictly from behind. No faces visible, no text, no letters, no borders, no split panels."
+ },
+ {
+  "ad": "a05y",
+  "duzen": "a05",
+  "oran": "16:9",
+  "istem": "Extend this exact vertical image into a wide 16:9 cinematic film frame. Keep every person, costume, pose, place, light and the drawing style exactly as they are; the original stays in the middle at natural size, and the same scene simply continues naturally to the left and to the right with matching hand-painted background. Do not add any new person. All people stay seen strictly from behind. No faces visible, no text, no letters, no borders, no split panels."
  }
 ]

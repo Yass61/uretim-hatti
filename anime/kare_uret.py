@@ -24,6 +24,6 @@ for i, g in enumerate(L):
         im = ciz(g["istem"], [f"{K}/{r}.jpg" for r in g["levha"]], True, g.get("oran", "9:16"), g.get("boyut", "2K"))  # 4K görsel 0,113 $, 2K 0,050 $
         if im: im.save(y, quality=93); n += 1; print(y, im.size)
         continue
-    im = ciz(g["istem"], [f"{K}/{g['duzen']}.jpg"], True) if g.get("duzen") else ciz(g["istem"], [ana] if i and g.get("ref", True) else [])
-    if im: im.resize((1296, round(im.height * 1296 / im.width)), Image.LANCZOS).save(y, quality=92); n += 1; print(y, im.size)
+    im = ciz(g["istem"], [f"{K}/{g['duzen']}.jpg"], True, g.get("oran", "9:16")) if g.get("duzen") else ciz(g["istem"], [ana] if i and g.get("ref", True) else [])
+    if im: G_ = 1296 if im.height >= im.width else im.width; im.resize((G_, round(im.height * G_ / im.width)), Image.LANCZOS).save(y, quality=92); n += 1; print(y, im.size)
 print("üretilen", n, "≈", round(n * SAGLAYICILAR["gemini"][1], 2), "$")
