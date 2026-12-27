@@ -1,5 +1,5 @@
 {
- "ad": "Kapı · 11. Bölüm: Kırılacak Kapı",
+ "ad": "Kapı · 11. Bölüm: Sırtındaki Çuval",
  "kareler": "omer-kare",
  "ugultu": true,
  "sesler": {
@@ -8,68 +8,34 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "huzeyfe": {
-   "ses": "Algieba",
-   "ad": "Huzeyfe (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, bir sırrı taşıyan, ağırbaşlı, alçak sesli bir adam gibi, ağır oku:"
   }
  },
  "cekimler": [
   {
-   "ad": "halka",
-   "kare": "y01b.jpg",
-   "sure": 8.25,
-   "bas": 0.25,
+   "ad": "cuval",
+   "video": "../../video/omer-video/w01k.mp4",
+   "sure": 3.4583333333333335,
+   "bas": 0.3,
    "son": 0.5,
-   "gerilim": 0.5,
+   "gerilim": 0.4,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) yanındakilere bir şey sordu.",
-     "ara": 0.4,
+     "metin": "Halifenin sırtında iki çuval vardı.",
      "bol": [
-      "Hz. Ömer (r.a.)",
-      "yanındakilere bir şey sordu."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Cevabı yalnız Huzeyfe (r.a.) biliyordu.",
-     "bol": [
-      "Cevabı yalnız",
-      "Huzeyfe (r.a.) biliyordu."
+      "Halifenin sırtında",
+      "iki çuval vardı."
      ]
     }
    ],
-   "etki": [
-    {
-     "tur": "alev",
-     "guc": 0.12
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     8.0,
-     1.14,
-     0.5,
-     0.5
-    ]
-   ],
-   "esas": 8.0
+   "esas": 4
   },
   {
    "ad": "baslik",
-   "kare": "y02.jpg",
+   "kare": "w02.jpg",
    "sure": 2.7916666666666665,
    "gerilim": 0.7,
-   "baslik": "KAPI\n11. Bölüm · Kırılacak Kapı",
+   "baslik": "KAPI\n11. Bölüm · Sırtındaki Çuval",
    "etki": [
     {
      "tur": "toz",
@@ -105,97 +71,201 @@
    "esas": 2.8
   },
   {
-   "ad": "deniz",
-   "video": "../../video/omer-video/y03k.mp4",
-   "sure": 6.25,
-   "bas": 0.3,
-   "son": 0.1,
-   "gerilim": 0.8,
+   "ad": "kurak",
+   "kare": "w02.jpg",
+   "sure": 5.708333333333333,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Allah Resûlü (s.a.v.), ileride deniz gibi dalgalanacak",
+     "metin": "Aylardır yağmur yağmıyordu.",
+     "ara": 0.4,
      "bol": [
-      "Allah Resûlü (s.a.v.),",
-      "ileride deniz gibi dalgalanacak"
+      "Aylardır",
+      "yağmur yağmıyordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Toprak kül rengine dönmüştü.",
+     "bol": [
+      "Toprak kül rengine",
+      "dönmüştü."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     5.8,
+     1.18,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 5.8
+  },
+  {
+   "ad": "aclar",
+   "kare": "w03.jpg",
+   "sure": 4.083333333333333,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Binlerce aç insan Medine'ye sığınmıştı.",
+     "bol": [
+      "Binlerce aç insan",
+      "Medine'ye sığınmıştı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.2,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 4.2
+  },
+  {
+   "ad": "nobet",
+   "video": "../../video/omer-video/w04k.mp4",
+   "sure": 4.583333333333333,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Ebû Hüreyre (r.a.) yolda onu gördü.",
+     "bol": [
+      "Ebû Hüreyre (r.a.)",
+      "yolda onu gördü."
      ]
     }
    ],
    "esas": 4
   },
   {
-   "ad": "kargasa",
-   "kare": "y03.jpg",
-   "sure": 6.75,
+   "ad": "nobet2",
+   "kare": "w04.jpg",
+   "sure": 6.0,
    "bas": 0.25,
    "son": 0.5,
-   "gerilim": 0.8,
+   "gerilim": 0.35,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "büyük bir kargaşayı haber vermişti.",
+     "metin": "Yükü nöbetleşe taşıdılar.",
      "ara": 0.4,
      "bol": [
-      "büyük bir kargaşayı",
-      "haber vermişti."
+      "Yükü nöbetleşe",
+      "taşıdılar."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) onu soruyordu.",
+     "metin": "Şehrin dışında yirmi kadar çadıra vardılar.",
      "bol": [
-      "Hz. Ömer (r.a.)",
-      "onu soruyordu."
-     ]
-    }
-   ],
-   "etki": [],
-   "kamera": [
-    [
-     0,
-     1.1,
-     0.5,
-     0.5
-    ],
-    [
-     6.5,
-     1.25,
-     0.5,
-     0.5
-    ]
-   ],
-   "esas": 6.5
-  },
-  {
-   "ad": "zarar",
-   "kare": "y04.jpg",
-   "sure": 8.083333333333334,
-   "bas": 0.25,
-   "son": 0.7,
-   "gerilim": 0.4,
-   "soz": [
-    {
-     "kim": "huzeyfe",
-     "metin": "Ondan sana bir zarar yok.",
-     "ara": 0.5,
-     "bol": [
-      "Ondan sana",
-      "bir zarar yok."
-     ]
-    },
-    {
-     "kim": "huzeyfe",
-     "metin": "Seninle onun arasında kapalı bir kapı var.",
-     "bol": [
-      "Seninle onun arasında",
-      "kapalı bir kapı var."
+      "Şehrin dışında",
+      "yirmi kadar çadıra vardılar."
      ]
     }
    ],
    "etki": [
     {
-     "tur": "alev",
-     "guc": 0.12
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.45
+    ],
+    [
+     6.8,
+     1.28,
+     0.5,
+     0.45
+    ]
+   ],
+   "esas": 6.8
+  },
+  {
+   "ad": "cadir",
+   "kare": "w06b.jpg",
+   "sure": 5.041666666666667,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) sordu: “Sizi buraya ne getirdi?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ömer (r.a.) sordu:",
+      "“Sizi buraya ne getirdi?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
     }
    ],
    "kamera": [
@@ -206,30 +276,28 @@
      0.5
     ],
     [
-     6.9,
+     4.9,
      1.14,
      0.5,
      0.5
     ]
    ],
-   "esas": 6.9
+   "esas": 4.9
   },
   {
-   "ad": "acilacak",
-   "kare": "y02.jpg",
-   "sure": 6.166666666666667,
+   "ad": "kitlik",
+   "kare": "w05.jpg",
+   "sure": 3.375,
    "bas": 0.25,
-   "son": 0.7,
-   "gerilim": 0.65,
+   "son": 0.9,
+   "gerilim": 0.4,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) sordu: “O kapı açılacak mı, kırılacak mı?”",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "metin": "“Kıtlık getirdi” dediler.",
      "bol": [
-      "Hz. Ömer (r.a.) sordu:",
-      "“O kapı açılacak mı,",
-      "kırılacak mı?”"
+      "“Kıtlık getirdi”",
+      "dediler."
      ]
     }
    ],
@@ -252,77 +320,42 @@
      0.5
     ],
     [
-     5.9,
-     1.3,
-     0.5,
-     0.5
-    ]
-   ],
-   "esas": 5.9
-  },
-  {
-   "ad": "kirilacak",
-   "kare": "y05.jpg",
-   "sure": 2.5,
-   "bas": 0.5,
-   "son": 1.0,
-   "gerilim": 0.9,
-   "soz": [
-    {
-     "kim": "huzeyfe",
-     "metin": "Kırılacak."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
+     3.4,
      1.2,
      0.5,
      0.5
-    ],
-    [
-     2.8,
-     1.35,
-     0.5,
-     0.5
     ]
    ],
-   "efekt": [
-    [
-     0.05,
-     "vurus",
-     0
-    ]
-   ],
-   "esas": 2.8
+   "esas": 3.4
   },
   {
-   "ad": "kapanmaz",
-   "kare": "y04.jpg",
-   "sure": 6.041666666666667,
+   "ad": "deri",
+   "kare": "w07.jpg",
+   "sure": 7.666666666666667,
    "bas": 0.25,
    "son": 0.8,
    "gerilim": 0.6,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.), “Öyleyse bir daha hiç kapanmaz” dedi.",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "metin": "Bir deri çıkarıp gösterdiler.",
+     "ara": 0.4,
      "bol": [
-      "Hz. Ömer (r.a.),",
-      "“Öyleyse bir daha",
-      "hiç kapanmaz” dedi."
+      "Bir deri çıkarıp",
+      "gösterdiler."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ölmüş hayvanın derisiydi.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Onu kızartıp yiyorlardı.",
+     "bol": [
+      "Onu kızartıp",
+      "yiyorlardı."
      ]
     }
    ],
@@ -335,42 +368,180 @@
    "kamera": [
     [
      0,
-     1.3,
-     0.4,
-     0.45
+     1.0,
+     0.5,
+     0.5
     ],
     [
-     5.7,
-     1.42,
-     0.4,
-     0.45
+     8.2,
+     1.18,
+     0.5,
+     0.5
     ]
    ],
-   "esas": 5.7
+   "esas": 8.2
   },
   {
-   "ad": "sordular",
-   "kare": "y08.jpg",
-   "sure": 8.125,
-   "bas": 0.25,
+   "ad": "pisirir",
+   "video": "../../video/omer-video/w08k.mp4",
+   "sure": 3.5416666666666665,
+   "bas": 0.3,
    "son": 0.5,
-   "gerilim": 0.4,
+   "gerilim": 0.2,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Sonradan Huzeyfe'ye (r.a.) sordular:",
-     "ara": 0.3,
+     "metin": "Hz. Ömer (r.a.) üst giysisini attı.",
      "bol": [
-      "Sonradan Huzeyfe'ye (r.a.)",
-      "sordular:"
+      "Hz. Ömer (r.a.)",
+      "üst giysisini attı."
+     ],
+     "oku": "Hz. Ömer üst giysisini attı.",
+     "obol": [
+      "Hz. Ömer",
+      "üst giysisini attı."
+     ]
+    }
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "doyana",
+   "kare": "w08b.jpg",
+   "sure": 2.9583333333333335,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.15,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Onlar doyana kadar yemek pişirdi.",
+     "bol": [
+      "Onlar doyana kadar",
+      "yemek pişirdi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.14
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.6
+    ],
+    [
+     3.7,
+     1.28,
+     0.5,
+     0.6
+    ]
+   ],
+   "esas": 3.7
+  },
+  {
+   "ad": "kase",
+   "kare": "w09.jpg",
+   "sure": 2.7916666666666665,
+   "bas": 0.25,
+   "son": 1.6,
+   "gerilim": 0.05,
+   "soz": [],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.1
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "et",
+   "kare": "w10.jpg",
+   "sure": 10.291666666666666,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Başkalarına yemek pişiren halife, kendisi et yemiyordu.",
+     "ara": 0.45,
+     "bol": [
+      "Başkalarına yemek pişiren halife,",
+      "kendisi et yemiyordu."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "“Hz. Ömer (r.a.) o kapıyı biliyor muydu?”",
+     "metin": "Yemin etmişti: Halk bolluğa kavuşana kadar et de tereyağı da yoktu.",
      "bol": [
-      "“Hz. Ömer (r.a.)",
-      "o kapıyı biliyor muydu?”"
+      "Yemin etmişti:",
+      "Halk bolluğa kavuşana kadar",
+      "et de tereyağı da yoktu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.6
+    ],
+    [
+     11.1,
+     1.2,
+     0.5,
+     0.6
+    ]
+   ],
+   "esas": 11.1
+  },
+  {
+   "ad": "karin",
+   "kare": "w11.jpg",
+   "sure": 4.916666666666667,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir gün karnı guruldadı.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Parmağıyla karnına vurdu:",
+     "bol": [
+      "Parmağıyla",
+      "karnına vurdu:"
      ]
     }
    ],
@@ -393,54 +564,37 @@
      0.5
     ],
     [
-     7.5,
-     1.14,
+     5.3,
+     1.12,
      0.5,
      0.5
     ]
    ],
-   "esas": 7.5
+   "esas": 5.3
   },
   {
-   "ad": "gece",
-   "video": "../../video/omer-video/y07k.mp4",
-   "sure": 6.0,
-   "bas": 0.3,
-   "son": 0.7,
-   "gerilim": 0.4,
-   "soz": [
-    {
-     "kim": "huzeyfe",
-     "metin": "Evet. Yarından önce gecenin geleceğini bildiği gibi.",
-     "bol": [
-      "Evet. Yarından önce",
-      "gecenin geleceğini",
-      "bildiği gibi."
-     ]
-    }
-   ],
-   "esas": 5
-  },
-  {
-   "ad": "cekindi",
-   "kare": "y08.jpg",
-   "sure": 5.708333333333333,
+   "ad": "gurulda",
+   "kare": "w11.jpg",
+   "sure": 9.916666666666666,
    "bas": 0.25,
-   "son": 0.7,
-   "gerilim": 0.6,
+   "son": 2.4,
+   "gerilim": 0.1,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Kapının kim olduğunu sormaya çekindiler.",
+     "metin": "“İstediğin kadar gurulda.",
      "ara": 0.5,
-     "bol": [
-      "Kapının kim olduğunu",
-      "sormaya çekindiler."
-     ]
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
     },
     {
      "kim": "anlatici",
-     "metin": "Sonunda biri sordu."
+     "metin": "Halk rahatlayana kadar sana zeytinyağından başkası yok.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
+     "bol": [
+      "Halk rahatlayana kadar",
+      "sana zeytinyağından",
+      "başkası yok.”"
+     ]
     }
    ],
    "etki": [
@@ -459,277 +613,249 @@
      0,
      1.25,
      0.5,
-     0.5
+     0.52
     ],
     [
-     6.3,
-     1.4,
+     9.7,
+     1.45,
      0.5,
-     0.5
+     0.52
     ]
    ],
-   "esas": 6.3
-  },
-  {
-   "ad": "kapi",
-   "kare": "y09.jpg",
-   "sure": 4.375,
-   "bas": 0.9,
-   "son": 1.3,
-   "gerilim": 0.3,
-   "soz": [
-    {
-     "kim": "huzeyfe",
-     "metin": "Kapı, Ömer'dir."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     3.7,
-     1.1,
-     0.5,
-     0.5
-    ]
-   ],
-   "efekt": [
-    [
-     0.05,
-     "vurus",
-     -3
-    ]
-   ],
-   "esas": 3.7
-  },
-  {
-   "ad": "son",
-   "video": "../../video/omer-video/y09k.mp4",
-   "sure": 9.416666666666666,
-   "bas": 0.3,
-   "son": 2.2,
-   "gerilim": 0.1,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) kendi sonunu sormuştu.",
-     "ara": 0.5,
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
-     "bol": [
-      "Hz. Ömer (r.a.)",
-      "kendi sonunu sormuştu."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Ve cevabı anlamıştı.",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:"
-    }
-   ],
-   "kaynak": "Kaynak: Buhârî 525",
-   "esas": 6
+   "kaynak": "Kaynak: İbn Sa'd, Tabakât",
+   "esas": 9.7
   }
  ],
  "ust": [
   {
-   "bas": 8.4,
-   "bit": 10.941666666666666,
-   "metin": "KAPI\n11. Bölüm · Kırılacak Kapı",
+   "bas": 3.6083333333333334,
+   "bit": 6.15,
+   "metin": "KAPI\n11. Bölüm · Sırtındaki Çuval",
    "tur": "baslik"
   },
   {
-   "bas": 71.24166666666666,
-   "bit": 80.30833333333332,
-   "metin": "Kaynak: Buhârî 525",
+   "bas": 67.40833333333333,
+   "bit": 76.975,
+   "metin": "Kaynak: İbn Sa'd, Tabakât",
    "tur": "kaynak"
   }
  ],
  "konusma": [
   {
-   "bas": 0.25,
-   "bit": 4.081583,
+   "bas": 0.3,
+   "bit": 2.941875,
    "ad": "",
-   "metin": "Hz. Ömer (r.a.) yanındakilere bir şey sordu.",
+   "metin": "Halifenin sırtında iki çuval vardı.",
    "bol": [
-    "Hz. Ömer (r.a.)",
-    "yanındakilere bir şey sordu."
-   ]
+    "Halifenin sırtında",
+    "iki çuval vardı."
+   ],
+   "obol": null
   },
   {
-   "bas": 4.4815830000000005,
-   "bit": 7.7617910000000006,
+   "bas": 6.5,
+   "bit": 8.636667,
    "ad": "",
-   "metin": "Cevabı yalnız Huzeyfe (r.a.) biliyordu.",
+   "metin": "Aylardır yağmur yağmıyordu.",
    "bol": [
-    "Cevabı yalnız",
-    "Huzeyfe (r.a.) biliyordu."
-   ]
+    "Aylardır",
+    "yağmur yağmıyordu."
+   ],
+   "obol": null
   },
   {
-   "bas": 11.341666666666667,
-   "bit": 17.208249666666667,
+   "bas": 9.036667,
+   "bit": 11.448417,
    "ad": "",
-   "metin": "Allah Resûlü (s.a.v.), ileride deniz gibi dalgalanacak",
+   "metin": "Toprak kül rengine dönmüştü.",
    "bol": [
-    "Allah Resûlü (s.a.v.),",
-    "ileride deniz gibi dalgalanacak"
-   ]
+    "Toprak kül rengine",
+    "dönmüştü."
+   ],
+   "obol": null
   },
   {
-   "bas": 17.541666666666664,
-   "bit": 19.996166666666664,
+   "bas": 12.208333333333332,
+   "bit": 15.550833333333332,
    "ad": "",
-   "metin": "büyük bir kargaşayı haber vermişti.",
+   "metin": "Binlerce aç insan Medine'ye sığınmıştı.",
    "bol": [
-    "büyük bir kargaşayı",
-    "haber vermişti."
-   ]
+    "Binlerce aç insan",
+    "Medine'ye sığınmıştı."
+   ],
+   "obol": null
   },
   {
-   "bas": 20.396166666666666,
-   "bit": 23.537458666666666,
+   "bas": 16.341666666666665,
+   "bit": 20.107541666666666,
    "ad": "",
-   "metin": "Hz. Ömer (r.a.) onu soruyordu.",
+   "metin": "Ebû Hüreyre (r.a.) yolda onu gördü.",
    "bol": [
-    "Hz. Ömer (r.a.)",
-    "onu soruyordu."
-   ]
+    "Ebû Hüreyre (r.a.)",
+    "yolda onu gördü."
+   ],
+   "obol": null
   },
   {
-   "bas": 24.291666666666664,
-   "bit": 26.829291666666663,
-   "ad": "Huzeyfe (r.a.)",
-   "metin": "Ondan sana bir zarar yok.",
-   "bol": [
-    "Ondan sana",
-    "bir zarar yok."
-   ]
-  },
-  {
-   "bas": 27.329291666666663,
-   "bit": 31.42287466666666,
-   "ad": "Huzeyfe (r.a.)",
-   "metin": "Seninle onun arasında kapalı bir kapı var.",
-   "bol": [
-    "Seninle onun arasında",
-    "kapalı bir kapı var."
-   ]
-  },
-  {
-   "bas": 32.375,
-   "bit": 37.590792,
+   "bas": 20.874999999999996,
+   "bit": 22.687374999999996,
    "ad": "",
-   "metin": "Hz. Ömer (r.a.) sordu: “O kapı açılacak mı, kırılacak mı?”",
+   "metin": "Yükü nöbetleşe taşıdılar.",
+   "bol": [
+    "Yükü nöbetleşe",
+    "taşıdılar."
+   ],
+   "obol": null
+  },
+  {
+   "bas": 23.087374999999998,
+   "bit": 26.106917,
+   "ad": "",
+   "metin": "Şehrin dışında yirmi kadar çadıra vardılar.",
+   "bol": [
+    "Şehrin dışında",
+    "yirmi kadar çadıra vardılar."
+   ],
+   "obol": null
+  },
+  {
+   "bas": 26.874999999999996,
+   "bit": 31.165207999999996,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.) sordu: “Sizi buraya ne getirdi?”",
    "bol": [
     "Hz. Ömer (r.a.) sordu:",
-    "“O kapı açılacak mı,",
-    "kırılacak mı?”"
-   ]
+    "“Sizi buraya ne getirdi?”"
+   ],
+   "obol": null
   },
   {
-   "bas": 38.791666666666664,
-   "bit": 39.800458666666664,
-   "ad": "Huzeyfe (r.a.)",
-   "metin": "Kırılacak.",
-   "bol": null
-  },
-  {
-   "bas": 41.041666666666664,
-   "bit": 46.031666666666666,
+   "bas": 31.916666666666664,
+   "bit": 34.15395866666667,
    "ad": "",
-   "metin": "Hz. Ömer (r.a.), “Öyleyse bir daha hiç kapanmaz” dedi.",
+   "metin": "“Kıtlık getirdi” dediler.",
    "bol": [
-    "Hz. Ömer (r.a.),",
-    "“Öyleyse bir daha",
-    "hiç kapanmaz” dedi."
-   ]
+    "“Kıtlık getirdi”",
+    "dediler."
+   ],
+   "obol": null
   },
   {
-   "bas": 47.08333333333333,
-   "bit": 50.64975033333333,
+   "bas": 35.291666666666664,
+   "bit": 37.311208666666666,
    "ad": "",
-   "metin": "Sonradan Huzeyfe'ye (r.a.) sordular:",
+   "metin": "Bir deri çıkarıp gösterdiler.",
    "bol": [
-    "Sonradan Huzeyfe'ye (r.a.)",
-    "sordular:"
-   ]
+    "Bir deri çıkarıp",
+    "gösterdiler."
+   ],
+   "obol": null
   },
   {
-   "bas": 50.94975033333333,
-   "bit": 54.477500333333325,
+   "bas": 37.711208666666664,
+   "bit": 39.62720866666666,
    "ad": "",
-   "metin": "“Hz. Ömer (r.a.) o kapıyı biliyor muydu?”",
+   "metin": "Ölmüş hayvanın derisiydi.",
+   "bol": null,
+   "obol": null
+  },
+  {
+   "bas": 40.02720866666667,
+   "bit": 41.92287566666667,
+   "ad": "",
+   "metin": "Onu kızartıp yiyorlardı.",
    "bol": [
-    "“Hz. Ömer (r.a.)",
-    "o kapıyı biliyor muydu?”"
-   ]
+    "Onu kızartıp",
+    "yiyorlardı."
+   ],
+   "obol": null
   },
   {
-   "bas": 55.258333333333326,
-   "bit": 60.25350033333333,
-   "ad": "Huzeyfe (r.a.)",
-   "metin": "Evet. Yarından önce gecenin geleceğini bildiği gibi.",
-   "bol": [
-    "Evet. Yarından önce",
-    "gecenin geleceğini",
-    "bildiği gibi."
-   ]
-  },
-  {
-   "bas": 61.20833333333333,
-   "bit": 63.80595833333333,
+   "bas": 43.008333333333326,
+   "bit": 45.742500333333325,
    "ad": "",
-   "metin": "Kapının kim olduğunu sormaya çekindiler.",
-   "bol": [
-    "Kapının kim olduğunu",
-    "sormaya çekindiler."
-   ]
-  },
-  {
-   "bas": 64.30595833333332,
-   "bit": 65.96279133333333,
-   "ad": "",
-   "metin": "Sonunda biri sordu.",
-   "bol": null
-  },
-  {
-   "bas": 67.56666666666666,
-   "bit": 69.74516666666666,
-   "ad": "Huzeyfe (r.a.)",
-   "metin": "Kapı, Ömer'dir.",
-   "bol": null
-  },
-  {
-   "bas": 71.34166666666665,
-   "bit": 75.52708366666666,
-   "ad": "",
-   "metin": "Hz. Ömer (r.a.) kendi sonunu sormuştu.",
+   "metin": "Hz. Ömer (r.a.) üst giysisini attı.",
    "bol": [
     "Hz. Ömer (r.a.)",
-    "kendi sonunu sormuştu."
+    "üst giysisini attı."
+   ],
+   "obol": [
+    "Hz. Ömer",
+    "üst giysisini attı."
    ]
   },
   {
-   "bas": 76.02708366666666,
-   "bit": 78.26687566666665,
+   "bas": 46.49999999999999,
+   "bit": 48.70291699999999,
    "ad": "",
-   "metin": "Ve cevabı anlamıştı.",
-   "bol": null
+   "metin": "Onlar doyana kadar yemek pişirdi.",
+   "bol": [
+    "Onlar doyana kadar",
+    "yemek pişirdi."
+   ],
+   "obol": null
+  },
+  {
+   "bas": 52.24999999999999,
+   "bit": 56.416957999999994,
+   "ad": "",
+   "metin": "Başkalarına yemek pişiren halife, kendisi et yemiyordu.",
+   "bol": [
+    "Başkalarına yemek pişiren halife,",
+    "kendisi et yemiyordu."
+   ],
+   "obol": null
+  },
+  {
+   "bas": 56.866958,
+   "bit": 61.797666,
+   "ad": "",
+   "metin": "Yemin etmişti: Halk bolluğa kavuşana kadar et de tereyağı da yoktu.",
+   "bol": [
+    "Yemin etmişti:",
+    "Halk bolluğa kavuşana kadar",
+    "et de tereyağı da yoktu."
+   ],
+   "obol": null
+  },
+  {
+   "bas": 62.54166666666666,
+   "bit": 64.52395866666666,
+   "ad": "",
+   "metin": "Bir gün karnı guruldadı.",
+   "bol": null,
+   "obol": null
+  },
+  {
+   "bas": 64.92395866666666,
+   "bit": 66.69220866666666,
+   "ad": "",
+   "metin": "Parmağıyla karnına vurdu:",
+   "bol": [
+    "Parmağıyla",
+    "karnına vurdu:"
+   ],
+   "obol": null
+  },
+  {
+   "bas": 67.45833333333333,
+   "bit": 68.96816633333333,
+   "ad": "",
+   "metin": "“İstediğin kadar gurulda.",
+   "bol": null,
+   "obol": null
+  },
+  {
+   "bas": 69.46816633333333,
+   "bit": 74.73387433333333,
+   "ad": "",
+   "metin": "Halk rahatlayana kadar sana zeytinyağından başkası yok.”",
+   "bol": [
+    "Halk rahatlayana kadar",
+    "sana zeytinyağından",
+    "başkası yok.”"
+   ],
+   "obol": null
   }
  ]
 }
