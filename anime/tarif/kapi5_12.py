@@ -77,7 +77,7 @@ B[7]=("Muhafız",[
  k("korur","t07",[z("Onu Allah korur.","biri")],1.0,1.1,ger=.1,son=.8),
  k("huzurlu","t06b",[z("İşte huzurlu kral|budur.","hurmuzan")],1.4,1.55,.5,.5,ger=.1,son=.7),
  k("enes","t08b",[z("Herkes onun huzurunu|görüyordu.",ara=.5),z("Bir gün genç Enes (r.a.)|başka bir şey duydu.")],1.0,1.18,.5,.6,ger=.5),
- v("bahce","t09k",[z("Hz. Ömer (r.a.)|bir bahçeye girmişti.")],ger=.4),
+ v("bahce","t09k",[z("Hz. Ömer (r.a.)|bir bahçeye girmişti.")],ger=.4,vson=2.5),
  k("yalniz","t09",[z("Yalnızdı.",ara=.4),z("Duvarın arkasında|Enes'in (r.a.) olduğunu|bilmiyordu.",ara=.4),z("Kendi kendine|konuşuyordu:")],1.1,1.25,.5,.5,ger=.5),
  k("soz","t10b",[z("“Hattâb'ın oğlu Ömer,|müminlerin emiri,|öyle mi?",ara=.6,stil=SOZ),z("Vallahi, ya Allah'tan korkarsın|ya da O sana azap eder.”",stil=SOZ)],1.0,1.2,ger=.65,son=.9),
  k("aramisti","t07",[z("Hürmüzan kapıda|bir muhafız aramıştı.")],1.1,1.2,ger=.2,son=.7),

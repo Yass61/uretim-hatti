@@ -34,12 +34,13 @@ jobs:
           python3 - <<'PY'
           import json, os, bekleyen, telegram
           ad = os.environ["AD"]; k = f"bolumler/{ad}"; b = os.path.exists(k + "/bolum.json")
+          onayli = b and json.load(open(k + "/bolum.json")).get("onayli")   # sohbette onaylandı: düğmesiz, yalnız izlemek için
           m = json.load(open("/tmp/s/film.json"))["ad"]
           if b:
-              z = json.load(open(k + "/bolum.json")).get("yayin_zamani", ""); m += f"\nOnaylarsan yayın: {z[8:10]}.{z[5:7]}.{z[:4]} {z[11:16]}"
-          g = telegram.video("/tmp/s/film.mp4", m, f"v:{ad}" if b else None) or {}
+              z = json.load(open(k + "/bolum.json")).get("yayin_zamani", ""); m += f"\n{'Yayın' if onayli else 'Onaylarsan yayın'}: {z[8:10]}.{z[5:7]}.{z[:4]} {z[11:16]}"
+          g = telegram.video("/tmp/s/film.mp4", m, f"v:{ad}" if b and not onayli else None) or {}
           mid = (g.get("result") or g).get("message_id")
-          if b:
+          if b and not onayli:
               o = bekleyen.son_video_mesaji(k); bekleyen.kayit_yaz(k, "video", "bekliyor", mid); bekleyen.karar_verildi(o)
               if mid: bekleyen.sabitle(mid)
           PY
