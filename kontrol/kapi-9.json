@@ -2,6 +2,7 @@
  "ad": "Kapı · 9. Bölüm: Muhafız",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -54,6 +55,18 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -12
+    ]
+   ],
    "esas": 6.9
   },
   {
@@ -94,6 +107,10 @@
      -6
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
    "esas": 2.8
   },
   {
@@ -112,6 +129,18 @@
       "kumandanlarındandı."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -8
+    ]
    ],
    "esas": 4
   },
@@ -162,6 +191,11 @@
      0.42
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 7.6
   },
   {
@@ -206,6 +240,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 3.0
   },
   {
@@ -254,6 +293,18 @@
      1.3,
      0.95,
      0.62
+    ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_cakil",
+     -14
     ]
    ],
    "esas": 7.0
@@ -309,6 +360,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 6.2
   },
   {
@@ -354,6 +410,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 3.4
   },
   {
@@ -399,6 +460,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 4.5
   },
   {
@@ -452,6 +518,11 @@
      0.6
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 7.4
   },
   {
@@ -477,6 +548,18 @@
     }
    ],
    "vson": 2.5,
+   "ortam": [
+    "kus",
+    -10
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_cakil",
+     -9
+    ]
+   ],
    "esas": 4
   },
   {
@@ -542,6 +625,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "kus",
+    -10
+   ],
+   "efekt": [],
    "esas": 8.7
   },
   {
@@ -598,6 +686,18 @@
      0.5
     ]
    ],
+   "ortam": [
+    "kus",
+    -10
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "kumas",
+     -14
+    ]
+   ],
    "esas": 10.1
   },
   {
@@ -642,6 +742,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
    "esas": 4.2
   },
   {
@@ -688,6 +793,11 @@
     ]
    ],
    "kaynak": "Kaynak: İbn Sa'd, Tabakât",
+   "ortam": [
+    "kus",
+    -10
+   ],
+   "efekt": [],
    "esas": 4.8
   }
  ],
