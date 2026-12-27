@@ -341,7 +341,7 @@
   },
   {
    "ad": "cevap",
-   "kare": "r06.jpg",
+   "kare": "r06b.jpg",
    "sure": 11.916666666666666,
    "bas": 0.25,
    "son": 0.5,
@@ -381,15 +381,15 @@
    "kamera": [
     [
      0,
-     1.5,
+     1.0,
      0.5,
-     0.36
+     0.5
     ],
     [
      9.1,
-     1.62,
+     1.2,
      0.5,
-     0.36
+     0.5
     ]
    ],
    "esas": 9.1
@@ -767,7 +767,7 @@
   {
    "ad": "fetihmi",
    "kare": "r14.jpg",
-   "sure": 11.041666666666666,
+   "sure": 4.708333333333333,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.1,
@@ -775,13 +775,48 @@
     {
      "kim": "anlatici",
      "metin": "Hz. Ömer (r.a.) sordu: “Bu bir fetih mi?”",
-     "ara": 0.5,
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
       "Hz. Ömer (r.a.) sordu:",
       "“Bu bir fetih mi?”"
      ]
-    },
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.3,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 4.3
+  },
+  {
+   "ad": "evet",
+   "kare": "r12.jpg",
+   "sure": 6.875,
+   "bas": 0.25,
+   "son": 0.8,
+   "gerilim": 0.05,
+   "soz": [
     {
      "kim": "anlatici",
      "metin": "Allah Resûlü (s.a.v.), “Evet” buyurdu.",
@@ -806,18 +841,18 @@
    "kamera": [
     [
      0,
-     1.0,
+     1.14,
      0.5,
      0.5
     ],
     [
-     7.7,
-     1.1,
+     4.4,
+     1.22,
      0.5,
      0.5
     ]
    ],
-   "esas": 7.7
+   "esas": 4.4
   },
   {
    "ad": "yatisti",
@@ -889,8 +924,8 @@
    "tur": "baslik"
   },
   {
-   "bas": 129.1583333333333,
-   "bit": 135.9333333333333,
+   "bas": 129.69999999999996,
+   "bit": 136.47499999999997,
    "metin": "Kaynak: Buhârî 2731, 3182, 4833",
    "tur": "kaynak"
   }
@@ -1169,8 +1204,8 @@
    ]
   },
   {
-   "bas": 120.61291666666665,
-   "bit": 126.44995866666665,
+   "bas": 120.87499999999997,
+   "bit": 126.71204199999997,
    "ad": "",
    "metin": "Allah Resûlü (s.a.v.), “Evet” buyurdu.",
    "bol": [
@@ -1179,15 +1214,15 @@
    ]
   },
   {
-   "bas": 127.20833333333331,
-   "bit": 128.4604163333333,
+   "bas": 127.74999999999997,
+   "bit": 129.00208299999997,
    "ad": "",
    "metin": "Gönlü yatıştı.",
    "bol": null
   },
   {
-   "bas": 129.25833333333333,
-   "bit": 134.10370833333332,
+   "bas": 129.79999999999998,
+   "bit": 134.64537499999997,
    "ad": "",
    "metin": "Onun eksiklik sandığına, Allah fetih demişti.",
    "bol": [
