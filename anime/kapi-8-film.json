@@ -13,7 +13,7 @@
  "cekimler": [
   {
    "ad": "ne",
-   "kare": "a01.jpg",
+   "kare": "a01b.jpg",
    "sure": 7.6,
    "bas": 0.25,
    "son": 0.7,
@@ -302,7 +302,7 @@
   },
   {
    "ad": "endise",
-   "kare": "a01.jpg",
+   "kare": "a01b.jpg",
    "sure": 10.2,
    "bas": 0.25,
    "son": 0.7,
@@ -421,7 +421,7 @@
   },
   {
    "ad": "yazdirdi",
-   "kare": "a03.jpg",
+   "kare": "a03b.jpg",
    "sure": 5.9,
    "bas": 0.25,
    "son": 0.5,
@@ -694,7 +694,7 @@
   },
   {
    "ad": "dua",
-   "kare": "a06.jpg",
+   "kare": "a06b.jpg",
    "sure": 8.9,
    "bas": 0.25,
    "son": 0.9,
@@ -758,7 +758,7 @@
   },
   {
    "ad": "son",
-   "kare": "a06.jpg",
+   "kare": "a06b.jpg",
    "sure": 7.8,
    "bas": 0.25,
    "son": 2.4,

@@ -41,14 +41,14 @@ B[6]=("Müjde",[
  bas(6,"z10b","Müjde"),
  k("ebumusa","q01",[z("O gün Ebû Mûsâ (r.a.),|Allah Resûlü'nün (s.a.v.)|yanından ayrılmamaya|karar vermişti.",ara=.5),z("Onu bir bahçede buldu.",ara=.35),z("Kapıya oturdu:|“Bugün O'nun kapıcısı|ben olacağım.”",stil=SOZ)],1.0,1.18,.5,.55,ger=.2),
  k("kuyu","q02",[z("Allah Resûlü (s.a.v.)|içeride, bir kuyunun|kenarında oturuyordu.",stil=NEBI)],1.0,1.12,ger=.05),
- k("itildi","q03",[z("Kapı itildi.",ara=.5),z("Gelen,|Hz. Ebû Bekir'di (r.a.).")],1.0,1.14,ger=.45,efekt=[[.1,"kapi",-8]]),
+ k("itildi","q03b",[z("Kapı itildi.",ara=.5),z("Gelen,|Hz. Ebû Bekir'di (r.a.).")],1.0,1.14,ger=.45,efekt=[[.1,"kapi",-8]]),
  k("mujde1","q02",[z("Ebû Mûsâ (r.a.) haber verdi.|Allah Resûlü (s.a.v.)|şöyle buyurdu:",ara=.35),z("“İzin ver|ve onu cennetle müjdele.”",stil=NEBI)],1.12,1.24,ger=.05,son=.7),
  k("girdi","q04",[z("Hz. Ebû Bekir (r.a.) girdi,|O'nun sağına oturdu.")],1.0,1.1,ger=.1),
- k("yine","q03",[z("Kapı yeniden itildi.",ara=.5),z("Bu kez gelen,|Hz. Ömer'di (r.a.).")],1.12,1.28,ger=.45,efekt=[[.1,"kapi",-8]]),
+ k("yine","q03b",[z("Kapı yeniden itildi.",ara=.5),z("Bu kez gelen,|Hz. Ömer'di (r.a.).")],1.12,1.28,ger=.45,efekt=[[.1,"kapi",-8]]),
  k("eski","c08",[z("Bir zamanlar|böyle bir kapıya|kılıcıyla gelmişti.")],1.0,1.14,ger=.6,son=.7,e=[al(.1)]),
  k("mujde2","q02",[z("Allah Resûlü (s.a.v.)|yine aynı sözü söyledi:",ara=.35),z("“İzin ver|ve onu cennetle müjdele.”",stil=NEBI)],1.24,1.36,ger=.05,son=.8),
  k("hamd","q07",[z("Hz. Ömer (r.a.)|Allah'a hamdetti.",ara=.45),z("Girdi, O'nun soluna oturdu.")],1.0,1.12,ger=.05),
- k("osman","q05",[z("Üçüncü gelen,|Hz. Osman'dı (r.a.).",ara=.4),z("O da müjdelendi,|başına gelecek bir belayla|birlikte.")],1.0,1.12,ger=.3),
+ k("osman","q05b",[z("Üçüncü gelen,|Hz. Osman'dı (r.a.).",ara=.4),z("O da müjdelendi,|başına gelecek bir belayla|birlikte.")],1.0,1.12,ger=.3),
  k("yer","q02",[z("Kuyunun o yanında|yer kalmamıştı.",ara=.4),z("Hz. Osman (r.a.)|karşılarına oturdu.")],1.3,1.18,ger=.1),
  k("yordu","q06",[z("Büyük âlim|Saîd bin Müseyyeb,|bu oturuşu|kabirlerine yordu:",ara=.45),z("İkisi O'nun yanında,|Hz. Osman (r.a.) ayrı.")],1.0,1.14,ger=.15,son=.8),
  v("son","q06k",[z("Hz. Ömer (r.a.) o gün|O'nun yanına oturmuştu.",ara=.6,stil=SAKIN),z("Bir gün, yine O'nun yanı için|izin isteyecekti.",stil=SAKIN)],5,ger=.1,son=2.2,kaynak="Kaynak: Buhârî 3674, 3693, 3695")])
@@ -72,22 +72,22 @@ B[7]=("Ayakları Taşımadı",[
  k("cokdu","s10b",[z("Ayakları onu taşımadı.",ara=.7),z("Yere çöktü.",stil=SAKIN)],1.0,1.18,.5,.6,ger=.2,son=1.0,efekt=[[.1,"vurus",-8]]),
  k("son","s11",[],1.0,1.12,ger=.1,son=2.2,kaynak="Kaynak: Buhârî 1241, 3667, 4454")])
 B[8]=("Emanet",[
- k("ne","a01",[z("“Rabbine|ne diyeceksin?”",ara=.5,stil=SOZ),z("Hz. Ebû Bekir'e (r.a.)|ölüm döşeğinde|bunu sordular.")],1.0,1.14,ger=.5,son=.7,e=[al(.08)]),
+ k("ne","a01b",[z("“Rabbine|ne diyeceksin?”",ara=.5,stil=SOZ),z("Hz. Ebû Bekir'e (r.a.)|ölüm döşeğinde|bunu sordular.")],1.0,1.14,ger=.5,son=.7,e=[al(.08)]),
  bas(8,"a02","Emanet"),
  k("hasta","a02",[z("Hz. Ebû Bekir (r.a.)|halifeydi ve ağır hastaydı.",ara=.45),z("Kendisinden sonra Müslümanların|birbirine düşmesinden|korkuyordu.")],1.0,1.16,.5,.55,ger=.35,e=[al(.08)]),
  k("isim","a05",[z("Yerine birini|bırakmak istiyordu.",ara=.4),z("Aklındaki isim,|Hz. Ömer'di (r.a.).")],1.0,1.12,ger=.35),
  k("avf","x08b",[z("Önce danıştı.",ara=.4),z("Abdurrahman bin Avf (r.a.),|“O, senin düşündüğünden de|üstündür” dedi.",stil=SOZ)],1.15,1.28,ger=.25),
  k("osman","a07",[z("Hz. Osman (r.a.),|“İçi, dışından daha iyidir.|Aramızda onun gibisi yok”|dedi.",stil=SOZ)],1.12,1.24,ger=.2),
- k("endise","a01",[z("Ama bazıları|endişeliydi:",ara=.35),z("“Onun sertliğini görüyorsun.",ara=.35,stil=SOZ),z("Onu başımıza bıraktığın için|Rabbine ne diyeceksin?”",stil=SOZ)],1.15,1.32,.5,.5,ger=.6,son=.7,e=[al(.08)]),
+ k("endise","a01b",[z("Ama bazıları|endişeliydi:",ara=.35),z("“Onun sertliğini görüyorsun.",ara=.35,stil=SOZ),z("Onu başımıza bıraktığın için|Rabbine ne diyeceksin?”",stil=SOZ)],1.15,1.32,.5,.5,ger=.6,son=.7,e=[al(.08)]),
  k("oturtun","a02",[z("Hz. Ebû Bekir (r.a.),|“Beni oturtun” dedi.",ara=.5,stil=SOZ),z("“Beni Allah'la mı|korkutuyorsunuz?",ara=.55,stil=SOZ),z("‘Allah'ım, başlarına|kullarının en hayırlısını|bıraktım’ derim.”",stil=SOZ)],1.16,1.4,.5,.55,ger=.4,son=.8,e=[al(.08)]),
- k("yazdirdi","a03",[z("Vasiyetini|Hz. Osman'a (r.a.) yazdırdı.",ara=.4),z("Mektup mühürlendi.")],1.0,1.14,ger=.2,e=[al(.1)]),
+ k("yazdirdi","a03b",[z("Vasiyetini|Hz. Osman'a (r.a.) yazdırdı.",ara=.4),z("Mektup mühürlendi.")],1.0,1.14,ger=.2,e=[al(.1)]),
  k("halk","a04",[z("Hz. Osman (r.a.)|halka sordu:",ara=.3),z("“Bu mektupta adı yazana|biat eder misiniz?”",ara=.55,stil=SOZ),z("“Evet” dediler.")],1.0,1.18,.5,.45,ger=.3),
  k("razi","a04",[z("Hepsi Hz. Ömer'e (r.a.)|razı oldu.")],1.22,1.32,.5,.45,ger=.15),
  k("vefat","r12",[z("Hz. Ebû Bekir (r.a.)|vefat etti.")],1.0,1.08,ger=.05,bas=.6,son=.8),
  v("minber","a05k",[z("Hz. Ömer (r.a.)|artık halifeydi.")],4,ger=.3),
  k("ilk","a05",[z("Minbere çıktığında|ilk sözü bir dua oldu:")],1.2,1.32,.5,.5,ger=.25),
- k("dua","a06",[z("“Allah'ım, ben sertim,|beni yumuşat.",ara=.55,stil=SOZ),z("Zayıfım,|bana güç ver.",ara=.55,stil=SOZ),z("Cimriyim,|beni cömert eyle.”",stil=SOZ)],1.0,1.18,ger=.05,son=.9),
- k("son","a06",[z("İnsanların endişe ettiği şeyi,|o Allah'a|kendisi söylemişti.",stil=SAKIN)],1.2,1.34,ger=.05,son=2.4,kaynak="Kaynak: İbn Sa'd, Tabakât")])
+ k("dua","a06b",[z("“Allah'ım, ben sertim,|beni yumuşat.",ara=.55,stil=SOZ),z("Zayıfım,|bana güç ver.",ara=.55,stil=SOZ),z("Cimriyim,|beni cömert eyle.”",stil=SOZ)],1.0,1.18,ger=.05,son=.9),
+ k("son","a06b",[z("İnsanların endişe ettiği şeyi,|o Allah'a|kendisi söylemişti.",stil=SAKIN)],1.2,1.34,ger=.05,son=2.4,kaynak="Kaynak: İbn Sa'd, Tabakât")])
 B[9]=("Muhafız",[
  k("kayip","t01",[z("Mağrur bir esir,|halifeyi arayanlara bakıp|“Kralınız kaybolmuş” dedi.")],1.0,1.12,ger=.5,son=.8),
  bas(9,"t02","Muhafız"),
@@ -105,7 +105,7 @@ B[9]=("Muhafız",[
  k("aramisti","t07",[z("Hürmüzan kapıda|bir muhafız aramıştı.")],1.1,1.2,ger=.2,son=.7),
  k("son","t09",[z("Muhafız,|içerideydi.",stil=SAKIN)],1.4,1.65,.5,.5,ger=.1,bas=.5,son=2.4,kaynak="Kaynak: İbn Sa'd, Tabakât")])
 B[10]=("Kırbaç",[
- k("geldi","f1",[z("Mısır'dan bir adam|Medine'ye geldi.",ara=.4),z("“Ey müminlerin emiri,|zulümden sana sığınıyorum!”",stil=SOZ)],1.0,1.14,ger=.5,son=.7),
+ k("geldi","f1b",[z("Mısır'dan bir adam|Medine'ye geldi.",ara=.4),z("“Ey müminlerin emiri,|zulümden sana sığınıyorum!”",stil=SOZ)],1.0,1.14,ger=.5,son=.7),
  bas(10,"u05","Kırbaç"),
  v("yaris","f2k",[z("Rivayete göre bu adam,|Mısır'da bir yarış|kazanmıştı.")],4,ger=.4),
  k("kimi","f2",[z("Geçtiği kişi,|valinin oğluydu.")],1.1,1.24,.5,.5,ger=.5),
@@ -116,7 +116,7 @@ B[10]=("Kırbaç",[
  k("nerede","f4",[z("Hz. Ömer (r.a.) sordu:|“Mısırlı nerede?”",ara=.45,stil=SOZ),z("Kırbacı ona verdi:|“Al, sen vur.”",stil=SOZ)],1.0,1.2,.5,.5,ger=.7,son=.7),
  k("hak","u06",[z("Adam, valinin oğluna vurdu.",ara=.5),z("Hakkını aldı.")],1.0,1.12,ger=.6),
  k("simdi","f5",[z("Sonra Hz. Ömer (r.a.)|valiyi gösterdi:|“Şimdi de ona vur.”",stil=SOZ)],1.15,1.3,.4,.45,ger=.75,son=.7),
- k("oglu","f1",[z("Adam durdu:",ara=.35),z("“Ey müminlerin emiri,|bana vuran oğluydu.|Ben hakkımı aldım.”",stil=SOZ)],1.2,1.32,.5,.5,ger=.3,son=.7),
+ k("oglu","f1b",[z("Adam durdu:",ara=.35),z("“Ey müminlerin emiri,|bana vuran oğluydu.|Ben hakkımı aldım.”",stil=SOZ)],1.2,1.32,.5,.5,ger=.3,son=.7),
  k("kole","f6",[z("Hz. Ömer (r.a.)|valiye döndü:",ara=.35),z("“Annelerinin hür doğurduğu|insanları",ara=.12,stil=SOZ),z("ne zamandan beri|köle ediniyorsunuz?”",stil=SOZ)],1.0,1.2,.5,.45,ger=.4,son=1.0),
  k("bilmiyordum","f5",[z("Amr (r.a.),|“Haberim yoktu.|Bu adam bana gelmedi” dedi.")],1.25,1.32,.35,.45,ger=.25),
  v("son","u10k",[z("O gün kırbaç,|vuranın elinden çıkıp|vurulanın eline geçti.",stil=SAKIN)],5,ger=.1,son=2.2,kaynak="Kaynak: İbn Abdilhakem, Fütûhu Mısr")])
@@ -156,7 +156,7 @@ B[13]=("Kırılacak Kapı",[
  k("sir","y08",[z("Huzeyfe (r.a.),|kimsenin bilmediği|bir sır taşıyordu.")],1.05,1.3,.35,.55,ger=.5,son=.7),
  bas(13,"y02","Kırılacak Kapı"),
  k("munafik","y04",[z("Allah Resûlü (s.a.v.),|münafıkların adlarını|yalnız ona söylemişti.",ara=.45),z("Münafık, inanmadığı hâlde|Müslüman görünen kişiydi.")],1.0,1.14,ger=.45,e=[al(.12)]),
- k("cenaze","g1",[z("Hz. Ömer (r.a.)|şüphelendiği birinin cenazesinde|önce Huzeyfe'ye (r.a.) bakardı.",ara=.4),z("O namazı kılmıyorsa,|kendisi de kılmazdı.")],1.0,1.16,ger=.4),
+ k("cenaze","g1b",[z("Hz. Ömer (r.a.)|şüphelendiği birinin cenazesinde|önce Huzeyfe'ye (r.a.) bakardı.",ara=.4),z("O namazı kılmıyorsa,|kendisi de kılmazdı.")],1.0,1.16,ger=.4),
  k("benmi","y04",[z("Bir gün ona sordu:|“Allah için söyle,|ben de onlardan mıyım?”",stil=SOZ)],1.16,1.32,.4,.5,ger=.65,son=.8,e=[al(.12)]),
  k("hayir","y04",[z("Huzeyfe (r.a.),|“Hayır” dedi.",ara=.5),z("“Ama senden sonra|bunu kimseye söylemem.”")],1.3,1.4,.65,.5,ger=.2,son=.7,e=[al(.12)]),
  k("fitne","y01b",[z("Huzeyfe (r.a.),|ileride çıkacak fitneleri de|biliyordu.",ara=.45),z("Hz. Ömer (r.a.) bir gün|onlardan birini sordu:")],1.0,1.14,ger=.5,e=[al(.12)]),
