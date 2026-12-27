@@ -61,3 +61,6 @@ Gelir ölçüsü: ay ~9 bölüm × 4 $ = 35 $ (yatayla ~52 $). Benzer Türkçe k
 - Öneri: YouTube ana dili İngilizce; Türkçe aynı videoya ikinci ses olarak (çok dilli ses, YouTube yardım 13338784; her hesapta hemen açık olmayabilir). Instagram/TikTok Türkçe kalır.
 - Görüntü aynı; değişen: anlatım, kişi sesleri, altyazı, başlık, kaynak satırı, bölüm adı. Âyet meali için kullanım izni belli İngilizce meal seçilmeli. Yazı videoya gömülü olduğundan İngilizce sürüm ayrı kurulur; Türkçe ses eklenince ekrandaki yazı İngilizce kalır.
 - Karar bekliyor: İngilizce 1. bölüm denemesi. Dizi adı önerisi «The Door».
+
+## Yatay film (27.12.2026 denemesi)
+Üç karede denendi: (1) dikey kareyi 16:9 kırpma: bedava, yakın plan için iyi, bilinen sınır 1296 px genişlik; (2) aynı kareyi yanlara genişletme (Gemini düzenleme, oran 16:9, 0,05 $/kare): kişi ve ışık korunuyor, 2752x1536. Yasin: globalde "en profesyonel" olsun, baştan üretmeden. Öneri: geniş plan = genişletilmiş kare, yakın plan = kırpma; klipler genişletilmiş kareden yatay yeniden canlandırılır. Bedir'den itibaren her sahne baştan yatay+dikey düşünülerek çizilir.

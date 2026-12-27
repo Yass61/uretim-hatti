@@ -19,6 +19,7 @@ jobs:
             F="$F" python3 - <<'PY'
           import json, os, telegram
           ad = os.environ["F"]; b = json.load(open(f"bolumler/{ad}/bolum.json")); z = b.get("yayin_zamani", "")
+          print("gönderiliyor", ad, flush=True)
           telegram.video(f"/tmp/{ad}/video.mp4", b["baslik"] + f"\nPlanlanan yayın: {z[8:10]}.{z[5:7]}.{z[:4]} {z[11:16]}", None)
           PY
           done
