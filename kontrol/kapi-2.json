@@ -8,23 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "said": {
-   "ses": "Iapetus",
-   "ad": "Saîd (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, tehlikeyi sezmiş, sakin kalmaya çalışan genç bir adam gibi, alçak sesle oku:"
-  },
-  "fatima": {
-   "ses": "Kore",
-   "ad": "Hz. Fâtıma (r.anhâ)",
-   "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, korkmayan, dimdik duran, inancından emin genç bir kadın gibi, kararlı oku:"
-  },
-  "habbab": {
-   "ses": "Achird",
-   "ad": "Habbâb (r.a.)",
-   "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, müjde veren, heyecanını tutan samimi bir adam gibi, alçak sesle oku:"
   }
  },
  "cekimler": [
@@ -199,14 +182,18 @@
   {
    "ad": "duymadin",
    "kare": "e05.jpg",
-   "sure": 2.125,
+   "sure": 2.625,
    "bas": 0.2,
    "son": 0.4,
    "gerilim": 0.7,
    "soz": [
     {
-     "kim": "said",
-     "metin": "Bir şey duymadın."
+     "kim": "anlatici",
+     "metin": "“Bir şey duymadın” dediler.",
+     "bol": [
+      "“Bir şey duymadın”",
+      "dediler."
+     ]
     }
    ],
    "etki": [
@@ -274,7 +261,7 @@
   {
    "ad": "yurudu",
    "video": "../../video/omer-video/b3.mp4",
-   "sure": 8.916666666666666,
+   "sure": 7.458333333333333,
    "bas": 0.1,
    "son": 0.35,
    "gerilim": 1.0,
@@ -288,6 +275,11 @@
      "metin": "Hz. Fâtıma (r.anhâ) araya girdi.",
      "bol": [
       "Hz. Fâtıma (r.anhâ)",
+      "araya girdi."
+     ],
+     "oku": "Hz. Fâtıma araya girdi.",
+     "obol": [
+      "Hz. Fâtıma",
       "araya girdi."
      ]
     },
@@ -329,17 +321,18 @@
   {
    "ad": "evet",
    "video": "../../video/omer-video/b4.mp4",
-   "sure": 4.75,
+   "sure": 5.541666666666667,
    "bas": 0.4,
    "son": 0.8,
    "gerilim": 0.35,
    "soz": [
     {
-     "kim": "fatima",
-     "metin": "Evet. Müslüman olduk. Ne istersen yap!",
+     "kim": "anlatici",
+     "metin": "“Evet” dediler. “Müslüman olduk. Ne istersen yap!”",
      "bol": [
-      "Evet. Müslüman olduk.",
-      "Ne istersen yap!"
+      "“Evet” dediler.",
+      "“Müslüman olduk.",
+      "Ne istersen yap!”"
      ]
     }
    ],
@@ -348,7 +341,7 @@
   {
    "ad": "kan",
    "kare": "b07.jpg",
-   "sure": 5.166666666666667,
+   "sure": 4.125,
    "bas": 0.4,
    "son": 0.25,
    "gerilim": 0.3,
@@ -358,6 +351,11 @@
      "metin": "Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü.",
      "bol": [
       "Hz. Ömer (r.a.)",
+      "kız kardeşinin yüzündeki kanı gördü."
+     ],
+     "oku": "Hz. Ömer kız kardeşinin yüzündeki kanı gördü.",
+     "obol": [
+      "Hz. Ömer",
       "kız kardeşinin yüzündeki kanı gördü."
      ]
     }
@@ -463,14 +461,19 @@
   {
    "ad": "temiz",
    "kare": "b03.jpg",
-   "sure": 3.0,
+   "sure": 6.291666666666667,
    "bas": 0.3,
    "son": 0.7,
    "gerilim": 0.25,
    "soz": [
     {
-     "kim": "fatima",
-     "metin": "Ona ancak temiz olan dokunur."
+     "kim": "anlatici",
+     "metin": "Kız kardeşi, “Ona ancak temiz olan dokunur” dedi.",
+     "bol": [
+      "Kız kardeşi,",
+      "“Ona ancak temiz olan",
+      "dokunur” dedi."
+     ]
     }
    ],
    "etki": [
@@ -625,7 +628,7 @@
   {
    "ad": "cikti",
    "video": "../../video/omer-video/d6.mp4",
-   "sure": 4.291666666666667,
+   "sure": 2.7083333333333335,
    "bas": 0.15,
    "son": 0.35,
    "gerilim": 0.2,
@@ -636,6 +639,11 @@
      "bol": [
       "Habbâb (r.a.)",
       "saklandığı yerden çıktı."
+     ],
+     "oku": "Habbâb saklandığı yerden çıktı.",
+     "obol": [
+      "Habbâb",
+      "saklandığı yerden çıktı."
      ]
     }
    ],
@@ -644,19 +652,27 @@
   {
    "ad": "dua",
    "kare": "b14.jpg",
-   "sure": 6.625,
+   "sure": 8.0,
    "bas": 0.3,
    "son": 0.6,
    "gerilim": 0.25,
    "soz": [
     {
-     "kim": "habbab",
-     "metin": "Dün Allah Resûlü'nü (s.a.v.) duydum.",
-     "ara": 0.25
+     "kim": "anlatici",
+     "metin": "“Dün Allah Resûlü'nü (s.a.v.) duydum” dedi.",
+     "ara": 0.25,
+     "bol": [
+      "“Dün Allah Resûlü'nü (s.a.v.)",
+      "duydum” dedi."
+     ]
     },
     {
-     "kim": "habbab",
-     "metin": "Senin için dua ediyordu."
+     "kim": "anlatici",
+     "metin": "“Senin için dua ediyordu.”",
+     "bol": [
+      "“Senin için",
+      "dua ediyordu.”"
+     ]
     }
    ],
    "etki": [
@@ -693,7 +709,7 @@
   {
    "ad": "gotur",
    "kare": "b12.jpg",
-   "sure": 6.958333333333333,
+   "sure": 4.958333333333333,
    "bas": 0.6,
    "son": 0.6,
    "gerilim": 0.3,
@@ -704,6 +720,11 @@
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, hayranlıkla yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
      "bol": [
       "Hz. Ömer (r.a.),",
+      "“Beni O'na götür” dedi."
+     ],
+     "oku": "Hz. Ömer, “Beni O'na götür” dedi.",
+     "obol": [
+      "Hz. Ömer,",
       "“Beni O'na götür” dedi."
      ]
     }
@@ -834,22 +855,22 @@
    "tur": "baslik"
   },
   {
-   "bas": 109.65833333333333,
-   "bit": 113.89166666666665,
+   "bas": 109.53333333333333,
+   "bit": 113.76666666666665,
    "metin": "Kaynak: İbn Hişâm, es-Sîre",
    "tur": "kaynak"
   }
  ],
  "ayet": {
-  "bas": 67.40833333333333,
-  "bit": 81.08916633333332,
+  "bas": 69.49166666666667,
+  "bit": 83.17249966666667,
   "arapca": "إِنَّنِيٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعۡبُدۡنِي وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
   "meal": "Şüphesiz ben Allah'ım. Benden başka ilâh yoktur. Bana kulluk et ve beni anmak için namaz kıl. (Tâhâ, 14)",
   "yer": 1020
  },
  "sessiz": [
-  67.40833333333333,
-  80.98916633333333
+  69.49166666666667,
+  83.07249966666667
  ],
  "konusma": [
   {
@@ -857,7 +878,8 @@
    "bit": 3.357208,
    "ad": "",
    "metin": "İçerideki ses birden kesildi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
    "bas": 7.108333333333334,
@@ -867,7 +889,8 @@
    "bol": [
     "Kur'ân öğreten Habbâb (r.a.)",
     "saklandı."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 11.108333333333334,
@@ -877,7 +900,8 @@
    "bol": [
     "Hz. Fâtıma (r.anhâ)",
     "sayfayı gizledi."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 15.675,
@@ -887,161 +911,206 @@
    "bol": [
     "Hz. Ömer (r.a.) sordu:",
     "“Neydi o duyduğum ses?”"
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 21.7,
-   "bit": 23.242292,
-   "ad": "Saîd (r.a.)",
-   "metin": "Bir şey duymadın.",
-   "bol": null
+   "bit": 23.724542,
+   "ad": "",
+   "metin": "“Bir şey duymadın” dediler.",
+   "bol": [
+    "“Bir şey duymadın”",
+    "dediler."
+   ],
+   "obol": null
   },
   {
-   "bas": 23.775,
-   "bit": 27.714917,
+   "bas": 24.275,
+   "bit": 28.214917,
    "ad": "",
    "metin": "“Duydum” dedi. “Siz Müslüman olmuşsunuz!”",
    "bol": [
     "“Duydum” dedi.",
     "“Siz Müslüman olmuşsunuz!”"
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 28.1,
-   "bit": 31.543583,
+   "bas": 28.6,
+   "bit": 32.043583,
    "ad": "",
    "metin": "Saîd'in (r.a.) üzerine yürüdü.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 31.893583,
-   "bit": 35.178875,
+   "bas": 32.393583,
+   "bit": 34.241416,
    "ad": "",
    "metin": "Hz. Fâtıma (r.anhâ) araya girdi.",
    "bol": [
     "Hz. Fâtıma (r.anhâ)",
     "araya girdi."
+   ],
+   "obol": [
+    "Hz. Fâtıma",
+    "araya girdi."
    ]
   },
   {
-   "bas": 35.528875,
-   "bit": 36.555708,
+   "bas": 34.591416,
+   "bit": 35.618249000000006,
    "ad": "",
    "metin": "Bir el kalktı.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 39.025,
-   "bit": 42.571,
-   "ad": "Hz. Fâtıma (r.anhâ)",
-   "metin": "Evet. Müslüman olduk. Ne istersen yap!",
+   "bas": 38.06666666666667,
+   "bit": 42.41262466666667,
+   "ad": "",
+   "metin": "“Evet” dediler. “Müslüman olduk. Ne istersen yap!”",
    "bol": [
-    "Evet. Müslüman olduk.",
-    "Ne istersen yap!"
-   ]
+    "“Evet” dediler.",
+    "“Müslüman olduk.",
+    "Ne istersen yap!”"
+   ],
+   "obol": null
   },
   {
-   "bas": 43.775,
-   "bit": 48.294167,
+   "bas": 43.608333333333334,
+   "bit": 47.08958333333334,
    "ad": "",
    "metin": "Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü.",
    "bol": [
     "Hz. Ömer (r.a.)",
     "kız kardeşinin yüzündeki kanı gördü."
+   ],
+   "obol": [
+    "Hz. Ömer",
+    "kız kardeşinin yüzündeki kanı gördü."
    ]
   },
   {
-   "bas": 48.74166666666667,
-   "bit": 50.81733366666667,
+   "bas": 47.53333333333334,
+   "bit": 49.60900033333334,
    "ad": "",
    "metin": "Yaptığına pişman oldu.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 51.9,
-   "bit": 56.622792,
+   "bas": 50.69166666666667,
+   "bit": 55.41445866666667,
    "ad": "",
    "metin": "Kız kardeşinden sayfayı istedi: “Şu okuduğunuzu bana ver.”",
    "bol": [
     "Kız kardeşinden",
     "sayfayı istedi:",
     "“Şu okuduğunuzu bana ver.”"
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 57.425,
-   "bit": 59.412375,
-   "ad": "Hz. Fâtıma (r.anhâ)",
-   "metin": "Ona ancak temiz olan dokunur.",
-   "bol": null
+   "bas": 56.21666666666667,
+   "bit": 61.512999666666666,
+   "ad": "",
+   "metin": "Kız kardeşi, “Ona ancak temiz olan dokunur” dedi.",
+   "bol": [
+    "Kız kardeşi,",
+    "“Ona ancak temiz olan",
+    "dokunur” dedi."
+   ],
+   "obol": null
   },
   {
-   "bas": 60.425,
-   "bit": 63.994625,
+   "bas": 62.50833333333333,
+   "bit": 66.07795833333333,
    "ad": "",
    "metin": "Mekke'nin çekindiği adam kalktı, yıkandı.",
    "bol": [
     "Mekke'nin çekindiği adam",
     "kalktı, yıkandı."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 65.05833333333332,
-   "bit": 66.59154133333332,
+   "bas": 67.14166666666667,
+   "bit": 68.67487466666667,
    "ad": "",
    "metin": "Sayfayı eline aldı.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 82.18333333333332,
-   "bit": 88.34245833333333,
+   "bas": 84.26666666666667,
+   "bit": 90.42579166666667,
    "ad": "",
    "metin": "Okudu ve şöyle dedi: “Bu söz ne güzel, ne yüce!”",
    "bol": [
     "Okudu ve şöyle dedi:",
     "“Bu söz ne güzel, ne yüce!”"
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 89.19166666666666,
-   "bit": 92.97658366666667,
+   "bas": 91.275,
+   "bit": 93.472167,
    "ad": "",
    "metin": "Habbâb (r.a.) saklandığı yerden çıktı.",
    "bol": [
     "Habbâb (r.a.)",
     "saklandığı yerden çıktı."
+   ],
+   "obol": [
+    "Habbâb",
+    "saklandığı yerden çıktı."
    ]
   },
   {
-   "bas": 93.63333333333333,
-   "bit": 97.25950033333332,
-   "ad": "Habbâb (r.a.)",
-   "metin": "Dün Allah Resûlü'nü (s.a.v.) duydum.",
-   "bol": null
+   "bas": 94.13333333333333,
+   "bit": 99.23816633333333,
+   "ad": "",
+   "metin": "“Dün Allah Resûlü'nü (s.a.v.) duydum” dedi.",
+   "bol": [
+    "“Dün Allah Resûlü'nü (s.a.v.)",
+    "duydum” dedi."
+   ],
+   "obol": null
   },
   {
-   "bas": 97.50950033333334,
-   "bit": 99.37487533333334,
-   "ad": "Habbâb (r.a.)",
-   "metin": "Senin için dua ediyordu.",
-   "bol": null
+   "bas": 99.48816633333333,
+   "bit": 101.21549933333333,
+   "ad": "",
+   "metin": "“Senin için dua ediyordu.”",
+   "bol": [
+    "“Senin için",
+    "dua ediyordu.”"
+   ],
+   "obol": null
   },
   {
-   "bas": 100.55833333333332,
-   "bit": 106.31629133333333,
+   "bas": 102.43333333333332,
+   "bit": 106.18700033333332,
    "ad": "",
    "metin": "Hz. Ömer (r.a.), “Beni O'na götür” dedi.",
    "bol": [
     "Hz. Ömer (r.a.),",
     "“Beni O'na götür” dedi."
+   ],
+   "obol": [
+    "Hz. Ömer,",
+    "“Beni O'na götür” dedi."
    ]
   },
   {
-   "bas": 107.11666666666666,
-   "bit": 109.11924966666666,
+   "bas": 106.99166666666666,
+   "bit": 108.99424966666666,
    "ad": "",
    "metin": "Ve kılıcını yeniden kuşandı.",
-   "bol": null
+   "bol": null,
+   "obol": null
   }
  ]
 }
