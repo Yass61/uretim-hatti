@@ -56,3 +56,8 @@ Gelir ölçüsü: ay ~9 bölüm × 4 $ = 35 $ (yatayla ~52 $). Benzer Türkçe k
 | Facebook sayfası | Zâviye · Sahâbe ve Peygamber Hikâyeleri | zaviyetr | Instagram ile aynı |
 
 **Kapak:** `kapak.py` + `kapak/liste.json` (1080x1920, yazı orta karede). Yayında `cover_url` ile gider; takvimdeki gönderiye `uret.yml asama=kapak bolum=kapi-1`. Kapaklar Yasin'in onayını bekliyor (1-3 takvimde, henüz eklenmedi).
+
+## YouTube GLOBAL (Yasin, 27.12.2026 14:16: «kanalı tr değil global düşünüyorum»)
+- Öneri: YouTube ana dili İngilizce; Türkçe aynı videoya ikinci ses olarak (çok dilli ses, YouTube yardım 13338784; her hesapta hemen açık olmayabilir). Instagram/TikTok Türkçe kalır.
+- Görüntü aynı; değişen: anlatım, kişi sesleri, altyazı, başlık, kaynak satırı, bölüm adı. Âyet meali için kullanım izni belli İngilizce meal seçilmeli. Yazı videoya gömülü olduğundan İngilizce sürüm ayrı kurulur; Türkçe ses eklenince ekrandaki yazı İngilizce kalır.
+- Karar bekliyor: İngilizce 1. bölüm denemesi. Dizi adı önerisi «The Door».
