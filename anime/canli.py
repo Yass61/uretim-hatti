@@ -141,6 +141,8 @@ def ciz(film, kok, cikti, tek=None):
             assert hz > .5, f"{c['ad']}: klip kısa ({len(K)} kare, {n} gerekli)"
             for i in range(n):
                 a = K[min(len(K) - 1, int(vu.zaman(i / FPS) * FPS * hz))]; h, w = a.shape[:2]; a = a[int(k[1] * h):int(k[3] * h), int(k[0] * w):int(k[2] * w)]; h, w = a.shape[:2]; o = max(W / w, H / h); a = cv2.resize(a, None, fx=o + 1e-4, fy=o + 1e-4, interpolation=cv2.INTER_LANCZOS4); h, w = a.shape[:2]; a = a[(h - H) // 2:(h - H) // 2 + H, (w - W) // 2:(w - W) // 2 + W]
+                if c.get("isit"):      # gece mavisi çekimi filmin kum tonuna çeker: parlaklık korunur, renk sepya merdiveninden alınır
+                    q = c["isit"]; y_ = cv2.LUT(cv2.cvtColor(a, cv2.COLOR_BGR2GRAY), (255 * (np.arange(256) / 255.) ** .72).astype(np.uint8)); s_ = np.dstack([cv2.LUT(y_, np.interp(np.arange(256), [0, 90, 170, 255], k_).astype(np.uint8)) for k_ in ([18, 52, 118, 214], [20, 78, 166, 240], [26, 108, 205, 250])]); a = cv2.addWeighted(a, 1 - q, s_, q, 0)
                 p.stdin.write(vu.uygula(cv2.cvtColor(cv2.addWeighted(a, 1.3, cv2.GaussianBlur(a, (0, 0), 2), -.3, 0), cv2.COLOR_BGR2RGB), i / FPS).tobytes())
             print(c["ad"], n, "klip hızı", round(hz, 2), flush=True); continue
         q = Cekim(c, kok); n = round(c["sure"] * FPS); o = c.get("esas", c["sure"]) / c["sure"]

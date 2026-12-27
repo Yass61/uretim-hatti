@@ -49,3 +49,13 @@ Yeni bölümler (dizi 15 → 19):
 - Üç kişi yan yana yürürken adım sesi konmaz (tutmuyor); rüzgâr, kumaş ve uzak davul yeter.
 - Zülfikar: Bedir'de ganimet (İbn Sa'd 2/13), Hz. Ali'ye (r.a.) sonra geçti; teke tek dövüşte gösterilmez. 20. bölüm oldu, Uhud'a bağlanır. Kılıç oyuklu ve tek uçlu çizilir.
 - Gider: bu sahne ~4,9 $; ilk deneme ~1,6 $.
+
+## Yasin'in düzeltmeleri ve ikinci kurgu (27.12.2026 gece)
+- Dizi 24 bölüm oldu; yeni: 9 Gözcü, 10 Karşı Saf, 13 Birkaç Hurma, 16 Mekke'ye Haber. Takvim önerisi 13 Şubat – 8 Mart 2027 (Kapı 12 Şubat'ta biter); 12. bölüm (Üçe Üç) 24 Şubat = 17 Ramazan.
+- Ana fikir: Allah'ın yardımı varsa sayının ve donanımın hükmü yok.
+- **Dönem dokusu:** Müslümanlar ham bez izar/ridâ, sarık, sandalet, omuz askılı düz seyf, küçük deri kalkan; Mekkeliler çizgili Yemen kumaşı, halka zırh, sarıklı demir başlık. Çizme, kemer tokası, eğri kılıç, akrobasi, sıçrama, anime parlaması YOK. Referans kareler: b18, b09, b17 (`levha`).
+- Çekimler Müslümanların tarafından kurulur (saf içinden, omuz üstünden).
+- Fon: zikir temposu (100 vuruş/dk, bendir ve sözsüz nefes). Üretilen fonda "Hû" gibi ad duyulan yer kullanılmaz (z1'in 28. saniyesinden sonrası). Âyet meali okunurken fon susar.
+- Ok sahnesi (Yasin'in fikri, Enfâl 17): ok ile çakıllar birlikte uçar; kimsenin vurulduğu gösterilmez.
+- Zülfikar: omurga gibi boğumlu geniş namlu; çatal uç yalnız sancaktaki işlemede.
+- Gider ~6,4 $ (22 kare, 74 sn çekim); çekimler 10, 12, 13, 15 ve 24. bölümlerde yeniden kullanılacak.
