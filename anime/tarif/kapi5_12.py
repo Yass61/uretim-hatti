@@ -35,7 +35,7 @@ B[5]=("Bu Bir Fetih mi?",[
  k("baris","r04",[z("Bir barış yapıldı.",ara=.4),z("Şartlarından biri ağırdı:",ara=.3),z("Bu yıl Kâbe'yi görmeden|döneceklerdi.")],1.0,1.18,.5,.6),
  v("yuru","r05k",[z("Hz. Ömer (r.a.),|Allah Resûlü'ne (s.a.v.)|geldi.")],ger=.7),
  k("soru","r06",[z("“Biz hak üzere değil miyiz?",ara=.45,stil=SOZ),z("Öyleyse dinimizde bu eksikliği|niçin kabul edelim?”",stil=SOZ)],1.0,1.2,.5,.45,ger=.7),
- k("cevap","r06",[z("Allah Resûlü (s.a.v.)|şöyle buyurdu:",ara=.3),z("“Ben Allah'ın Resûlüyüm.|O'na karşı gelmem.|Yardımcım O'dur.”",stil=NEBI)],1.5,1.62,.5,.36,ger=.15),
+ k("cevap","r06b",[z("Allah Resûlü (s.a.v.)|şöyle buyurdu:",ara=.3),z("“Ben Allah'ın Resûlüyüm.|O'na karşı gelmem.|Yardımcım O'dur.”",stil=NEBI)],1.0,1.2,.5,.5,ger=.15),
  k("aynisoru","r08b",[z("Hz. Ömer (r.a.) aynı soruyu|Hz. Ebû Bekir'e (r.a.) de sordu.")]),
  k("sadik","r08b",[z("O, Allah'ın Resûlüdür.|Rabbine karşı gelmez.","ebubekir",ara=.4),z("O'nun yolundan ayrılma.|Vallahi O, hak üzeredir.","ebubekir")],1.25,1.42,.66,.45,ger=.2),
  k("gece","r09",[z("Dönüş yolunda, gece,|Hz. Ömer (r.a.)|Allah Resûlü'ne (s.a.v.)|bir şey sordu.",ara=.5),z("Cevap gelmedi.")],1.0,1.12,ger=.5),
@@ -44,7 +44,8 @@ B[5]=("Bu Bir Fetih mi?",[
  k("korku","r11",[z("Hakkında âyet inecek diye|korkuyordu.",ara=.5),z("Arkadan biri|ona seslendi.")],1.15,1.4,.5,.55,ger=.85),
  k("sure","r12",[z("Allah Resûlü (s.a.v.)|şöyle buyurdu:",ara=.3),z("“Bu gece bana bir sûre indi.",ara=.3,stil=NEBI),z("Onu, üzerine güneş doğan|her şeyden çok severim.”",stil=NEBI)],1.0,1.05,ger=.05),
  til("r12",48,1,"Şüphesiz biz sana apaçık bir fetih verdik. (Fetih, 1)"),
- k("fetihmi","r14",[z("Hz. Ömer (r.a.) sordu:|“Bu bir fetih mi?”",ara=.5,stil=SOZ),z("Allah Resûlü (s.a.v.),|“Evet” buyurdu.",stil=NEBI)],1.0,1.1,ger=.1),
+ k("fetihmi","r14",[z("Hz. Ömer (r.a.) sordu:|“Bu bir fetih mi?”",stil=SOZ)],1.0,1.1,ger=.1),
+ k("evet","r12",[z("Allah Resûlü (s.a.v.),|“Evet” buyurdu.",stil=NEBI)],1.14,1.22,ger=.05,son=.8),
  k("yatisti","r15b",[z("Gönlü yatıştı.")],1.0,1.1,ger=.05),
  v("son","r14k",[z("Onun eksiklik sandığına,|Allah fetih demişti.",stil=SAKIN)],5,ger=.1,son=2.0,kaynak="Kaynak: Buhârî 2731, 3182, 4833")],["ebubekir"])
 B[6]=("Ayakları Taşımadı",[

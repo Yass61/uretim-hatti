@@ -334,7 +334,7 @@
   },
   {
    "ad": "cevap",
-   "kare": "r06.jpg",
+   "kare": "r06b.jpg",
    "sure": 9.1,
    "bas": 0.25,
    "son": 0.5,
@@ -374,15 +374,15 @@
    "kamera": [
     [
      0,
-     1.5,
+     1.0,
      0.5,
-     0.36
+     0.5
     ],
     [
      9.1,
-     1.62,
+     1.2,
      0.5,
-     0.36
+     0.5
     ]
    ]
   },
@@ -751,7 +751,7 @@
   {
    "ad": "fetihmi",
    "kare": "r14.jpg",
-   "sure": 7.7,
+   "sure": 4.3,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.1,
@@ -759,13 +759,47 @@
     {
      "kim": "anlatici",
      "metin": "Hz. Ömer (r.a.) sordu: “Bu bir fetih mi?”",
-     "ara": 0.5,
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
       "Hz. Ömer (r.a.) sordu:",
       "“Bu bir fetih mi?”"
      ]
-    },
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.3,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "evet",
+   "kare": "r12.jpg",
+   "sure": 4.4,
+   "bas": 0.25,
+   "son": 0.8,
+   "gerilim": 0.05,
+   "soz": [
     {
      "kim": "anlatici",
      "metin": "Allah Resûlü (s.a.v.), “Evet” buyurdu.",
@@ -790,13 +824,13 @@
    "kamera": [
     [
      0,
-     1.0,
+     1.14,
      0.5,
      0.5
     ],
     [
-     7.7,
-     1.1,
+     4.4,
+     1.22,
      0.5,
      0.5
     ]
