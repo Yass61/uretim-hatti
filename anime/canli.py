@@ -114,7 +114,7 @@ class Vurus:
                 n = int(round((t - e["t"]) * FPS)); x, y = e.get("yon", [1, .3]); q = .055 * W * math.exp(-n / 3.2); im = cv2.warpAffine(im, np.float32([[1.06, 0, -W * .03 + q * x * math.cos(n * 2.1)], [0, 1.06, -H * .03 + q * y * math.cos(n * 2.4)]]), (W, H), borderMode=cv2.BORDER_REFLECT) if n < 14 else im
                 if n < 2:
                     y_ = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_RGB2GRAY), (0, 0), 2); es = np.percentile(y_, 62); m = (y_ > es) ^ (n == 1); m = m ^ (e["r"] > e["g"][n][e["a"]]) if n == 0 else m
-                    im = np.where(m[..., None], np.array([255, 246, 226], np.uint8), np.array([14, 12, 20] if n == 0 else [120, 22, 12], np.uint8)).astype(np.uint8)
+                    im = np.where(m[..., None], np.array([255, 246, 226], np.uint8), np.array([14, 12, 20] if n == 0 else [24, 40, 84], np.uint8)).astype(np.uint8)
             if k == "kivil" and 0 <= t - e["t"] < .7:
                 q = t - e["t"]; L = np.zeros((H, W), np.uint8); cx, cy = e["yer"][0] * W, e["yer"][1] * H
                 for vx, vy, o in e["p"]:

@@ -34,3 +34,10 @@ Yeni bölümler (dizi 15 → 19):
 | Müjde ve Toprak | Zeyd (r.a.) zafer müjdesini getirdiğinde Medine Hz. Rukiyye'nin (r.anhâ) kabrini kapatıyordu | - | İbn Hişâm 1/642; İbn Sa'd 2/13, 3/41 | |
 | Yasak Gözyaşı (yedek) | Mekke ağıtı yasakladı; üç evladını yitiren kör Esved gece ağlayan bir kadın duydu: devesini kaybetmiş | - | İbn Hişâm 1/648 | |
 Üslup: "leş" kelimesi ses ve yazıda kullanılmaz; hadisin kendi sözü "düşeceği yer" (masra').
+
+## Metinler ve savaş dili (27.12.2026)
+- 19 bölümün metni: `konular/bedir-metinler.md` (belge: https://claude.ai/artifact/JLmsvfRSKRAj22YjBUMbdV). Yasin'in onayı bekleniyor.
+- Savaş sahnesi dili `anime/canli.py` içindeki `vurus` (darbe, çizgi, savrulma, kıvılcım); örnek kurgu `anime/tarif/deneme/savas_film.py` ve `savas_ses.py`.
+- Düzen: uzun sessizlik → nefes → ani vuruş → kısalan çekimler → çarpışmadan önce iki kare sessizlik → donma → yalnız rüzgâr.
+- Sınırlar: kan ve yara yok, vuruş karesinde kırmızı yok (lacivert), yüz yok, kalabalık yalnız siluet, çığlık yok, çalgı yok. Allah Resûlü (s.a.v.) hiçbir savaş karesinde gösterilmez; O'nun sözleri anlatılırken ekranda yalnız toprak, gökyüzü ya da saflar durur.
+- Yoğun dil yalnız 10, 11 ve 12. bölümlerde; öteki bölümler sakin kalır.

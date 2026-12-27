@@ -16,7 +16,7 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: |
           echo "$AD" | grep -Eq '^[a-z0-9-]{1,40}$'
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; pip install -q -r requirements.txt; python3 -c "import cv2" 2>/dev/null || pip install -q opencv-python-headless
+          bash ffmpeg-kur.sh; pip install -q -r requirements.txt; python3 -c "import cv2" 2>/dev/null || pip install -q opencv-python-headless
           mkdir -p /tmp/k /tmp/s; git fetch -q origin anime-kare && git archive origin/anime-kare | tar x -C /tmp/k
           SES_BELLEK="/tmp/k/ses/$AD" python3 -u blender/seslendir.py "anime/$AD-film.json" /tmp/s
           python3 -u anime/canli.py /tmp/s/film.json "/tmp/k/kare/$(python3 -c "import json;print(json.load(open('anime/$AD-film.json')).get('kareler','$AD-kare'))")" /tmp/s/sessiz.mp4
