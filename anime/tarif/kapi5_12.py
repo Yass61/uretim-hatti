@@ -72,7 +72,7 @@ B[7]=("Muhafız",[
  v("esir","t03k",[z("Hürmüzan, İran'ın|kumandanlarındandı.")],ger=.5),
  k("esir2","t03b",[z("Savaşta esir düşmüştü.",ara=.35),z("Halifenin karşısına çıkarılmak için|Medine'ye getirildi.")],1.15,1.3,.5,.42),
  k("ev","t04",[z("Ama halife|evinde yoktu.")],1.0,1.12,ger=.4),
- k("mescid","t05",[z("Mescide baktılar.",ara=.5),z("Hz. Ömer (r.a.)|üst giysisini yastık yapmış,|uyuyordu.")],1.0,1.4,.5,.62,ger=.15),
+ k("mescid","t05",[z("Mescide baktılar.",ara=.5),z("Hz. Ömer (r.a.)|üst giysisini yastık yapmış,|uyuyordu.")],1.0,1.3,.95,.62,ger=.15),
  k("bumu","t06b",[z("Kralınız bu mu?","hurmuzan",ara=.6),z("Kapıcısı, muhafızı|yok mu?","hurmuzan")],1.0,1.14,ger=.35),
  k("korur","t07",[z("Onu Allah korur.","biri")],1.0,1.1,ger=.1,son=.8),
  k("huzurlu","t06b",[z("İşte huzurlu kral|budur.","hurmuzan")],1.4,1.55,.5,.5,ger=.1,son=.7),
