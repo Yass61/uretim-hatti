@@ -2,6 +2,7 @@
  "ad": "Kapı · 8. Bölüm: Emanet",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -58,7 +59,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "baslik",
@@ -97,6 +103,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
    ]
   },
   {
@@ -150,7 +160,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "isim",
@@ -202,7 +217,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "avf",
@@ -252,7 +272,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "osman",
@@ -298,7 +323,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "endise",
@@ -351,6 +381,18 @@
      1.32,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "kumas",
+     -14
     ]
    ]
   },
@@ -417,6 +459,18 @@
      0.5,
      0.55
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     1.2,
+     "kumas",
+     -7
+    ]
    ]
   },
   {
@@ -464,6 +518,23 @@
      1.14,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.3,
+     "kalem",
+     -9
+    ],
+    [
+     3.6,
+     "kagit",
+     -11
     ]
    ]
   },
@@ -528,7 +599,12 @@
      0.5,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "razi",
@@ -576,7 +652,12 @@
      0.5,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "vefat",
@@ -624,7 +705,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "minber",
@@ -647,6 +733,18 @@
       "artık halifeydi."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -9
+    ]
    ]
   },
   {
@@ -690,7 +788,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "dua",
@@ -754,7 +857,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "son",
@@ -800,7 +908,12 @@
      0.5
     ]
    ],
-   "kaynak": "Kaynak: İbn Sa'd, Tabakât"
+   "kaynak": "Kaynak: İbn Sa'd, Tabakât",
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   }
  ]
 }

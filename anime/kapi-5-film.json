@@ -2,6 +2,7 @@
  "ad": "Kapı · 5. Bölüm: Bu Bir Fetih mi?",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -61,7 +62,12 @@
      0.5,
      0.4
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "baslik",
@@ -100,6 +106,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
    ]
   },
   {
@@ -153,6 +163,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "kumas",
+     -14
+    ]
    ]
   },
   {
@@ -203,6 +225,10 @@
      "vurus",
      -8
     ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
    ]
   },
   {
@@ -256,6 +282,18 @@
      0.5,
      0.6
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.5,
+     "kalem",
+     -14
+    ]
    ]
   },
   {
@@ -275,6 +313,18 @@
       "geldi."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -7
+    ]
    ]
   },
   {
@@ -325,7 +375,12 @@
      0.5,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "cevap",
@@ -379,7 +434,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "aynisoru",
@@ -427,7 +487,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "sadik",
@@ -486,7 +551,12 @@
      0.66,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "gece",
@@ -543,6 +613,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -13
+    ]
    ]
   },
   {
@@ -596,7 +678,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "one",
@@ -610,6 +697,18 @@
      "kim": "anlatici",
      "metin": "Devesini öne sürdü."
     }
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -7
+    ]
    ]
   },
   {
@@ -662,7 +761,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "sure",
@@ -721,7 +825,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "tilavet",
@@ -760,7 +869,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "fetihmi",
@@ -809,7 +923,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "evet",
@@ -853,7 +972,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "yatisti",
@@ -892,7 +1016,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "son",
@@ -912,7 +1041,19 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: Buhârî 2731, 3182, 4833"
+   "kaynak": "Kaynak: Buhârî 2731, 3182, 4833",
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_cakil",
+     -14
+    ]
+   ]
   }
  ]
 }

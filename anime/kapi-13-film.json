@@ -2,6 +2,7 @@
  "ad": "Kapı · 13. Bölüm: Kırılacak Kapı",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -53,7 +54,12 @@
      0.35,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "baslik",
@@ -92,6 +98,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -140,7 +150,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "cenaze",
@@ -199,6 +214,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "kumas",
+     -15
+    ]
    ]
   },
   {
@@ -239,7 +266,12 @@
      0.4,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "hayir",
@@ -291,7 +323,12 @@
      0.65,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "fitne",
@@ -350,7 +387,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "deniz",
@@ -368,7 +410,12 @@
       "deniz gibi dalgalandıracak olanı."
      ]
     }
-   ]
+   ],
+   "ortam": [
+    "dalga",
+    -1
+   ],
+   "efekt": []
   },
   {
    "ad": "zarar",
@@ -425,7 +472,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "acilacak",
@@ -476,7 +528,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kirilacak",
@@ -528,6 +585,17 @@
      0.05,
      "vurus",
      0
+    ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "ses": [
+    [
+     0.05,
+     "kirilma",
+     -7
     ]
    ]
   },
@@ -589,7 +657,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "sordular",
@@ -639,6 +712,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -15
+    ]
    ]
   },
   {
@@ -686,6 +771,10 @@
      "vurus",
      -3
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -738,7 +827,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "gece",
@@ -767,7 +861,12 @@
       "bildiği gibi.”"
      ]
     }
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "son",
@@ -798,7 +897,12 @@
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:"
     }
    ],
-   "kaynak": "Kaynak: Buhârî 525, 3743; Müslim 144; İbn Kesîr"
+   "kaynak": "Kaynak: Buhârî 525, 3743; Müslim 144; İbn Kesîr",
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   }
  ]
 }

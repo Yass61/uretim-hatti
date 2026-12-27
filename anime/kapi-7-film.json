@@ -2,6 +2,7 @@
  "ad": "Kapı · 7. Bölüm: Ayakları Taşımadı",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -29,7 +30,12 @@
       "ölmedi!”"
      ]
     }
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "soyleyen",
@@ -72,7 +78,12 @@
      0.5,
      0.42
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "baslik",
@@ -111,6 +122,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
    ]
   },
   {
@@ -174,7 +189,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "at",
@@ -192,6 +212,25 @@
       "atıyla yetişti."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "at",
+     -1,
+     "atempo=1.35"
+    ],
+    [
+     1.7,
+     "at",
+     -5,
+     "atempo=1.35"
+    ]
    ]
   },
   {
@@ -231,7 +270,8 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "ortulu",
@@ -280,7 +320,8 @@
      0.5,
      0.58
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "anam",
@@ -329,7 +370,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "cikti",
@@ -382,6 +424,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -9
+    ]
    ]
   },
   {
@@ -431,7 +485,12 @@
      0.4,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "dondu",
@@ -484,6 +543,18 @@
      1.08,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     2.5,
+     "adim_tas",
+     -15
     ]
    ]
   },
@@ -545,7 +616,12 @@
      0.5,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "okudu",
@@ -584,7 +660,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "tilavet",
@@ -623,7 +700,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "sanki",
@@ -666,7 +744,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "anladi",
@@ -714,7 +797,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "cokdu",
@@ -766,6 +854,17 @@
      "vurus",
      -8
     ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "ses": [
+    [
+     1.6,
+     "kumas",
+     -5
+    ]
    ]
   },
   {
@@ -801,7 +900,12 @@
      0.5
     ]
    ],
-   "kaynak": "Kaynak: Buhârî 1241, 3667, 4454"
+   "kaynak": "Kaynak: Buhârî 1241, 3667, 4454",
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   }
  ]
 }

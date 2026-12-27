@@ -2,6 +2,7 @@
  "ad": "Kapı · 12. Bölüm: Kaderden Kadere",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -53,7 +54,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "baslik",
@@ -92,6 +98,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "sert_ruzgar",
+    -9
    ]
   },
   {
@@ -144,7 +154,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "yol",
@@ -167,6 +182,18 @@
       "Şam'a gidiyordu."
      ]
     }
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -8
+    ]
    ]
   },
   {
@@ -205,6 +232,19 @@
      1.14,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "at",
+     -1,
+     "atempo=1.35"
     ]
    ]
   },
@@ -252,6 +292,10 @@
      "vurus",
      -8
     ]
+   ],
+   "ortam": [
+    "sert_ruzgar",
+    -9
    ]
   },
   {
@@ -295,7 +339,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "iste",
@@ -339,7 +388,12 @@
      0.64,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "evet",
@@ -399,7 +453,12 @@
      0.38,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "vadi",
@@ -459,7 +518,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "avf",
@@ -507,6 +571,18 @@
      1.14,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_cakil",
+     -9
     ]
    ]
   },
@@ -560,7 +636,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "hadis",
@@ -624,7 +705,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "hamd",
@@ -672,7 +758,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": []
   },
   {
    "ad": "son",
@@ -692,7 +783,19 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: Buhârî 5729"
+   "kaynak": "Kaynak: Buhârî 5729",
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -9
+    ]
+   ]
   }
  ]
 }

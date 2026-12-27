@@ -19,6 +19,6 @@ def hurmet(C):
                 s["oku"]=y; it=iter(kal)
                 if s.get("bol"): s["obol"]=[_AD.sub(lambda m:m.group(0) if next(it) else m.group(1)+m.group(2),b) for b in s["bol"]]; assert " ".join(s["obol"])==y,(s["obol"],y)
 def yaz(n,ad,C):
-    hurmet(C); assert all(s["kim"]==N for c in C for s in c.get("soz",[]))
+    import ses; ses.koy(n,C); hurmet(C); assert all(s["kim"]==N for c in C for s in c.get("soz",[]))
     S=dict(anlatici=dict(ses="Enceladus",ad="",tempo=1.2,stil=A+"sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"))   # tek ses: herkesin sözünü anlatıcı aktarır (Yasin 27.12.2026)
-    json.dump(dict(ad=ad,kareler="omer-kare",ugultu=True,sesler=S,cekimler=C),open(f'/home/claude/uretim-hatti/anime/kapi-{n}-film.json','w'),ensure_ascii=False,indent=1)
+    json.dump(dict(ad=ad,kareler="omer-kare",ugultu=True,ugultu_guc=.10,sesler=S,cekimler=C),open(f'/home/claude/uretim-hatti/anime/kapi-{n}-film.json','w'),ensure_ascii=False,indent=1)

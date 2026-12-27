@@ -48,7 +48,7 @@ def main():
         if c.get("ic_bekle"): c["sure"] = max(c["sure"], F["ic_ses"]["bit"] - t + .35)      # tilavet bitmeden kesilmez
         c["sure"] = round(c["sure"] * 24) / 24; c["esas"] = eski
         for et, ad, db in c.get("efekt", []): parca.append((f"anime/efekt/{ad}.wav", t + et * c["sure"] / eski, f"volume={db}dB"))
-        for et, ad, db, *ek in c.get("ses", []): parca.append((f"anime/efekt/k/{ad}.ogg", t + et, (ek[0] + "," if ek else "") + f"volume={db}dB"))      # et = çekim başından saniye
+        for et, ad, db, *ek in c.get("ses", []): son_ = max(.4, c["sure"] - et + .25); parca.append((f"anime/efekt/k/{ad}.ogg", t + et, (ek[0] + "," if ek else "") + f"atrim=0:{son_:.2f},afade=t=out:st={son_ - .3:.2f}:d=0.3,volume={db}dB"))      # et = çekim başından saniye
         ic = F.get("ic_ses")
         if ic and ic["cekim"] == c.get("ad"):                        # kapının ardından gelen tilavet: âyetler tam okunur, boğuk duyulur
             import tilavet

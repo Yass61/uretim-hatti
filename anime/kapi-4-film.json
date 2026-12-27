@@ -2,6 +2,7 @@
  "ad": "Kapı · 4. Bölüm: Gelmeyen",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -32,6 +33,18 @@
      "kim": "anlatici",
      "metin": "İki kişi geldi."
     }
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "adim_agir",
+     -14
+    ]
    ]
   },
   {
@@ -71,6 +84,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
    ]
   },
   {
@@ -114,7 +131,12 @@
      0.4,
      0.42
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "soz",
@@ -171,7 +193,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kural",
@@ -214,7 +241,12 @@
      0.5,
      0.52
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "medine",
@@ -237,6 +269,18 @@
       "yola çıktı."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -9
+    ]
    ]
   },
   {
@@ -299,9 +343,13 @@
    "efekt": [
     [
      0.05,
-     "kapi",
-     -6
+     "kapi1",
+     -10
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -354,7 +402,12 @@
      0.55,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "cozuk",
@@ -407,7 +460,12 @@
      0.55,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "tovbe",
@@ -460,7 +518,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "omerde",
@@ -503,7 +566,12 @@
      0.5,
      0.6
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kendisi",
@@ -562,7 +630,12 @@
      0.62,
      0.6
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "indi",
@@ -605,7 +678,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "tilavet",
@@ -648,7 +726,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "yazdi",
@@ -673,6 +756,18 @@
       "bir sayfaya yazdı."
      ]
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.4,
+     "kalem",
+     -9
+    ]
    ]
   },
   {
@@ -722,6 +817,23 @@
      1.0,
      0.5,
      0.6
+    ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.4,
+     "kagit",
+     -13
+    ],
+    [
+     0.1,
+     "deri",
+     -9
     ]
    ]
   },
@@ -787,6 +899,18 @@
      0.5,
      0.6
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "kagit",
+     -13
+    ]
    ]
   },
   {
@@ -831,7 +955,12 @@
      0.5,
      0.68
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "anladi",
@@ -883,6 +1012,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "kagit",
+     -17
+    ]
    ]
   },
   {
@@ -930,6 +1071,18 @@
      0.3,
      0.6
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "gicirti",
+     -11
+    ]
    ]
   },
   {
@@ -955,7 +1108,19 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: İbn Hişâm, es-Sîre 1/474-476"
+   "kaynak": "Kaynak: İbn Hişâm, es-Sîre 1/474-476",
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -10
+    ]
+   ]
   }
  ]
 }

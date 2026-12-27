@@ -8,7 +8,7 @@ permissions: { contents: write }
 jobs:
   film:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 50
     env: { AD: "${{ inputs.film }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}", TELEGRAM_CHAT_ID: "${{ secrets.TELEGRAM_CHAT_ID }}" }
     steps:
       - uses: actions/checkout@v4

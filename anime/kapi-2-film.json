@@ -2,6 +2,7 @@
  "ad": "Kapı · 2. Bölüm: Sayfa",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -27,9 +28,13 @@
    "efekt": [
     [
      0.05,
-     "kapi",
-     0
+     "kapi1",
+     -4
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -64,6 +69,10 @@
      "vurus",
      -5
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
    ]
   },
   {
@@ -82,6 +91,18 @@
       "saklandı."
      ]
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "kumas",
+     -4
+    ]
    ]
   },
   {
@@ -133,6 +154,18 @@
      0.5,
      0.5
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "kagit",
+     -12
+    ]
    ]
   },
   {
@@ -172,7 +205,12 @@
      0.36,
      0.45
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "duymadin",
@@ -210,7 +248,12 @@
      0.68,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "duydum",
@@ -249,7 +292,12 @@
      0.36,
      0.42
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "yurudu",
@@ -280,6 +328,23 @@
      "kim": "anlatici",
      "metin": "Bir el kalktı."
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -6
+    ],
+    [
+     2.6,
+     "kumas",
+     -5
+    ]
    ]
   },
   {
@@ -326,7 +391,12 @@
       "Ne istersen yap!”"
      ]
     }
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kan",
@@ -378,7 +448,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "pisman",
@@ -394,7 +469,12 @@
      "kim": "anlatici",
      "metin": "Yaptığına pişman oldu."
     }
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "ver",
@@ -443,6 +523,18 @@
      0.5,
      0.56
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "kumas",
+     -12
+    ]
    ]
   },
   {
@@ -482,7 +574,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "yikandi",
@@ -500,6 +597,23 @@
       "kalktı, yıkandı."
      ]
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "su",
+     -7
+    ],
+    [
+     2.2,
+     "su",
+     -10
+    ]
    ]
   },
   {
@@ -542,6 +656,18 @@
      1.04,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "kagit",
+     -15
     ]
    ]
   },
@@ -586,7 +712,12 @@
      0.5,
      0.46
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "guzel",
@@ -605,7 +736,12 @@
       "“Bu söz ne güzel, ne yüce!”"
      ]
     }
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "cikti",
@@ -628,6 +764,18 @@
       "saklandığı yerden çıktı."
      ]
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "kumas",
+     -5
+    ]
    ]
   },
   {
@@ -684,7 +832,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "gotur",
@@ -737,7 +890,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kusandi",
@@ -787,6 +945,17 @@
      "kemer",
      -6
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "ses": [
+    [
+     1.2,
+     "deri",
+     -4
+    ]
    ]
   },
   {
@@ -798,29 +967,33 @@
    "efekt": [
     [
      0.4,
-     "adim",
-     -3
+     "adim1",
+     -12
     ],
     [
      1.1,
-     "adim",
-     -3
+     "adim1",
+     -12
     ],
     [
      1.8,
-     "adim",
-     -4
+     "adim1",
+     -13
     ],
     [
      2.5,
-     "adim",
-     -5
+     "adim1",
+     -14
     ],
     [
      3.2,
-     "adim",
-     -6
+     "adim1",
+     -15
     ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
    ]
   }
  ]

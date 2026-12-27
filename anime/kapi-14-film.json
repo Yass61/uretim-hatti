@@ -2,6 +2,7 @@
  "ad": "Kapı · 14. Bölüm: İzin",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -52,7 +53,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "baslik",
@@ -91,6 +97,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
    ]
   },
   {
@@ -101,7 +111,12 @@
    "son": 0.1,
    "gerilim": 0.5,
    "soz": [],
-   "vson": 2.1
+   "vson": 2.1,
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "hancer",
@@ -134,7 +149,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "yara",
@@ -178,7 +198,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "arkadas",
@@ -226,7 +247,8 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "gonder",
@@ -285,7 +307,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "abdullah",
@@ -294,7 +317,19 @@
    "bas": 0.3,
    "son": 0.3,
    "gerilim": 0.4,
-   "soz": []
+   "soz": [],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -7
+    ]
+   ]
   },
   {
    "ad": "agliyor",
@@ -337,7 +372,8 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "tercih",
@@ -386,7 +422,8 @@
      0.5,
      0.57
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "haber",
@@ -453,7 +490,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "yeniden",
@@ -507,7 +545,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": []
   },
   {
    "ad": "vefat",
@@ -547,7 +590,8 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "kirildi",
@@ -598,6 +642,17 @@
      "vurus",
      -4
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "ses": [
+    [
+     0.05,
+     "kirilma",
+     -6
+    ]
    ]
   },
   {
@@ -626,6 +681,18 @@
       "selam verdi."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -11
+    ]
    ]
   },
   {
@@ -665,7 +732,8 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "efekt": []
   },
   {
    "ad": "iceri",
@@ -709,7 +777,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kapi1",
@@ -757,7 +830,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "kapi2",
@@ -811,7 +889,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "kus",
+    -10
+   ],
+   "efekt": []
   },
   {
    "ad": "kapi3",
@@ -850,7 +933,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "son",
@@ -870,7 +958,12 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: İbn Hişâm; Buhârî 3695, 3700"
+   "kaynak": "Kaynak: İbn Hişâm; Buhârî 3695, 3700",
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   }
  ]
 }

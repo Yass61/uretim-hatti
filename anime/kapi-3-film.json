@@ -2,6 +2,7 @@
  "ad": "Kapı · 3. Bölüm: İçeridekiler",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -27,19 +28,23 @@
    "efekt": [
     [
      0.35,
-     "kapivur",
-     2
+     "vur1",
+     1
     ],
     [
      0.72,
-     "kapivur",
-     2
+     "vur1",
+     1
     ],
     [
      1.08,
-     "kapivur",
-     3
+     "vur1",
+     2
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -79,6 +84,10 @@
      "vurus",
      -5
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -97,6 +106,18 @@
      "kim": "anlatici",
      "metin": "Korkuyla döndü."
     }
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "gicirti",
+     -11
+    ]
    ]
   },
   {
@@ -140,7 +161,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "icerisi",
@@ -158,7 +184,12 @@
      "kim": "anlatici",
      "metin": "Gördükleri yalnız kılıçtı."
     }
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "hamza",
@@ -182,6 +213,18 @@
       "hayır buluruz."
      ]
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "kumas",
+     -10
+    ]
    ]
   },
   {
@@ -229,6 +272,18 @@
      1.14,
      0.5,
      0.5
+    ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "deri",
+     -3
     ]
    ]
   },
@@ -314,10 +369,19 @@
         0.5,
         0.5
        ]
+      ],
+      "ortam": [
+       "lamba",
+       -13
       ]
      }
     }
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "acildi",
@@ -336,9 +400,13 @@
    "efekt": [
     [
      0.5,
-     "kapi",
-     0
+     "kapi1",
+     -4
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -386,7 +454,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "cekti",
@@ -408,9 +481,13 @@
    "efekt": [
     [
      1.2,
-     "adim",
-     4
+     "adim1",
+     -5
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ]
   },
   {
@@ -466,6 +543,10 @@
      "vurus",
      -4
     ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
    ]
   },
   {
@@ -518,7 +599,12 @@
      0.45,
      0.42
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "iman",
@@ -567,7 +653,12 @@
      0.5,
      0.6
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "gogus",
@@ -626,7 +717,12 @@
      0.52,
      0.51
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "tekbir",
@@ -651,6 +747,10 @@
      "vurus",
      -3
     ]
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
    ]
   },
   {
@@ -674,7 +774,12 @@
       "Müslüman olmuştu."
      ]
     }
-   ]
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "hak",
@@ -732,7 +837,12 @@
      0.5,
      0.5
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "evet",
@@ -779,7 +889,12 @@
      0.5,
      0.42
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "nicin",
@@ -834,7 +949,12 @@
      0.5,
      0.55
     ]
-   ]
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": []
   },
   {
    "ad": "saflar",
@@ -861,6 +981,23 @@
       "birinin başında o."
      ]
     }
+   ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -9
+    ],
+    [
+     1.6,
+     "adim_cakil",
+     -10
+    ]
    ]
   },
   {
@@ -881,7 +1018,19 @@
      ]
     }
    ],
-   "kaynak": "Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber"
+   "kaynak": "Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber",
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -10
+    ]
+   ]
   }
  ]
 }
