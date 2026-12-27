@@ -1,0 +1,535 @@
+{
+ "ad": "Kapı · 11. Bölüm: Kırılacak Kapı",
+ "kareler": "omer-kare",
+ "ugultu": true,
+ "sesler": {
+  "anlatici": {
+   "ses": "Enceladus",
+   "ad": "",
+   "tempo": 1.2,
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+  },
+  "huzeyfe": {
+   "ses": "Algieba",
+   "ad": "Huzeyfe (r.a.)",
+   "stil": "Aşağıdaki cümleyi Türkçe, bir sırrı taşıyan, ağırbaşlı, alçak sesli bir adam gibi, ağır oku:"
+  }
+ },
+ "cekimler": [
+  {
+   "ad": "halka",
+   "kare": "y01.jpg",
+   "sure": 8.0,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) yanındakilere bir şey sordu.",
+     "ara": 0.4,
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "yanındakilere bir şey sordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Cevabı yalnız Huzeyfe (r.a.) biliyordu.",
+     "bol": [
+      "Cevabı yalnız",
+      "Huzeyfe (r.a.) biliyordu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     8.0,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "baslik",
+   "kare": "y02.jpg",
+   "sure": 2.8,
+   "gerilim": 0.7,
+   "baslik": "KAPI\n11. Bölüm · Kırılacak Kapı",
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -6
+    ]
+   ]
+  },
+  {
+   "ad": "deniz",
+   "video": "../../video/omer-video/y03k.mp4",
+   "sure": 4,
+   "bas": 0.3,
+   "son": 0.1,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.), ileride deniz gibi dalgalanacak",
+     "bol": [
+      "Allah Resûlü (s.a.v.),",
+      "ileride deniz gibi dalgalanacak"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "kargasa",
+   "kare": "y03.jpg",
+   "sure": 6.5,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "büyük bir kargaşayı haber vermişti.",
+     "ara": 0.4,
+     "bol": [
+      "büyük bir kargaşayı",
+      "haber vermişti."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) onu soruyordu.",
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "onu soruyordu."
+     ]
+    }
+   ],
+   "etki": [],
+   "kamera": [
+    [
+     0,
+     1.1,
+     0.5,
+     0.5
+    ],
+    [
+     6.5,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "zarar",
+   "kare": "y04.jpg",
+   "sure": 6.9,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "huzeyfe",
+     "metin": "Ondan sana bir zarar yok.",
+     "ara": 0.5,
+     "bol": [
+      "Ondan sana",
+      "bir zarar yok."
+     ]
+    },
+    {
+     "kim": "huzeyfe",
+     "metin": "Seninle onun arasında kapalı bir kapı var.",
+     "bol": [
+      "Seninle onun arasında",
+      "kapalı bir kapı var."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     6.9,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "acilacak",
+   "kare": "y02.jpg",
+   "sure": 5.9,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.65,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) sordu: “O kapı açılacak mı, kırılacak mı?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ömer (r.a.) sordu:",
+      "“O kapı açılacak mı,",
+      "kırılacak mı?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.1,
+     0.5,
+     0.5
+    ],
+    [
+     5.9,
+     1.3,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "kirilacak",
+   "kare": "y05.jpg",
+   "sure": 2.8,
+   "bas": 0.5,
+   "son": 1.0,
+   "gerilim": 0.9,
+   "soz": [
+    {
+     "kim": "huzeyfe",
+     "metin": "Kırılacak."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.2,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.35,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     0
+    ]
+   ]
+  },
+  {
+   "ad": "kapanmaz",
+   "kare": "y04.jpg",
+   "sure": 5.7,
+   "bas": 0.25,
+   "son": 0.8,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.), “Öyleyse bir daha hiç kapanmaz” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ömer (r.a.),",
+      "“Öyleyse bir daha",
+      "hiç kapanmaz” dedi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.4,
+     0.45
+    ],
+    [
+     5.7,
+     1.42,
+     0.4,
+     0.45
+    ]
+   ]
+  },
+  {
+   "ad": "sordular",
+   "kare": "y08.jpg",
+   "sure": 7.5,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonradan Huzeyfe'ye (r.a.) sordular:",
+     "ara": 0.3,
+     "bol": [
+      "Sonradan Huzeyfe'ye (r.a.)",
+      "sordular:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Hz. Ömer (r.a.) o kapıyı biliyor muydu?”",
+     "bol": [
+      "“Hz. Ömer (r.a.)",
+      "o kapıyı biliyor muydu?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     7.5,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "gece",
+   "video": "../../video/omer-video/y07k.mp4",
+   "sure": 5,
+   "bas": 0.3,
+   "son": 0.7,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "huzeyfe",
+     "metin": "Evet. Yarından önce gecenin geleceğini bildiği gibi.",
+     "bol": [
+      "Evet. Yarından önce",
+      "gecenin geleceğini",
+      "bildiği gibi."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "cekindi",
+   "kare": "y08.jpg",
+   "sure": 6.3,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kapının kim olduğunu sormaya çekindiler.",
+     "ara": 0.5,
+     "bol": [
+      "Kapının kim olduğunu",
+      "sormaya çekindiler."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Sonunda biri sordu."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.5
+    ],
+    [
+     6.3,
+     1.4,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "kapi",
+   "kare": "y09.jpg",
+   "sure": 3.7,
+   "bas": 0.9,
+   "son": 1.3,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "huzeyfe",
+     "metin": "Kapı, Ömer'dir."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     3.7,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -3
+    ]
+   ]
+  },
+  {
+   "ad": "son",
+   "video": "../../video/omer-video/y09k.mp4",
+   "sure": 6,
+   "bas": 0.3,
+   "son": 2.2,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) kendi sonunu sormuştu.",
+     "ara": 0.5,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "kendi sonunu sormuştu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ve cevabı anlamıştı.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:"
+    }
+   ],
+   "kaynak": "Kaynak: Buhârî 525"
+  }
+ ]
+}

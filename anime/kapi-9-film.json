@@ -1,0 +1,610 @@
+{
+ "ad": "Kapı · 9. Bölüm: Sırtındaki Çuval",
+ "kareler": "omer-kare",
+ "ugultu": true,
+ "sesler": {
+  "anlatici": {
+   "ses": "Enceladus",
+   "ad": "",
+   "tempo": 1.2,
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+  },
+  "cadir": {
+   "ses": "Gacrux",
+   "ad": "Çadırdakiler",
+   "stil": "Aşağıdaki cümleyi Türkçe, yorgun, güçsüz yaşlı bir kadın gibi, alçak sesle oku:"
+  }
+ },
+ "cekimler": [
+  {
+   "ad": "cuval",
+   "video": "../../video/omer-video/w01k.mp4",
+   "sure": 4,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Halifenin sırtında iki çuval vardı.",
+     "bol": [
+      "Halifenin sırtında",
+      "iki çuval vardı."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "baslik",
+   "kare": "w02.jpg",
+   "sure": 2.8,
+   "gerilim": 0.7,
+   "baslik": "KAPI\n9. Bölüm · Sırtındaki Çuval",
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -6
+    ]
+   ]
+  },
+  {
+   "ad": "kurak",
+   "kare": "w02.jpg",
+   "sure": 5.8,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Aylardır yağmur yağmıyordu.",
+     "ara": 0.4,
+     "bol": [
+      "Aylardır",
+      "yağmur yağmıyordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Toprak kül rengine dönmüştü.",
+     "bol": [
+      "Toprak kül rengine",
+      "dönmüştü."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     5.8,
+     1.18,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "aclar",
+   "kare": "w03.jpg",
+   "sure": 4.2,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Binlerce aç insan Medine'ye sığınmıştı.",
+     "bol": [
+      "Binlerce aç insan",
+      "Medine'ye sığınmıştı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.2,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "nobet",
+   "video": "../../video/omer-video/w04k.mp4",
+   "sure": 4,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Ebû Hüreyre (r.a.) yolda onu gördü.",
+     "bol": [
+      "Ebû Hüreyre (r.a.)",
+      "yolda onu gördü."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "nobet2",
+   "kare": "w04.jpg",
+   "sure": 6.8,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Yükü nöbetleşe taşıdılar.",
+     "ara": 0.4,
+     "bol": [
+      "Yükü nöbetleşe",
+      "taşıdılar."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Şehrin dışında yirmi kadar çadıra vardılar.",
+     "bol": [
+      "Şehrin dışında",
+      "yirmi kadar çadıra vardılar."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.45
+    ],
+    [
+     6.8,
+     1.28,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "ad": "cadir",
+   "kare": "w06.jpg",
+   "sure": 4.9,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) sordu: “Sizi buraya ne getirdi?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ömer (r.a.) sordu:",
+      "“Sizi buraya ne getirdi?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.9,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "kitlik",
+   "kare": "w05.jpg",
+   "sure": 2.8,
+   "bas": 0.25,
+   "son": 0.9,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "cadir",
+     "metin": "Kıtlık."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.1,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.2,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "deri",
+   "kare": "w07.jpg",
+   "sure": 8.2,
+   "bas": 0.25,
+   "son": 0.8,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir deri çıkarıp gösterdiler.",
+     "ara": 0.4,
+     "bol": [
+      "Bir deri çıkarıp",
+      "gösterdiler."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Ölmüş hayvanın derisiydi.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Onu kızartıp yiyorlardı.",
+     "bol": [
+      "Onu kızartıp",
+      "yiyorlardı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     8.2,
+     1.18,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "pisirir",
+   "video": "../../video/omer-video/w08k.mp4",
+   "sure": 4,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) üst giysisini attı.",
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "üst giysisini attı."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "doyana",
+   "kare": "w08.jpg",
+   "sure": 3.7,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.15,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Onlar doyana kadar yemek pişirdi.",
+     "bol": [
+      "Onlar doyana kadar",
+      "yemek pişirdi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.14
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.6
+    ],
+    [
+     3.7,
+     1.28,
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "kase",
+   "kare": "w09.jpg",
+   "sure": 2.8,
+   "bas": 0.25,
+   "son": 1.6,
+   "gerilim": 0.05,
+   "soz": [],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.1
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "et",
+   "kare": "w10.jpg",
+   "sure": 11.1,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Başkalarına yemek pişiren halife, kendisi et yemiyordu.",
+     "ara": 0.45,
+     "bol": [
+      "Başkalarına yemek pişiren halife,",
+      "kendisi et yemiyordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Yemin etmişti: Halk bolluğa kavuşana kadar et de tereyağı da yoktu.",
+     "bol": [
+      "Yemin etmişti:",
+      "Halk bolluğa kavuşana kadar",
+      "et de tereyağı da yoktu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.6
+    ],
+    [
+     11.1,
+     1.2,
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "ad": "karin",
+   "kare": "w11.jpg",
+   "sure": 5.3,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir gün karnı guruldadı.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Parmağıyla karnına vurdu:",
+     "bol": [
+      "Parmağıyla",
+      "karnına vurdu:"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     5.3,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "gurulda",
+   "kare": "w11.jpg",
+   "sure": 9.7,
+   "bas": 0.25,
+   "son": 2.4,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“İstediğin kadar gurulda.",
+     "ara": 0.5,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Halk rahatlayana kadar sana zeytinyağından başkası yok.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
+     "bol": [
+      "Halk rahatlayana kadar",
+      "sana zeytinyağından",
+      "başkası yok.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.52
+    ],
+    [
+     9.7,
+     1.45,
+     0.5,
+     0.52
+    ]
+   ],
+   "kaynak": "Kaynak: İbn Sa'd, Tabakât"
+  }
+ ]
+}
