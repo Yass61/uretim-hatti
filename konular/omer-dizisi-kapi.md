@@ -77,3 +77,5 @@ Kapaklar 1-3'e eklendi, etiketler yenilendi (26.12.2026).
 - (r.a.)/(r.anhâ) bölümde isim başına bir kez okunur, sonra yalnız ekranda; (s.a.v.) hep okunur.
 - 14 bölüm: 6 Müjde (cennetle müjde, Buhârî 3674) ve 8 Emanet (halife seçilişi) eklendi; 10 Kırbaç baştan (Mısırlı ve valinin oğlu, İbn Abdilhakem s.194-195, zincirin başı eksik: 'rivayete göre'); 13 Kırılacak Kapı açıldı.
 - Takvimden çekildi; Yasin 'tamam' deyince konacak (4 Ocak - 12 Şubat).
+
+- 27.12 20.32: Yasin 14 bölümü onayladı, hepsi takvimde (4 Ocak - 12 Şubat). YouTube için tek uzun video sordu; önerim: bölümler Shorts, sonda yatay tek film.
