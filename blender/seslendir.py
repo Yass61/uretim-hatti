@@ -48,6 +48,7 @@ def main():
         if c.get("ic_bekle"): c["sure"] = max(c["sure"], F["ic_ses"]["bit"] - t + .35)      # tilavet bitmeden kesilmez
         c["sure"] = round(c["sure"] * 24) / 24; c["esas"] = eski
         for et, ad, db in c.get("efekt", []): parca.append((f"anime/efekt/{ad}.wav", t + et * c["sure"] / eski, f"volume={db}dB"))
+        for et, ad, db, *ek in c.get("ses", []): parca.append((f"anime/efekt/k/{ad}.ogg", t + et, (ek[0] + "," if ek else "") + f"volume={db}dB"))      # et = çekim başından saniye
         ic = F.get("ic_ses")
         if ic and ic["cekim"] == c.get("ad"):                        # kapının ardından gelen tilavet: âyetler tam okunur, boğuk duyulur
             import tilavet
@@ -64,6 +65,14 @@ def main():
         elif s2:                                                     # aynı söz iki çekime bölünür
             u = c["sure"]; c["sure"] = round(u * s2["oran"] * 24) / 24; e = s2["cekim"]; e["esas"] = e["sure"]; e["sure"] = round((u - c["sure"]) * 24) / 24; c["esas"] = eski * s2["oran"]; cik.append(e)
     F["konusma"] = konus; F["cekimler"] = cik; json.dump(F, open(f"{K}/film.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("toplam", round(t, 2), "sn")
+    ort = []; b_ = 0.0                                               # "ortam": [ad, dB]; art arda aynıysa tek parça, tilavette sessiz
+    for c in cik:
+        o = c.get("ortam"); o = tuple(o) if o else None
+        if ort and ort[-1][0] == o: ort[-1][2] = b_ + c["sure"]
+        else: ort.append([o, b_, b_ + c["sure"]])
+        b_ += c["sure"]
+    for o, b0, b1 in ort:
+        if o: d_ = b1 - b0 + .5; b0 = max(0, b0 - .25); parca.append((f"anime/efekt/k/{o[0]}.ogg", b0, f"aloop=loop=-1:size=2000000,atrim=0:{d_:.2f},afade=t=in:d=0.5,afade=t=out:st={d_ - .6:.2f}:d=0.6,volume={o[1]}dB" + (f",volume=0:enable='between(t,{F['sessiz'][0] - b0:.2f},{F['sessiz'][1] - b0:.2f})'" if F.get("sessiz") else "")))
     g = ["-f", "lavfi", "-t", f"{t:.3f}", "-i", "anoisesrc=color=brown:sample_rate=48000:amplitude=0.5:seed=4"]; f = [f"[0:a]lowpass=f=420,highpass=f=70,tremolo=f=0.13:d=0.5,volume={F.get('ruzgar', .09)},afade=t=in:d=0.6,afade=t=out:st={t - .8:.3f}:d=0.8[a0]"]
     for n, (w, b, sz) in enumerate(parca, 1): g += ["-i", w]; f.append(f"[{n}:a]{sz or 'loudnorm=I=-16:TP=-2'},aresample=48000,adelay={int(b * 1000)}:all=1[a{n}]")
     if F.get("ugultu"):                                              # çalgısız gerilim: derin uğultu + rüzgâr, çekimin "gerilim" değerini izler; tilavette tam sessiz
@@ -74,7 +83,7 @@ def main():
         g_ = np.exp(-np.linspace(-2.5, 2.5, 180) ** 2); eg = np.convolve(np.pad(eg, 90, mode="edge"), g_ / g_.sum(), "same")[90:90 + nk]
         if F.get("sessiz"): eg[int((F["sessiz"][0] + .25) * kt):int((F["sessiz"][1] - .1) * kt)] = 0
         eg = np.interp(z, np.arange(nk) / kt, eg); s_ = sum(a_ * np.sin(2 * np.pi * fr * z + 1.7 * np.sin(2 * np.pi * lf * z + fr)) for fr, a_, lf in ((36.7, .5, .07), (55, .5, .11), (55.4, .4, .05), (73.4, .28, .09), (110.2, .13, .13), (146.8, .05, .17)))
-        r_ = np.random.default_rng(4).normal(size=N // 40 + 2); r_ = np.interp(z, np.arange(len(r_)) * 40 / SR, r_) * (.6 + .4 * np.sin(2 * np.pi * .13 * z)); s_ = (s_ * eg * .20 + r_ * np.minimum(eg, .5) * .07) * np.minimum(1, z / .4) * np.minimum(1, (t - z) / 1.0)
+        r_ = np.random.default_rng(4).normal(size=N // 40 + 2); r_ = np.interp(z, np.arange(len(r_)) * 40 / SR, r_) * (.6 + .4 * np.sin(2 * np.pi * .13 * z)); s_ = (s_ * eg * F.get('ugultu_guc', .20) + r_ * np.minimum(eg, .5) * (0 if any(c.get('ortam') for c in cik) else .07)) * np.minimum(1, z / .4) * np.minimum(1, (t - z) / 1.0)
         with wave.open(f"{K}/ugultu.wav", "wb") as v_: v_.setnchannels(1); v_.setsampwidth(2); v_.setframerate(SR); v_.writeframes((np.clip(s_, -1, 1) * 32000).astype("<i2").tobytes())
         f[0] = "[0:a]volume=0[a0]"; g += ["-i", f"{K}/ugultu.wav"]; parca.append((None, 0, None)); f.append(f"[{len(parca)}:a]aresample=48000[a{len(parca)}]")
     n = len(parca) + 1; f.append("".join(f"[a{i}]" for i in range(n)) + f"amix=inputs={n}:normalize=0:duration=first,alimiter=limit=0.89[o]")
