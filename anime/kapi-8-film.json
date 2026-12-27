@@ -1,5 +1,5 @@
 {
- "ad": "Kapı · 8. Bölüm: Yüz Kırbacın Hesabı",
+ "ad": "Kapı · 8. Bölüm: Emanet",
  "kareler": "omer-kare",
  "ugultu": true,
  "sesler": {
@@ -8,43 +8,64 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "sikayetci": {
-   "ses": "Rasalgethi",
-   "ad": "Şikâyetçi",
-   "stil": "Aşağıdaki cümleyi Türkçe, yoksul ama hakkını arayan, sesi hafif titreyen bir adam gibi oku:"
-  },
-  "amr": {
-   "ses": "Schedar",
-   "ad": "Amr bin Âs (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, tecrübeli, ölçülü ve ikna etmeye çalışan bir yönetici gibi oku:"
   }
  },
  "cekimler": [
   {
-   "ad": "kalkti",
-   "video": "../../video/omer-video/u01k.mp4",
-   "sure": 4,
-   "bas": 0.3,
-   "son": 0.5,
-   "gerilim": 0.6,
+   "ad": "ne",
+   "kare": "a01.jpg",
+   "sure": 7.6,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.5,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Koca kalabalıkta tek bir kişi ayağa kalktı.",
+     "metin": "“Rabbine ne diyeceksin?”",
+     "ara": 0.5,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "Koca kalabalıkta",
-      "tek bir kişi ayağa kalktı."
+      "“Rabbine",
+      "ne diyeceksin?”"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ebû Bekir'e (r.a.) ölüm döşeğinde bunu sordular.",
+     "bol": [
+      "Hz. Ebû Bekir'e (r.a.)",
+      "ölüm döşeğinde",
+      "bunu sordular."
      ]
     }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     7.6,
+     1.14,
+     0.5,
+     0.5
+    ]
    ]
   },
   {
    "ad": "baslik",
-   "kare": "u02.jpg",
+   "kare": "a02.jpg",
    "sure": 2.8,
    "gerilim": 0.7,
-   "baslik": "KAPI\n8. Bölüm · Yüz Kırbacın Hesabı",
+   "baslik": "KAPI\n8. Bölüm · Emanet",
    "etki": [
     {
      "tur": "toz",
@@ -79,274 +100,356 @@
    ]
   },
   {
-   "ad": "hac",
-   "kare": "u02.jpg",
-   "sure": 2.8,
+   "ad": "hasta",
+   "kare": "a02.jpg",
+   "sure": 10.4,
    "bas": 0.25,
    "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ebû Bekir (r.a.) halifeydi ve ağır hastaydı.",
+     "ara": 0.45,
+     "bol": [
+      "Hz. Ebû Bekir (r.a.)",
+      "halifeydi ve ağır hastaydı."
+     ],
+     "oku": "Hz. Ebû Bekir halifeydi ve ağır hastaydı.",
+     "obol": [
+      "Hz. Ebû Bekir",
+      "halifeydi ve ağır hastaydı."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kendisinden sonra Müslümanların birbirine düşmesinden korkuyordu.",
+     "bol": [
+      "Kendisinden sonra Müslümanların",
+      "birbirine düşmesinden",
+      "korkuyordu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.55
+    ],
+    [
+     10.4,
+     1.16,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "ad": "isim",
+   "kare": "a05.jpg",
+   "sure": 6.8,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Yerine birini bırakmak istiyordu.",
+     "ara": 0.4,
+     "bol": [
+      "Yerine birini",
+      "bırakmak istiyordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Aklındaki isim, Hz. Ömer'di (r.a.).",
+     "bol": [
+      "Aklındaki isim,",
+      "Hz. Ömer'di (r.a.)."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     6.8,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "avf",
+   "kare": "x08b.jpg",
+   "sure": 8.0,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Önce danıştı.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Abdurrahman bin Avf (r.a.), “O, senin düşündüğünden de üstündür” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Abdurrahman bin Avf (r.a.),",
+      "“O, senin düşündüğünden de",
+      "üstündür” dedi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.5
+    ],
+    [
+     8.0,
+     1.28,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "osman",
+   "kare": "a07.jpg",
+   "sure": 7.2,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Osman (r.a.), “İçi, dışından daha iyidir. Aramızda onun gibisi yok” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Osman (r.a.),",
+      "“İçi, dışından daha iyidir.",
+      "Aramızda onun gibisi yok”",
+      "dedi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.12,
+     0.5,
+     0.5
+    ],
+    [
+     7.2,
+     1.24,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "endise",
+   "kare": "a01.jpg",
+   "sure": 10.2,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Ama bazıları endişeliydi:",
+     "ara": 0.35,
+     "bol": [
+      "Ama bazıları",
+      "endişeliydi:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Onun sertliğini görüyorsun.",
+     "ara": 0.35,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Onu başımıza bıraktığın için Rabbine ne diyeceksin?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Onu başımıza bıraktığın için",
+      "Rabbine ne diyeceksin?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.5
+    ],
+    [
+     10.2,
+     1.32,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "oturtun",
+   "kare": "a02.jpg",
+   "sure": 13.2,
+   "bas": 0.25,
+   "son": 0.8,
    "gerilim": 0.4,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hac zamanıydı."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.05,
-     0.5,
-     0.5
-    ],
-    [
-     2.8,
-     1.12,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "hutbe",
-   "kare": "u03b.jpg",
-   "sure": 14.2,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.45,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) valilerini toplamış, halkın önünde konuşuyordu:",
-     "ara": 0.3,
+     "metin": "Hz. Ebû Bekir (r.a.), “Beni oturtun” dedi.",
+     "ara": 0.5,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "Hz. Ömer (r.a.)",
-      "valilerini toplamış,",
-      "halkın önünde konuşuyordu:"
+      "Hz. Ebû Bekir (r.a.),",
+      "“Beni oturtun” dedi."
+     ],
+     "oku": "Hz. Ebû Bekir, “Beni oturtun” dedi.",
+     "obol": [
+      "Hz. Ebû Bekir,",
+      "“Beni oturtun” dedi."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "“Onları sizi dövsünler, malınızı alsınlar diye göndermedim.",
-     "ara": 0.4,
+     "metin": "“Beni Allah'la mı korkutuyorsunuz?",
+     "ara": 0.55,
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "“Onları sizi dövsünler,",
-      "malınızı alsınlar diye",
-      "göndermedim."
+      "“Beni Allah'la mı",
+      "korkutuyorsunuz?"
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Kime haksızlık yapıldıysa kalksın.”",
+     "metin": "‘Allah'ım, başlarına kullarının en hayırlısını bıraktım’ derim.”",
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "Kime haksızlık yapıldıysa",
-      "kalksın.”"
+      "‘Allah'ım, başlarına",
+      "kullarının en hayırlısını",
+      "bıraktım’ derim.”"
      ]
     }
    ],
    "etki": [
     {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
+     "tur": "alev",
+     "guc": 0.08
     }
    ],
    "kamera": [
     [
      0,
-     1.0,
-     0.5,
-     0.45
-    ],
-    [
-     14.2,
-     1.25,
-     0.5,
-     0.45
-    ]
-   ]
-  },
-  {
-   "ad": "oyalniz",
-   "kare": "u01.jpg",
-   "sure": 2.8,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.5,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Yalnız o kalktı."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.4,
-     0.5,
-     0.5
-    ],
-    [
-     2.8,
-     1.55,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "sikayet",
-   "kare": "u04b.jpg",
-   "sure": 5.2,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.6,
-   "soz": [
-    {
-     "kim": "sikayetci",
-     "metin": "Ey müminlerin emiri!",
-     "ara": 0.4
-    },
-    {
-     "kim": "sikayetci",
-     "metin": "Valin bana yüz kırbaç vurdu.",
-     "bol": [
-      "Valin bana",
-      "yüz kırbaç vurdu."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     5.2,
-     1.14,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "kirbac",
-   "kare": "u05.jpg",
-   "sure": 5.0,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.7,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) valiye, “Onu niçin dövdün?” dedi.",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
-     "bol": [
-      "Hz. Ömer (r.a.) valiye,",
-      "“Onu niçin dövdün?” dedi."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     5.0,
      1.16,
      0.5,
-     0.5
-    ]
-   ],
-   "efekt": [
+     0.55
+    ],
     [
-     0.05,
-     "vurus",
-     -8
+     13.2,
+     1.4,
+     0.5,
+     0.55
     ]
    ]
   },
   {
-   "ad": "hakki",
-   "kare": "u07b.jpg",
-   "sure": 5.0,
+   "ad": "yazdirdi",
+   "kare": "a03.jpg",
+   "sure": 5.9,
    "bas": 0.25,
    "son": 0.5,
-   "gerilim": 0.7,
+   "gerilim": 0.2,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Sonra şikâyetçiye döndü: “Kalk, hakkını ondan al.”",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "metin": "Vasiyetini Hz. Osman'a (r.a.) yazdırdı.",
+     "ara": 0.4,
      "bol": [
-      "Sonra şikâyetçiye döndü:",
-      "“Kalk, hakkını ondan al.”"
+      "Vasiyetini",
+      "Hz. Osman'a (r.a.) yazdırdı."
+     ],
+     "oku": "Vasiyetini Hz. Osman'a yazdırdı.",
+     "obol": [
+      "Vasiyetini",
+      "Hz. Osman'a yazdırdı."
      ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Mektup mühürlendi."
     }
    ],
    "etki": [
     {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
+     "tur": "alev",
+     "guc": 0.1
     }
    ],
    "kamera": [
@@ -357,51 +460,7 @@
      0.5
     ],
     [
-     5.0,
-     1.12,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "vali",
-   "kare": "u06.jpg",
-   "sure": 6.2,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.75,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Vali, vurduğu yüz kırbacın karşılığını herkesin önünde görecekti.",
-     "bol": [
-      "Vali, vurduğu yüz kırbacın",
-      "karşılığını",
-      "herkesin önünde görecekti."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     6.2,
+     5.9,
      1.14,
      0.5,
      0.5
@@ -409,20 +468,135 @@
    ]
   },
   {
-   "ad": "araya",
-   "kare": "u08b.jpg",
-   "sure": 4.5,
+   "ad": "halk",
+   "kare": "a04.jpg",
+   "sure": 8.6,
    "bas": 0.25,
    "son": 0.5,
-   "gerilim": 0.5,
+   "gerilim": 0.3,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Mısır valisi Amr bin Âs (r.a.) araya girdi.",
+     "metin": "Hz. Osman (r.a.) halka sordu:",
+     "ara": 0.3,
      "bol": [
-      "Mısır valisi",
-      "Amr bin Âs (r.a.)",
-      "araya girdi."
+      "Hz. Osman (r.a.)",
+      "halka sordu:"
+     ],
+     "oku": "Hz. Osman halka sordu:",
+     "obol": [
+      "Hz. Osman",
+      "halka sordu:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Bu mektupta adı yazana biat eder misiniz?”",
+     "ara": 0.55,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "“Bu mektupta adı yazana",
+      "biat eder misiniz?”"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Evet” dediler."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     8.6,
+     1.18,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "ad": "razi",
+   "kare": "a04.jpg",
+   "sure": 3.8,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.15,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hepsi Hz. Ömer'e (r.a.) razı oldu.",
+     "bol": [
+      "Hepsi Hz. Ömer'e (r.a.)",
+      "razı oldu."
+     ],
+     "oku": "Hepsi Hz. Ömer'e razı oldu.",
+     "obol": [
+      "Hepsi Hz. Ömer'e",
+      "razı oldu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.22,
+     0.5,
+     0.45
+    ],
+    [
+     3.8,
+     1.32,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "ad": "vefat",
+   "kare": "r12.jpg",
+   "sure": 4.3,
+   "bas": 0.6,
+   "son": 0.8,
+   "gerilim": 0.05,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ebû Bekir (r.a.) vefat etti.",
+     "bol": [
+      "Hz. Ebû Bekir (r.a.)",
+      "vefat etti."
+     ],
+     "oku": "Hz. Ebû Bekir vefat etti.",
+     "obol": [
+      "Hz. Ebû Bekir",
+      "vefat etti."
      ]
     }
    ],
@@ -445,7 +619,7 @@
      0.5
     ],
     [
-     4.5,
+     4.3,
      1.08,
      0.5,
      0.5
@@ -453,131 +627,42 @@
    ]
   },
   {
-   "ad": "ardi",
-   "kare": "u08b.jpg",
-   "sure": 5.4,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.5,
-   "soz": [
-    {
-     "kim": "amr",
-     "metin": "Bunu yaparsan ardı gelir.",
-     "ara": 0.35,
-     "bol": [
-      "Bunu yaparsan",
-      "ardı gelir."
-     ]
-    },
-    {
-     "kim": "amr",
-     "metin": "Senden sonra da âdet olur.",
-     "bol": [
-      "Senden sonra da",
-      "âdet olur."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.25,
-     0.35,
-     0.45
-    ],
-    [
-     5.4,
-     1.35,
-     0.35,
-     0.45
-    ]
-   ]
-  },
-  {
-   "ad": "geri",
-   "kare": "u03b.jpg",
-   "sure": 11.9,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.4,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) geri adım atmadı:",
-     "ara": 0.3,
-     "bol": [
-      "Hz. Ömer (r.a.)",
-      "geri adım atmadı:"
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "“Allah Resûlü (s.a.v.), kendisinden bile hak alınmasına izin verirdi.",
-     "ara": 0.5,
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
-     "bol": [
-      "“Allah Resûlü (s.a.v.),",
-      "kendisinden bile hak alınmasına",
-      "izin verirdi."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Ben mi izin vermeyeceğim?”",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.3,
-     0.5,
-     0.42
-    ],
-    [
-     11.9,
-     1.5,
-     0.5,
-     0.42
-    ]
-   ]
-  },
-  {
-   "ad": "razi",
-   "kare": "u08b.jpg",
-   "sure": 3.5,
-   "bas": 0.25,
+   "ad": "minber",
+   "video": "../../video/omer-video/a05k.mp4",
+   "sure": 4,
+   "bas": 0.3,
    "son": 0.5,
    "gerilim": 0.3,
    "soz": [
     {
-     "kim": "amr",
-     "metin": "Öyleyse bırak, onu razı edelim.",
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) artık halifeydi.",
      "bol": [
-      "Öyleyse bırak,",
-      "onu razı edelim."
+      "Hz. Ömer (r.a.)",
+      "artık halifeydi."
+     ],
+     "oku": "Hz. Ömer artık halifeydi.",
+     "obol": [
+      "Hz. Ömer",
+      "artık halifeydi."
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "ilk",
+   "kare": "a05.jpg",
+   "sure": 4.3,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Minbere çıktığında ilk sözü bir dua oldu:",
+     "bol": [
+      "Minbere çıktığında",
+      "ilk sözü bir dua oldu:"
      ]
     }
    ],
@@ -595,50 +680,53 @@
    "kamera": [
     [
      0,
-     1.35,
-     0.35,
-     0.45
+     1.2,
+     0.5,
+     0.5
     ],
     [
-     3.5,
-     1.42,
-     0.35,
-     0.45
+     4.3,
+     1.32,
+     0.5,
+     0.5
     ]
    ]
   },
   {
-   "ad": "altin",
-   "kare": "u09.jpg",
-   "sure": 9.2,
+   "ad": "dua",
+   "kare": "a06.jpg",
+   "sure": 8.9,
    "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.2,
+   "son": 0.9,
+   "gerilim": 0.05,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) buna izin verdi.",
-     "ara": 0.4,
+     "metin": "“Allah'ım, ben sertim, beni yumuşat.",
+     "ara": 0.55,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "Hz. Ömer (r.a.)",
-      "buna izin verdi."
+      "“Allah'ım, ben sertim,",
+      "beni yumuşat."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Şikâyetçi, iki yüz altına razı oldu.",
-     "ara": 0.5,
+     "metin": "Zayıfım, bana güç ver.",
+     "ara": 0.55,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "Şikâyetçi, iki yüz altına",
-      "razı oldu."
+      "Zayıfım,",
+      "bana güç ver."
      ]
     },
     {
      "kim": "anlatici",
-     "metin": "Her kırbaç için iki altın.",
+     "metin": "Cimriyim, beni cömert eyle.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "Her kırbaç için",
-      "iki altın."
+      "Cimriyim,",
+      "beni cömert eyle.”"
      ]
     }
    ],
@@ -658,35 +746,61 @@
      0,
      1.0,
      0.5,
-     0.55
+     0.5
     ],
     [
-     9.2,
-     1.2,
+     8.9,
+     1.18,
      0.5,
-     0.55
+     0.5
     ]
    ]
   },
   {
    "ad": "son",
-   "video": "../../video/omer-video/u10k.mp4",
-   "sure": 5,
-   "bas": 0.3,
-   "son": 2.0,
-   "gerilim": 0.1,
+   "kare": "a06.jpg",
+   "sure": 7.8,
+   "bas": 0.25,
+   "son": 2.4,
+   "gerilim": 0.05,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Yüz kırbacın biri bile hesaptan düşmedi.",
+     "metin": "İnsanların endişe ettiği şeyi, o Allah'a kendisi söylemişti.",
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
      "bol": [
-      "Yüz kırbacın biri bile",
-      "hesaptan düşmedi."
+      "İnsanların endişe ettiği şeyi,",
+      "o Allah'a",
+      "kendisi söylemişti."
      ]
     }
    ],
-   "kaynak": "Kaynak: İbn Sa'd, Tabakât; Ebû Dâvûd 4537"
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.2,
+     0.5,
+     0.5
+    ],
+    [
+     7.8,
+     1.34,
+     0.5,
+     0.5
+    ]
+   ],
+   "kaynak": "Kaynak: İbn Sa'd, Tabakât"
   }
  ]
 }

@@ -8,16 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "hisam": {
-   "ses": "Umbriel",
-   "ad": "Hişâm (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, kalınca, pes sesli genç bir erkek gibi, dertli ve içten dua eder gibi, fısıldamadan, alçak perdeden, ağır oku:"
-  },
-  "biri": {
-   "ses": "Algenib",
-   "ad": "Medine'de bir Müslüman",
-   "stil": "Aşağıdaki cümleyi Türkçe, kalın sesli orta yaşlı bir erkek gibi, üzgün ama kesin, alçak perdeden, sakin oku:"
   }
  },
  "cekimler": [
@@ -240,6 +230,11 @@
      "bol": [
       "Hz. Ömer (r.a.)",
       "yola çıktı."
+     ],
+     "oku": "Hz. Ömer yola çıktı.",
+     "obol": [
+      "Hz. Ömer",
+      "yola çıktı."
      ]
     }
    ]
@@ -258,6 +253,11 @@
      "ara": 0.4,
      "bol": [
       "Hişâm (r.a.)",
+      "Mekke'de kaldı."
+     ],
+     "oku": "Hişâm Mekke'de kaldı.",
+     "obol": [
+      "Hişâm",
       "Mekke'de kaldı."
      ]
     },
@@ -428,11 +428,11 @@
      ]
     },
     {
-     "kim": "biri",
-     "metin": "Allah onların tövbesini kabul etmez.",
+     "kim": "anlatici",
+     "metin": "“Allah onların tövbesini kabul etmez.”",
      "bol": [
-      "Allah onların tövbesini",
-      "kabul etmez."
+      "“Allah onların tövbesini",
+      "kabul etmez.”"
      ]
     }
    ],
@@ -476,6 +476,11 @@
      "bol": [
       "Hz. Ömer (r.a.) de",
       "böyle diyordu."
+     ],
+     "oku": "Hz. Ömer de böyle diyordu.",
+     "obol": [
+      "Hz. Ömer de",
+      "böyle diyordu."
      ]
     }
    ],
@@ -514,6 +519,12 @@
      "ara": 0.4,
      "bol": [
       "Hişâm (r.a.) da",
+      "kendisi için",
+      "aynısını düşünüyordu."
+     ],
+     "oku": "Hişâm da kendisi için aynısını düşünüyordu.",
+     "obol": [
+      "Hişâm da",
       "kendisi için",
       "aynısını düşünüyordu."
      ]
@@ -654,6 +665,12 @@
       "Hz. Ömer (r.a.)",
       "bu âyeti kendi eliyle",
       "bir sayfaya yazdı."
+     ],
+     "oku": "Hz. Ömer bu âyeti kendi eliyle bir sayfaya yazdı.",
+     "obol": [
+      "Hz. Ömer",
+      "bu âyeti kendi eliyle",
+      "bir sayfaya yazdı."
      ]
     }
    ]
@@ -672,6 +689,12 @@
      "bol": [
       "Sayfayı Mekke'ye,",
       "Hişâm'a (r.a.)",
+      "gönderdi."
+     ],
+     "oku": "Sayfayı Mekke'ye, Hişâm'a gönderdi.",
+     "obol": [
+      "Sayfayı Mekke'ye,",
+      "Hişâm'a",
       "gönderdi."
      ]
     }
@@ -716,6 +739,12 @@
      "ara": 0.4,
      "bol": [
       "Hişâm (r.a.) onu",
+      "Mekke'nin dışında,",
+      "bir vadide okudu."
+     ],
+     "oku": "Hişâm onu Mekke'nin dışında, bir vadide okudu.",
+     "obol": [
+      "Hişâm onu",
       "Mekke'nin dışında,",
       "bir vadide okudu."
      ]
@@ -769,8 +798,13 @@
    "gerilim": 0.15,
    "soz": [
     {
-     "kim": "hisam",
-     "metin": "Allah'ım, bunu bana anlat."
+     "kim": "anlatici",
+     "metin": "“Allah'ım, bunu bana anlat” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, dertli, içten, hürmetli bir hikâye anlatıcısı erkek sesiyle, alçak perdeden, ağır oku:",
+     "bol": [
+      "“Allah'ım,",
+      "bunu bana anlat” dedi."
+     ]
     }
    ],
    "etki": [

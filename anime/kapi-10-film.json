@@ -1,5 +1,5 @@
 {
- "ad": "Kapı · 10. Bölüm: Kaderden Kadere",
+ "ad": "Kapı · 10. Bölüm: Kırbaç",
  "kareler": "omer-kare",
  "ugultu": true,
  "sesler": {
@@ -8,33 +8,33 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "ubeyde": {
-   "ses": "Sadaltager",
-   "ad": "Ebû Ubeyde (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, saygılı ama açık sözlü bir komutan gibi, tok sesle oku:"
-  },
-  "avf": {
-   "ses": "Iapetus",
-   "ad": "Abdurrahman bin Avf (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, sakin, güven veren bir adam gibi oku:"
   }
  },
  "cekimler": [
   {
-   "ad": "kacis",
-   "kare": "x01.jpg",
-   "sure": 4.1,
+   "ad": "geldi",
+   "kare": "f1.jpg",
+   "sure": 8.3,
    "bas": 0.25,
-   "son": 0.8,
-   "gerilim": 0.6,
+   "son": 0.7,
+   "gerilim": 0.5,
    "soz": [
     {
-     "kim": "ubeyde",
-     "metin": "Allah'ın kaderinden mi kaçıyorsun?",
+     "kim": "anlatici",
+     "metin": "Mısır'dan bir adam Medine'ye geldi.",
+     "ara": 0.4,
      "bol": [
-      "Allah'ın kaderinden mi",
-      "kaçıyorsun?"
+      "Mısır'dan bir adam",
+      "Medine'ye geldi."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Ey müminlerin emiri, zulümden sana sığınıyorum!”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "“Ey müminlerin emiri,",
+      "zulümden sana sığınıyorum!”"
      ]
     }
    ],
@@ -57,8 +57,8 @@
      0.5
     ],
     [
-     4.1,
-     1.12,
+     8.3,
+     1.14,
      0.5,
      0.5
     ]
@@ -66,10 +66,10 @@
   },
   {
    "ad": "baslik",
-   "kare": "x02.jpg",
+   "kare": "u05.jpg",
    "sure": 2.8,
    "gerilim": 0.7,
-   "baslik": "KAPI\n10. Bölüm · Kaderden Kadere",
+   "baslik": "KAPI\n10. Bölüm · Kırbaç",
    "etki": [
     {
      "tur": "toz",
@@ -104,28 +104,38 @@
    ]
   },
   {
-   "ad": "kim",
-   "kare": "x06.jpg",
-   "sure": 7.8,
-   "bas": 0.25,
+   "ad": "yaris",
+   "video": "../../video/omer-video/f2k.mp4",
+   "sure": 4,
+   "bas": 0.3,
    "son": 0.5,
    "gerilim": 0.4,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Soruyu soran, Şam ordusunun komutanıydı.",
-     "ara": 0.4,
+     "metin": "Rivayete göre bu adam, Mısır'da bir yarış kazanmıştı.",
      "bol": [
-      "Soruyu soran,",
-      "Şam ordusunun komutanıydı."
+      "Rivayete göre bu adam,",
+      "Mısır'da bir yarış",
+      "kazanmıştı."
      ]
-    },
+    }
+   ]
+  },
+  {
+   "ad": "kimi",
+   "kare": "f2.jpg",
+   "sure": 3.4,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
     {
      "kim": "anlatici",
-     "metin": "Sorduğu kişi, halife Hz. Ömer'di (r.a.).",
+     "metin": "Geçtiği kişi, valinin oğluydu.",
      "bol": [
-      "Sorduğu kişi,",
-      "halife Hz. Ömer'di (r.a.)."
+      "Geçtiği kişi,",
+      "valinin oğluydu."
      ]
     }
    ],
@@ -143,47 +153,48 @@
    "kamera": [
     [
      0,
-     1.0,
+     1.1,
      0.5,
      0.5
     ],
     [
-     7.8,
-     1.12,
+     3.4,
+     1.24,
      0.5,
      0.5
     ]
    ]
   },
   {
-   "ad": "yol",
-   "video": "../../video/omer-video/x03k.mp4",
-   "sure": 4,
-   "bas": 0.3,
-   "son": 0.5,
-   "gerilim": 0.35,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) Şam'a gidiyordu.",
-     "bol": [
-      "Hz. Ömer (r.a.)",
-      "Şam'a gidiyordu."
-     ]
-    }
-   ]
-  },
-  {
-   "ad": "haber",
-   "kare": "x04b.jpg",
-   "sure": 2.8,
+   "ad": "vurdu",
+   "kare": "f3.jpg",
+   "sure": 8.6,
    "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.7,
+   "son": 0.7,
+   "gerilim": 0.85,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Yolda haber geldi:"
+     "metin": "Valinin oğlu onu kırbaçlamaya başladı.",
+     "ara": 0.45,
+     "bol": [
+      "Valinin oğlu",
+      "onu kırbaçlamaya başladı."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Vururken şöyle diyordu:",
+     "ara": 0.3,
+     "bol": [
+      "Vururken",
+      "şöyle diyordu:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Ben asillerin oğluyum!”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
     }
    ],
    "etki": [
@@ -205,7 +216,119 @@
      0.5
     ],
     [
-     2.8,
+     8.6,
+     1.2,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -6
+    ]
+   ]
+  },
+  {
+   "ad": "suc",
+   "kare": "u05.jpg",
+   "sure": 4.0,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Adamın tek suçu, yarışı kazanmaktı.",
+     "bol": [
+      "Adamın tek suçu,",
+      "yarışı kazanmaktı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.55
+    ],
+    [
+     4.0,
+     1.22,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "ad": "mektup",
+   "kare": "m15.jpg",
+   "sure": 8.9,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Mısır valisi, Amr bin Âs'tı (r.a.).",
+     "ara": 0.4,
+     "bol": [
+      "Mısır valisi,",
+      "Amr bin Âs'tı (r.a.)."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) ona mektup yazdı:",
+     "ara": 0.3,
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "ona mektup yazdı:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Gel. Oğlunu da getir.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "“Gel.",
+      "Oğlunu da getir.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     8.9,
      1.14,
      0.5,
      0.5
@@ -213,16 +336,174 @@
    ]
   },
   {
-   "ad": "veba",
-   "kare": "x02.jpg",
-   "sure": 2.8,
+   "ad": "geldiler",
+   "kare": "f5.jpg",
+   "sure": 3.4,
    "bas": 0.25,
    "son": 0.5,
-   "gerilim": 0.8,
+   "gerilim": 0.5,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Şam'da veba vardı."
+     "metin": "Baba oğul Medine'ye geldiler.",
+     "bol": [
+      "Baba oğul",
+      "Medine'ye geldiler."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     3.4,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "nerede",
+   "kare": "f4.jpg",
+   "sure": 7.4,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) sordu: “Mısırlı nerede?”",
+     "ara": 0.45,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ömer (r.a.) sordu:",
+      "“Mısırlı nerede?”"
+     ],
+     "oku": "Hz. Ömer sordu: “Mısırlı nerede?”",
+     "obol": [
+      "Hz. Ömer sordu:",
+      "“Mısırlı nerede?”"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Kırbacı ona verdi: “Al, sen vur.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Kırbacı ona verdi:",
+      "“Al, sen vur.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     7.4,
+     1.2,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "hak",
+   "kare": "u06.jpg",
+   "sure": 4.6,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Adam, valinin oğluna vurdu.",
+     "ara": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hakkını aldı."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.6,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "ad": "simdi",
+   "kare": "f5.jpg",
+   "sure": 5.9,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.75,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Sonra Hz. Ömer (r.a.) valiyi gösterdi: “Şimdi de ona vur.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Sonra Hz. Ömer (r.a.)",
+      "valiyi gösterdi:",
+      "“Şimdi de ona vur.”"
+     ],
+     "oku": "Sonra Hz. Ömer valiyi gösterdi: “Şimdi de ona vur.”",
+     "obol": [
+      "Sonra Hz. Ömer",
+      "valiyi gösterdi:",
+      "“Şimdi de ona vur.”"
+     ]
     }
    ],
    "etki": [
@@ -240,137 +521,38 @@
     [
      0,
      1.15,
-     0.5,
-     0.4
-    ],
-    [
-     2.8,
-     1.35,
-     0.5,
-     0.4
-    ]
-   ],
-   "efekt": [
-    [
-     0.05,
-     "vurus",
-     -8
-    ]
-   ]
-  },
-  {
-   "ad": "danis",
-   "kare": "x05b.jpg",
-   "sure": 6.1,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.5,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Yanındakilere danıştı ve kararını verdi.",
-     "ara": 0.4,
-     "bol": [
-      "Yanındakilere danıştı",
-      "ve kararını verdi."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Sabah döneceklerdi."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "alev",
-     "guc": 0.08
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     6.1,
-     1.14,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "iste",
-   "kare": "x06.jpg",
-   "sure": 4.5,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.5,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Ebû Ubeyde (r.a.) işte bu kararı soruyordu.",
-     "bol": [
-      "Ebû Ubeyde (r.a.)",
-      "işte bu kararı",
-      "soruyordu."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.25,
-     0.64,
+     0.4,
      0.45
     ],
     [
-     4.5,
-     1.35,
-     0.64,
+     5.9,
+     1.3,
+     0.4,
      0.45
     ]
    ]
   },
   {
-   "ad": "evet",
-   "kare": "x01.jpg",
-   "sure": 8.4,
+   "ad": "oglu",
+   "kare": "f1.jpg",
+   "sure": 7.3,
    "bas": 0.25,
-   "son": 0.8,
-   "gerilim": 0.25,
+   "son": 0.7,
+   "gerilim": 0.3,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.), “Evet” dedi.",
-     "ara": 0.5,
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
-     "bol": [
-      "Hz. Ömer (r.a.),",
-      "“Evet” dedi."
-     ]
+     "metin": "Adam durdu:",
+     "ara": 0.35
     },
     {
      "kim": "anlatici",
-     "metin": "“Allah'ın kaderinden, yine Allah'ın kaderine kaçıyoruz.”",
+     "metin": "“Ey müminlerin emiri, bana vuran oğluydu. Ben hakkımı aldım.”",
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "“Allah'ın kaderinden,",
-      "yine Allah'ın kaderine",
-      "kaçıyoruz.”"
+      "“Ey müminlerin emiri,",
+      "bana vuran oğluydu.",
+      "Ben hakkımı aldım.”"
      ]
     }
    ],
@@ -389,256 +571,56 @@
     [
      0,
      1.2,
-     0.38,
-     0.45
-    ],
-    [
-     8.4,
-     1.35,
-     0.38,
-     0.45
-    ]
-   ]
-  },
-  {
-   "ad": "vadi",
-   "kare": "x07.jpg",
-   "sure": 13.0,
-   "bas": 0.25,
-   "son": 0.8,
-   "gerilim": 0.15,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Sonra bir örnek verdi:",
-     "ara": 0.35
-    },
-    {
-     "kim": "anlatici",
-     "metin": "“Develerini bir vadiye indirsen, bir yanı yeşil, bir yanı kurak olsa…",
-     "ara": 0.5,
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
-     "bol": [
-      "“Develerini bir vadiye indirsen,",
-      "bir yanı yeşil,",
-      "bir yanı kurak olsa…"
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Hangisinde otlatsan, Allah'ın kaderi değil mi?”",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
-     "bol": [
-      "Hangisinde otlatsan,",
-      "Allah'ın kaderi değil mi?”"
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
      0.5,
      0.5
     ],
     [
-     13.0,
-     1.12,
+     7.3,
+     1.32,
      0.5,
      0.5
     ]
    ]
   },
   {
-   "ad": "avf",
-   "kare": "x08b.jpg",
-   "sure": 6.2,
+   "ad": "kole",
+   "kare": "f6.jpg",
+   "sure": 10.3,
    "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.35,
+   "son": 1.0,
+   "gerilim": 0.4,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "O sırada Abdurrahman bin Avf (r.a.) geldi.",
+     "metin": "Hz. Ömer (r.a.) valiye döndü:",
      "ara": 0.35,
-     "bol": [
-      "O sırada",
-      "Abdurrahman bin Avf (r.a.)",
-      "geldi."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Bu konuşmada yoktu."
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     6.2,
-     1.14,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "bilgim",
-   "kare": "x08b.jpg",
-   "sure": 6.2,
-   "bas": 0.25,
-   "son": 0.5,
-   "gerilim": 0.3,
-   "soz": [
-    {
-     "kim": "avf",
-     "metin": "Bu konuda bir bildiğim var.",
-     "ara": 0.35,
-     "bol": [
-      "Bu konuda",
-      "bir bildiğim var."
-     ]
-    },
-    {
-     "kim": "avf",
-     "metin": "Allah Resûlü'nden (s.a.v.) duydum.",
-     "bol": [
-      "Allah Resûlü'nden (s.a.v.)",
-      "duydum."
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.35,
-     0.5,
-     0.5
-    ],
-    [
-     6.2,
-     1.45,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "hadis",
-   "kare": "x09.jpg",
-   "sure": 14.4,
-   "bas": 0.25,
-   "son": 0.8,
-   "gerilim": 0.1,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Allah Resûlü (s.a.v.) şöyle buyurmuştu:",
-     "ara": 0.35,
-     "bol": [
-      "Allah Resûlü (s.a.v.)",
-      "şöyle buyurmuştu:"
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "“Bir yerde veba olduğunu duyarsanız oraya girmeyin.",
-     "ara": 0.5,
-     "stil": "Aşağıdaki cümleyi Türkçe, yumuşak, çok hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
-     "bol": [
-      "“Bir yerde veba olduğunu duyarsanız",
-      "oraya girmeyin."
-     ]
-    },
-    {
-     "kim": "anlatici",
-     "metin": "Bulunduğunuz yerde çıkarsa, ondan kaçmak için oradan ayrılmayın.”",
-     "stil": "Aşağıdaki cümleyi Türkçe, yumuşak, çok hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
-     "bol": [
-      "Bulunduğunuz yerde çıkarsa,",
-      "ondan kaçmak için",
-      "oradan ayrılmayın.”"
-     ]
-    }
-   ],
-   "etki": [
-    {
-     "tur": "toz",
-     "n": 30,
-     "guc": 0.25,
-     "hiz": [
-      4,
-      -5
-     ]
-    }
-   ],
-   "kamera": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     14.4,
-     1.15,
-     0.5,
-     0.5
-    ]
-   ]
-  },
-  {
-   "ad": "hamd",
-   "kare": "x11b.jpg",
-   "sure": 3.9,
-   "bas": 0.25,
-   "son": 0.7,
-   "gerilim": 0.05,
-   "soz": [
-    {
-     "kim": "anlatici",
-     "metin": "Hz. Ömer (r.a.) Allah'a hamdetti.",
      "bol": [
       "Hz. Ömer (r.a.)",
-      "Allah'a hamdetti."
+      "valiye döndü:"
+     ],
+     "oku": "Hz. Ömer valiye döndü:",
+     "obol": [
+      "Hz. Ömer",
+      "valiye döndü:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Annelerinin hür doğurduğu insanları",
+     "ara": 0.12,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "“Annelerinin hür doğurduğu",
+      "insanları"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "ne zamandan beri köle ediniyorsunuz?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "ne zamandan beri",
+      "köle ediniyorsunuz?”"
      ]
     }
    ],
@@ -658,35 +640,80 @@
      0,
      1.0,
      0.5,
-     0.5
+     0.45
     ],
     [
-     3.9,
-     1.1,
+     10.3,
+     1.2,
      0.5,
-     0.5
+     0.45
+    ]
+   ]
+  },
+  {
+   "ad": "bilmiyordum",
+   "kare": "f5.jpg",
+   "sure": 5.5,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.25,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Amr (r.a.), “Haberim yoktu. Bu adam bana gelmedi” dedi.",
+     "bol": [
+      "Amr (r.a.),",
+      "“Haberim yoktu.",
+      "Bu adam bana gelmedi” dedi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.25,
+     0.35,
+     0.45
+    ],
+    [
+     5.5,
+     1.32,
+     0.35,
+     0.45
     ]
    ]
   },
   {
    "ad": "son",
-   "video": "../../video/omer-video/x10k.mp4",
+   "video": "../../video/omer-video/u10k.mp4",
    "sure": 5,
    "bas": 0.3,
-   "son": 2.0,
+   "son": 2.2,
    "gerilim": 0.1,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "Ve Şam'ın kapısına varmadan geri döndü.",
+     "metin": "O gün kırbaç, vuranın elinden çıkıp vurulanın eline geçti.",
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
      "bol": [
-      "Ve Şam'ın kapısına varmadan",
-      "geri döndü."
+      "O gün kırbaç,",
+      "vuranın elinden çıkıp",
+      "vurulanın eline geçti."
      ]
     }
    ],
-   "kaynak": "Kaynak: Buhârî 5729"
+   "kaynak": "Kaynak: İbn Abdilhakem, Fütûhu Mısr"
   }
  ]
 }

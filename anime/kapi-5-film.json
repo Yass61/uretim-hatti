@@ -8,11 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "ebubekir": {
-   "ses": "Charon",
-   "ad": "Hz. Ebû Bekir (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, yumuşak ama sağlam, sakin ve içten, olgun bir adam gibi, ağır oku:"
   }
  },
  "cekimler": [
@@ -400,6 +395,11 @@
      "bol": [
       "Hz. Ömer (r.a.) aynı soruyu",
       "Hz. Ebû Bekir'e (r.a.) de sordu."
+     ],
+     "oku": "Hz. Ömer aynı soruyu Hz. Ebû Bekir'e (r.a.) de sordu.",
+     "obol": [
+      "Hz. Ömer aynı soruyu",
+      "Hz. Ebû Bekir'e (r.a.) de sordu."
      ]
     }
    ],
@@ -432,26 +432,33 @@
   {
    "ad": "sadik",
    "kare": "r08b.jpg",
-   "sure": 8.7,
+   "sure": 10.8,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.2,
    "soz": [
     {
-     "kim": "ebubekir",
-     "metin": "O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
+     "kim": "anlatici",
+     "metin": "Aldığı cevap aynıydı:",
+     "ara": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
      "ara": 0.4,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "O, Allah'ın Resûlüdür.",
+      "“O, Allah'ın Resûlüdür.",
       "Rabbine karşı gelmez."
      ]
     },
     {
-     "kim": "ebubekir",
-     "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.",
+     "kim": "anlatici",
+     "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
       "O'nun yolundan ayrılma.",
-      "Vallahi O, hak üzeredir."
+      "Vallahi O, hak üzeredir.”"
      ]
     }
    ],
@@ -474,7 +481,7 @@
      0.45
     ],
     [
-     8.7,
+     10.8,
      1.42,
      0.66,
      0.45
@@ -496,6 +503,13 @@
      "bol": [
       "Dönüş yolunda, gece,",
       "Hz. Ömer (r.a.)",
+      "Allah Resûlü'ne (s.a.v.)",
+      "bir şey sordu."
+     ],
+     "oku": "Dönüş yolunda, gece, Hz. Ömer Allah Resûlü'ne (s.a.v.) bir şey sordu.",
+     "obol": [
+      "Dönüş yolunda, gece,",
+      "Hz. Ömer",
       "Allah Resûlü'ne (s.a.v.)",
       "bir şey sordu."
      ]
@@ -762,6 +776,11 @@
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
       "Hz. Ömer (r.a.) sordu:",
+      "“Bu bir fetih mi?”"
+     ],
+     "oku": "Hz. Ömer sordu: “Bu bir fetih mi?”",
+     "obol": [
+      "Hz. Ömer sordu:",
       "“Bu bir fetih mi?”"
      ]
     }

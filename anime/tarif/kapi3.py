@@ -4,10 +4,10 @@ C=[
  dict(ad="vurus",video=V+"c1.mp4",sure=4,bas=1.3,son=.7,gerilim=.85,soz=[z("Safâ'daki evin kapısı vuruldu.")],efekt=[[.35,"kapivur",2],[.72,"kapivur",2],[1.08,"kapivur",3]]),
  dict(ad="baslik",kare="c03.jpg",sure=2.7,gerilim=.9,baslik="KAPI\n3. Bölüm · İçeridekiler",etki=[toz(.2)],kamera=kam(1.0,1.04,2.7),efekt=[[.05,"vurus",-5]]),
  dict(ad="aralik",video=V+"c2.mp4",sure=4,bas=.2,son=.4,gerilim=.7,soz=[z("İçeriden biri aralıktan baktı."),z("Korkuyla döndü.")]),
- dict(ad="geldi",kare="c03.jpg",sure=4,bas=.15,son=.4,gerilim=.85,soz=[z("Yâ Resûlallah! Ömer geldi.|Kılıcı belinde.","gozcu")],etki=[toz(.3)],kamera=kam(1.25,1.45,4,.5,.55)),
+ dict(ad="geldi",kare="c03.jpg",sure=4,bas=.15,son=.4,gerilim=.85,soz=[z("“Yâ Resûlallah! Ömer geldi.|Kılıcı belinde” dedi.")],etki=[toz(.3)],kamera=kam(1.25,1.45,4,.5,.55)),
  dict(ad="icerisi",video=V+"c3.mp4",sure=5,bas=.3,son=.5,gerilim=.75,soz=[z("Neyi okuduğunu bilmiyorlardı."),z("Gördükleri yalnız kılıçtı.")]),
- dict(ad="hamza",video=V+"c4.mp4",sure=5,bas=.3,son=.2,gerilim=.8,soz=[z("Hz. Hamza (r.a.) konuştu:",ara=.35),z("İzin ver, girsin.|Hayır için geldiyse hayır buluruz.","hamza")]),
- dict(ad="kabza",kare="c06.jpg",sure=4.5,bas=.15,son=.6,gerilim=.95,soz=[z("Şer için geldiyse,|onu kendi kılıcıyla öldürürüz.","hamza")],etki=[al(.12),toz(.2)],kamera=kam(1.02,1.14,4.5)),
+ dict(ad="hamza",video=V+"c4.mp4",sure=5,bas=.3,son=.2,gerilim=.8,soz=[z("Hz. Hamza (r.a.) konuştu:",ara=.35),z("“İzin ver, girsin.|Hayır için geldiyse|hayır buluruz.")]),
+ dict(ad="kabza",kare="c06.jpg",sure=4.5,bas=.15,son=.6,gerilim=.95,soz=[z("Şer için geldiyse,|onu kendi kılıcıyla|öldürürüz.”")],etki=[al(.12),toz(.2)],kamera=kam(1.02,1.14,4.5)),
  dict(ad="izin",kare="f04.jpg",sure=3,bas=.3,son=.4,gerilim=.45,soz=[z("Allah Resûlü (s.a.v.)|“Ona izin verin” buyurdu.")],etki=[al(.12),toz(.2)],kamera=kam(1.35,1.42,4,.5,.45),
    sonra=[dict(oran=.60,cekim=dict(ad="surgu",kare="c08.jpg",sure=3,gerilim=.55,etki=[al(.12),toz(.2)],kamera=kam(1.02,1.1,3)))]),
  dict(ad="acildi",video=V+"c5.mp4",vson=1.95,sure=2.8,bas=1.0,son=.75,gerilim=.8,soz=[z("Kapı açıldı.")],efekt=[[.5,"kapi",0]]),
@@ -25,6 +25,4 @@ C=[
  dict(ad="saflar",video=V+"d3.mp4",sure=5,bas=.4,son=.5,gerilim=.8,soz=[z("İki saf hâlinde çıktılar."),z("Birinin başında Hz. Hamza (r.a.),|birinin başında o.")]),
  dict(ad="son",video=V+"d4.mp4",sure=6,bas=.5,son=2.4,gerilim=.5,soz=[z("Öldürmek için geldiği kapıdan,|kardeş olarak çıktı.",stil=A+"sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:")],kaynak="Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber"),
 ]
-yaz(3,"Kapı · 3. Bölüm: İçeridekiler",C,dict(
- gozcu=dict(ses="Zubenelgenubi",ad="",stil=A+"kapıdan korkuyla dönen, nefes nefese genç bir adam gibi, telaşlı ama hürmetli oku:"),
- hamza=dict(ses="Algenib",ad="Hz. Hamza (r.a.)",tempo=1.08,stil=A+"korkusuz, kalın sesli, çok güçlü bir savaşçı gibi, sakin ve tok oku:")))
+yaz(3,"Kapı · 3. Bölüm: İçeridekiler",C)

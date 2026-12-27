@@ -9,7 +9,7 @@ def altyazilar(F, K):
     from okunus import okunus
     o = []
     for i, s in enumerate(F.get("konusma", [])):
-        p = s.get("bol") or parcala_klasik(s["metin"], 46); uz = [len(okunus(m)) for m in p]; top = sum(uz); t = s["bas"]
+        p = s.get("bol") or parcala_klasik(s["metin"], 46); uz = [len(okunus(m)) for m in (s.get("obol") or p)]; top = sum(uz); t = s["bas"]
         for j, m in enumerate(p):
             b = t + (s["bit"] - s["bas"]) * uz[j] / top; im = Image.new("RGBA", (1080, 340), (0, 0, 0, 0)); im.alpha_composite(altyazi_klasik(m), (0, 70))
             if s["ad"]: a = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(a).text((540, 45), s["ad"], font=yazi(F_ORTA, 42), fill="#ffd98a", anchor="mm"); im = Image.alpha_composite(im, _golgeli(a))

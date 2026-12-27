@@ -8,17 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "gozcu": {
-   "ses": "Zubenelgenubi",
-   "ad": "",
-   "stil": "Aşağıdaki cümleyi Türkçe, kapıdan korkuyla dönen, nefes nefese genç bir adam gibi, telaşlı ama hürmetli oku:"
-  },
-  "hamza": {
-   "ses": "Algenib",
-   "ad": "Hz. Hamza (r.a.)",
-   "tempo": 1.08,
-   "stil": "Aşağıdaki cümleyi Türkçe, korkusuz, kalın sesli, çok güçlü bir savaşçı gibi, sakin ve tok oku:"
   }
  },
  "cekimler": [
@@ -119,11 +108,11 @@
    "gerilim": 0.85,
    "soz": [
     {
-     "kim": "gozcu",
-     "metin": "Yâ Resûlallah! Ömer geldi. Kılıcı belinde.",
+     "kim": "anlatici",
+     "metin": "“Yâ Resûlallah! Ömer geldi. Kılıcı belinde” dedi.",
      "bol": [
-      "Yâ Resûlallah! Ömer geldi.",
-      "Kılıcı belinde."
+      "“Yâ Resûlallah! Ömer geldi.",
+      "Kılıcı belinde” dedi."
      ]
     }
    ],
@@ -185,11 +174,12 @@
      "ara": 0.35
     },
     {
-     "kim": "hamza",
-     "metin": "İzin ver, girsin. Hayır için geldiyse hayır buluruz.",
+     "kim": "anlatici",
+     "metin": "“İzin ver, girsin. Hayır için geldiyse hayır buluruz.",
      "bol": [
-      "İzin ver, girsin.",
-      "Hayır için geldiyse hayır buluruz."
+      "“İzin ver, girsin.",
+      "Hayır için geldiyse",
+      "hayır buluruz."
      ]
     }
    ]
@@ -203,11 +193,12 @@
    "gerilim": 0.95,
    "soz": [
     {
-     "kim": "hamza",
-     "metin": "Şer için geldiyse, onu kendi kılıcıyla öldürürüz.",
+     "kim": "anlatici",
+     "metin": "Şer için geldiyse, onu kendi kılıcıyla öldürürüz.”",
      "bol": [
       "Şer için geldiyse,",
-      "onu kendi kılıcıyla öldürürüz."
+      "onu kendi kılıcıyla",
+      "öldürürüz.”"
      ]
     }
    ],
@@ -806,6 +797,12 @@
       "Hz. Ömer (r.a.),",
       "“Öyleyse niçin gizleniyoruz?”",
       "dedi."
+     ],
+     "oku": "Hz. Ömer, “Öyleyse niçin gizleniyoruz?” dedi.",
+     "obol": [
+      "Hz. Ömer,",
+      "“Öyleyse niçin gizleniyoruz?”",
+      "dedi."
      ]
     }
    ],
@@ -856,6 +853,11 @@
      "metin": "Birinin başında Hz. Hamza (r.a.), birinin başında o.",
      "bol": [
       "Birinin başında Hz. Hamza (r.a.),",
+      "birinin başında o."
+     ],
+     "oku": "Birinin başında Hz. Hamza, birinin başında o.",
+     "obol": [
+      "Birinin başında Hz. Hamza,",
       "birinin başında o."
      ]
     }

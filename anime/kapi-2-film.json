@@ -8,23 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "said": {
-   "ses": "Iapetus",
-   "ad": "Saîd (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, tehlikeyi sezmiş, sakin kalmaya çalışan genç bir adam gibi, alçak sesle oku:"
-  },
-  "fatima": {
-   "ses": "Kore",
-   "ad": "Hz. Fâtıma (r.anhâ)",
-   "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, korkmayan, dimdik duran, inancından emin genç bir kadın gibi, kararlı oku:"
-  },
-  "habbab": {
-   "ses": "Achird",
-   "ad": "Habbâb (r.a.)",
-   "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, müjde veren, heyecanını tutan samimi bir adam gibi, alçak sesle oku:"
   }
  },
  "cekimler": [
@@ -200,8 +183,12 @@
    "gerilim": 0.7,
    "soz": [
     {
-     "kim": "said",
-     "metin": "Bir şey duymadın."
+     "kim": "anlatici",
+     "metin": "“Bir şey duymadın” dediler.",
+     "bol": [
+      "“Bir şey duymadın”",
+      "dediler."
+     ]
     }
    ],
    "etki": [
@@ -282,6 +269,11 @@
      "bol": [
       "Hz. Fâtıma (r.anhâ)",
       "araya girdi."
+     ],
+     "oku": "Hz. Fâtıma araya girdi.",
+     "obol": [
+      "Hz. Fâtıma",
+      "araya girdi."
      ]
     },
     {
@@ -326,11 +318,12 @@
    "gerilim": 0.35,
    "soz": [
     {
-     "kim": "fatima",
-     "metin": "Evet. Müslüman olduk. Ne istersen yap!",
+     "kim": "anlatici",
+     "metin": "“Evet” dediler. “Müslüman olduk. Ne istersen yap!”",
      "bol": [
-      "Evet. Müslüman olduk.",
-      "Ne istersen yap!"
+      "“Evet” dediler.",
+      "“Müslüman olduk.",
+      "Ne istersen yap!”"
      ]
     }
    ]
@@ -348,6 +341,11 @@
      "metin": "Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü.",
      "bol": [
       "Hz. Ömer (r.a.)",
+      "kız kardeşinin yüzündeki kanı gördü."
+     ],
+     "oku": "Hz. Ömer kız kardeşinin yüzündeki kanı gördü.",
+     "obol": [
+      "Hz. Ömer",
       "kız kardeşinin yüzündeki kanı gördü."
      ]
     }
@@ -456,8 +454,13 @@
    "gerilim": 0.25,
    "soz": [
     {
-     "kim": "fatima",
-     "metin": "Ona ancak temiz olan dokunur."
+     "kim": "anlatici",
+     "metin": "Kız kardeşi, “Ona ancak temiz olan dokunur” dedi.",
+     "bol": [
+      "Kız kardeşi,",
+      "“Ona ancak temiz olan",
+      "dokunur” dedi."
+     ]
     }
    ],
    "etki": [
@@ -618,6 +621,11 @@
      "bol": [
       "Habbâb (r.a.)",
       "saklandığı yerden çıktı."
+     ],
+     "oku": "Habbâb saklandığı yerden çıktı.",
+     "obol": [
+      "Habbâb",
+      "saklandığı yerden çıktı."
      ]
     }
    ]
@@ -631,13 +639,21 @@
    "gerilim": 0.25,
    "soz": [
     {
-     "kim": "habbab",
-     "metin": "Dün Allah Resûlü'nü (s.a.v.) duydum.",
-     "ara": 0.25
+     "kim": "anlatici",
+     "metin": "“Dün Allah Resûlü'nü (s.a.v.) duydum” dedi.",
+     "ara": 0.25,
+     "bol": [
+      "“Dün Allah Resûlü'nü (s.a.v.)",
+      "duydum” dedi."
+     ]
     },
     {
-     "kim": "habbab",
-     "metin": "Senin için dua ediyordu."
+     "kim": "anlatici",
+     "metin": "“Senin için dua ediyordu.”",
+     "bol": [
+      "“Senin için",
+      "dua ediyordu.”"
+     ]
     }
    ],
    "etki": [
@@ -684,6 +700,11 @@
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, hayranlıkla yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
      "bol": [
       "Hz. Ömer (r.a.),",
+      "“Beni O'na götür” dedi."
+     ],
+     "oku": "Hz. Ömer, “Beni O'na götür” dedi.",
+     "obol": [
+      "Hz. Ömer,",
       "“Beni O'na götür” dedi."
      ]
     }

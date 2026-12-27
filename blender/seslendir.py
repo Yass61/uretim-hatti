@@ -37,7 +37,7 @@ def main():
                     if by: os.makedirs(bel, exist_ok=True); open(by, "wb").write(mp3)
                     break
             else: raise SystemExit(f"ses denetimden geçmedi: {s['metin']}")
-            parca.append((w, t + y, None)); konus.append({"bas": t + y, "bit": t + y + d, "ad": a.get("ad", ""), "metin": s["metin"], "bol": s.get("bol")}); y += d + s.get("ara", .35)
+            parca.append((w, t + y, None)); konus.append({"bas": t + y, "bit": t + y + d, "ad": a.get("ad", ""), "metin": s["metin"], "bol": s.get("bol"), "obol": s.get("obol")}); y += d + s.get("ara", .35)
         if c.get("soz"): c["sure"] = max(c.get("en_az", 0), y - c["soz"][-1].get("ara", .35) + c.get("son", .4))
         if c.get("tilavet"):                                        # âyet bir kez, ortasından kesilmeden okunur
             import tilavet

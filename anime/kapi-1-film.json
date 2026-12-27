@@ -8,18 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "nuaym": {
-   "ses": "Puck",
-   "ad": "Nuaym (r.a.)",
-   "tempo": 1.05,
-   "stil": "Aşağıdaki cümleyi Türkçe, endişeyle birini durduran genç bir adam gibi oku:"
-  },
-  "ummu": {
-   "ses": "Sulafat",
-   "ad": "Ümmü Abdullah (r.anhâ)",
-   "tempo": 1.12,
-   "stil": "Aşağıdaki cümleyi Türkçe, kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:"
   }
  },
  "cekimler": [
@@ -329,11 +317,11 @@
    "gerilim": 0.5,
    "soz": [
     {
-     "kim": "ummu",
-     "metin": "Evet, vallahi. Bize eziyet ettiniz.",
+     "kim": "anlatici",
+     "metin": "“Evet, vallahi” dedi. “Bize eziyet ettiniz.”",
      "bol": [
-      "Evet, vallahi.",
-      "Bize eziyet ettiniz."
+      "“Evet, vallahi” dedi.",
+      "“Bize eziyet ettiniz.”"
      ]
     }
    ],
@@ -462,6 +450,11 @@
      "metin": "Bir gün, Hz. Ömer (r.a.) kılıcını kuşandı.",
      "bol": [
       "Bir gün, Hz. Ömer (r.a.)",
+      "kılıcını kuşandı."
+     ],
+     "oku": "Bir gün, Hz. Ömer kılıcını kuşandı.",
+     "obol": [
+      "Bir gün, Hz. Ömer",
       "kılıcını kuşandı."
      ]
     }
@@ -701,13 +694,17 @@
    "gerilim": 0.65,
    "soz": [
     {
-     "kim": "nuaym",
-     "metin": "Nereye, ey Ömer?",
-     "ara": 0.7
+     "kim": "anlatici",
+     "metin": "“Nereye, ey Ömer?” diye sordu.",
+     "ara": 0.7,
+     "bol": [
+      "“Nereye, ey Ömer?”",
+      "diye sordu."
+     ]
     },
     {
      "kim": "anlatici",
-     "metin": "Niyetini söyledi."
+     "metin": "O da niyetini söyledi."
     }
    ]
   },
@@ -720,9 +717,19 @@
    "gerilim": 0.8,
    "soz": [
     {
-     "kim": "nuaym",
-     "metin": "Sen önce kendi evine dön.",
-     "stil": "Aşağıdaki cümleyi Türkçe, korkusunu bastırıp kararlı konuşan genç bir adam gibi, alçak sesle oku:"
+     "kim": "anlatici",
+     "metin": "Nuaym (r.a.), “Sen önce kendi evine dön” dedi.",
+     "bol": [
+      "Nuaym (r.a.),",
+      "“Sen önce kendi evine dön”",
+      "dedi."
+     ],
+     "oku": "Nuaym, “Sen önce kendi evine dön” dedi.",
+     "obol": [
+      "Nuaym,",
+      "“Sen önce kendi evine dön”",
+      "dedi."
+     ]
     }
    ],
    "etki": [
@@ -764,13 +771,21 @@
    "gerilim": 1.0,
    "soz": [
     {
-     "kim": "nuaym",
-     "metin": "Enişten Saîd ve kız kardeşin Fâtıma…",
-     "ara": 0.45
+     "kim": "anlatici",
+     "metin": "“Enişten Saîd ve kız kardeşin Fâtıma…",
+     "ara": 0.45,
+     "bol": [
+      "“Enişten Saîd",
+      "ve kız kardeşin Fâtıma…"
+     ]
     },
     {
-     "kim": "nuaym",
-     "metin": "Vallahi, ikisi de Müslüman oldu."
+     "kim": "anlatici",
+     "metin": "Vallahi, ikisi de Müslüman oldu.”",
+     "bol": [
+      "Vallahi,",
+      "ikisi de Müslüman oldu.”"
+     ]
     }
    ],
    "efekt": [
