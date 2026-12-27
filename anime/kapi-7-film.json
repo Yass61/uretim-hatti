@@ -387,15 +387,24 @@
   {
    "ad": "otur",
    "kare": "s07b.jpg",
-   "sure": 2.8,
+   "sure": 4.5,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.4,
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "“Otur, ey Ömer” dedi.",
-     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
+     "metin": "Hz. Ebû Bekir (r.a.), “Otur, ey Ömer” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ebû Bekir (r.a.),",
+      "“Otur, ey Ömer” dedi."
+     ],
+     "oku": "Hz. Ebû Bekir, “Otur, ey Ömer” dedi.",
+     "obol": [
+      "Hz. Ebû Bekir,",
+      "“Otur, ey Ömer” dedi."
+     ]
     }
    ],
    "etki": [
@@ -417,7 +426,7 @@
      0.5
     ],
     [
-     2.8,
+     4.5,
      1.45,
      0.4,
      0.5

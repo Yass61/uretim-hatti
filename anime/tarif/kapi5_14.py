@@ -62,7 +62,7 @@ B[7]=("Ayakları Taşımadı",[
  k("ortulu","s05b",[z("Allah Resûlü'nün (s.a.v.)|üzeri örtülüydü.",ara=.5,stil=NEBI),z("Eğildi, O'nu öptü,|ağladı.",stil=NEBI)],1.35,1.5,.5,.58,ger=.05,son=.8,e=[al(.06)]),
  k("anam","s06",[z("“Anam babam|sana feda olsun” dedi.",ara=.5,stil=NEBI),z("“Hayatında da güzeldin,|vefatında da güzelsin.”",stil=NEBI)],1.0,1.14,ger=.05,son=.9,e=[al(.06)]),
  k("cikti","s07b",[z("Sonra dışarı çıktı.",ara=.4),z("Hz. Ömer (r.a.)|hâlâ konuşuyordu.")],1.0,1.1,ger=.4),
- k("otur","s07b",[z("“Otur, ey Ömer” dedi.",stil=SOZ)],1.35,1.45,.4,.5,ger=.4),
+ k("otur","s07b",[z("Hz. Ebû Bekir (r.a.),|“Otur, ey Ömer” dedi.",stil=SOZ)],1.35,1.45,.4,.5,ger=.4),
  k("dondu","s08",[z("Hz. Ömer (r.a.) oturmadı.",ara=.5),z("İnsanlar Hz. Ebû Bekir'e (r.a.)|döndü.")],1.0,1.08,ger=.35),
  k("hutbe","s08",[z("O da onlara şöyle dedi:",ara=.35),z("“Kim Muhammed'e (s.a.v.)|kulluk ediyorsa bilsin:|O öldü.",ara=.7,stil=SOZ),z("Kim Allah'a kulluk ediyorsa bilsin:|Allah diridir, ölmez.”",stil=SOZ)],1.15,1.35,.5,.45,ger=.2,son=.8),
  k("okudu","s09",[z("Ve bir âyet okudu.")],1.0,1.04,ger=.05),

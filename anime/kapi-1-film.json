@@ -318,8 +318,15 @@
    "soz": [
     {
      "kim": "anlatici",
-     "metin": "“Evet, vallahi” dedi. “Bize eziyet ettiniz.”",
+     "metin": "Ümmü Abdullah (r.anhâ), “Evet, vallahi” dedi. “Bize eziyet ettiniz.”",
      "bol": [
+      "Ümmü Abdullah (r.anhâ),",
+      "“Evet, vallahi” dedi.",
+      "“Bize eziyet ettiniz.”"
+     ],
+     "oku": "Ümmü Abdullah, “Evet, vallahi” dedi. “Bize eziyet ettiniz.”",
+     "obol": [
+      "Ümmü Abdullah,",
       "“Evet, vallahi” dedi.",
       "“Bize eziyet ettiniz.”"
      ]
