@@ -8,16 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "hisam": {
-   "ses": "Umbriel",
-   "ad": "Hişâm (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, kalınca, pes sesli genç bir erkek gibi, dertli ve içten dua eder gibi, fısıldamadan, alçak perdeden, ağır oku:"
-  },
-  "biri": {
-   "ses": "Algenib",
-   "ad": "Medine'de bir Müslüman",
-   "stil": "Aşağıdaki cümleyi Türkçe, kalın sesli orta yaşlı bir erkek gibi, üzgün ama kesin, alçak perdeden, sakin oku:"
   }
  },
  "cekimler": [
@@ -234,7 +224,7 @@
   {
    "ad": "medine",
    "video": "../../video/omer-video/p5.mp4",
-   "sure": 4.333333333333333,
+   "sure": 2.75,
    "bas": 0.3,
    "son": 0.4,
    "gerilim": 0.3,
@@ -245,6 +235,11 @@
      "bol": [
       "Hz. Ömer (r.a.)",
       "yola çıktı."
+     ],
+     "oku": "Hz. Ömer yola çıktı.",
+     "obol": [
+      "Hz. Ömer",
+      "yola çıktı."
      ]
     }
    ],
@@ -253,7 +248,7 @@
   {
    "ad": "kaldi",
    "kare": "m12.jpg",
-   "sure": 8.0,
+   "sure": 7.0,
    "bas": 0.2,
    "son": 0.5,
    "gerilim": 0.7,
@@ -264,6 +259,11 @@
      "ara": 0.4,
      "bol": [
       "Hişâm (r.a.)",
+      "Mekke'de kaldı."
+     ],
+     "oku": "Hişâm Mekke'de kaldı.",
+     "obol": [
+      "Hişâm",
       "Mekke'de kaldı."
      ]
     },
@@ -421,7 +421,7 @@
   {
    "ad": "tovbe",
    "kare": "m06.jpg",
-   "sure": 7.875,
+   "sure": 7.208333333333333,
    "bas": 0.3,
    "son": 0.5,
    "gerilim": 0.55,
@@ -437,11 +437,11 @@
      ]
     },
     {
-     "kim": "biri",
-     "metin": "Allah onların tövbesini kabul etmez.",
+     "kim": "anlatici",
+     "metin": "“Allah onların tövbesini kabul etmez.”",
      "bol": [
-      "Allah onların tövbesini",
-      "kabul etmez."
+      "“Allah onların tövbesini",
+      "kabul etmez.”"
      ]
     }
    ],
@@ -475,7 +475,7 @@
   {
    "ad": "omerde",
    "kare": "d02.jpg",
-   "sure": 3.4583333333333335,
+   "sure": 3.0416666666666665,
    "bas": 0.15,
    "son": 0.6,
    "gerilim": 0.55,
@@ -485,6 +485,11 @@
      "metin": "Hz. Ömer (r.a.) de böyle diyordu.",
      "bol": [
       "Hz. Ömer (r.a.) de",
+      "böyle diyordu."
+     ],
+     "oku": "Hz. Ömer de böyle diyordu.",
+     "obol": [
+      "Hz. Ömer de",
       "böyle diyordu."
      ]
     }
@@ -514,7 +519,7 @@
   {
    "ad": "kendisi",
    "kare": "m20b.jpg",
-   "sure": 7.875,
+   "sure": 6.041666666666667,
    "bas": 0.25,
    "son": 1.0,
    "gerilim": 0.6,
@@ -525,6 +530,12 @@
      "ara": 0.4,
      "bol": [
       "Hişâm (r.a.) da",
+      "kendisi için",
+      "aynısını düşünüyordu."
+     ],
+     "oku": "Hişâm da kendisi için aynısını düşünüyordu.",
+     "obol": [
+      "Hişâm da",
       "kendisi için",
       "aynısını düşünüyordu."
      ]
@@ -656,7 +667,7 @@
   {
    "ad": "yazdi",
    "video": "../../video/omer-video/p13.mp4",
-   "sure": 5.583333333333333,
+   "sure": 4.5,
    "bas": 0.4,
    "son": 0.4,
    "gerilim": 0.1,
@@ -668,6 +679,12 @@
       "Hz. Ömer (r.a.)",
       "bu âyeti kendi eliyle",
       "bir sayfaya yazdı."
+     ],
+     "oku": "Hz. Ömer bu âyeti kendi eliyle bir sayfaya yazdı.",
+     "obol": [
+      "Hz. Ömer",
+      "bu âyeti kendi eliyle",
+      "bir sayfaya yazdı."
      ]
     }
    ],
@@ -676,7 +693,7 @@
   {
    "ad": "gonderdi",
    "kare": "m15.jpg",
-   "sure": 5.416666666666667,
+   "sure": 3.7916666666666665,
    "bas": 0.15,
    "son": 0.5,
    "gerilim": 0.15,
@@ -687,6 +704,12 @@
      "bol": [
       "Sayfayı Mekke'ye,",
       "Hişâm'a (r.a.)",
+      "gönderdi."
+     ],
+     "oku": "Sayfayı Mekke'ye, Hişâm'a gönderdi.",
+     "obol": [
+      "Sayfayı Mekke'ye,",
+      "Hişâm'a",
       "gönderdi."
      ]
     }
@@ -721,7 +744,7 @@
   {
    "ad": "okudu",
    "kare": "m16.jpg",
-   "sure": 9.833333333333334,
+   "sure": 8.916666666666666,
    "bas": 0.4,
    "son": 0.6,
    "gerilim": 0.3,
@@ -732,6 +755,12 @@
      "ara": 0.4,
      "bol": [
       "Hişâm (r.a.) onu",
+      "Mekke'nin dışında,",
+      "bir vadide okudu."
+     ],
+     "oku": "Hişâm onu Mekke'nin dışında, bir vadide okudu.",
+     "obol": [
+      "Hişâm onu",
       "Mekke'nin dışında,",
       "bir vadide okudu."
      ]
@@ -780,14 +809,19 @@
   {
    "ad": "anlat",
    "kare": "m16.jpg",
-   "sure": 4.625,
+   "sure": 4.541666666666667,
    "bas": 0.3,
    "son": 0.9,
    "gerilim": 0.15,
    "soz": [
     {
-     "kim": "hisam",
-     "metin": "Allah'ım, bunu bana anlat."
+     "kim": "anlatici",
+     "metin": "“Allah'ım, bunu bana anlat” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, dertli, içten, hürmetli bir hikâye anlatıcısı erkek sesiyle, alçak perdeden, ağır oku:",
+     "bol": [
+      "“Allah'ım,",
+      "bunu bana anlat” dedi."
+     ]
     }
    ],
    "etki": [
@@ -953,22 +987,22 @@
    "tur": "baslik"
   },
   {
-   "bas": 140.36666666666665,
-   "bit": 147.975,
+   "bas": 131.15833333333333,
+   "bit": 138.76666666666668,
    "metin": "Kaynak: İbn Hişâm, es-Sîre 1/474-476",
    "tur": "kaynak"
   }
  ],
  "ayet": {
-  "bas": 80.53333333333333,
-  "bit": 104.21516633333333,
+  "bas": 75.03333333333335,
+  "bit": 98.71516633333334,
   "arapca": "۞قُلۡ يَٰعِبَادِيَ ٱلَّذِينَ أَسۡرَفُواْ عَلَىٰٓ أَنفُسِهِمۡ لَا تَقۡنَطُواْ مِن رَّحۡمَةِ ٱللَّهِۚ إِنَّ ٱللَّهَ يَغۡفِرُ ٱلذُّنُوبَ جَمِيعًاۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
   "meal": "De ki: Ey kendi aleyhlerine aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Allah bütün günahları bağışlar. O, çok bağışlayandır, çok merhamet edendir. (Zümer, 53)",
   "yer": 920
  },
  "sessiz": [
-  80.43333333333334,
-  104.11516633333333
+  74.93333333333335,
+  98.61516633333335
  ],
  "konusma": [
   {
@@ -979,14 +1013,16 @@
    "bol": [
     "Sabah üç arkadaş",
     "gizlice buluşacaktı."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 3.800625,
    "bit": 4.880917,
    "ad": "",
    "metin": "İki kişi geldi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
    "bas": 8.366666666666665,
@@ -996,7 +1032,8 @@
    "bol": [
     "Gelmeyen,",
     "Hişâm'dı (r.a.)."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 12.658333333333331,
@@ -1006,7 +1043,8 @@
    "bol": [
     "Müslümanlar Medine'ye",
     "göç ediyordu."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 15.509750333333333,
@@ -1016,7 +1054,8 @@
    "bol": [
     "Mekkeliler engel olduğu için",
     "gizlice çıkıyorlardı."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 19.357000333333332,
@@ -1027,7 +1066,8 @@
     "Hz. Ömer (r.a.)",
     "ve iki arkadaşı",
     "sözleşmişti:"
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 23.48333333333333,
@@ -1037,249 +1077,304 @@
    "bol": [
     "“Sabah orada olmayan,",
     "yakalanmış demektir."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 27.430875333333333,
    "bit": 29.014208333333332,
    "ad": "",
    "metin": "Diğerleri yola çıksın.”",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
    "bas": 29.925,
-   "bit": 33.565,
+   "bit": 31.985083,
    "ad": "",
    "metin": "Hz. Ömer (r.a.) yola çıktı.",
    "bol": [
     "Hz. Ömer (r.a.)",
     "yola çıktı."
+   ],
+   "obol": [
+    "Hz. Ömer",
+    "yola çıktı."
    ]
   },
   {
-   "bas": 34.15833333333334,
-   "bit": 36.991125333333336,
+   "bas": 32.575,
+   "bit": 34.421542,
    "ad": "",
    "metin": "Hişâm (r.a.) Mekke'de kaldı.",
    "bol": [
     "Hişâm (r.a.)",
     "Mekke'de kaldı."
+   ],
+   "obol": [
+    "Hişâm",
+    "Mekke'de kaldı."
    ]
   },
   {
-   "bas": 37.391125333333335,
-   "bit": 41.43979233333334,
+   "bas": 34.821542,
+   "bit": 38.870209,
    "ad": "",
    "metin": "Babası ve kabilesi onu yakalamış, hapsetmişti.",
    "bol": [
     "Babası ve kabilesi",
     "onu yakalamış,",
     "hapsetmişti."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 42.15833333333334,
-   "bit": 45.250750333333336,
+   "bas": 39.575,
+   "bit": 42.667417,
    "ad": "",
    "metin": "Müslümanlığı bıraksın diye onu zorladılar.",
    "bol": [
     "Müslümanlığı bıraksın diye",
     "onu zorladılar."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 45.750750333333336,
-   "bit": 48.45158333333334,
+   "bas": 43.167417,
+   "bit": 45.86825,
    "ad": "",
    "metin": "Sonunda dayanamadı, boyun eğdi.",
    "bol": [
     "Sonunda dayanamadı,",
     "boyun eğdi."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 49.733333333333334,
-   "bit": 53.03179133333333,
+   "bas": 47.15,
+   "bit": 50.448458,
    "ad": "",
    "metin": "İstedikleri olunca onu bıraktılar.",
    "bol": [
     "İstedikleri olunca",
     "onu bıraktılar."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 53.481791333333334,
-   "bit": 55.02091633333333,
+   "bas": 50.898458,
+   "bit": 52.437583,
    "ad": "",
    "metin": "Artık gidebilirdi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 55.42091633333334,
-   "bit": 57.037249333333335,
+   "bas": 52.837583,
+   "bit": 54.453916,
    "ad": "",
    "metin": "Ama gitmedi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 58.05,
-   "bit": 61.630542,
+   "bas": 55.46666666666666,
+   "bit": 59.04720866666666,
    "ad": "",
    "metin": "Medine'de, onun gibiler için şöyle deniyordu:",
    "bol": [
     "Medine'de,",
     "onun gibiler için",
     "şöyle deniyordu:"
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 61.880542,
-   "bit": 65.133959,
-   "ad": "Medine'de bir Müslüman",
-   "metin": "Allah onların tövbesini kabul etmez.",
+   "bas": 59.29720866666666,
+   "bit": 61.870666666666665,
+   "ad": "",
+   "metin": "“Allah onların tövbesini kabul etmez.”",
    "bol": [
-    "Allah onların tövbesini",
-    "kabul etmez."
-   ]
+    "“Allah onların tövbesini",
+    "kabul etmez.”"
+   ],
+   "obol": null
   },
   {
-   "bas": 65.775,
-   "bit": 68.47912500000001,
+   "bas": 62.525,
+   "bit": 64.798667,
    "ad": "",
    "metin": "Hz. Ömer (r.a.) de böyle diyordu.",
    "bol": [
     "Hz. Ömer (r.a.) de",
     "böyle diyordu."
+   ],
+   "obol": [
+    "Hz. Ömer de",
+    "böyle diyordu."
    ]
   },
   {
-   "bas": 69.33333333333333,
-   "bit": 73.59320833333332,
+   "bas": 65.66666666666667,
+   "bit": 68.09174966666667,
    "ad": "",
    "metin": "Hişâm (r.a.) da kendisi için aynısını düşünüyordu.",
    "bol": [
     "Hişâm (r.a.) da",
     "kendisi için",
     "aynısını düşünüyordu."
+   ],
+   "obol": [
+    "Hişâm da",
+    "kendisi için",
+    "aynısını düşünüyordu."
    ]
   },
   {
-   "bas": 73.99320833333333,
-   "bit": 75.97100033333332,
+   "bas": 68.49174966666668,
+   "bit": 70.46954166666667,
    "ad": "",
    "metin": "Bu yüzden Mekke'de kaldı.",
    "bol": [
     "Bu yüzden",
     "Mekke'de kaldı."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 77.45833333333333,
-   "bit": 79.84162533333333,
+   "bas": 71.95833333333334,
+   "bit": 74.34162533333334,
    "ad": "",
    "metin": "Sonra bir âyet indi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 105.23333333333333,
-   "bit": 110.01904133333333,
+   "bas": 99.73333333333335,
+   "bit": 103.45187533333335,
    "ad": "",
    "metin": "Hz. Ömer (r.a.) bu âyeti kendi eliyle bir sayfaya yazdı.",
    "bol": [
     "Hz. Ömer (r.a.)",
     "bu âyeti kendi eliyle",
     "bir sayfaya yazdı."
+   ],
+   "obol": [
+    "Hz. Ömer",
+    "bu âyeti kendi eliyle",
+    "bir sayfaya yazdı."
    ]
   },
   {
-   "bas": 110.56666666666666,
-   "bit": 115.35341666666666,
+   "bas": 103.98333333333335,
+   "bit": 107.11333333333334,
    "ad": "",
    "metin": "Sayfayı Mekke'ye, Hişâm'a (r.a.) gönderdi.",
    "bol": [
     "Sayfayı Mekke'ye,",
     "Hişâm'a (r.a.)",
     "gönderdi."
+   ],
+   "obol": [
+    "Sayfayı Mekke'ye,",
+    "Hişâm'a",
+    "gönderdi."
    ]
   },
   {
-   "bas": 116.23333333333333,
-   "bit": 120.93700033333333,
+   "bas": 108.02500000000002,
+   "bit": 111.79366700000001,
    "ad": "",
    "metin": "Hişâm (r.a.) onu Mekke'nin dışında, bir vadide okudu.",
    "bol": [
     "Hişâm (r.a.) onu",
     "Mekke'nin dışında,",
     "bir vadide okudu."
+   ],
+   "obol": [
+    "Hişâm onu",
+    "Mekke'nin dışında,",
+    "bir vadide okudu."
    ]
   },
   {
-   "bas": 121.33700033333334,
-   "bit": 122.38520833333334,
+   "bas": 112.19366700000002,
+   "bit": 113.24187500000002,
    "ad": "",
    "metin": "Bir daha okudu.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 122.78520833333333,
-   "bit": 125.08566633333334,
+   "bas": 113.64187500000001,
+   "bit": 115.94233300000002,
    "ad": "",
    "metin": "Kimi anlattığını anlayamadı.",
    "bol": [
     "Kimi anlattığını",
     "anlayamadı."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 125.96666666666665,
-   "bit": 129.40783366666665,
-   "ad": "Hişâm (r.a.)",
-   "metin": "Allah'ım, bunu bana anlat.",
-   "bol": null
+   "bas": 116.84166666666668,
+   "bit": 120.17787466666668,
+   "ad": "",
+   "metin": "“Allah'ım, bunu bana anlat” dedi.",
+   "bol": [
+    "“Allah'ım,",
+    "bunu bana anlat” dedi."
+   ],
+   "obol": null
   },
   {
-   "bas": 130.59166666666667,
-   "bit": 132.44199966666667,
+   "bas": 121.38333333333335,
+   "bit": 123.23366633333336,
    "ad": "",
    "metin": "Sonra anladı.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 132.84199966666665,
-   "bit": 135.41512466666666,
+   "bas": 123.63366633333335,
+   "bit": 126.20679133333336,
    "ad": "",
    "metin": "Âyet, onun gibiler için inmişti.",
    "bol": [
     "Âyet, onun gibiler için",
     "inmişti."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 136.425,
-   "bit": 139.156542,
+   "bas": 127.21666666666668,
+   "bit": 129.9482086666667,
    "ad": "",
    "metin": "Kapandı sandığı kapı açıktı.",
    "bol": [
     "Kapandı sandığı kapı",
     "açıktı."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 140.56666666666666,
-   "bit": 141.79649966666668,
+   "bas": 131.35833333333335,
+   "bit": 132.58816633333336,
    "ad": "",
    "metin": "Devesine bindi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 142.19649966666665,
-   "bit": 145.71070766666665,
+   "bas": 132.98816633333334,
+   "bit": 136.50237433333334,
    "ad": "",
    "metin": "O sabah gelemeyen yolcu, Medine'ye vardı.",
    "bol": [
     "O sabah gelemeyen yolcu,",
     "Medine'ye vardı."
-   ]
+   ],
+   "obol": null
   }
  ]
 }
