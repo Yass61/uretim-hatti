@@ -9,11 +9,6 @@
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
   },
-  "omer": {
-   "ses": "Alnilam",
-   "ad": "Hz. Ömer (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
-  },
   "gozcu": {
    "ses": "Zubenelgenubi",
    "ad": "",
@@ -543,13 +538,13 @@
    "gerilim": 0.05,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Yâ Resûlallah… Allah'a ve Resûlüne iman etmeye geldim.",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli heybetli bir adamın gözleri dolmuş, titreyen, alçak ve teslim olmuş sesiyle, ağır ağır oku:",
+     "kim": "anlatici",
+     "metin": "“Yâ Resûlallah, Allah'a ve Resûlüne iman etmeye geldim.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, duygulanmış, alçak sesli, hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
      "bol": [
-      "Yâ Resûlallah…",
+      "“Yâ Resûlallah,",
       "Allah'a ve Resûlüne",
-      "iman etmeye geldim."
+      "iman etmeye geldim.”"
      ]
     }
    ],
@@ -708,13 +703,13 @@
      ]
     },
     {
-     "kim": "omer",
-     "metin": "Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?",
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, hürmetle ve kararlı, sesini hiç yükseltmeden, alçak perdeden oku:",
+     "kim": "anlatici",
+     "metin": "“Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hürmetli ve kararlı bir hikâye anlatıcısı erkek sesiyle, alçak perdeden oku:",
      "bol": [
-      "Yâ Resûlallah,",
+      "“Yâ Resûlallah,",
       "ölsek de yaşasak da",
-      "hak üzere değil miyiz?"
+      "hak üzere değil miyiz?”"
      ]
     }
    ],
@@ -804,12 +799,13 @@
    "gerilim": 0.6,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Öyleyse niçin gizleniyoruz?",
-     "stil": "Aşağıdaki cümleyi Türkçe, kalın, tok, göğüsten gelen pes sesli, heybetli bir adam gibi, hürmetle ve kararlı, sesini hiç yükseltmeden, alçak perdeden oku:",
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.), “Öyleyse niçin gizleniyoruz?” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hürmetli ve kararlı bir hikâye anlatıcısı erkek sesiyle, alçak perdeden oku:",
      "bol": [
-      "Öyleyse",
-      "niçin gizleniyoruz?"
+      "Hz. Ömer (r.a.),",
+      "“Öyleyse niçin gizleniyoruz?”",
+      "dedi."
      ]
     }
    ],

@@ -9,11 +9,6 @@
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
   },
-  "omer": {
-   "ses": "Alnilam",
-   "ad": "Hz. Ömer (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
-  },
   "said": {
    "ses": "Iapetus",
    "ad": "Saîd (r.a.)",
@@ -166,8 +161,13 @@
    "gerilim": 0.8,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Neydi o duyduğum ses?"
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) sordu: “Neydi o duyduğum ses?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, gerilimi yükselten, sert ve tok bir hikâye anlatıcısı erkek sesiyle oku:",
+     "bol": [
+      "Hz. Ömer (r.a.) sordu:",
+      "“Neydi o duyduğum ses?”"
+     ]
     }
    ],
    "etki": [
@@ -234,9 +234,13 @@
    "gerilim": 0.95,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Duydum. Siz Müslüman olmuşsunuz!",
-     "stil": "Aşağıdaki cümleyi Türkçe, öfkesi yükselen, gür ve sert sesli heybetli bir adam gibi oku:"
+     "kim": "anlatici",
+     "metin": "“Duydum” dedi. “Siz Müslüman olmuşsunuz!”",
+     "stil": "Aşağıdaki cümleyi Türkçe, gerilimi yükselten, sert ve tok bir hikâye anlatıcısı erkek sesiyle oku:",
+     "bol": [
+      "“Duydum” dedi.",
+      "“Siz Müslüman olmuşsunuz!”"
+     ]
     }
    ],
    "etki": [
@@ -403,9 +407,14 @@
    "gerilim": 0.25,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Şu okuduğunuz sayfayı bana ver.",
-     "stil": "Aşağıdaki cümleyi Türkçe, sert sesli bir adamın öfkesi dinmiş, alçak ve mahcup sesiyle oku:"
+     "kim": "anlatici",
+     "metin": "Kız kardeşinden sayfayı istedi: “Şu okuduğunuzu bana ver.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hayranlıkla yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Kız kardeşinden",
+      "sayfayı istedi:",
+      "“Şu okuduğunuzu bana ver.”"
+     ]
     }
    ],
    "etki": [
@@ -585,9 +594,13 @@
    "gerilim": 0.1,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Bu söz ne güzel, ne yüce!",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hayranlık dolu, alçak sesiyle, ağır ağır oku:"
+     "kim": "anlatici",
+     "metin": "Okudu ve şöyle dedi: “Bu söz ne güzel, ne yüce!”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hayranlıkla yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Okudu ve şöyle dedi:",
+      "“Bu söz ne güzel, ne yüce!”"
+     ]
     }
    ]
   },
@@ -666,9 +679,13 @@
    "gerilim": 0.3,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Beni O'na götür.",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hayranlık dolu, alçak sesiyle, ağır ağır oku:"
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.), “Beni O'na götür” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hayranlıkla yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Hz. Ömer (r.a.),",
+      "“Beni O'na götür” dedi."
+     ]
     }
    ],
    "etki": [

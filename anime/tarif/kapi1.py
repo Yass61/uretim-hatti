@@ -13,9 +13,9 @@ C=[
  dict(ad="yuk",video="../../video/omer-video/v04.mp4",kirp=[.07,.13,.94,1],sure=5,bas=.25,son=.55,gerilim=.45,soz=[z("Ümmü Abdullah (r.anhâ) yol hazırlığındaydı.",bol='Ümmü Abdullah (r.anhâ)|yol hazırlığındaydı.'),z("Başında biri durdu.")]),
  dict(ad="basinda",video="../../video/omer-video/v05.mp4",sure=4,bas=.2,son=.45,gerilim=.75,soz=[z("Hz. Ömer (r.a.). O gün henüz Müslüman değildi. Onlara çok eziyet etmişti.",bol='Hz. Ömer (r.a.).|O gün henüz Müslüman değildi.|Onlara çok eziyet etmişti.')],efekt=[[.05,"vurus",-12]],
    sonra=[dict(oran=.66,cekim=dict(ad="ip",kare="g06.jpg",sure=2,gerilim=.7,etki=[toz(.2)],kamera=[[0,1.12,.5,.5],[2,1.16,.5,.5]]))]),
- dict(ad="gidiyorsunuz",video="../../video/omer-video/v05.mp4",vbas=1.6,kirp=[.44,.0,1,.56],sure=2,bas=.35,son=.5,gerilim=.6,soz=[z("Demek gidiyorsunuz.","omer")]),
+ dict(ad="gidiyorsunuz",video="../../video/omer-video/v05.mp4",vbas=1.6,kirp=[.44,.0,1,.56],sure=2,bas=.35,son=.5,gerilim=.6,soz=[z("“Demek gidiyorsunuz” dedi.")]),
  dict(ad="evet",kare="g06.jpg",sure=3.6,bas=.25,son=.6,gerilim=.5,soz=[z("Evet, vallahi. Bize eziyet ettiniz.","ummu",bol='Evet, vallahi.|Bize eziyet ettiniz.')],etki=[toz(.2)],kamera=[[0,1.28,.5,.5],[3.6,1.36,.5,.5]]),
- dict(ad="el",video="../../video/omer-video/v07.mp4",sure=3.4,bas=1.1,son=.8,gerilim=.15,soz=[z("Allah yoldaşınız olsun.","omer",stil="Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hüzünlü ve alçak sesiyle, ağır ağır oku:")]),
+ dict(ad="el",video="../../video/omer-video/v07.mp4",sure=3.4,bas=1.1,son=.8,gerilim=.15,soz=[z("“Allah yoldaşınız olsun” diye karşılık verdi.",bol="“Allah yoldaşınız olsun”|diye karşılık verdi.",stil="Aşağıdaki cümleyi Türkçe, sakin, yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:")]),
  dict(ad="gider",video="../../video/omer-video/v08.mp4",sure=5,bas=.4,son=.5,gerilim=.2,soz=[z("Dönüp gitti. Ümmü Abdullah onda ilk kez bir yumuşaklık gördü.",bol='Dönüp gitti.|Ümmü Abdullah onda ilk kez|bir yumuşaklık gördü.')]),
  dict(ad="aksam",kare="h09.jpg",sure=5.5,bas=.25,son=.6,gerilim=.3,soz=[z("Kocasına anlattı. Kocası inanmadı: O adam Müslüman olmazdı.",bol='Kocasına anlattı.|Kocası inanmadı:|O adam Müslüman olmazdı.')],etki=[al(.16),toz(.2)],kamera=[[0,1.03,.5,.5],[5.5,1.08,.5,.55]]),
  dict(ad="kusandi",kare="k02.jpg",sure=3.6,bas=.3,son=.4,gerilim=.8,soz=[z("Bir gün, Hz. Ömer (r.a.) kılıcını kuşandı.",bol='Bir gün, Hz. Ömer (r.a.)|kılıcını kuşandı.')],etki=[al(),toz(.25)],kamera=[[0,1.5,.66,.6],[3.6,1.6,.68,.6]],efekt=[[.05,"kemer",-6]]),
@@ -35,6 +35,5 @@ A="Aşağıdaki cümleyi Türkçe, "
 F=dict(ad="Kapı · 1. Bölüm: Kılıç",kareler="omer-kare",ugultu=True,sesler=dict(
  anlatici=dict(ses="Enceladus",ad="",tempo=1.2,stil=A+"sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"),
  nuaym=dict(ses="Puck",ad="Nuaym (r.a.)",tempo=1.05,stil=A+"endişeyle birini durduran genç bir adam gibi oku:"),
- ummu=dict(ses="Sulafat",ad="Ümmü Abdullah (r.anhâ)",tempo=1.12,stil=A+"kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:"),
- omer=dict(ses="Alnilam",ad="Hz. Ömer (r.a.)",stil=A+"gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:")),cekimler=C)
+ ummu=dict(ses="Sulafat",ad="Ümmü Abdullah (r.anhâ)",tempo=1.12,stil=A+"kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:")),cekimler=C)
 json.dump(F,open('anime/kapi-1-film.json','w'),ensure_ascii=False,indent=1)

@@ -9,10 +9,15 @@
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
   },
-  "omer": {
-   "ses": "Alnilam",
-   "ad": "Hz. Ömer (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
+  "hisam": {
+   "ses": "Umbriel",
+   "ad": "Hişâm (r.a.)",
+   "stil": "Aşağıdaki cümleyi Türkçe, kalınca, pes sesli genç bir erkek gibi, dertli ve içten dua eder gibi, fısıldamadan, alçak perdeden, ağır oku:"
+  },
+  "biri": {
+   "ses": "Algenib",
+   "ad": "Medine'de bir Müslüman",
+   "stil": "Aşağıdaki cümleyi Türkçe, kalın sesli orta yaşlı bir erkek gibi, üzgün ama kesin, alçak perdeden, sakin oku:"
   }
  },
  "cekimler": [
@@ -423,11 +428,11 @@
      ]
     },
     {
-     "kim": "anlatici",
-     "metin": "“Allah onların tövbesini kabul etmez.”",
+     "kim": "biri",
+     "metin": "Allah onların tövbesini kabul etmez.",
      "bol": [
-      "“Allah onların tövbesini",
-      "kabul etmez.”"
+      "Allah onların tövbesini",
+      "kabul etmez."
      ]
     }
    ],
@@ -764,12 +769,8 @@
    "gerilim": 0.15,
    "soz": [
     {
-     "kim": "anlatici",
-     "metin": "“Allah'ım, bunu bana anlat” diye dua etti.",
-     "bol": [
-      "“Allah'ım, bunu bana anlat”",
-      "diye dua etti."
-     ]
+     "kim": "hisam",
+     "metin": "Allah'ım, bunu bana anlat."
     }
    ],
    "etki": [
