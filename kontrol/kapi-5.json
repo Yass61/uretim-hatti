@@ -8,11 +8,6 @@
    "ad": "",
    "tempo": 1.2,
    "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
-  },
-  "ebubekir": {
-   "ses": "Charon",
-   "ad": "Hz. Ebû Bekir (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, yumuşak ama sağlam, sakin ve içten, olgun bir adam gibi, ağır oku:"
   }
  },
  "cekimler": [
@@ -397,7 +392,7 @@
   {
    "ad": "aynisoru",
    "kare": "r08b.jpg",
-   "sure": 7.041666666666667,
+   "sure": 5.875,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.4,
@@ -407,6 +402,11 @@
      "metin": "Hz. Ömer (r.a.) aynı soruyu Hz. Ebû Bekir'e (r.a.) de sordu.",
      "bol": [
       "Hz. Ömer (r.a.) aynı soruyu",
+      "Hz. Ebû Bekir'e (r.a.) de sordu."
+     ],
+     "oku": "Hz. Ömer aynı soruyu Hz. Ebû Bekir'e (r.a.) de sordu.",
+     "obol": [
+      "Hz. Ömer aynı soruyu",
       "Hz. Ebû Bekir'e (r.a.) de sordu."
      ]
     }
@@ -441,26 +441,33 @@
   {
    "ad": "sadik",
    "kare": "r08b.jpg",
-   "sure": 12.958333333333334,
+   "sure": 10.083333333333334,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.2,
    "soz": [
     {
-     "kim": "ebubekir",
-     "metin": "O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
+     "kim": "anlatici",
+     "metin": "Aldığı cevap aynıydı:",
+     "ara": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
      "ara": 0.4,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
-      "O, Allah'ın Resûlüdür.",
+      "“O, Allah'ın Resûlüdür.",
       "Rabbine karşı gelmez."
      ]
     },
     {
-     "kim": "ebubekir",
-     "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.",
+     "kim": "anlatici",
+     "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
       "O'nun yolundan ayrılma.",
-      "Vallahi O, hak üzeredir."
+      "Vallahi O, hak üzeredir.”"
      ]
     }
    ],
@@ -483,18 +490,18 @@
      0.45
     ],
     [
-     8.7,
+     10.8,
      1.42,
      0.66,
      0.45
     ]
    ],
-   "esas": 8.7
+   "esas": 10.8
   },
   {
    "ad": "gece",
    "kare": "r09.jpg",
-   "sure": 10.916666666666666,
+   "sure": 9.708333333333334,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.5,
@@ -506,6 +513,13 @@
      "bol": [
       "Dönüş yolunda, gece,",
       "Hz. Ömer (r.a.)",
+      "Allah Resûlü'ne (s.a.v.)",
+      "bir şey sordu."
+     ],
+     "oku": "Dönüş yolunda, gece, Hz. Ömer Allah Resûlü'ne (s.a.v.) bir şey sordu.",
+     "obol": [
+      "Dönüş yolunda, gece,",
+      "Hz. Ömer",
       "Allah Resûlü'ne (s.a.v.)",
       "bir şey sordu."
      ]
@@ -767,7 +781,7 @@
   {
    "ad": "fetihmi",
    "kare": "r14.jpg",
-   "sure": 4.708333333333333,
+   "sure": 3.75,
    "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.1,
@@ -778,6 +792,11 @@
      "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
      "bol": [
       "Hz. Ömer (r.a.) sordu:",
+      "“Bu bir fetih mi?”"
+     ],
+     "oku": "Hz. Ömer sordu: “Bu bir fetih mi?”",
+     "obol": [
+      "Hz. Ömer sordu:",
       "“Bu bir fetih mi?”"
      ]
     }
@@ -924,22 +943,22 @@
    "tur": "baslik"
   },
   {
-   "bas": 129.69999999999996,
-   "bit": 136.47499999999997,
+   "bas": 123.49166666666663,
+   "bit": 130.26666666666662,
    "metin": "Kaynak: Buhârî 2731, 3182, 4833",
    "tur": "kaynak"
   }
  ],
  "ayet": {
-  "bas": 109.03333333333332,
-  "bit": 115.29983333333331,
+  "bas": 103.7833333333333,
+  "bit": 110.0498333333333,
   "arapca": "إِنَّا فَتَحۡنَا لَكَ فَتۡحࣰا مُّبِينࣰا",
   "meal": "Şüphesiz biz sana apaçık bir fetih verdik. (Fetih, 1)",
   "yer": 960
  },
  "sessiz": [
-  108.93333333333332,
-  115.19983333333332
+  103.68333333333331,
+  109.9498333333333
  ],
  "konusma": [
   {
@@ -950,7 +969,8 @@
    "bol": [
     "Kâbe'yi ziyarete",
     "gelmişlerdi."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 2.799083,
@@ -960,7 +980,8 @@
    "bol": [
     "Mekke'nin kapısından",
     "döndüler."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 8.541666666666666,
@@ -971,7 +992,8 @@
     "Müslümanlar,",
     "Allah Resûlü (s.a.v.) ile birlikte",
     "Hudeybiye'ye kadar gelmişti."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 14.835333666666667,
@@ -981,7 +1003,8 @@
    "bol": [
     "Savaş için değil,",
     "ziyaret için."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 18.333333333333332,
@@ -991,21 +1014,24 @@
    "bol": [
     "Mekkeliler",
     "izin vermedi."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 20.958333333333332,
    "bit": 22.32275033333333,
    "ad": "",
    "metin": "Bir barış yapıldı.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
    "bas": 22.72275033333333,
    "bit": 24.87266733333333,
    "ad": "",
    "metin": "Şartlarından biri ağırdı:",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
    "bas": 25.17266733333333,
@@ -1015,7 +1041,8 @@
    "bol": [
     "Bu yıl Kâbe'yi görmeden",
     "döneceklerdi."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 28.341666666666665,
@@ -1026,14 +1053,16 @@
     "Hz. Ömer (r.a.),",
     "Allah Resûlü'ne (s.a.v.)",
     "geldi."
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 35.45833333333333,
    "bit": 37.41779133333333,
    "ad": "",
    "metin": "“Biz hak üzere değil miyiz?",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
    "bas": 37.86779133333333,
@@ -1043,7 +1072,8 @@
    "bol": [
     "Öyleyse dinimizde bu eksikliği",
     "niçin kabul edelim?”"
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 41.541666666666664,
@@ -1053,7 +1083,8 @@
    "bol": [
     "Allah Resûlü (s.a.v.)",
     "şöyle buyurdu:"
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 45.68845866666666,
@@ -1064,41 +1095,56 @@
     "“Ben Allah'ın Resûlüyüm.",
     "O'na karşı gelmem.",
     "Yardımcım O'dur.”"
-   ]
+   ],
+   "obol": null
   },
   {
    "bas": 53.45833333333333,
-   "bit": 59.75887533333333,
+   "bit": 58.59050033333333,
    "ad": "",
    "metin": "Hz. Ömer (r.a.) aynı soruyu Hz. Ebû Bekir'e (r.a.) de sordu.",
    "bol": [
     "Hz. Ömer (r.a.) aynı soruyu",
     "Hz. Ebû Bekir'e (r.a.) de sordu."
+   ],
+   "obol": [
+    "Hz. Ömer aynı soruyu",
+    "Hz. Ebû Bekir'e (r.a.) de sordu."
    ]
   },
   {
-   "bas": 60.49999999999999,
-   "bit": 66.738625,
-   "ad": "Hz. Ebû Bekir (r.a.)",
-   "metin": "O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
+   "bas": 59.33333333333333,
+   "bit": 60.80100033333333,
+   "ad": "",
+   "metin": "Aldığı cevap aynıydı:",
+   "bol": null,
+   "obol": null
+  },
+  {
+   "bas": 61.10100033333333,
+   "bit": 64.73629233333334,
+   "ad": "",
+   "metin": "“O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
    "bol": [
-    "O, Allah'ın Resûlüdür.",
+    "“O, Allah'ın Resûlüdür.",
     "Rabbine karşı gelmez."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 67.13862499999999,
-   "bit": 72.68895799999999,
-   "ad": "Hz. Ebû Bekir (r.a.)",
-   "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.",
+   "bas": 65.13629233333333,
+   "bit": 68.67254233333333,
+   "ad": "",
+   "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.”",
    "bol": [
     "O'nun yolundan ayrılma.",
-    "Vallahi O, hak üzeredir."
-   ]
+    "Vallahi O, hak üzeredir.”"
+   ],
+   "obol": null
   },
   {
-   "bas": 73.45833333333333,
-   "bit": 81.84504133333333,
+   "bas": 69.41666666666666,
+   "bit": 76.59408366666666,
    "ad": "",
    "metin": "Dönüş yolunda, gece, Hz. Ömer (r.a.) Allah Resûlü'ne (s.a.v.) bir şey sordu.",
    "bol": [
@@ -1106,129 +1152,152 @@
     "Hz. Ömer (r.a.)",
     "Allah Resûlü'ne (s.a.v.)",
     "bir şey sordu."
+   ],
+   "obol": [
+    "Dönüş yolunda, gece,",
+    "Hz. Ömer",
+    "Allah Resûlü'ne (s.a.v.)",
+    "bir şey sordu."
    ]
   },
   {
-   "bas": 82.34504133333333,
-   "bit": 83.63737433333333,
+   "bas": 77.09408366666666,
+   "bit": 78.38641666666666,
    "ad": "",
    "metin": "Cevap gelmedi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 84.375,
-   "bit": 85.336,
+   "bas": 79.12499999999999,
+   "bit": 80.08599999999998,
    "ad": "",
    "metin": "Bir daha sordu.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 85.936,
-   "bit": 86.56004200000001,
+   "bas": 80.68599999999998,
+   "bit": 81.31004199999998,
    "ad": "",
    "metin": "Bir daha.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 87.160042,
-   "bit": 88.73750000000001,
+   "bas": 81.91004199999999,
+   "bit": 83.48749999999998,
    "ad": "",
    "metin": "Üçünde de cevap yoktu.",
    "bol": [
     "Üçünde de",
     "cevap yoktu."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 89.75833333333333,
-   "bit": 91.17012533333333,
+   "bas": 84.50833333333331,
+   "bit": 85.92012533333332,
    "ad": "",
    "metin": "Devesini öne sürdü.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 91.91666666666666,
-   "bit": 94.44824966666665,
+   "bas": 86.66666666666664,
+   "bit": 89.19824966666664,
    "ad": "",
    "metin": "Hakkında âyet inecek diye korkuyordu.",
    "bol": [
     "Hakkında âyet inecek diye",
     "korkuyordu."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 94.94824966666665,
-   "bit": 96.64220766666665,
+   "bas": 89.69824966666664,
+   "bit": 91.39220766666664,
    "ad": "",
    "metin": "Arkadan biri ona seslendi.",
    "bol": [
     "Arkadan biri",
     "ona seslendi."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 97.37499999999999,
-   "bit": 101.22179199999998,
+   "bas": 92.12499999999997,
+   "bit": 95.97179199999997,
    "ad": "",
    "metin": "Allah Resûlü (s.a.v.) şöyle buyurdu:",
    "bol": [
     "Allah Resûlü (s.a.v.)",
     "şöyle buyurdu:"
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 101.52179199999999,
-   "bit": 103.888459,
+   "bas": 96.27179199999998,
+   "bit": 98.63845899999998,
    "ad": "",
    "metin": "“Bu gece bana bir sûre indi.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 104.18845899999998,
-   "bit": 108.35145899999998,
+   "bas": 98.93845899999997,
+   "bit": 103.10145899999996,
    "ad": "",
    "metin": "Onu, üzerine güneş doğan her şeyden çok severim.”",
    "bol": [
     "Onu, üzerine güneş doğan",
     "her şeyden çok severim.”"
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 116.16666666666664,
-   "bit": 120.11291666666665,
+   "bas": 110.91666666666663,
+   "bit": 113.91687466666663,
    "ad": "",
    "metin": "Hz. Ömer (r.a.) sordu: “Bu bir fetih mi?”",
    "bol": [
     "Hz. Ömer (r.a.) sordu:",
     "“Bu bir fetih mi?”"
+   ],
+   "obol": [
+    "Hz. Ömer sordu:",
+    "“Bu bir fetih mi?”"
    ]
   },
   {
-   "bas": 120.87499999999997,
-   "bit": 126.71204199999997,
+   "bas": 114.66666666666663,
+   "bit": 120.50370866666663,
    "ad": "",
    "metin": "Allah Resûlü (s.a.v.), “Evet” buyurdu.",
    "bol": [
     "Allah Resûlü (s.a.v.),",
     "“Evet” buyurdu."
-   ]
+   ],
+   "obol": null
   },
   {
-   "bas": 127.74999999999997,
-   "bit": 129.00208299999997,
+   "bas": 121.54166666666663,
+   "bit": 122.79374966666663,
    "ad": "",
    "metin": "Gönlü yatıştı.",
-   "bol": null
+   "bol": null,
+   "obol": null
   },
   {
-   "bas": 129.79999999999998,
-   "bit": 134.64537499999997,
+   "bas": 123.59166666666663,
+   "bit": 128.43704166666663,
    "ad": "",
    "metin": "Onun eksiklik sandığına, Allah fetih demişti.",
    "bol": [
     "Onun eksiklik sandığına,",
     "Allah fetih demişti."
-   ]
+   ],
+   "obol": null
   }
  ]
 }
