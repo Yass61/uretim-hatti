@@ -4,11 +4,13 @@
  {"bolum": "kapi-3", "dizi": "KAPI", "no": 3, "ad": "İçeridekiler", "alt": "Hz. Ömer (r.a.)", "kare": "c08", "isik": 1.2},
  {"bolum": "kapi-4", "dizi": "KAPI", "no": 4, "ad": "Gelmeyen", "alt": "Hz. Ömer (r.a.)", "kare": "m01", "yakin": 1.08, "y": 1},
  {"bolum": "kapi-5", "dizi": "KAPI", "no": 5, "ad": "Bu Bir Fetih mi?", "alt": "Hz. Ömer (r.a.)", "kare": "r14"},
- {"bolum": "kapi-6", "dizi": "KAPI", "no": 6, "ad": "Ayakları Taşımadı", "alt": "Hz. Ömer (r.a.)", "kare": "s01b", "yakin": 1.2, "y": 1, "isik": 1.2},
- {"bolum": "kapi-7", "dizi": "KAPI", "no": 7, "ad": "Muhafız", "alt": "Hz. Ömer (r.a.)", "kare": "t09"},
- {"bolum": "kapi-8", "dizi": "KAPI", "no": 8, "ad": "Yüz Kırbacın Hesabı", "alt": "Hz. Ömer (r.a.)", "kare": "u01"},
- {"bolum": "kapi-9", "dizi": "KAPI", "no": 9, "ad": "Sırtındaki Çuval", "alt": "Hz. Ömer (r.a.)", "kare": "w01b", "isik": 1.25, "yakin": 1.25, "y": 0.85},
- {"bolum": "kapi-10", "dizi": "KAPI", "no": 10, "ad": "Kaderden Kadere", "alt": "Hz. Ömer (r.a.)", "kare": "x07"},
- {"bolum": "kapi-11", "dizi": "KAPI", "no": 11, "ad": "Kırılacak Kapı", "alt": "Hz. Ömer (r.a.)", "kare": "y09", "isik": 1.2, "yakin": 1.1, "y": 1},
- {"bolum": "kapi-12", "dizi": "KAPI", "no": 12, "ad": "İzin", "alt": "Hz. Ömer (r.a.)", "kare": "z11", "isik": 1.15}
+ {"dizi": "KAPI", "alt": "Hz. Ömer (r.a.)", "bolum": "kapi-6", "no": 6, "ad": "Müjde", "kare": "q07"},
+ {"bolum": "kapi-7", "dizi": "KAPI", "no": 7, "ad": "Ayakları Taşımadı", "alt": "Hz. Ömer (r.a.)", "kare": "s01b", "yakin": 1.2, "y": 1, "isik": 1.2},
+ {"dizi": "KAPI", "alt": "Hz. Ömer (r.a.)", "bolum": "kapi-8", "no": 8, "ad": "Emanet", "kare": "a05"},
+ {"bolum": "kapi-9", "dizi": "KAPI", "no": 9, "ad": "Muhafız", "alt": "Hz. Ömer (r.a.)", "kare": "t09"},
+ {"dizi": "KAPI", "alt": "Hz. Ömer (r.a.)", "bolum": "kapi-10", "no": 10, "ad": "Kırbaç", "kare": "f4"},
+ {"bolum": "kapi-11", "dizi": "KAPI", "no": 11, "ad": "Sırtındaki Çuval", "alt": "Hz. Ömer (r.a.)", "kare": "w01b", "isik": 1.25, "yakin": 1.25, "y": 0.85},
+ {"bolum": "kapi-12", "dizi": "KAPI", "no": 12, "ad": "Kaderden Kadere", "alt": "Hz. Ömer (r.a.)", "kare": "x07"},
+ {"bolum": "kapi-13", "dizi": "KAPI", "no": 13, "ad": "Kırılacak Kapı", "alt": "Hz. Ömer (r.a.)", "kare": "y09", "isik": 1.2, "yakin": 1.1, "y": 1},
+ {"bolum": "kapi-14", "dizi": "KAPI", "no": 14, "ad": "İzin", "alt": "Hz. Ömer (r.a.)", "kare": "z11", "isik": 1.15}
 ]
