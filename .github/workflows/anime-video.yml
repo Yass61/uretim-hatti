@@ -11,11 +11,11 @@ jobs:
   video:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    env: { LISTE: "${{ inputs.liste }}", KARELER: "${{ inputs.kareler }}", YALNIZ: "${{ inputs.yalniz }}", FAL_KEY: "${{ secrets.FAL_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY || secrets.GEMINI_API_KEY }}", TAVAN_USD: "3.2" }
+    env: { LISTE: "${{ inputs.liste }}", KARELER: "${{ inputs.kareler }}", YALNIZ: "${{ inputs.yalniz }}", FAL_KEY: "${{ secrets.FAL_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY || secrets.GEMINI_API_KEY }}", TAVAN_USD: "4.4" }
     steps:
       - uses: actions/checkout@v4
       - run: |
-          for d in "$LISTE" "$KARELER"; do echo "$d" | grep -Eq '^[a-z0-9-]{1,40}$'; done; echo "$YALNIZ" | grep -Eq '^[a-z0-9 -]{0,120}$'
+          for d in "$LISTE" "$KARELER"; do echo "$d" | grep -Eq '^[a-z0-9-]{1,40}$'; done; echo "$YALNIZ" | grep -Eq '^[a-z0-9 -]{0,160}$'
           pip install -q requests; mkdir -p /tmp/dal; git fetch -q origin anime-kare; git archive origin/anime-kare | tar x -C /tmp/dal
           python3 -u anime/video_uret.py "anime/$LISTE.json" "/tmp/dal/kare/$KARELER" "/tmp/dal/video/$LISTE" $YALNIZ
       - name: Ayrı dala koy

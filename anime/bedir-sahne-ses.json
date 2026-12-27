@@ -1,0 +1,20 @@
+{
+ "_not": "Bedir film sahnesi: seslendirme ve müzik (muzik.yml üretir, anime-kare dalında ses/bedir-sahne)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+ },
+ "soz": {
+  "n1": "Bedir. Üç yüz küsur kişi, bin kişinin karşısındaydı.",
+  "n2": "Kureyş saflarından üç kişi öne çıktı.",
+  "n3": "Karşılarına Hazreti Hamza, Hazreti Ali ve Ubeyde yürüdü. Radıyallâhu anhüm.",
+  "n4": "İki ordu sustu.",
+  "n5": "Yaralı arkadaşlarını omuzlayıp döndüler.",
+  "n6": "Geride kalanların arasında bir kılıç vardı. Adı Zülfikâr'dı.",
+  "n7": "Kur'ân o günü şöyle anlattı: Onları siz öldürmediniz, Allah öldürdü."
+ },
+ "muzik": {
+  "m1": "Percussion only war music for a desert battle film, 30 seconds. Ottoman mehter kös war drums, large frame drums (bendir, def), davul, low taiko-like hits and deep sub booms. 0-6 s: one slow heavy heartbeat drum alone, much silence. 6-12 s: frame drums join, tension rises. From 12 s: full thundering galloping rhythm at 150 BPM, layered drum ensemble, relentless and epic, until a sudden hard stop on one huge hit at 29 s. Strictly no melody instruments, no strings, no brass, no synth melody, no vocals, no choir. Instrumental only.",
+  "m2": "Epic cinematic battle percussion, 150 BPM galloping 6/8 rhythm from the very first second at full power, 30 seconds. Ensemble of huge kös kettledrums, davul, bendir frame drums with jingles, deep low drone underneath, wooden stick clicks, massive hits every two bars, rising intensity all the time, abrupt end. Middle Eastern desert war film. No melody, no strings, no brass, no vocals. Instrumental only."
+ }
+}

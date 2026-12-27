@@ -1,0 +1,27 @@
+name: Sahne sesi ve müziği
+on:
+  workflow_dispatch:
+    inputs:
+      liste: { description: "anime/ altındaki <ad>-ses.json", required: true }
+permissions: { contents: write }
+concurrency: anime-kare
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { LISTE: "${{ inputs.liste }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo "$LISTE" | grep -Eq '^[a-z0-9-]{1,40}$'; pip install -q requests; bash ffmpeg-kur.sh
+          mkdir -p /tmp/dal; git fetch -q origin anime-kare; git archive origin/anime-kare | tar x -C /tmp/dal
+          python3 -u anime/muzik_uret.py "anime/$LISTE-ses.json" "/tmp/dal/ses/$LISTE"
+      - name: Ayrı dala koy
+        if: always()
+        run: |
+          cd /tmp/dal; git init -q -b anime-kare .; git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q origin anime-kare; git reset -q --soft FETCH_HEAD
+          git add -A
+          if [ "$(git diff --cached --name-only --diff-filter=D | wc -l)" -gt 0 ]; then echo "DUR: dal silinecekti (yarım kalan koşu); yazılmadı"; exit 1; fi   # 27.12.2026: iptal edilen koşu dalı boşalttı
+          git commit -qm "ses: $LISTE" || exit 0; git push -q origin anime-kare
