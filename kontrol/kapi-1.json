@@ -20,11 +20,6 @@
    "ad": "Ümmü Abdullah (r.anhâ)",
    "tempo": 1.12,
    "stil": "Aşağıdaki cümleyi Türkçe, kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:"
-  },
-  "omer": {
-   "ses": "Alnilam",
-   "ad": "Hz. Ömer (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
   }
  },
  "cekimler": [
@@ -310,14 +305,14 @@
     1,
     0.56
    ],
-   "sure": 2.6666666666666665,
+   "sure": 3.5833333333333335,
    "bas": 0.35,
    "son": 0.5,
    "gerilim": 0.6,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Demek gidiyorsunuz."
+     "kim": "anlatici",
+     "metin": "“Demek gidiyorsunuz” dedi."
     }
    ],
    "esas": 2
@@ -369,15 +364,19 @@
   {
    "ad": "el",
    "video": "../../video/omer-video/v07.mp4",
-   "sure": 4.416666666666667,
+   "sure": 5.375,
    "bas": 1.1,
    "son": 0.8,
    "gerilim": 0.15,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Allah yoldaşınız olsun.",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hüzünlü ve alçak sesiyle, ağır ağır oku:"
+     "kim": "anlatici",
+     "metin": "“Allah yoldaşınız olsun” diye karşılık verdi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Allah yoldaşınız olsun”",
+      "diye karşılık verdi."
+     ]
     }
    ],
    "esas": 3.4
@@ -956,21 +955,22 @@
    "tur": "baslik"
   },
   {
-   "bas": 114.40833333333333,
-   "bit": 118.975,
+   "bas": 116.28333333333333,
+   "bit": 120.85,
    "metin": "Kaynak: İbn Hişâm, es-Sîre",
    "tur": "kaynak"
   }
  ],
  "ayet": {
-  "bas": 104.78333333333333,
-  "bit": 114.02335433333333,
+  "bas": 106.65833333333333,
+  "bit": 115.89835433333333,
   "arapca": "طه ۝ مَآ أَنزَلۡنَا عَلَيۡكَ ٱلۡقُرۡءَانَ لِتَشۡقَىٰٓ",
-  "meal": "Tâ-hâ. Kur'ân'ı sana sıkıntıya düşesin diye indirmedik. (Tâhâ, 1-2)"
+  "meal": "Tâ-hâ. Kur'ân'ı sana sıkıntıya düşesin diye indirmedik. (Tâhâ, 1-2)",
+  "yer": 230
  },
  "sessiz": [
-  104.68333333333334,
-  113.92335433333334
+  106.55833333333334,
+  115.79835433333334
  ],
  "konusma": [
   {
@@ -1036,14 +1036,14 @@
   },
   {
    "bas": 34.85,
-   "bit": 36.679542,
-   "ad": "Hz. Ömer (r.a.)",
-   "metin": "Demek gidiyorsunuz.",
+   "bit": 37.602375,
+   "ad": "",
+   "metin": "“Demek gidiyorsunuz” dedi.",
    "bol": null
   },
   {
-   "bas": 37.416666666666664,
-   "bit": 41.394416666666665,
+   "bas": 38.333333333333336,
+   "bit": 42.311083333333336,
    "ad": "Ümmü Abdullah (r.anhâ)",
    "metin": "Evet, vallahi. Bize eziyet ettiniz.",
    "bol": [
@@ -1052,15 +1052,18 @@
    ]
   },
   {
-   "bas": 43.1,
-   "bit": 45.600333,
-   "ad": "Hz. Ömer (r.a.)",
-   "metin": "Allah yoldaşınız olsun.",
-   "bol": null
+   "bas": 44.01666666666667,
+   "bit": 47.48433366666667,
+   "ad": "",
+   "metin": "“Allah yoldaşınız olsun” diye karşılık verdi.",
+   "bol": [
+    "“Allah yoldaşınız olsun”",
+    "diye karşılık verdi."
+   ]
   },
   {
-   "bas": 46.81666666666666,
-   "bit": 52.060958666666664,
+   "bas": 48.69166666666667,
+   "bit": 53.93595866666667,
    "ad": "",
    "metin": "Dönüp gitti. Ümmü Abdullah onda ilk kez bir yumuşaklık gördü.",
    "bol": [
@@ -1070,8 +1073,8 @@
    ]
   },
   {
-   "bas": 52.791666666666664,
-   "bit": 58.045333666666664,
+   "bas": 54.66666666666667,
+   "bit": 59.92033366666667,
    "ad": "",
    "metin": "Kocasına anlattı. Kocası inanmadı: O adam Müslüman olmazdı.",
    "bol": [
@@ -1081,8 +1084,8 @@
    ]
   },
   {
-   "bas": 58.925,
-   "bit": 63.22275,
+   "bas": 60.800000000000004,
+   "bit": 65.09775,
    "ad": "",
    "metin": "Bir gün, Hz. Ömer (r.a.) kılıcını kuşandı.",
    "bol": [
@@ -1091,8 +1094,8 @@
    ]
   },
   {
-   "bas": 63.975,
-   "bit": 71.747667,
+   "bas": 65.85,
+   "bit": 73.62266699999999,
    "ad": "",
    "metin": "Safâ'nın yanında bir evde, Allah Resûlü (s.a.v.) ve kırka yakın mümin toplanmıştı.",
    "bol": [
@@ -1102,15 +1105,15 @@
    ]
   },
   {
-   "bas": 72.70833333333333,
-   "bit": 73.94500033333333,
+   "bas": 74.58333333333333,
+   "bit": 75.82000033333333,
    "ad": "",
    "metin": "Oraya gidiyordu.",
    "bol": null
   },
   {
-   "bas": 75.4,
-   "bit": 78.79329200000001,
+   "bas": 77.275,
+   "bit": 80.66829200000001,
    "ad": "",
    "metin": "Yolda Nuaym (r.a.) çıktı karşısına.",
    "bol": [
@@ -1119,8 +1122,8 @@
    ]
   },
   {
-   "bas": 79.325,
-   "bit": 82.345792,
+   "bas": 81.2,
+   "bit": 84.220792,
    "ad": "",
    "metin": "O da Müslümandı ama bunu gizliyordu.",
    "bol": [
@@ -1129,57 +1132,57 @@
    ]
   },
   {
-   "bas": 83.05,
-   "bit": 84.950375,
+   "bas": 84.925,
+   "bit": 86.825375,
    "ad": "Nuaym (r.a.)",
    "metin": "Nereye, ey Ömer?",
    "bol": null
   },
   {
-   "bas": 85.650375,
-   "bit": 86.995458,
+   "bas": 87.525375,
+   "bit": 88.870458,
    "ad": "",
    "metin": "Niyetini söyledi.",
    "bol": null
   },
   {
-   "bas": 88.15833333333333,
-   "bit": 90.30312533333333,
+   "bas": 90.03333333333333,
+   "bit": 92.17812533333333,
    "ad": "Nuaym (r.a.)",
    "metin": "Sen önce kendi evine dön.",
    "bol": null
   },
   {
-   "bas": 90.86666666666666,
-   "bit": 93.80866666666665,
+   "bas": 92.74166666666666,
+   "bit": 95.68366666666665,
    "ad": "Nuaym (r.a.)",
    "metin": "Enişten Saîd ve kız kardeşin Fâtıma…",
    "bol": null
   },
   {
-   "bas": 94.25866666666666,
-   "bit": 96.30699966666666,
+   "bas": 96.13366666666666,
+   "bit": 98.18199966666666,
    "ad": "Nuaym (r.a.)",
    "metin": "Vallahi, ikisi de Müslüman oldu.",
    "bol": null
   },
   {
-   "bas": 100.09166666666665,
-   "bit": 101.95058366666666,
+   "bas": 101.96666666666665,
+   "bit": 103.82558366666666,
    "ad": "",
    "metin": "Kız kardeşinin kapısına geldi.",
    "bol": null
   },
   {
-   "bas": 102.45058366666666,
-   "bit": 104.07529166666666,
+   "bas": 104.32558366666666,
+   "bit": 105.95029166666666,
    "ad": "",
    "metin": "İçeriden bir ses geliyordu.",
    "bol": null
   },
   {
-   "bas": 114.70833333333333,
-   "bit": 115.74416633333333,
+   "bas": 116.58333333333333,
+   "bit": 117.61916633333333,
    "ad": "",
    "metin": "Kapıyı açtı.",
    "bol": null
