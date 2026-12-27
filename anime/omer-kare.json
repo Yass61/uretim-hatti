@@ -469,5 +469,343 @@
   "ad": "m20b",
   "duzen": "m20",
   "istem": "Edit this image. Keep everything identical: style, room, light, body, robe, ropes, framing. Only change: turn his head fully away from the viewer so that we see only the back of the turban and the cream neck cloth from directly behind; NO beard, no cheek, no nose, no ear, no skin of the face or neck visible at all."
+ },
+ {
+  "ad": "r01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Wide view from a desert ridge at golden hour: a sandy road leads down to a far valley town with a small black cube building in the middle; in the foreground kneeling camels and sheep with simple garlands, folded white pilgrim cloths on a saddle. No people anywhere. "
+ },
+ {
+  "ad": "r02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A wide dry plain with many simple goat-hair and white tents around one lone green tree, low hills behind; in the foreground sheathed swords hang unused from a tent pole. No people anywhere. "
+ },
+ {
+  "ad": "r03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Low angle: a long line of armed horsemen as dark distant silhouettes on a rocky ridge blocks the road, sun behind them, dust; the empty road in the foreground."
+ },
+ {
+  "ad": "r04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up inside a tent: a completely blank sheet of tan parchment on a leather mat, a small clay ink pot and a reed pen beside it, a narrow beam of sunlight. No hands. No people anywhere. "
+ },
+ {
+  "ad": "r05",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, walks with long fast steps between tents, his cloak flying, dust at his feet, midday light. Exactly one person."
+ },
+ {
+  "ad": "r06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, stands with both fists clenched in front of the open entrance of a tent; only soft bright warm light comes out of the tent, the inside is empty light, nobody there. Exactly one person."
+ },
+ {
+  "ad": "r08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Two men stand under the lone tree, both seen strictly from behind: on the left a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, tense, on the right a slim man in a cream-white cloak and white turban, seen strictly from behind, calm, his hand raised a little. Exactly two people, clearly different heights."
+ },
+ {
+  "ad": "r09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Night, close low view: only the legs and feet of a single walking camel on moonlit sand, long shadow, stars low on the horizon. No people anywhere. "
+ },
+ {
+  "ad": "r10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Night close-up: a strong hand with a dark blue-grey sleeve grips a camel's rope rein very tightly, moonlight. Exactly one hand, no head."
+ },
+ {
+  "ad": "r11",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Night desert under a large moon: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, rides one camel alone far ahead on the empty sand, away from the viewer. Exactly one rider, nobody else."
+ },
+ {
+  "ad": "r12",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Vast desert before dawn: the night sky full of stars opens above, a wide soft golden light spreads from above and from the horizon over empty dunes, majestic and calm. No people anywhere. "
+ },
+ {
+  "ad": "r14",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, stands beside his kneeling camel on a dune, facing a huge calm golden sunrise; his shoulders are relaxed. Exactly one person."
+ },
+ {
+  "ad": "r15",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Dawn close-up: a strong open relaxed hand with a dark blue-grey sleeve rests gently on a camel's neck, golden light. Exactly one hand, no head."
+ },
+ {
+  "ad": "s01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Courtyard of a simple early mosque with palm trunk columns and palm leaf roof: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, stands on a low step with one arm raised, before a crowd of standing men who are also all seen from behind. Heavy grey light."
+ },
+ {
+  "ad": "s02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. The same simple early mosque courtyard with palm trunk columns, completely empty, one small oil lamp, dust hanging in a grey morning light, deep silence. No people anywhere. "
+ },
+ {
+  "ad": "s03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close medium shot from behind: rows of men in plain robes and turbans standing still with bowed heads and hanging shoulders, grey light. All seen strictly from behind."
+ },
+ {
+  "ad": "s04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Low angle: a brown horse gallops away from the viewer along a sandy road between date palms, dust; on it a slim man in a cream-white cloak and white turban, seen strictly from behind. Exactly one rider."
+ },
+ {
+  "ad": "s05",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A small low mudbrick room beside the mosque, its doorway covered by a plain dark wool curtain; a thin line of soft warm light at the edge of the curtain; the inside is not visible. No people anywhere. "
+ },
+ {
+  "ad": "s06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up: a slim aged hand with a cream-white sleeve rests on the wooden frame of a doorway covered by a plain dark wool curtain, warm thin light at the curtain edge. Exactly one hand, no head."
+ },
+ {
+  "ad": "s07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Mosque courtyard: in the foreground a slim man in a cream-white cloak and white turban, seen strictly from behind, standing calm; some steps further away a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, standing rigid with his back to us as well. Exactly two people, grey light."
+ },
+ {
+  "ad": "s08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. From behind a slim man in a cream-white cloak and white turban, seen strictly from behind, who stands on a low step in the mosque courtyard; beyond him many men as soft dark blurred silhouettes without any facial features, a shaft of light falls between the palm trunks."
+ },
+ {
+  "ad": "s09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Looking up from the empty mosque courtyard between palm trunk columns to the open sky: grey clouds part and wide calm rays of light fall down. No people anywhere. "
+ },
+ {
+  "ad": "s10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Mosque courtyard, grey light: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, has sunk down on his knees on the sand, back bent, head lowered, both hands on the ground. Exactly one person, empty courtyard."
+ },
+ {
+  "ad": "s11",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Extreme close-up: a strong hand with a dark blue-grey sleeve pressed flat into the sand, a few grains slide between the fingers. Exactly one hand, no head."
+ },
+ {
+  "ad": "t01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up in a dusty narrow street: the forearm of a rich captive commander, wide embroidered purple silk sleeve, two heavy gold bracelets, his hand hanging; mudbrick walls behind. Exactly one arm, no head."
+ },
+ {
+  "ad": "t02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A quiet narrow street of a simple mudbrick oasis town at noon, date palms, plain wooden doors, no palace, no guards. No people anywhere. "
+ },
+ {
+  "ad": "t03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A Persian commander in a long embroidered purple silk robe with gold trim, a golden cap and gold bracelets walks along a mudbrick street between two men in plain robes, all three seen strictly from behind. Exactly three people."
+ },
+ {
+  "ad": "t04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Interior of a very poor small mudbrick room, door wide open, only a straw mat, a clay jug and a wooden bowl, a patch of sunlight. No people anywhere. "
+ },
+ {
+  "ad": "t05",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Wide interior of a simple early mosque with palm trunk columns and sand floor, noon light through the palm leaf roof: far away a tall man in a simple dark blue-grey patched robe and white turban sleeps lying on his side with his back to the viewer, a folded cloak under his head. Exactly one person, very peaceful."
+ },
+ {
+  "ad": "t06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. At the threshold of the simple mosque: in the foreground the back of a Persian commander in an embroidered purple silk robe and golden cap, standing still; far inside a man in a dark blue-grey robe sleeps on the sand floor with his back to us. Exactly two people."
+ },
+ {
+  "ad": "t07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. The plain open doorway of the simple mosque seen from outside, bright sunlight on both sides of the door where nobody stands, a palm leaf shadow moves on the wall. No people anywhere. "
+ },
+ {
+  "ad": "t08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Outside a high mudbrick garden wall with date palms rising behind it: a slim teenage boy in a light brown robe and small white turban, seen strictly from behind, stands close to the wall and listens. Exactly one person."
+ },
+ {
+  "ad": "t09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Inside a quiet walled date palm garden, late afternoon sun: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, his cloak patched in places, stands completely alone among the trunks with lowered head. Exactly one person."
+ },
+ {
+  "ad": "t10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up: a strong hand with a patched dark blue-grey sleeve leans against the rough trunk of a date palm, the fingers tense, late golden light. Exactly one hand, no head."
+ },
+ {
+  "ad": "u01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A huge crowd of men sits on the sand of a wide plain, all seen strictly from behind; in the middle exactly one man in a worn patched brown tunic stands up, all others stay seated. Bright morning."
+ },
+ {
+  "ad": "u02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Wide plain below a rocky hill covered with hundreds of white pilgrim tents, morning haze, seen from high above."
+ },
+ {
+  "ad": "u03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, his cloak patched, stands on a flat rock; in front of him the far crowd is only a soft blurred mass without facial features. Morning light."
+ },
+ {
+  "ad": "u04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Medium shot strictly from behind: a poor man in a worn patched brown tunic and faded head cloth stands upright among seated people, one hand clenched at his side."
+ },
+ {
+  "ad": "u05",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up of one coiled brown leather whip lying on the sand, low sun, long shadow. No people anywhere. "
+ },
+ {
+  "ad": "u06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Low close-up: a row of richly bordered robe hems and fine leather sandals of several standing governors on sand, only from the knees down, no faces."
+ },
+ {
+  "ad": "u07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up: a strong outstretched hand with a patched dark blue-grey sleeve points down firmly to the side, blurred crowd behind. Exactly one hand, no head."
+ },
+ {
+  "ad": "u08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Two men on the plain, both seen strictly from behind: a man of medium height in a deep green cloak and white turban with one open hand raised in objection, and next to him a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, standing firm. Exactly two people."
+ },
+ {
+  "ad": "u09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up from above: gold coins laid out in neat pairs in long rows on a dark woven mat, warm light. No hands. No people anywhere. "
+ },
+ {
+  "ad": "u10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Late light on the emptying plain: a poor man in a worn patched brown tunic, seen strictly from behind, walks away with a small cloth pouch in his hand; in the foreground a coiled leather whip is left lying on the sand. Exactly one person."
+ },
+ {
+  "ad": "w01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, his cloak patched, walks on a dusty road at dusk bent under two heavy grain sacks on his shoulders, a small skin of oil hanging from his hand. Exactly one person."
+ },
+ {
+  "ad": "w02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A drought: cracked ash-grey earth to the horizon, one dead bare tree, pale dusty sky, a dried up well. No people anywhere. "
+ },
+ {
+  "ad": "w03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Evening outside a mudbrick oasis town: countless poor small tents, thin smoke, tiny distant figures without faces, ash-grey ground."
+ },
+ {
+  "ad": "w04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Dusty road at dusk, two men seen strictly from behind walk side by side: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, with one grain sack on his shoulder, and a shorter man in a brown cloak and yellowish turban with the other grain sack on his shoulder. Exactly two people, exactly two sacks."
+ },
+ {
+  "ad": "w05",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. About twenty small ragged tents in a barren grey hollow at nightfall, one weak fire. No people anywhere. "
+ },
+ {
+  "ad": "w06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, his cloak patched, bends down in front of the open flap of a ragged tent; from the dark inside only a thin old hand reaches out. No face."
+ },
+ {
+  "ad": "w07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up by weak firelight: two thin old hands hold up a dark dry burnt piece of hide. No blood, no animal, no faces."
+ },
+ {
+  "ad": "w08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Night: a tall broad man in a simple patched grey-blue tunic with rolled sleeves and white turban, seen strictly from behind, squats before a big black pot over a wood fire and stirs with a long wooden spoon, much smoke, sparks. Exactly one person."
+ },
+ {
+  "ad": "w09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up by firelight: several small thin children's hands hold wooden bowls with steaming food. Only hands and bowls, no faces."
+ },
+ {
+  "ad": "w10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A very plain meal on a leather mat: dry barley bread and a small clay dish of olive oil in front, a plate of roasted meat pushed far away to the edge, lamp light. No hands. No people anywhere. "
+ },
+ {
+  "ad": "w11",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up of the middle of a man's body in a simple patched grey-blue tunic with a rope belt: one strong finger taps on his belly. No head, no face, exactly one hand."
+ },
+ {
+  "ad": "x01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Two men stand face to face on a desert road at sunrise, seen from the shoulders down only, no heads in the frame: on the left a man in a dark blue-grey cloak, on the right a lean man in a steel-grey cloak with a sword belt. Exactly two people."
+ },
+ {
+  "ad": "x02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A long desert road leads to a far great walled city with a big gate on the horizon under a heavy yellowish sky. No people anywhere. "
+ },
+ {
+  "ad": "x03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A small caravan of camels and riders moves away from the viewer along a desert road toward far hills; in front a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, on a camel. All seen strictly from behind."
+ },
+ {
+  "ad": "x04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A single messenger on a horse has just stopped on a dusty desert road, big cloud of dust, horse rearing its head, the rider's face wrapped completely in cloth. Exactly one rider."
+ },
+ {
+  "ad": "x05",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Night: a big tent glows from inside, on the cloth only the soft dark shadows of several seated men in council. Nobody outside."
+ },
+ {
+  "ad": "x06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Desert camp at sunrise, two men seen strictly from behind side by side: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, and a lean tall man in a steel-grey cloak and grey turban. Exactly two people."
+ },
+ {
+  "ad": "x07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A valley split clearly in two: the left slope lush green with grass, the right slope bare, dry and stony; a few camels graze in the middle, wide morning light. No people anywhere. "
+ },
+ {
+  "ad": "x08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A lone man in a sand-coloured cloak and white turban, seen strictly from behind, hurries down a slope toward a desert camp with tents. Exactly one person."
+ },
+ {
+  "ad": "x09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A huge closed wooden city gate in a stone wall at dusk under a heavy yellowish sky, silent, nobody outside. No people anywhere. "
+ },
+ {
+  "ad": "x10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. The caravan has turned around: camels and riders seen strictly from behind ride away on the desert road toward the warm sunrise, a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, at the front."
+ },
+ {
+  "ad": "x11",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, stands at sunrise with both open hands raised in thanks beside his head. Exactly one person."
+ },
+ {
+  "ad": "y01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Night, a simple mudbrick room: six men sit in a circle on the floor around one oil lamp, all seen from behind or as dark silhouettes without facial features; one of them is a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind."
+ },
+ {
+  "ad": "y02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. One huge heavy old wooden double door with iron bands in a dark stone wall, firmly closed, a thin line of light under it. No people anywhere. "
+ },
+ {
+  "ad": "y03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A dark stormy sea at night with giant waves rising like mountains, black clouds, foam. No people anywhere. "
+ },
+ {
+  "ad": "y04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. By lamp light, two men seated on the floor seen strictly from behind side by side: a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, and a thin man in a dark brown cloak and grey turban. Exactly two people."
+ },
+ {
+  "ad": "y07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A simple mudbrick oasis town with date palms from above at the moment when the last red of sunset sinks and night comes. No people anywhere. "
+ },
+ {
+  "ad": "y08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A quiet lane at evening: three young men in plain robes, seen strictly from behind, stand close together, hesitating, in front of a thin seated man in a dark brown cloak and grey turban who also has his back to us."
+ },
+ {
+  "ad": "y09",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. In front of one huge heavy old wooden double door with iron bands in a dark stone wall stands a tall broad man in a dark blue-grey cloak and white turban, seen strictly from behind, exactly in the middle, his silhouette covering the seam of the door like a bolt; thin light around the door edges. Exactly one person."
+ },
+ {
+  "ad": "z01",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Before dawn in a simple early mosque with palm trunk columns: straight rows of men in prayer, seen strictly from behind, one oil lamp, deep blue darkness."
+ },
+ {
+  "ad": "z02",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up: a small oil lamp on a palm trunk column in a dark simple mosque, its flame bent and about to go out, a thread of smoke. No people anywhere. "
+ },
+ {
+  "ad": "z03",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up in a poor dim room: a strong older hand with a dark blue-grey sleeve rests weakly at the edge of a straw bed, held by a younger hand with a light olive sleeve. Exactly two hands, no heads, no blood."
+ },
+ {
+  "ad": "z04",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. First light in a narrow mudbrick lane: a slim young man in a light olive cloak and white turban, seen strictly from behind, walks fast. Exactly one person."
+ },
+ {
+  "ad": "z06",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Close-up in a poor dim room, morning light: a strong older hand with a dark blue-grey sleeve lies open and still, palm up, at the edge of a straw bed. Exactly one hand, no blood."
+ },
+ {
+  "ad": "z07",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A sheathed sword hangs still on a bare mudbrick wall, a quiet beam of morning light. No people anywhere. "
+ },
+ {
+  "ad": "z08",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. Far view in a morning lane: a few men in plain robes, seen strictly from behind, carry a simple covered wooden bier on their shoulders, slow and dignified, soft light."
+ },
+ {
+  "ad": "z10",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A simple wooden garden door in a mudbrick wall with date palms leaning over it, half open, bright green light inside, a well edge visible. No people anywhere. "
+ },
+ {
+  "ad": "z11",
+  "istem": "Same Japanese anime film style: clean ink outlines, two tone cel shading, richly hand-painted background, cinematic light, 7th century Arabia, vertical composition, no text, no letters, no watermark, no blood, no visible faces. A small low mudbrick doorway whose plain dark wool curtain is drawn aside; soft warm golden light streams out, nothing of the inside is visible. No people anywhere. "
+ },
+ {
+  "ad": "y05",
+  "duzen": "y02",
+  "istem": "Edit this image. Keep everything identical. Only change: a deep jagged crack runs through the middle of the closed wooden door and thin red light shines through the crack. No people, no text."
+ },
+ {
+  "ad": "y06",
+  "duzen": "y02",
+  "istem": "Edit this image. Keep the drawing style, wall and framing identical. Only change: the wooden door is broken: planks split and splintered, one wing hangs from its hinge, dark night and wind behind it, dust. No people, no text."
  }
 ]
