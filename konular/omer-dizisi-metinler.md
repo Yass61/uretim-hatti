@@ -53,6 +53,9 @@ Sözcük sayısı (yalnız seslendirilen; etiket ve meal hariç, (r.a.)/(s.a.v.)
 
 ---
 
+> **27.12.2026: 5-12 sadeleştirildi ve ikinci ses biçimine çevrildi. GÜNCEL METİN «Kapı» BELGESİNDEDİR** (https://claude.ai/artifact/RQZhiiH4gRN9CGZzKureTG, düğüm ec62d2dd-4b8d). Aşağıdakiler eski yazımdır; yalnız sahne fikirleri, kaynak ve «emin olmadığım» notları için durur.
+> Değişen: 5 yeni ad «Bu Bir Fetih mi?», Ebû Cendel (r.a.) çıktı, Hz. Ebû Bekir'in (r.a.) cevabı girdi (Buhârî 2731) · 7 yeni ad «Muhafız», Selmân (r.a.) çıktı · 9 dua çıktı, sıra değişti · 10 «keşke başkası söyleseydi» çıktı · 11 Uhud ve şehitlik duası çıktı, yalnız Huzeyfe (r.a.). Bizim cümlelerimiz: 5, 7, 8 ve 11'in son cümleleri.
+
 ## 5. Bölüm: Üç Soru, Üç Sükût
 
 [anlatıcı] Ayağındaki zinciri sürüyerek geldi.
