@@ -23,3 +23,14 @@ Ana iplik: 1. bölümde Mekke'de inen "O topluluk bozulacak" (Kamer 45) sorusu, 
 Yedekler: Zehirli Kılıç (Umeyr b. Vehb, İbn Hişâm 3/302; Kapı 1'e çok benziyor) · "Yetmiş mi yüz mü?" (Enfâl 44, İbn Kesîr 2/18) · Hârise'nin annesi (Buhârî 3982) · Mus'ab (r.a.) ve esir kardeşi (İbn Hişâm 3/287) · Üç kişiye bir deve (Beyhakî 3/39) · 313 ve Tâlût (Buhârî 3957) · Esirlerin okuma yazma öğretmesi (İbn Sa'd 2/16) · Esirler istişaresi (Enfâl 67, Müslim 1763; hassas) · Hicret etmeyen gençler (Nisâ 97, İbn Kesîr 2/389) · Hz. Rukiyye'nin (r.anhâ) hastalığı (İbn Sa'd 3/41).
 Sonraki savaşlar: Uhud (Âl-i İmrân 121-179) · Hendek (Ahzâb 9-27) · Mekke'nin fethi · Huneyn (Tevbe 25-26) · Tebük (Tevbe 117-118).
 Takvim: 15 Şubat - 8 Mart (Ramazan 8 Şubat'ta başlıyor, bayram 9 Mart; Diyanet).
+
+## Ek: "Burası" ve savaş sonrası (Yasin'in isteği, 27.12.2026 21.07)
+Yeni bölümler (dizi 15 → 19):
+| Ad | Olay | Âyet | Kaynak | Not |
+|---|---|---|---|---|
+| Burası (8, Düşen Örtü'den önce) | Savaştan bir gün önce Hz. Peygamber (s.a.v.) elini yere koyarak "Yarın falanın düşeceği yer burası, inşallah"; hiçbiri o yeri aşmadı | - | Müslim 1779, 2873 (Hz. Ömer yeminle anlatır) | çizim: boş kum, akşam ışığı; el çizilmez |
+| Kuyu (savaşın üçüncü günü) | Üç gün kaldı; kuyunun başında adlarıyla seslendi; Hz. Ömer'in sorusu | A'râf 44: aynı söz ("bu olay için indi" denmez) | Buhârî 3976, 1370; Müslim 2873, 2874; İbn Hişâm 3/281 ("bi'se aşîre", zinciri kopuk: kullanma ya da rivayete göre) | Hz. Âişe (r.anhâ) "duyuyorlar" değil "artık biliyorlar" diye nakleder, Neml 80 okur (Buhârî 3978-3981). Katâde: Allah onları işittirmek için diriltti. İki görüş arasında hüküm verme. |
+| Utbe'nin Oğlu | Kuyuya çekilen Utbe'nin Müslüman oğlu Ebû Huzeyfe'nin (r.a.) yüzü değişti: "Babamda akıl ve fazilet görürdüm, İslâm'a götürür sanırdım" | - | İbn Hişâm 3/282; Üsd 5/71 | |
+| Müjde ve Toprak | Zeyd (r.a.) zafer müjdesini getirdiğinde Medine Hz. Rukiyye'nin (r.anhâ) kabrini kapatıyordu | - | İbn Hişâm 1/642; İbn Sa'd 2/13, 3/41 | |
+| Yasak Gözyaşı (yedek) | Mekke ağıtı yasakladı; üç evladını yitiren kör Esved gece ağlayan bir kadın duydu: devesini kaybetmiş | - | İbn Hişâm 1/648 | |
+Üslup: "leş" kelimesi ses ve yazıda kullanılmaz; hadisin kendi sözü "düşeceği yer" (masra').
