@@ -23,7 +23,7 @@ C=[
  dict(ad="evet",kare="f04.jpg",sure=4.5,bas=.2,son=.4,gerilim=.3,soz=[z("“Evet, hak üzeresiniz”|buyurdu.")],etki=[al(.12),toz(.3)],kamera=kam(1.35,1.45,5,.5,.42)),
  dict(ad="nicin",kare="d02.jpg",sure=4,bas=.15,son=.6,gerilim=.6,soz=[z("Hz. Ömer (r.a.),|“Öyleyse niçin gizleniyoruz?”|dedi.",stil=A+"sakin, hürmetli ve kararlı bir hikâye anlatıcısı erkek sesiyle, alçak perdeden oku:")],etki=[al(.12),toz(.3)],kamera=kam(1.5,1.62,4,.5,.55)),
  dict(ad="saflar",video=V+"d3.mp4",sure=5,bas=.4,son=.5,gerilim=.8,soz=[z("İki saf hâlinde çıktılar."),z("Birinin başında Hz. Hamza (r.a.),|birinin başında o.")]),
- dict(ad="son",video=V+"d4.mp4",sure=6,bas=.5,son=2.4,gerilim=.5,soz=[z("Öldürmek için geldiği kapıdan,|kardeş olarak çıktı.",stil=A+"sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:")],kaynak="Kaynak: İbn Hişâm, Sîre; Ebû Nuaym, Hilye; İbn Abdilber, İstîâb"),
+ dict(ad="son",video=V+"d4.mp4",sure=6,bas=.5,son=2.4,gerilim=.5,soz=[z("Öldürmek için geldiği kapıdan,|kardeş olarak çıktı.",stil=A+"sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:")],kaynak="Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber"),
 ]
 yaz(3,"Kapı · 3. Bölüm: İçeridekiler",C,dict(
  gozcu=dict(ses="Zubenelgenubi",ad="",stil=A+"kapıdan korkuyla dönen, nefes nefese genç bir adam gibi, telaşlı ama hürmetli oku:"),
