@@ -147,7 +147,8 @@ B[11]=("Kırılacak Kapı",[
 B[12]=("İzin",[
  k("namaz","z01",[z("Sabah namazında|tekbir getirdi.",ara=.7),z("Sonra sesi kesildi.")],1.0,1.12,ger=.5,son=.8,e=[al(.08)]),
  bas(12,"z02","İzin"),
- v("fitil","z02k",[z("Hz. Ömer (r.a.) namazda|hançerlenmişti.")],4,ger=.6,vson=2.1),
+ v("fitil","z02k",[],2,ger=.5,bas=.1,son=.1,vson=2.1),
+ k("hancer","z01",[z("Hz. Ömer (r.a.) namazda|hançerlenmişti.")],1.3,1.45,.5,.5,ger=.6,son=.8,e=[]),
  k("yara","z03",[z("Yarası ağırdı.",ara=.5),z("Bir isteği kalmıştı:|iki arkadaşının yanına|defnedilmek.")],1.0,1.14,ger=.25,e=[al(.06)]),
  k("arkadas","s05b",[z("İki arkadaşı,|Allah Resûlü (s.a.v.)|ve Hz. Ebû Bekir'di (r.a.).",ara=.4),z("Hz. Âişe'nin (r.anhâ) odasında|yatıyorlardı.")],1.0,1.2,.5,.55,ger=.1,e=[al(.06)]),
  k("gonder","z03",[z("Oğlu Abdullah'ı (r.a.)|Hz. Âişe'ye (r.anhâ) gönderdi:",ara=.35),z("“‘Müminlerin emiri’ deme,|bugün emir değilim.",ara=.45,stil=SAKIN),z("‘Ömer izin istiyor’ de.”",stil=SAKIN)],1.25,1.4,.5,.5,ger=.15,e=[al(.06)]),
