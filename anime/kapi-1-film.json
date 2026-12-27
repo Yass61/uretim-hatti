@@ -20,11 +20,6 @@
    "ad": "Ümmü Abdullah (r.anhâ)",
    "tempo": 1.12,
    "stil": "Aşağıdaki cümleyi Türkçe, kırgın ama dik duran, sesini yükseltmeyen genç bir kadın gibi oku:"
-  },
-  "omer": {
-   "ses": "Alnilam",
-   "ad": "Hz. Ömer (r.a.)",
-   "stil": "Aşağıdaki cümleyi Türkçe, gür ve sert sesli, heybetli bir adam gibi, kısa ve tok oku:"
   }
  },
  "cekimler": [
@@ -320,8 +315,8 @@
    "gerilim": 0.6,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Demek gidiyorsunuz."
+     "kim": "anlatici",
+     "metin": "“Demek gidiyorsunuz” dedi."
     }
    ]
   },
@@ -377,9 +372,13 @@
    "gerilim": 0.15,
    "soz": [
     {
-     "kim": "omer",
-     "metin": "Allah yoldaşınız olsun.",
-     "stil": "Aşağıdaki cümleyi Türkçe, gür sesli sert bir adamın birden yumuşayan, hüzünlü ve alçak sesiyle, ağır ağır oku:"
+     "kim": "anlatici",
+     "metin": "“Allah yoldaşınız olsun” diye karşılık verdi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, yumuşayan ve alçalan bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Allah yoldaşınız olsun”",
+      "diye karşılık verdi."
+     ]
     }
    ]
   },
