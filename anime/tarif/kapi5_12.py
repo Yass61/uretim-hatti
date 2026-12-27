@@ -119,7 +119,7 @@ B[10]=("Kaderden Kadere",[
  bas(10,"x02","Kaderden Kadere"),
  k("kim","x06",[z("Soruyu soran,|Şam ordusunun komutanıydı.",ara=.4),z("Sorduğu kişi,|halife Hz. Ömer'di (r.a.).")],1.0,1.12),
  v("yol","x03k",[z("Hz. Ömer (r.a.)|Şam'a gidiyordu.")],ger=.35),
- v("haber","x04k",[z("Yolda haber geldi:")],3,ger=.7),
+ k("haber","x04b",[z("Yolda haber geldi:")],1.0,1.14,ger=.7),
  k("veba","x02",[z("Şam'da veba vardı.")],1.15,1.35,.5,.4,ger=.8,efekt=[[.05,"vurus",-8]]),
  k("danis","x05b",[z("Yanındakilere danıştı|ve kararını verdi.",ara=.4),z("Sabah döneceklerdi.")],1.0,1.14,ger=.5,e=[al(.08)]),
  k("iste","x06",[z("Ebû Ubeyde (r.a.)|işte bu kararı|soruyordu.")],1.25,1.35,.64,.45,ger=.5),
@@ -147,7 +147,7 @@ B[11]=("Kırılacak Kapı",[
 B[12]=("İzin",[
  k("namaz","z01",[z("Sabah namazında|tekbir getirdi.",ara=.7),z("Sonra sesi kesildi.")],1.0,1.12,ger=.5,son=.8,e=[al(.08)]),
  bas(12,"z02","İzin"),
- v("fitil","z02k",[z("Hz. Ömer (r.a.) namazda|hançerlenmişti.")],4,ger=.6),
+ v("fitil","z02k",[z("Hz. Ömer (r.a.) namazda|hançerlenmişti.")],4,ger=.6,vson=2.1),
  k("yara","z03",[z("Yarası ağırdı.",ara=.5),z("Bir isteği kalmıştı:|iki arkadaşının yanına|defnedilmek.")],1.0,1.14,ger=.25,e=[al(.06)]),
  k("arkadas","s05b",[z("İki arkadaşı,|Allah Resûlü (s.a.v.)|ve Hz. Ebû Bekir'di (r.a.).",ara=.4),z("Hz. Âişe'nin (r.anhâ) odasında|yatıyorlardı.")],1.0,1.2,.5,.55,ger=.1,e=[al(.06)]),
  k("gonder","z03",[z("Oğlu Abdullah'ı (r.a.)|Hz. Âişe'ye (r.anhâ) gönderdi:",ara=.35),z("“‘Müminlerin emiri’ deme,|bugün emir değilim.",ara=.45,stil=SAKIN),z("‘Ömer izin istiyor’ de.”",stil=SAKIN)],1.25,1.4,.5,.5,ger=.15,e=[al(.06)]),

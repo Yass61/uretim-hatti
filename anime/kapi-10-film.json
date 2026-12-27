@@ -175,9 +175,9 @@
   },
   {
    "ad": "haber",
-   "video": "../../video/omer-video/x04k.mp4",
-   "sure": 3,
-   "bas": 0.3,
+   "kare": "x04b.jpg",
+   "sure": 2.8,
+   "bas": 0.25,
    "son": 0.5,
    "gerilim": 0.7,
    "soz": [
@@ -185,6 +185,31 @@
      "kim": "anlatici",
      "metin": "Yolda haber geldi:"
     }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.14,
+     0.5,
+     0.5
+    ]
    ]
   },
   {
