@@ -2,6 +2,7 @@
  "ad": "Kapı · 11. Bölüm: Sırtındaki Çuval",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -27,6 +28,18 @@
       "iki çuval vardı."
      ]
     }
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -5
+    ]
    ],
    "esas": 4
   },
@@ -67,6 +80,10 @@
      "vurus",
      -6
     ]
+   ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
    ],
    "esas": 2.8
   },
@@ -121,6 +138,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ruzgar_acik",
+    -7
+   ],
+   "efekt": [],
    "esas": 5.8
   },
   {
@@ -165,6 +187,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
    "esas": 4.2
   },
   {
@@ -183,6 +210,18 @@
       "yolda onu gördü."
      ]
     }
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -7
+    ]
    ],
    "esas": 4
   },
@@ -237,6 +276,18 @@
      0.45
     ]
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_agir",
+     -11
+    ]
+   ],
    "esas": 6.8
   },
   {
@@ -282,6 +333,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
    "esas": 4.9
   },
   {
@@ -326,6 +382,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ates",
+    -9
+   ],
+   "efekt": [],
    "esas": 3.4
   },
   {
@@ -379,6 +440,18 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ates",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "deri",
+     -5
+    ]
+   ],
    "esas": 8.2
   },
   {
@@ -402,6 +475,18 @@
       "üst giysisini attı."
      ]
     }
+   ],
+   "ortam": [
+    "ates",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.4,
+     "kumas",
+     -5
+    ]
    ],
    "esas": 4
   },
@@ -442,6 +527,11 @@
      0.6
     ]
    ],
+   "ortam": [
+    "ates",
+    -9
+   ],
+   "efekt": [],
    "esas": 3.7
   },
   {
@@ -472,6 +562,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "ates",
+    -9
+   ],
+   "efekt": [],
    "esas": 2.8
   },
   {
@@ -521,6 +616,11 @@
      0.6
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 11.1
   },
   {
@@ -570,6 +670,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 5.3
   },
   {
@@ -623,6 +728,11 @@
     ]
    ],
    "kaynak": "Kaynak: İbn Sa'd, Tabakât",
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 9.7
   }
  ],
