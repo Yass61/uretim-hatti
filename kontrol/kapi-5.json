@@ -1,0 +1,1199 @@
+{
+ "ad": "Kapı · 5. Bölüm: Bu Bir Fetih mi?",
+ "kareler": "omer-kare",
+ "ugultu": true,
+ "sesler": {
+  "anlatici": {
+   "ses": "Enceladus",
+   "ad": "",
+   "tempo": 1.2,
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+  },
+  "ebubekir": {
+   "ses": "Charon",
+   "ad": "Hz. Ebû Bekir (r.a.)",
+   "stil": "Aşağıdaki cümleyi Türkçe, yumuşak ama sağlam, sakin ve içten, olgun bir adam gibi, ağır oku:"
+  }
+ },
+ "cekimler": [
+  {
+   "ad": "kabe",
+   "kare": "r01.jpg",
+   "sure": 5.5,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kâbe'yi ziyarete gelmişlerdi.",
+     "ara": 0.4,
+     "bol": [
+      "Kâbe'yi ziyarete",
+      "gelmişlerdi."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Mekke'nin kapısından döndüler.",
+     "bol": [
+      "Mekke'nin kapısından",
+      "döndüler."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.4
+    ],
+    [
+     6.1,
+     1.14,
+     0.5,
+     0.4
+    ]
+   ],
+   "esas": 6.1
+  },
+  {
+   "ad": "baslik",
+   "kare": "r01.jpg",
+   "sure": 2.7916666666666665,
+   "gerilim": 0.7,
+   "baslik": "KAPI\n5. Bölüm · Bu Bir Fetih mi?",
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -6
+    ]
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "hudeybiye",
+   "kare": "r02.jpg",
+   "sure": 9.791666666666666,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Müslümanlar, Allah Resûlü (s.a.v.) ile birlikte Hudeybiye'ye kadar gelmişti.",
+     "ara": 0.4,
+     "bol": [
+      "Müslümanlar,",
+      "Allah Resûlü (s.a.v.) ile birlikte",
+      "Hudeybiye'ye kadar gelmişti."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Savaş için değil, ziyaret için.",
+     "bol": [
+      "Savaş için değil,",
+      "ziyaret için."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     9.9,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 9.9
+  },
+  {
+   "ad": "izin",
+   "kare": "r03.jpg",
+   "sure": 2.625,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.75,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Mekkeliler izin vermedi.",
+     "bol": [
+      "Mekkeliler",
+      "izin vermedi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     3.0,
+     1.18,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -8
+    ]
+   ],
+   "esas": 3.0
+  },
+  {
+   "ad": "baris",
+   "kare": "r04.jpg",
+   "sure": 7.333333333333333,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir barış yapıldı.",
+     "ara": 0.4
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Şartlarından biri ağırdı:",
+     "ara": 0.3
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bu yıl Kâbe'yi görmeden döneceklerdi.",
+     "bol": [
+      "Bu yıl Kâbe'yi görmeden",
+      "döneceklerdi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.6
+    ],
+    [
+     8.1,
+     1.18,
+     0.5,
+     0.6
+    ]
+   ],
+   "esas": 8.1
+  },
+  {
+   "ad": "yuru",
+   "video": "../../video/omer-video/r05k.mp4",
+   "sure": 7.166666666666667,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.), Allah Resûlü'ne (s.a.v.) geldi.",
+     "bol": [
+      "Hz. Ömer (r.a.),",
+      "Allah Resûlü'ne (s.a.v.)",
+      "geldi."
+     ]
+    }
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "soru",
+   "kare": "r06.jpg",
+   "sure": 6.083333333333333,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“Biz hak üzere değil miyiz?",
+     "ara": 0.45,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Öyleyse dinimizde bu eksikliği niçin kabul edelim?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Öyleyse dinimizde bu eksikliği",
+      "niçin kabul edelim?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     7.6,
+     1.2,
+     0.5,
+     0.45
+    ]
+   ],
+   "esas": 7.6
+  },
+  {
+   "ad": "cevap",
+   "kare": "r06.jpg",
+   "sure": 11.916666666666666,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.15,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) şöyle buyurdu:",
+     "ara": 0.3,
+     "bol": [
+      "Allah Resûlü (s.a.v.)",
+      "şöyle buyurdu:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Ben Allah'ın Resûlüyüm. O'na karşı gelmem. Yardımcım O'dur.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, yumuşak, çok hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Ben Allah'ın Resûlüyüm.",
+      "O'na karşı gelmem.",
+      "Yardımcım O'dur.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.5,
+     0.36
+    ],
+    [
+     9.1,
+     1.62,
+     0.5,
+     0.36
+    ]
+   ],
+   "esas": 9.1
+  },
+  {
+   "ad": "aynisoru",
+   "kare": "r08b.jpg",
+   "sure": 7.041666666666667,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.4,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) aynı soruyu Hz. Ebû Bekir'e (r.a.) de sordu.",
+     "bol": [
+      "Hz. Ömer (r.a.) aynı soruyu",
+      "Hz. Ebû Bekir'e (r.a.) de sordu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     5.8,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 5.8
+  },
+  {
+   "ad": "sadik",
+   "kare": "r08b.jpg",
+   "sure": 12.958333333333334,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.2,
+   "soz": [
+    {
+     "kim": "ebubekir",
+     "metin": "O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
+     "ara": 0.4,
+     "bol": [
+      "O, Allah'ın Resûlüdür.",
+      "Rabbine karşı gelmez."
+     ]
+    },
+    {
+     "kim": "ebubekir",
+     "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.",
+     "bol": [
+      "O'nun yolundan ayrılma.",
+      "Vallahi O, hak üzeredir."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.25,
+     0.66,
+     0.45
+    ],
+    [
+     8.7,
+     1.42,
+     0.66,
+     0.45
+    ]
+   ],
+   "esas": 8.7
+  },
+  {
+   "ad": "gece",
+   "kare": "r09.jpg",
+   "sure": 10.916666666666666,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Dönüş yolunda, gece, Hz. Ömer (r.a.) Allah Resûlü'ne (s.a.v.) bir şey sordu.",
+     "ara": 0.5,
+     "bol": [
+      "Dönüş yolunda, gece,",
+      "Hz. Ömer (r.a.)",
+      "Allah Resûlü'ne (s.a.v.)",
+      "bir şey sordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Cevap gelmedi."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     8.6,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 8.6
+  },
+  {
+   "ad": "uc",
+   "kare": "r10b.jpg",
+   "sure": 5.333333333333333,
+   "bas": 0.25,
+   "son": 0.7,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Bir daha sordu.",
+     "ara": 0.6
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Bir daha.",
+     "ara": 0.6
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Üçünde de cevap yoktu.",
+     "bol": [
+      "Üçünde de",
+      "cevap yoktu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     5.5,
+     1.22,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 5.5
+  },
+  {
+   "ad": "one",
+   "video": "../../video/omer-video/r11k.mp4",
+   "sure": 2.2083333333333335,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Devesini öne sürdü."
+    }
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "korku",
+   "kare": "r11.jpg",
+   "sure": 5.458333333333333,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.85,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hakkında âyet inecek diye korkuyordu.",
+     "ara": 0.5,
+     "bol": [
+      "Hakkında âyet inecek diye",
+      "korkuyordu."
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Arkadan biri ona seslendi.",
+     "bol": [
+      "Arkadan biri",
+      "ona seslendi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.55
+    ],
+    [
+     6.4,
+     1.4,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 6.4
+  },
+  {
+   "ad": "sure",
+   "kare": "r12.jpg",
+   "sure": 11.708333333333334,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.05,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) şöyle buyurdu:",
+     "ara": 0.3,
+     "bol": [
+      "Allah Resûlü (s.a.v.)",
+      "şöyle buyurdu:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Bu gece bana bir sûre indi.",
+     "ara": 0.3,
+     "stil": "Aşağıdaki cümleyi Türkçe, yumuşak, çok hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Onu, üzerine güneş doğan her şeyden çok severim.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, yumuşak, çok hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Onu, üzerine güneş doğan",
+      "her şeyden çok severim.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     10.7,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 10.7
+  },
+  {
+   "ad": "tilavet",
+   "kare": "r12.jpg",
+   "ayet_yer": 960,
+   "sure": 7.083333333333333,
+   "bas": 0.4,
+   "son": 0.9,
+   "gerilim": 0,
+   "tilavet": [
+    48,
+    1
+   ],
+   "meal": "Şüphesiz biz sana apaçık bir fetih verdik. (Fetih, 1)",
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.4,
+     "hiz": [
+      3,
+      -8
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     14,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 12
+  },
+  {
+   "ad": "fetihmi",
+   "kare": "r14.jpg",
+   "sure": 11.041666666666666,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) sordu: “Bu bir fetih mi?”",
+     "ara": 0.5,
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok ve kararlı bir hikâye anlatıcısı erkek sesiyle, söylenen sözü aktarır gibi oku:",
+     "bol": [
+      "Hz. Ömer (r.a.) sordu:",
+      "“Bu bir fetih mi?”"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.), “Evet” buyurdu.",
+     "stil": "Aşağıdaki cümleyi Türkçe, yumuşak, çok hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "Allah Resûlü (s.a.v.),",
+      "“Evet” buyurdu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     7.7,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 7.7
+  },
+  {
+   "ad": "yatisti",
+   "kare": "r15b.jpg",
+   "sure": 2.0,
+   "bas": 0.25,
+   "son": 0.5,
+   "gerilim": 0.05,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Gönlü yatıştı."
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.25,
+     "hiz": [
+      4,
+      -5
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.8,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "son",
+   "video": "../../video/omer-video/r14k.mp4",
+   "sure": 7.125,
+   "bas": 0.3,
+   "son": 2.0,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Onun eksiklik sandığına, Allah fetih demişti.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
+     "bol": [
+      "Onun eksiklik sandığına,",
+      "Allah fetih demişti."
+     ]
+    }
+   ],
+   "kaynak": "Kaynak: Buhârî 2731, 3182, 4833",
+   "esas": 5
+  }
+ ],
+ "ust": [
+  {
+   "bas": 5.65,
+   "bit": 8.191666666666666,
+   "metin": "KAPI\n5. Bölüm · Bu Bir Fetih mi?",
+   "tur": "baslik"
+  },
+  {
+   "bas": 129.1583333333333,
+   "bit": 135.9333333333333,
+   "metin": "Kaynak: Buhârî 2731, 3182, 4833",
+   "tur": "kaynak"
+  }
+ ],
+ "ayet": {
+  "bas": 109.03333333333332,
+  "bit": 115.29983333333331,
+  "arapca": "إِنَّا فَتَحۡنَا لَكَ فَتۡحࣰا مُّبِينࣰا",
+  "meal": "Şüphesiz biz sana apaçık bir fetih verdik. (Fetih, 1)",
+  "yer": 960
+ },
+ "sessiz": [
+  108.93333333333332,
+  115.19983333333332
+ ],
+ "konusma": [
+  {
+   "bas": 0.25,
+   "bit": 2.399083,
+   "ad": "",
+   "metin": "Kâbe'yi ziyarete gelmişlerdi.",
+   "bol": [
+    "Kâbe'yi ziyarete",
+    "gelmişlerdi."
+   ]
+  },
+  {
+   "bas": 2.799083,
+   "bit": 4.995583,
+   "ad": "",
+   "metin": "Mekke'nin kapısından döndüler.",
+   "bol": [
+    "Mekke'nin kapısından",
+    "döndüler."
+   ]
+  },
+  {
+   "bas": 8.541666666666666,
+   "bit": 14.435333666666665,
+   "ad": "",
+   "metin": "Müslümanlar, Allah Resûlü (s.a.v.) ile birlikte Hudeybiye'ye kadar gelmişti.",
+   "bol": [
+    "Müslümanlar,",
+    "Allah Resûlü (s.a.v.) ile birlikte",
+    "Hudeybiye'ye kadar gelmişti."
+   ]
+  },
+  {
+   "bas": 14.835333666666667,
+   "bit": 17.578708666666667,
+   "ad": "",
+   "metin": "Savaş için değil, ziyaret için.",
+   "bol": [
+    "Savaş için değil,",
+    "ziyaret için."
+   ]
+  },
+  {
+   "bas": 18.333333333333332,
+   "bit": 20.20808333333333,
+   "ad": "",
+   "metin": "Mekkeliler izin vermedi.",
+   "bol": [
+    "Mekkeliler",
+    "izin vermedi."
+   ]
+  },
+  {
+   "bas": 20.958333333333332,
+   "bit": 22.32275033333333,
+   "ad": "",
+   "metin": "Bir barış yapıldı.",
+   "bol": null
+  },
+  {
+   "bas": 22.72275033333333,
+   "bit": 24.87266733333333,
+   "ad": "",
+   "metin": "Şartlarından biri ağırdı:",
+   "bol": null
+  },
+  {
+   "bas": 25.17266733333333,
+   "bit": 27.54475033333333,
+   "ad": "",
+   "metin": "Bu yıl Kâbe'yi görmeden döneceklerdi.",
+   "bol": [
+    "Bu yıl Kâbe'yi görmeden",
+    "döneceklerdi."
+   ]
+  },
+  {
+   "bas": 28.341666666666665,
+   "bit": 34.690249666666666,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.), Allah Resûlü'ne (s.a.v.) geldi.",
+   "bol": [
+    "Hz. Ömer (r.a.),",
+    "Allah Resûlü'ne (s.a.v.)",
+    "geldi."
+   ]
+  },
+  {
+   "bas": 35.45833333333333,
+   "bit": 37.41779133333333,
+   "ad": "",
+   "metin": "“Biz hak üzere değil miyiz?",
+   "bol": null
+  },
+  {
+   "bas": 37.86779133333333,
+   "bit": 40.81074933333333,
+   "ad": "",
+   "metin": "Öyleyse dinimizde bu eksikliği niçin kabul edelim?”",
+   "bol": [
+    "Öyleyse dinimizde bu eksikliği",
+    "niçin kabul edelim?”"
+   ]
+  },
+  {
+   "bas": 41.541666666666664,
+   "bit": 45.388458666666665,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.) şöyle buyurdu:",
+   "bol": [
+    "Allah Resûlü (s.a.v.)",
+    "şöyle buyurdu:"
+   ]
+  },
+  {
+   "bas": 45.68845866666666,
+   "bit": 52.69033366666666,
+   "ad": "",
+   "metin": "“Ben Allah'ın Resûlüyüm. O'na karşı gelmem. Yardımcım O'dur.”",
+   "bol": [
+    "“Ben Allah'ın Resûlüyüm.",
+    "O'na karşı gelmem.",
+    "Yardımcım O'dur.”"
+   ]
+  },
+  {
+   "bas": 53.45833333333333,
+   "bit": 59.75887533333333,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.) aynı soruyu Hz. Ebû Bekir'e (r.a.) de sordu.",
+   "bol": [
+    "Hz. Ömer (r.a.) aynı soruyu",
+    "Hz. Ebû Bekir'e (r.a.) de sordu."
+   ]
+  },
+  {
+   "bas": 60.49999999999999,
+   "bit": 66.738625,
+   "ad": "Hz. Ebû Bekir (r.a.)",
+   "metin": "O, Allah'ın Resûlüdür. Rabbine karşı gelmez.",
+   "bol": [
+    "O, Allah'ın Resûlüdür.",
+    "Rabbine karşı gelmez."
+   ]
+  },
+  {
+   "bas": 67.13862499999999,
+   "bit": 72.68895799999999,
+   "ad": "Hz. Ebû Bekir (r.a.)",
+   "metin": "O'nun yolundan ayrılma. Vallahi O, hak üzeredir.",
+   "bol": [
+    "O'nun yolundan ayrılma.",
+    "Vallahi O, hak üzeredir."
+   ]
+  },
+  {
+   "bas": 73.45833333333333,
+   "bit": 81.84504133333333,
+   "ad": "",
+   "metin": "Dönüş yolunda, gece, Hz. Ömer (r.a.) Allah Resûlü'ne (s.a.v.) bir şey sordu.",
+   "bol": [
+    "Dönüş yolunda, gece,",
+    "Hz. Ömer (r.a.)",
+    "Allah Resûlü'ne (s.a.v.)",
+    "bir şey sordu."
+   ]
+  },
+  {
+   "bas": 82.34504133333333,
+   "bit": 83.63737433333333,
+   "ad": "",
+   "metin": "Cevap gelmedi.",
+   "bol": null
+  },
+  {
+   "bas": 84.375,
+   "bit": 85.336,
+   "ad": "",
+   "metin": "Bir daha sordu.",
+   "bol": null
+  },
+  {
+   "bas": 85.936,
+   "bit": 86.56004200000001,
+   "ad": "",
+   "metin": "Bir daha.",
+   "bol": null
+  },
+  {
+   "bas": 87.160042,
+   "bit": 88.73750000000001,
+   "ad": "",
+   "metin": "Üçünde de cevap yoktu.",
+   "bol": [
+    "Üçünde de",
+    "cevap yoktu."
+   ]
+  },
+  {
+   "bas": 89.75833333333333,
+   "bit": 91.17012533333333,
+   "ad": "",
+   "metin": "Devesini öne sürdü.",
+   "bol": null
+  },
+  {
+   "bas": 91.91666666666666,
+   "bit": 94.44824966666665,
+   "ad": "",
+   "metin": "Hakkında âyet inecek diye korkuyordu.",
+   "bol": [
+    "Hakkında âyet inecek diye",
+    "korkuyordu."
+   ]
+  },
+  {
+   "bas": 94.94824966666665,
+   "bit": 96.64220766666665,
+   "ad": "",
+   "metin": "Arkadan biri ona seslendi.",
+   "bol": [
+    "Arkadan biri",
+    "ona seslendi."
+   ]
+  },
+  {
+   "bas": 97.37499999999999,
+   "bit": 101.22179199999998,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.) şöyle buyurdu:",
+   "bol": [
+    "Allah Resûlü (s.a.v.)",
+    "şöyle buyurdu:"
+   ]
+  },
+  {
+   "bas": 101.52179199999999,
+   "bit": 103.888459,
+   "ad": "",
+   "metin": "“Bu gece bana bir sûre indi.",
+   "bol": null
+  },
+  {
+   "bas": 104.18845899999998,
+   "bit": 108.35145899999998,
+   "ad": "",
+   "metin": "Onu, üzerine güneş doğan her şeyden çok severim.”",
+   "bol": [
+    "Onu, üzerine güneş doğan",
+    "her şeyden çok severim.”"
+   ]
+  },
+  {
+   "bas": 116.16666666666664,
+   "bit": 120.11291666666665,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.) sordu: “Bu bir fetih mi?”",
+   "bol": [
+    "Hz. Ömer (r.a.) sordu:",
+    "“Bu bir fetih mi?”"
+   ]
+  },
+  {
+   "bas": 120.61291666666665,
+   "bit": 126.44995866666665,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.), “Evet” buyurdu.",
+   "bol": [
+    "Allah Resûlü (s.a.v.),",
+    "“Evet” buyurdu."
+   ]
+  },
+  {
+   "bas": 127.20833333333331,
+   "bit": 128.4604163333333,
+   "ad": "",
+   "metin": "Gönlü yatıştı.",
+   "bol": null
+  },
+  {
+   "bas": 129.25833333333333,
+   "bit": 134.10370833333332,
+   "ad": "",
+   "metin": "Onun eksiklik sandığına, Allah fetih demişti.",
+   "bol": [
+    "Onun eksiklik sandığına,",
+    "Allah fetih demişti."
+   ]
+  }
+ ]
+}
