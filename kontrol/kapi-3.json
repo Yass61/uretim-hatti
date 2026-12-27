@@ -2,6 +2,7 @@
  "ad": "Kapı · 3. Bölüm: İçeridekiler",
  "kareler": "omer-kare",
  "ugultu": true,
+ "ugultu_guc": 0.1,
  "sesler": {
   "anlatici": {
    "ses": "Enceladus",
@@ -27,19 +28,23 @@
    "efekt": [
     [
      0.35,
-     "kapivur",
-     2
+     "vur1",
+     1
     ],
     [
      0.72,
-     "kapivur",
-     2
+     "vur1",
+     1
     ],
     [
      1.08,
-     "kapivur",
-     3
+     "vur1",
+     2
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ],
    "esas": 4
   },
@@ -81,6 +86,10 @@
      -5
     ]
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
    "esas": 2.7
   },
   {
@@ -99,6 +108,18 @@
      "kim": "anlatici",
      "metin": "Korkuyla döndü."
     }
+   ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.1,
+     "gicirti",
+     -11
+    ]
    ],
    "esas": 4
   },
@@ -144,6 +165,11 @@
      0.55
     ]
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
    "esas": 4
   },
   {
@@ -163,6 +189,11 @@
      "metin": "Gördükleri yalnız kılıçtı."
     }
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 5
   },
   {
@@ -187,6 +218,18 @@
       "hayır buluruz."
      ]
     }
+   ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "kumas",
+     -10
+    ]
    ],
    "esas": 5
   },
@@ -237,6 +280,18 @@
      0.5
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0.2,
+     "deri",
+     -3
+    ]
+   ],
    "esas": 4.5
   },
   {
@@ -285,6 +340,11 @@
      0.45
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 3
   },
   {
@@ -321,6 +381,10 @@
      0.5
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
    "esas": 3
   },
   {
@@ -340,9 +404,13 @@
    "efekt": [
     [
      0.5,
-     "kapi",
-     0
+     "kapi1",
+     -4
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ],
    "esas": 2.8
   },
@@ -392,6 +460,11 @@
      0.55
     ]
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
    "esas": 5
   },
   {
@@ -414,9 +487,13 @@
    "efekt": [
     [
      1.2,
-     "adim",
-     4
+     "adim1",
+     -5
     ]
+   ],
+   "ortam": [
+    "gece",
+    -13
    ],
    "esas": 4
   },
@@ -474,6 +551,10 @@
      -4
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
    "esas": 5.5
   },
   {
@@ -527,6 +608,11 @@
      0.42
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 6.5
   },
   {
@@ -577,6 +663,11 @@
      0.6
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 8
   },
   {
@@ -637,6 +728,11 @@
      0.51
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 11
   },
   {
@@ -663,6 +759,10 @@
      -3
     ]
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
    "esas": 4.2
   },
   {
@@ -687,6 +787,11 @@
      ]
     }
    ],
+   "ortam": [
+    "gece",
+    -13
+   ],
+   "efekt": [],
    "esas": 6
   },
   {
@@ -746,6 +851,11 @@
      0.5
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 9
   },
   {
@@ -794,6 +904,11 @@
      0.42
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 4.5
   },
   {
@@ -850,6 +965,11 @@
      0.55
     ]
    ],
+   "ortam": [
+    "lamba",
+    -13
+   ],
+   "efekt": [],
    "esas": 4
   },
   {
@@ -878,6 +998,23 @@
      ]
     }
    ],
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -9
+    ],
+    [
+     1.6,
+     "adim_cakil",
+     -10
+    ]
+   ],
    "esas": 5
   },
   {
@@ -899,6 +1036,18 @@
     }
    ],
    "kaynak": "Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber",
+   "ortam": [
+    "ruzgar_agac",
+    -9
+   ],
+   "efekt": [],
+   "ses": [
+    [
+     0,
+     "adim_tas",
+     -10
+    ]
+   ],
    "esas": 6
   }
  ],
