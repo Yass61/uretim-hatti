@@ -27,7 +27,7 @@ jobs:
         run: |
           ffmpeg -y -v error -i /tmp/s/film.mp4 -vf "fps=2,scale=200:-1,tile=12x7" -frames:v 1 /tmp/s/kontrol.jpg
           cd /tmp && rm -rf d && git clone -q --depth 1 -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d && mkdir -p kontrol ses && cp -r /tmp/k/ses/. ses/ 2>/dev/null; cp /tmp/s/ses.wav /tmp/s/a.wav && ffmpeg -y -v error -i /tmp/s/a.wav -c:a libopus -b:a 64k "kontrol/$AD.ogg"; ffmpeg -y -v error -i /tmp/s/film.mp4 -vf scale=540:-2 -crf 26 -c:a copy "kontrol/$AD.mp4"; cp /tmp/s/kontrol.jpg "kontrol/$AD.jpg" && cp /tmp/s/film.json "kontrol/$AD.json"
-          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"; git add -A; git commit -qm "kontrol $AD" && git push -q || true
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"; git add -A; git commit -qm "kontrol $AD" && for i in 1 2 3 4 5 6; do git push -q && break; git pull -q --rebase --depth 50 origin anime-kare || git rebase --abort; sleep $((i*4)); done || true
       - name: Onaya gönder (bölüm kaydı varsa düğmeli; onaylanınca uret.yml yayınlar)
         if: inputs.gonder
         run: |
