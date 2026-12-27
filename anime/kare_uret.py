@@ -15,6 +15,7 @@ def ciz(istem, ref, duzen=False, oran="9:16", boyut="2K"):
                 if v: return Image.open(io.BytesIO(base64.b64decode(v["data"]))).convert("RGB")
         if r.status_code in (400, 401, 402, 403): sys.exit(f"DUR {r.status_code}: {r.json().get('error', {}).get('message', r.text)[:300]}")   # 402 = Gemini bakiyesi bitti; beklemek boşuna
         print("yeniden", r.status_code, r.text[:160]); time.sleep(15 * (d + 1))
+if not yalniz and len(L) > 5 and not os.path.exists(f"{K}/{L[0]['ad']}.jpg"): sys.exit("DUR: eski kareler yok; hepsini baştan çizmek para yakar")
 ana = f"{K}/{L[0]['ad']}.jpg"; n = 0
 for i, g in enumerate(L):
     y = f"{K}/{g['ad']}.jpg"

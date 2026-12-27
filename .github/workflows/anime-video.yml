@@ -24,4 +24,6 @@ jobs:
           cd /tmp/dal; git init -q -b anime-kare .; git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           git fetch -q origin anime-kare; git reset -q --soft FETCH_HEAD
-          git add -A; git commit -qm "video: $LISTE $YALNIZ" || exit 0; git push -q origin anime-kare
+          git add -A
+          if [ "$(git diff --cached --name-only --diff-filter=D | wc -l)" -gt 0 ]; then echo "DUR: dal silinecekti (yarım kalan koşu); yazılmadı"; exit 1; fi   # 27.12.2026: iptal edilen koşu dalı boşalttı
+          git commit -qm "video: $LISTE $YALNIZ" || exit 0; git push -q origin anime-kare
