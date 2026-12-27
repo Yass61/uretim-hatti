@@ -1,0 +1,1185 @@
+{
+ "ad": "Kapı · 3. Bölüm: İçeridekiler",
+ "kareler": "omer-kare",
+ "ugultu": true,
+ "sesler": {
+  "anlatici": {
+   "ses": "Enceladus",
+   "ad": "",
+   "tempo": 1.2,
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+  },
+  "gozcu": {
+   "ses": "Zubenelgenubi",
+   "ad": "",
+   "stil": "Aşağıdaki cümleyi Türkçe, kapıdan korkuyla dönen, nefes nefese genç bir adam gibi, telaşlı ama hürmetli oku:"
+  },
+  "hamza": {
+   "ses": "Algenib",
+   "ad": "Hz. Hamza (r.a.)",
+   "tempo": 1.08,
+   "stil": "Aşağıdaki cümleyi Türkçe, korkusuz, kalın sesli, çok güçlü bir savaşçı gibi, sakin ve tok oku:"
+  }
+ },
+ "cekimler": [
+  {
+   "ad": "vurus",
+   "video": "../../video/omer-video/c1.mp4",
+   "sure": 3.9166666666666665,
+   "bas": 1.3,
+   "son": 0.7,
+   "gerilim": 0.85,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Safâ'daki evin kapısı vuruldu."
+    }
+   ],
+   "efekt": [
+    [
+     0.35,
+     "kapivur",
+     2
+    ],
+    [
+     0.72,
+     "kapivur",
+     2
+    ],
+    [
+     1.08,
+     "kapivur",
+     3
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "baslik",
+   "kare": "c03.jpg",
+   "sure": 2.7083333333333335,
+   "gerilim": 0.9,
+   "baslik": "KAPI\n3. Bölüm · İçeridekiler",
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     2.7,
+     1.04,
+     0.5,
+     0.5
+    ]
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -5
+    ]
+   ],
+   "esas": 2.7
+  },
+  {
+   "ad": "aralik",
+   "video": "../../video/omer-video/c2.mp4",
+   "sure": 4.458333333333333,
+   "bas": 0.2,
+   "son": 0.4,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "İçeriden biri aralıktan baktı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Korkuyla döndü."
+    }
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "geldi",
+   "kare": "c03.jpg",
+   "sure": 4.333333333333333,
+   "bas": 0.15,
+   "son": 0.4,
+   "gerilim": 0.85,
+   "soz": [
+    {
+     "kim": "gozcu",
+     "metin": "Yâ Resûlallah! Ömer geldi. Kılıcı belinde.",
+     "bol": [
+      "Yâ Resûlallah! Ömer geldi.",
+      "Kılıcı belinde."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.55
+    ],
+    [
+     4,
+     1.45,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "icerisi",
+   "video": "../../video/omer-video/c3.mp4",
+   "sure": 5.166666666666667,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.75,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Neyi okuduğunu bilmiyorlardı."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Gördükleri yalnız kılıçtı."
+    }
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "hamza",
+   "video": "../../video/omer-video/c4.mp4",
+   "sure": 9.208333333333334,
+   "bas": 0.3,
+   "son": 0.2,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Hamza (r.a.) konuştu:",
+     "ara": 0.35
+    },
+    {
+     "kim": "hamza",
+     "metin": "İzin ver, girsin. Hayır için geldiyse hayır buluruz.",
+     "bol": [
+      "İzin ver, girsin.",
+      "Hayır için geldiyse hayır buluruz."
+     ]
+    }
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "kabza",
+   "kare": "c06.jpg",
+   "sure": 5.0,
+   "bas": 0.15,
+   "son": 0.6,
+   "gerilim": 0.95,
+   "soz": [
+    {
+     "kim": "hamza",
+     "metin": "Şer için geldiyse, onu kendi kılıcıyla öldürürüz.",
+     "bol": [
+      "Şer için geldiyse,",
+      "onu kendi kılıcıyla öldürürüz."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     4.5,
+     1.14,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 4.5
+  },
+  {
+   "ad": "izin",
+   "kare": "f04.jpg",
+   "sure": 3.9166666666666665,
+   "bas": 0.3,
+   "son": 0.4,
+   "gerilim": 0.45,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) “Ona izin verin” buyurdu.",
+     "bol": [
+      "Allah Resûlü (s.a.v.)",
+      "“Ona izin verin” buyurdu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.35,
+     0.5,
+     0.45
+    ],
+    [
+     4,
+     1.42,
+     0.5,
+     0.45
+    ]
+   ],
+   "esas": 3
+  },
+  {
+   "ad": "surgu",
+   "kare": "c08.jpg",
+   "sure": 2.5833333333333335,
+   "gerilim": 0.55,
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.2,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.02,
+     0.5,
+     0.5
+    ],
+    [
+     3,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 3
+  },
+  {
+   "ad": "acildi",
+   "video": "../../video/omer-video/c5.mp4",
+   "vson": 1.95,
+   "sure": 2.7916666666666665,
+   "bas": 1.0,
+   "son": 0.75,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Kapı açıldı."
+    }
+   ],
+   "efekt": [
+    [
+     0.5,
+     "kapi",
+     0
+    ]
+   ],
+   "esas": 2.8
+  },
+  {
+   "ad": "karsiladi",
+   "kare": "n01.jpg",
+   "sure": 5.25,
+   "bas": 0.2,
+   "son": 0.3,
+   "gerilim": 0.55,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) ayağa kalktı, onu karşıladı.",
+     "bol": [
+      "Allah Resûlü (s.a.v.) ayağa kalktı,",
+      "onu karşıladı."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.1
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.55
+    ],
+    [
+     5,
+     1.1,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "cekti",
+   "video": "../../video/omer-video/n2.mp4",
+   "sure": 3.75,
+   "bas": 0.15,
+   "son": 0.3,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Yakasından tuttu, kuvvetle kendine çekti.",
+     "bol": [
+      "Yakasından tuttu,",
+      "kuvvetle kendine çekti."
+     ]
+    }
+   ],
+   "efekt": [
+    [
+     1.2,
+     "adim",
+     4
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "diz",
+   "kare": "n06.jpg",
+   "sure": 6.416666666666667,
+   "bas": 0.35,
+   "son": 0.7,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Rivayete göre Mekke'nin çekindiği adam dizlerinin üzerine çöktü.",
+     "bol": [
+      "Rivayete göre",
+      "Mekke'nin çekindiği adam",
+      "dizlerinin üzerine çöktü."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.5,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.3,
+     0.5,
+     0.6
+    ],
+    [
+     5.5,
+     1.12,
+     0.5,
+     0.6
+    ]
+   ],
+   "efekt": [
+    [
+     0.1,
+     "vurus",
+     -4
+    ]
+   ],
+   "esas": 5.5
+  },
+  {
+   "ad": "sordu",
+   "kare": "n04.jpg",
+   "sure": 6.166666666666667,
+   "bas": 0.2,
+   "son": 0.6,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Niçin geldiğini sordu.",
+     "ara": 0.5
+    },
+    {
+     "kim": "anlatici",
+     "metin": "O heybetli ses, bu kez alçaktı:",
+     "bol": [
+      "O heybetli ses,",
+      "bu kez alçaktı:"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     6.5,
+     1.2,
+     0.45,
+     0.42
+    ]
+   ],
+   "esas": 6.5
+  },
+  {
+   "ad": "iman",
+   "kare": "n06.jpg",
+   "sure": 7.083333333333333,
+   "bas": 0.5,
+   "son": 1.5,
+   "gerilim": 0.05,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“Yâ Resûlallah, Allah'a ve Resûlüne iman etmeye geldim.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, duygulanmış, alçak sesli, hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Yâ Resûlallah,",
+      "Allah'a ve Resûlüne",
+      "iman etmeye geldim.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.08
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.35,
+     "hiz": [
+      4,
+      -8
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.4,
+     0.5,
+     0.6
+    ],
+    [
+     8,
+     1.65,
+     0.5,
+     0.6
+    ]
+   ],
+   "esas": 8
+  },
+  {
+   "ad": "gogus",
+   "kare": "n07.jpg",
+   "sure": 13.166666666666666,
+   "bas": 0.3,
+   "son": 0.9,
+   "gerilim": 0.1,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) elini üç kez onun göğsüne vurdu, dua etti:",
+     "ara": 0.35,
+     "bol": [
+      "Allah Resûlü (s.a.v.)",
+      "elini üç kez",
+      "onun göğsüne vurdu,",
+      "dua etti:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Allah'ım, içindeki kini çıkar, yerine iman koy.”",
+     "stil": "Aşağıdaki cümleyi Türkçe, dua eden, yumuşak, hürmetli ve içten bir hikâye anlatıcısı erkek sesiyle, ağır ağır oku:",
+     "bol": [
+      "“Allah'ım, içindeki kini çıkar,",
+      "yerine iman koy.”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.16
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.4,
+     "hiz": [
+      3,
+      -9
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.62,
+     0.52,
+     0.51
+    ],
+    [
+     11,
+     1.8,
+     0.52,
+     0.51
+    ]
+   ],
+   "esas": 11
+  },
+  {
+   "ad": "tekbir",
+   "video": "../../video/omer-video/c8.mp4",
+   "sure": 4.875,
+   "bas": 0.35,
+   "son": 0.5,
+   "gerilim": 0.7,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Allah Resûlü (s.a.v.) tekbir getirdi.",
+     "bol": [
+      "Allah Resûlü (s.a.v.)",
+      "tekbir getirdi."
+     ]
+    }
+   ],
+   "efekt": [
+    [
+     0.05,
+     "vurus",
+     -3
+    ]
+   ],
+   "esas": 4.2
+  },
+  {
+   "ad": "anladi",
+   "video": "../../video/omer-video/d1.mp4",
+   "vson": 3.4,
+   "sure": 6.583333333333333,
+   "bas": 0.1,
+   "son": 0.7,
+   "gerilim": 0.45,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Evdekiler o tekbirden anladı:"
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.) Müslüman olmuştu.",
+     "bol": [
+      "Hz. Ömer (r.a.)",
+      "Müslüman olmuştu."
+     ]
+    }
+   ],
+   "esas": 6
+  },
+  {
+   "ad": "hak",
+   "kare": "d02.jpg",
+   "sure": 8.958333333333334,
+   "bas": 0.3,
+   "son": 0.5,
+   "gerilim": 0.35,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Rivayete göre hemen ardından sordu:",
+     "ara": 0.3,
+     "bol": [
+      "Rivayete göre",
+      "hemen ardından sordu:"
+     ]
+    },
+    {
+     "kim": "anlatici",
+     "metin": "“Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?”",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hürmetli ve kararlı bir hikâye anlatıcısı erkek sesiyle, alçak perdeden oku:",
+     "bol": [
+      "“Yâ Resûlallah,",
+      "ölsek de yaşasak da",
+      "hak üzere değil miyiz?”"
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     9,
+     1.16,
+     0.5,
+     0.5
+    ]
+   ],
+   "esas": 9
+  },
+  {
+   "ad": "evet",
+   "kare": "f04.jpg",
+   "sure": 3.25,
+   "bas": 0.2,
+   "son": 0.4,
+   "gerilim": 0.3,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "“Evet, hak üzeresiniz” buyurdu.",
+     "bol": [
+      "“Evet, hak üzeresiniz”",
+      "buyurdu."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.35,
+     0.5,
+     0.42
+    ],
+    [
+     5,
+     1.45,
+     0.5,
+     0.42
+    ]
+   ],
+   "esas": 4.5
+  },
+  {
+   "ad": "nicin",
+   "kare": "d02.jpg",
+   "sure": 6.041666666666667,
+   "bas": 0.15,
+   "son": 0.6,
+   "gerilim": 0.6,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Hz. Ömer (r.a.), “Öyleyse niçin gizleniyoruz?” dedi.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, hürmetli ve kararlı bir hikâye anlatıcısı erkek sesiyle, alçak perdeden oku:",
+     "bol": [
+      "Hz. Ömer (r.a.),",
+      "“Öyleyse niçin gizleniyoruz?”",
+      "dedi."
+     ]
+    }
+   ],
+   "etki": [
+    {
+     "tur": "alev",
+     "guc": 0.12
+    },
+    {
+     "tur": "toz",
+     "n": 30,
+     "guc": 0.3,
+     "hiz": [
+      10,
+      -7
+     ]
+    }
+   ],
+   "kamera": [
+    [
+     0,
+     1.5,
+     0.5,
+     0.55
+    ],
+    [
+     4,
+     1.62,
+     0.5,
+     0.55
+    ]
+   ],
+   "esas": 4
+  },
+  {
+   "ad": "saflar",
+   "video": "../../video/omer-video/d3.mp4",
+   "sure": 8.041666666666666,
+   "bas": 0.4,
+   "son": 0.5,
+   "gerilim": 0.8,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "İki saf hâlinde çıktılar."
+    },
+    {
+     "kim": "anlatici",
+     "metin": "Birinin başında Hz. Hamza (r.a.), birinin başında o.",
+     "bol": [
+      "Birinin başında Hz. Hamza (r.a.),",
+      "birinin başında o."
+     ]
+    }
+   ],
+   "esas": 5
+  },
+  {
+   "ad": "son",
+   "video": "../../video/omer-video/d4.mp4",
+   "sure": 7.125,
+   "bas": 0.5,
+   "son": 2.4,
+   "gerilim": 0.5,
+   "soz": [
+    {
+     "kim": "anlatici",
+     "metin": "Öldürmek için geldiği kapıdan, kardeş olarak çıktı.",
+     "stil": "Aşağıdaki cümleyi Türkçe, sakin, içten ve hürmetli bir hikâye anlatıcısı erkek sesiyle, ağır ağır, son sözü alçaltarak oku:",
+     "bol": [
+      "Öldürmek için geldiği kapıdan,",
+      "kardeş olarak çıktı."
+     ]
+    }
+   ],
+   "kaynak": "Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber",
+   "esas": 6
+  }
+ ],
+ "ust": [
+  {
+   "bas": 4.066666666666666,
+   "bit": 6.525,
+   "metin": "KAPI\n3. Bölüm · İçeridekiler",
+   "tur": "baslik"
+  },
+  {
+   "bas": 123.86666666666666,
+   "bit": 130.64166666666665,
+   "metin": "Kaynak: İbn Hişâm, Ebû Nuaym, İbn Abdilber",
+   "tur": "kaynak"
+  }
+ ],
+ "konusma": [
+  {
+   "bas": 1.3,
+   "bit": 3.205625,
+   "ad": "",
+   "metin": "Safâ'daki evin kapısı vuruldu.",
+   "bol": null
+  },
+  {
+   "bas": 6.825,
+   "bit": 9.157583,
+   "ad": "",
+   "metin": "İçeriden biri aralıktan baktı.",
+   "bol": null
+  },
+  {
+   "bas": 9.507583,
+   "bit": 10.694166000000001,
+   "ad": "",
+   "metin": "Korkuyla döndü.",
+   "bol": null
+  },
+  {
+   "bas": 11.233333333333333,
+   "bit": 15.008125333333332,
+   "ad": "",
+   "metin": "Yâ Resûlallah! Ömer geldi. Kılıcı belinde.",
+   "bol": [
+    "Yâ Resûlallah! Ömer geldi.",
+    "Kılıcı belinde."
+   ]
+  },
+  {
+   "bas": 15.716666666666665,
+   "bit": 17.702999666666663,
+   "ad": "",
+   "metin": "Neyi okuduğunu bilmiyorlardı.",
+   "bol": null
+  },
+  {
+   "bas": 18.052999666666665,
+   "bit": 20.102624666666664,
+   "ad": "",
+   "metin": "Gördükleri yalnız kılıçtı.",
+   "bol": null
+  },
+  {
+   "bas": 20.883333333333333,
+   "bit": 23.936791333333332,
+   "ad": "",
+   "metin": "Hz. Hamza (r.a.) konuştu:",
+   "bol": null
+  },
+  {
+   "bas": 24.286791333333333,
+   "bit": 29.589624333333333,
+   "ad": "Hz. Hamza (r.a.)",
+   "metin": "İzin ver, girsin. Hayır için geldiyse hayır buluruz.",
+   "bol": [
+    "İzin ver, girsin.",
+    "Hayır için geldiyse hayır buluruz."
+   ]
+  },
+  {
+   "bas": 29.941666666666663,
+   "bit": 34.17512466666666,
+   "ad": "Hz. Hamza (r.a.)",
+   "metin": "Şer için geldiyse, onu kendi kılıcıyla öldürürüz.",
+   "bol": [
+    "Şer için geldiyse,",
+    "onu kendi kılıcıyla öldürürüz."
+   ]
+  },
+  {
+   "bas": 35.09166666666666,
+   "bit": 40.90145866666666,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.) “Ona izin verin” buyurdu.",
+   "bol": [
+    "Allah Resûlü (s.a.v.)",
+    "“Ona izin verin” buyurdu."
+   ]
+  },
+  {
+   "bas": 42.291666666666664,
+   "bit": 43.331958666666665,
+   "ad": "",
+   "metin": "Kapı açıldı.",
+   "bol": null
+  },
+  {
+   "bas": 44.28333333333333,
+   "bit": 49.041333333333334,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.) ayağa kalktı, onu karşıladı.",
+   "bol": [
+    "Allah Resûlü (s.a.v.) ayağa kalktı,",
+    "onu karşıladı."
+   ]
+  },
+  {
+   "bas": 49.48333333333333,
+   "bit": 52.78841633333333,
+   "ad": "",
+   "metin": "Yakasından tuttu, kuvvetle kendine çekti.",
+   "bol": [
+    "Yakasından tuttu,",
+    "kuvvetle kendine çekti."
+   ]
+  },
+  {
+   "bas": 53.43333333333333,
+   "bit": 58.78841633333333,
+   "ad": "",
+   "metin": "Rivayete göre Mekke'nin çekindiği adam dizlerinin üzerine çöktü.",
+   "bol": [
+    "Rivayete göre",
+    "Mekke'nin çekindiği adam",
+    "dizlerinin üzerine çöktü."
+   ]
+  },
+  {
+   "bas": 59.699999999999996,
+   "bit": 61.30433299999999,
+   "ad": "",
+   "metin": "Niçin geldiğini sordu.",
+   "bol": null
+  },
+  {
+   "bas": 61.80433299999999,
+   "bit": 65.05883299999999,
+   "ad": "",
+   "metin": "O heybetli ses, bu kez alçaktı:",
+   "bol": [
+    "O heybetli ses,",
+    "bu kez alçaktı:"
+   ]
+  },
+  {
+   "bas": 66.16666666666666,
+   "bit": 71.24166666666666,
+   "ad": "",
+   "metin": "“Yâ Resûlallah, Allah'a ve Resûlüne iman etmeye geldim.”",
+   "bol": [
+    "“Yâ Resûlallah,",
+    "Allah'a ve Resûlüne",
+    "iman etmeye geldim.”"
+   ]
+  },
+  {
+   "bas": 73.04999999999998,
+   "bit": 79.58770799999998,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.) elini üç kez onun göğsüne vurdu, dua etti:",
+   "bol": [
+    "Allah Resûlü (s.a.v.)",
+    "elini üç kez",
+    "onun göğsüne vurdu,",
+    "dua etti:"
+   ]
+  },
+  {
+   "bas": 79.93770799999999,
+   "bit": 85.02074999999999,
+   "ad": "",
+   "metin": "“Allah'ım, içindeki kini çıkar, yerine iman koy.”",
+   "bol": [
+    "“Allah'ım, içindeki kini çıkar,",
+    "yerine iman koy.”"
+   ]
+  },
+  {
+   "bas": 86.26666666666665,
+   "bit": 90.31216666666666,
+   "ad": "",
+   "metin": "Allah Resûlü (s.a.v.) tekbir getirdi.",
+   "bol": [
+    "Allah Resûlü (s.a.v.)",
+    "tekbir getirdi."
+   ]
+  },
+  {
+   "bas": 90.89166666666665,
+   "bit": 93.09524966666665,
+   "ad": "",
+   "metin": "Evdekiler o tekbirden anladı:",
+   "bol": null
+  },
+  {
+   "bas": 93.44524966666665,
+   "bit": 96.68662466666666,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.) Müslüman olmuştu.",
+   "bol": [
+    "Hz. Ömer (r.a.)",
+    "Müslüman olmuştu."
+   ]
+  },
+  {
+   "bas": 97.67499999999998,
+   "bit": 100.51791699999998,
+   "ad": "",
+   "metin": "Rivayete göre hemen ardından sordu:",
+   "bol": [
+    "Rivayete göre",
+    "hemen ardından sordu:"
+   ]
+  },
+  {
+   "bas": 100.81791699999998,
+   "bit": 105.82029199999998,
+   "ad": "",
+   "metin": "“Yâ Resûlallah, ölsek de yaşasak da hak üzere değil miyiz?”",
+   "bol": [
+    "“Yâ Resûlallah,",
+    "ölsek de yaşasak da",
+    "hak üzere değil miyiz?”"
+   ]
+  },
+  {
+   "bas": 106.53333333333332,
+   "bit": 109.17854133333331,
+   "ad": "",
+   "metin": "“Evet, hak üzeresiniz” buyurdu.",
+   "bol": [
+    "“Evet, hak üzeresiniz”",
+    "buyurdu."
+   ]
+  },
+  {
+   "bas": 109.73333333333332,
+   "bit": 115.03387533333333,
+   "ad": "",
+   "metin": "Hz. Ömer (r.a.), “Öyleyse niçin gizleniyoruz?” dedi.",
+   "bol": [
+    "Hz. Ömer (r.a.),",
+    "“Öyleyse niçin gizleniyoruz?”",
+    "dedi."
+   ]
+  },
+  {
+   "bas": 116.02499999999999,
+   "bit": 117.92979199999999,
+   "ad": "",
+   "metin": "İki saf hâlinde çıktılar.",
+   "bol": null
+  },
+  {
+   "bas": 118.27979199999999,
+   "bit": 123.17066699999998,
+   "ad": "",
+   "metin": "Birinin başında Hz. Hamza (r.a.), birinin başında o.",
+   "bol": [
+    "Birinin başında Hz. Hamza (r.a.),",
+    "birinin başında o."
+   ]
+  },
+  {
+   "bas": 124.16666666666666,
+   "bit": 128.38412466666665,
+   "ad": "",
+   "metin": "Öldürmek için geldiği kapıdan, kardeş olarak çıktı.",
+   "bol": [
+    "Öldürmek için geldiği kapıdan,",
+    "kardeş olarak çıktı."
+   ]
+  }
+ ]
+}
