@@ -41,3 +41,11 @@ Yeni bölümler (dizi 15 → 19):
 - Düzen: uzun sessizlik → nefes → ani vuruş → kısalan çekimler → çarpışmadan önce iki kare sessizlik → donma → yalnız rüzgâr.
 - Sınırlar: kan ve yara yok, vuruş karesinde kırmızı yok (lacivert), yüz yok, kalabalık yalnız siluet, çığlık yok, çalgı yok. Allah Resûlü (s.a.v.) hiçbir savaş karesinde gösterilmez; O'nun sözleri anlatılırken ekranda yalnız toprak, gökyüzü ya da saflar durur.
 - Yoğun dil yalnız 10, 11 ve 12. bölümlerde; öteki bölümler sakin kalır.
+
+## Film sahnesi (27.12.2026, ikinci deneme, 71 sn)
+- Kurgu `anime/tarif/deneme/bedir_film.py`, ses `bedir_ses.py`, seslendirme ve davul listesi `anime/bedir-sahne-ses.json` (iş akışı `sahne-ses.yml`).
+- Öğrenilen: video modeline zaman kodlu koreografi ([0-2s] … [2-4s] …) ve kamera hareketi yazılınca 8-10 sn'lik kesintisiz dövüş çıkıyor; klibin kendi sesi vuruşlarla eş, atılmaz, altına kullanılır.
+- Kesmeler davul vuruşuna oturur (149 vuruş/dk, vuruş 0,4017 sn). Fon yalnız vurmalı; tilavetin altında hiçbir ses olmaz.
+- Üç kişi yan yana yürürken adım sesi konmaz (tutmuyor); rüzgâr, kumaş ve uzak davul yeter.
+- Zülfikar: Bedir'de ganimet (İbn Sa'd 2/13), Hz. Ali'ye (r.a.) sonra geçti; teke tek dövüşte gösterilmez. 20. bölüm oldu, Uhud'a bağlanır. Kılıç oyuklu ve tek uçlu çizilir.
+- Gider: bu sahne ~4,9 $; ilk deneme ~1,6 $.

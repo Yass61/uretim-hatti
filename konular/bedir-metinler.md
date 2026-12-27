@@ -1,4 +1,4 @@
-# Furkan: Bedir dizisi, 19 bölüm
+# Furkan: Bedir dizisi, 20 bölüm
 
 27 Ara 2026 · @Yasin
 
@@ -420,6 +420,28 @@ Mekke durdu.
 
 Bedir’de sökülmeyen diş, yıllar sonra Mekke’yi tuttu.
 
+### 20. Zülfikar
+
+Bedir’de toplanan ganimetin içinde bir kılıç vardı.
+
+Namlusunda sıra sıra oyuklar, kabzasının başında gümüş. Sahibi, Kureyş’in ileri gelenlerinden Münebbih’ti.
+
+Kılıcın bir adı da vardı: Zülfikar.
+
+Allah Resûlü (s.a.v.) onu kendisine ayırdı. Adını değiştirmedi.
+
+Bir gün o kılıç Hz. Ali’nin (r.a.) eline geçecek, onun adıyla anılacaktı.
+
+Ama ondan önce bir gece vardı.
+
+Bedir’in üzerinden bir yıl geçmişti. Allah Resûlü (s.a.v.) rüyasında Zülfikar’ı gördü. Kılıcın ucu kırılmıştı.
+
+Sabah ashabına anlattı: “Kılıcımın kırılması, başıma gelecek bir musibettir.”
+
+Mekke ordusu Medine’nin önündeydi.
+
+Uhud başlıyordu.
+
 ## Kaynaklar
 
 En sağlam bölümler Buhârî ve Müslim’e dayananlar: 4, 5, 6, 7, 9, 10, 11 ve 14. Tek başına siyer kitabına dayananlar aşağıda belli.
@@ -445,3 +467,4 @@ En sağlam bölümler Buhârî ve Müslim’e dayananlar: 4, 5, 6, 7, 9, 10, 11 
 | 17. Kolye | İbn Hişâm 1/653; İbn Sa’d 8/26 |  |
 | 18. Gizli Altın | İbn Sa’d 4/10; Beyhakî 3/142; Buhârî 4018; Taberî 14/74 |  |
 | 19. Sökülmeyen Diş | İbn Hişâm 1/649, 2/666; İsâbe 3/213 | Âl-i İmrân 123 diziyi kapatmak için kondu |
+| 20. Zülfikar | İbn Sa’d 1/377, 2/13, 2/29; Beyhakî 3/136, 3/204; Üsdü’l-gâbe 1/38 | Kılıç Bedir’de ganimet olarak alındı, o gün Hz. Ali’nin (r.a.) elinde değildi. Çatal uç bu kaynaklarda geçmiyor, oyuklar geçiyor |

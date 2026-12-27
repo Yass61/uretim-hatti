@@ -91,7 +91,8 @@ class Vurus:
       darbe  {t, yon:[x,y], dur}   1 kare parlama + 1 kare mürekkep (ters, iki renk) + donma, kamera darbe yönüne itilir
       cizgi  {bas, son, mer:[x,y], guc}   merkeze akan hız çizgileri, saniyede 12 çizim
       savrul {t, sure, yon}        kamera savrulması: hareket bulanıklığıyla girer
-      kivil  {t, yer:[x,y], n}     kıvılcım"""
+      kivil  {t, yer:[x,y], n}     kıvılcım
+      renkten {t, sure, renk, ters} renkten açılır; ters=true ise renge kapanır"""
     def __init__(s, c):
         s.v = c.get("vurus", []); r = np.random.default_rng(7)
         for e in s.v:
@@ -115,6 +116,8 @@ class Vurus:
                 if n < 2:
                     y_ = cv2.GaussianBlur(cv2.cvtColor(im, cv2.COLOR_RGB2GRAY), (0, 0), 2); es = np.percentile(y_, 62); m = (y_ > es) ^ (n == 1); m = m ^ (e["r"] > e["g"][n][e["a"]]) if n == 0 else m
                     im = np.where(m[..., None], np.array([255, 246, 226], np.uint8), np.array([14, 12, 20] if n == 0 else [24, 40, 84], np.uint8)).astype(np.uint8)
+            if k == "renkten" and (0 <= t - e.get("t", 0) < e["sure"] or e.get("ters") and t >= e["t"]):
+                u = yum((t - e.get("t", 0)) / e["sure"]); u = u if e.get("ters") else 1 - u; im = cv2.addWeighted(im, 1 - u, np.full_like(im, e.get("renk", [255, 246, 226])), u, 0)
             if k == "kivil" and 0 <= t - e["t"] < .7:
                 q = t - e["t"]; L = np.zeros((H, W), np.uint8); cx, cy = e["yer"][0] * W, e["yer"][1] * H
                 for vx, vy, o in e["p"]:
