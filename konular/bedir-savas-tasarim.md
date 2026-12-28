@@ -16,9 +16,12 @@ Süre hedefi 2 dk 55 sn (Instagram tavsiye sınırı 3 dk). Üretim öncesi meti
 - Yüz at rivayette var; atlıların toplu hücumu bizim sahnelememiz, anlatıcı "atlılar yaklaştı"dan fazlasını söylemez. Müslüman atı: iki (bir rivayette üç).
 - Parola için İbn Sa'd 2/10 farklı lafızlar verir ("yâ mansûr emit" vb.); "Ehad, Ehad" İbn Hişâm'ın naklidir. Fonun zikir temposu bu paroladan kurulur.
 - Ukkâşe'nin kılıcı: "rivayete göre". Veren el gösterilmez; yalnız yerdeki kırık kılıç ve Ukkâşe'nin elindeki odun.
-- Zübeyr: mızrağın girdiği yer gösterilmez; zırhlının gözleri, uçan mızrak, düşen kalkan.
+- Zübeyr: Buhârî 3998'de mızrağı FIRLATMAZ, üzerine yürüyüp SAPLAR (aneze: kısa mızrak); değdiği yer gösterilmez. Mızrağın demiri eğrilir, Resûlullah (s.a.v.) sonra ister; Hz. Ebû Bekir, Ömer, Osman ve Ali'nin ailesine, sonra Abdullah b. Zübeyr'e geçer.
 - Allah Resûlü'nün (s.a.v.) sözü anlatılırken karede tek kişi yok. Kan, yara, akrobasi, sıçrama yok. Zülfikar yok.
 - Heyecan ölçüsü: her dövüşte tek belirleyici hareket; ağır çekim yalnız üç yerde; her safhanın çekim boyu bir öncekinden kısa; doruk = sessizlik.
 - Tilavet kesilmez, altında ses yok.
 - Tahmin gider: 9-11 $ (eldeki çekimlerin bir kısmı kullanılırsa altı). Önce 2. ve 4a deneme: ~2 $.
 - Ebû Huzeyfe (r.a.) taslağı 19. bölüme kalır. 10, 12, 13 ve 15. bölümlerle örtüşme: film onaylanınca bu bölümler kısaltılır ya da filmin içine alınır.
+
+## Deneme 1 (28.12.2026, Yasin «üret bir göreyim»): safha 2 + 4a
+Kareler zs01–zs10; palet fa1 (soğuk gölge, turuncu ters ışık). Eski sepya düz görünüm bırakıldı.
