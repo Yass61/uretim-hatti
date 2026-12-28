@@ -31,3 +31,10 @@ Ortam sesi (rüzgâr, gece, kandil) ve birkaç gerçek ses. Sürekli müzik yok.
 3. Kalan bölümler onaylı örnek üzerinden toplu üretilir; tek tek deneme yok.
 4. Gönderilmeden önce: `tarz.py`, bütün karelerin gözle kontrolü, ses ölçümü.
 Yeni fikir üretimin ortasında uygulanmaz; bu dosyaya öneri olarak yazılır, sonraki diziye karar verilir.
+
+## 7. Metin denetimi (28.12.2026, Gemini okumasından alınanlar)
+- Kart sonrası ilk cümle «Bunu söyleyen… / Bunu soran…» kalıbıyla başlamaz; tilavet girişi her bölümde aynı cümle olmaz.
+- Tilavet ortasından kesilmez (sonu «…» ile bırakılabilir).
+- Sesli okunur: iki anlama gelen söz («Azdılar») değiştirilir, konuşanın kim olduğu cümlede söylenir.
+- «Bu âyet bunun üzerine indi» yalnız kaynak açıkça öyle diyorsa yazılır.
+- Metin bitince kaynağı görmemiş ikinci bir göze okutulur; uyarı kaynaktan bakılmadan uygulanmaz.
