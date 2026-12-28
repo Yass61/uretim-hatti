@@ -27,3 +27,14 @@ Süre hedefi 2 dk 55 sn (Instagram tavsiye sınırı 3 dk). Üretim öncesi meti
 Kareler zs01–zs10; palet fa1 (soğuk gölge, turuncu ters ışık). Eski sepya düz görünüm bırakıldı.
 - Sonuç: `anime/tarif/deneme/bedir_deneme4.py` + `_ses.py`, 58,6 sn, 17 çekim (6 yeni hareketli, 26 sn). Gider ~2,6 $ (14 kare 0,70 + video 1,82 + ses). Telegram'a gönderildi; Yasin'in görüşü bekleniyor.
 - Öğrenilen: fa1 paleti eski sepyadan belirgin güçlü; bütün film bu paletle. zg08'de 67-80. kareler arasında Zübeyr'in (r.a.) burnu görünüyor, kesildi. zs01 (yürüyen ayaklar) hücum bölümüne saklandı. Fon ve efektte tek geçişli loudnorm kullanılmaz, sessizliği şişiriyor.
+
+## Karar (Yasin 28.12.2026 19:43): deneme 4 «iyi, tamam». Bütün film bu palet ve tempoyla.
+### Film metni (onaya sunuldu)
+0. Bedir. İki ordu karşı karşıya dizildi. / Bu yanda deve kuşu tüyüyle Hz. Hamza (r.a.), kırmızı bağıyla Ebû Dücâne (r.a.), sarı sarığıyla Zübeyr bin Avvâm (r.a.). / Karşıda Mekke'nin büyükleri: Utbe, Şeybe, Ebû Cehil. / Karşıdakiler yabancı değildi. Aynı evlerde büyümüşlerdi.
+1. Kureyş'ten üç kişi öne çıktı: Utbe, kardeşi Şeybe, oğlu Velîd. / Karşılarına Hz. Hamza, Hz. Ali ve Ubeyde bin Hâris (r.anhüm) yürüdü. / Şeybe düştü. Velîd düştü. Ubeyde ağır yaralandı. İki arkadaşı yetişti, onu omuzlayıp döndü. / «Yâ Resûlallah, ben şehit değil miyim?» «Evet, şehitsin.»
+2. Karşıda yüz at vardı. Bu yanda iki. / Emir açıktı: İyice yaklaştıklarında ok atın.
+3. Allah Resûlü (s.a.v.) yerden bir avuç çakıl aldı, Kureyş'e doğru attı: «Yüzler kararsın!» Sonra ashabına seslendi: «Hücum!» / Dillerinde tek söz vardı: Ehad. Ehad.
+4. Zübeyr (r.a.): karşısındaki baştan ayağa zırhlıydı, yalnız gözleri görünüyordu. Mızrağını geri aldığında demiri eğrilmişti. / Ukkâşe bin Mihsan'ın (r.a.) kılıcı kırıldı. Rivayete göre Allah Resûlü (s.a.v.) ona bir odun verdi. Ukkâşe odunu salladı, elinde kılıca döndü. / İki genç Ebû Cehil'i arıyordu. Gördüler. İki şahin gibi atıldılar.
+5. (Bütün sesler kesilir.) Tilavet: Enfâl 17, meal ekranda.
+6. Sayıları azdı. Yardım Allah'tandı.
+Kalan gider tahmini ~6,5 $ (18 kare, 70 sn hareketli çekim, düzeltme payı); film toplamı ~9 $.
