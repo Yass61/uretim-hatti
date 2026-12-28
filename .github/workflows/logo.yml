@@ -22,7 +22,7 @@ jobs:
           print("gruptaki hesaplar:", grup)
           r = requests.get(p["avatar_url"], timeout=60); r.raise_for_status()
           im = Image.open(io.BytesIO(r.content)).convert("RGB"); print("boyut", im.size)
-          im.save("varliklar/marka/logo.jpg", quality=95)
+          im.resize((800, 800), Image.LANCZOS).save("varliklar/marka/logo.jpg", quality=95)
           PY
           git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
-          git add varliklar/marka; git diff --cached --quiet || git commit -qm "Logo (Instagram profil resmi) [skip ci]"; git pull -q --rebase && git push -q
+          git add -f varliklar/marka; git diff --cached --quiet || git commit -qm "Logo (Instagram profil resmi) [skip ci]"; git pull -q --rebase && git push -q
