@@ -1,6 +1,7 @@
-# Furkan ses kılavuzu (Fable 5.2, 28.12.2026; onay: dinleme sonucuna göre)
+# Furkan ses kılavuzu (Fable 5.2, 28.12.2026; Yasin B okumasını seçti: 28.12.2026 22:08)
 
 ## Uygulama notları (önce bunlar geçerli)
+- **KARAR (Yasin):** B okuması. «B daha dinlenebilir; A efekt yapmak için kasıyor gibi, videoda yorabilir.» Düz anlatım düz okunur; «gerilim kuran» talimatı kullanılmaz.
 - Kabul: tür başına okuma talimatı; tek bendir vuruşu dizinin imzası (kart, son kare, yerine gelen söz); sürekli vurmalı fon yalnız 16. bölümde; cümle başına en çok bir efekt; kalabalık için tek tek ses değil yatak; ney yok.
 - Tilavetten önce 1,8 sn, sonra 2,3 sn boşluk; altında ses yok.
 - Uygulanmayan: «el izi» gibi Allah Resûlü'nü (s.a.v.) çağrıştıran görüntüye efekt; el izi çizilmiyor.

@@ -16,13 +16,13 @@ Yasin: «Bir tarzımız olsa, konularda rastgele üretim ve düzeltmelerle uğra
 55-150 sn · 10-23 çekim, ortalama en az 4 sn · en çok 1,6 kelime/sn · cümle en çok 12 kelime · tilavet bölümün ilk yarısı geçmeden gelmez (%45) · çekim başına tek, yumuşak kamera hareketi (elde kamera titremesi yok; yavaşlatılan klipte ara kare hesaplanır).
 
 ## 3. Söz
-Tek anlatıcı (Enceladus, tempo 1,2), sakin ve tok. Sade Türkçe. (r.a.) ilk geçişte okunur, sonra yalnız ekranda; (s.a.v.) hep okunur. «Mekke'nin büyükleri» değil «Mekkeli müşriklerin önde gelenleri». Rivayetin derecesi gerekiyorsa «rivayete göre». Klişe ve yapay soru yok.
+Tek anlatıcı (Enceladus), sakin ve tok; tempo ve okuma talimatı cümlenin türüne göre (`ses-kilavuzu.md`, B okuması): düz 1,17 · sahabe sözü 1,12 · soğuk açılış ve merak 1,10 · Allah Resûlü'nün (s.a.v.) sözü 1,05. Dinleyeni yoran, efekt kovalayan okuma yok. Sade Türkçe. (r.a.) ilk geçişte okunur, sonra yalnız ekranda; (s.a.v.) hep okunur. «Mekke'nin büyükleri» değil «Mekkeli müşriklerin önde gelenleri». Rivayetin derecesi gerekiyorsa «rivayete göre». Klişe ve yapay soru yok.
 
 ## 4. Görüntü
 Mürekkep çizgili, iki tonlu anime; derin lacivert gölge, tek sıcak ışık (kandil, kapı aralığı ya da alçak güneş). Tek kişi ya da tek eşya odakta; arkadan, elden, eşyadan. Her dizinin tekrar eden bir eşyası olur (Kapı: kapı ve kılıç; Furkan: kum ve iki saf). Yüz yok; peygamber ve melek çizilmez; kan ve yara yok; Allah Resûlü'nün (s.a.v.) sözü anlatılırken karede tek kişi yok.
 
 ## 5. Ses
-Ortam sesi (rüzgâr, gece, kandil) ve birkaç gerçek ses. Sürekli müzik yok.
+Ortam sesi (rüzgâr, gece, kandil) ve birkaç gerçek ses. Sürekli müzik yok; imza tek bendir vuruşu (kart, son kare, yerine gelen söz). Cümle başına en çok bir efekt. Tilavetten önce 1,8 sn, sonra 2,3 sn boşluk.
 **Savaş bölümü istisnası:** vurmalı fon ve hızlı kesme yalnız tek bir bölümde, en çok 20 sn, dövüşenler önceden tanıtılmışsa. Bölümün kalanı aynı sakin kalıpta.
 
 ## 6. İş sırası (düzeltme turunu bitirmek için)
