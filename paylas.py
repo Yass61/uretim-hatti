@@ -361,10 +361,16 @@ def takvim_denetle() -> list[str]:
     h = {"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"}
     sorun, uzak = [], {}
     for durum in ("scheduled", "failed"):
-        r = requests.get(f"{API}/posts", headers=h, params={"status": durum, "per_page": 50}, timeout=60)
-        if r.status_code >= 400:
-            return [f"Postproxy takvimi okunamadı ({r.status_code})"]
-        for g in r.json().get("data") or []:
+        liste = []
+        for sayfa in range(1, 11):                 # öteki hesaplarla birlikte 50'yi aşabilir
+            r = requests.get(f"{API}/posts", headers=h, params={"status": durum, "per_page": 50, "page": sayfa}, timeout=60)
+            if r.status_code >= 400:
+                return [f"Postproxy takvimi okunamadı ({r.status_code})"]
+            d = r.json().get("data") or []
+            liste += d
+            if len(d) < 50:
+                break
+        for g in liste:
             uzak[g.get("id")] = g
             if durum == "failed" or g.get("status") == "failed":
                 sorun.append(f"başarısız gönderi: {g.get('id')}")
