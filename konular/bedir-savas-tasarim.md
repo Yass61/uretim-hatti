@@ -1,0 +1,24 @@
+# Bedir: komple savaş sahnesi tasarımı (28.12.2026, Yasin'in düzenine göre; ONAY BEKLİYOR)
+Yasin 14:58: «3'e 3 çıkış 1. safha; öncesinde karşılıklı saflarda kimlerin olduğu; sonra ok ve hücum; arkasından bire bir dövüşler. Titiz, abartıya kaçmadan heyecanı doruğa çıkar. Atlı hücumlar da heyecan katıyor.»
+Süre hedefi 2 dk 55 sn (Instagram tavsiye sınırı 3 dk). Üretim öncesi metin ve kareler onaya gider.
+
+| # | Safha | sn | Olay | Kaynak (Şamile baskısı) |
+|---|---|---|---|---|
+| 0 | İki saf | 25 | Kimler, kaç kişi, kaç at. Tanıtma işareti: Hz. Hamza (r.a.) deve kuşu tüyü, Zübeyr (r.a.) sarı sarık, Ebû Dücâne (r.a.) kırmızı bant | İbn Sa'd 3/6, 3/76, 3/420; atlar İbn Sa'd 2/17-18, İbn Hişâm 1/666 |
+| 1 | Üçe üç | 35 | Utbe, Şeybe, Velîd – Ubeyde, Hamza, Ali (r.anhüm). Üç ayrı ritim. Ubeyde'nin sorusu ve "Evet, şehitsin" | bölüm 12 kaynakları |
+| 2 | Ok | 25 | Kureyş atlıları üstümüze gelir; "İyice yaklaşınca ok atın" | Buhârî 2900 |
+| 3 | Bir avuç toprak, hücum | 15 | "Yüzler kararsın" – "Hücum!"; Mikdâd ve Zübeyr (r.a.) at üstünde; parola "Ehad, Ehad" | İbn Hişâm 1/628, 1/634 |
+| 4 | Bire bir | 40 | (a) Zübeyr (r.a.) – yalnız gözleri görünen zırhlı Ubeyde b. Saîd; (b) Ukkâşe'nin (r.a.) kılıcı kırılır, verilen odunla döner; (c) iki genç, Ebû Cehil'e iki şahin gibi | Buhârî 3998; İbn Hişâm 1/637; Buhârî (bölüm 14) |
+| 5 | Sükût | 30 | Çarpışmanın ortasında bütün ses kesilir; yalnız Enfâl 17 tilaveti; bozgun ağır çekim | bölüm 15 |
+| 6 | Son | 5 | Sancak, boş ova, tek cümle | |
+
+## Dikkat
+- Yüz at rivayette var; atlıların toplu hücumu bizim sahnelememiz, anlatıcı "atlılar yaklaştı"dan fazlasını söylemez. Müslüman atı: iki (bir rivayette üç).
+- Parola için İbn Sa'd 2/10 farklı lafızlar verir ("yâ mansûr emit" vb.); "Ehad, Ehad" İbn Hişâm'ın naklidir. Fonun zikir temposu bu paroladan kurulur.
+- Ukkâşe'nin kılıcı: "rivayete göre". Veren el gösterilmez; yalnız yerdeki kırık kılıç ve Ukkâşe'nin elindeki odun.
+- Zübeyr: mızrağın girdiği yer gösterilmez; zırhlının gözleri, uçan mızrak, düşen kalkan.
+- Allah Resûlü'nün (s.a.v.) sözü anlatılırken karede tek kişi yok. Kan, yara, akrobasi, sıçrama yok. Zülfikar yok.
+- Heyecan ölçüsü: her dövüşte tek belirleyici hareket; ağır çekim yalnız üç yerde; her safhanın çekim boyu bir öncekinden kısa; doruk = sessizlik.
+- Tilavet kesilmez, altında ses yok.
+- Tahmin gider: 9-11 $ (eldeki çekimlerin bir kısmı kullanılırsa altı). Önce 2. ve 4a deneme: ~2 $.
+- Ebû Huzeyfe (r.a.) taslağı 19. bölüme kalır. 10, 12, 13 ve 15. bölümlerle örtüşme: film onaylanınca bu bölümler kısaltılır ya da filmin içine alınır.
