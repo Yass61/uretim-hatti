@@ -1,0 +1,53 @@
+{
+ "_not": "Furkan ses denemesi: a = Kapı'daki tek talimat, b = cümle türüne göre talimat (Fable 5.2 ses kılavuzu)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+ },
+ "soz": {
+  "a1": "Öğle sıcağında, göğsüne kocaman bir kaya koydular.",
+  "b1": {
+   "metin": "Öğle sıcağında, göğsüne kocaman bir kaya koydular.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Yavaşça, önemli bir şeyi ilk kez söyler gibi. Cümle sonunda sesi yükseltme, düşür:"
+  },
+  "a2": "Mekke'de, kızgın kumun üzerinde yatan Bilâl'di (r.a.).",
+  "b2": {
+   "metin": "Mekke'de, kızgın kumun üzerinde yatan Bilâl'di (r.a.).",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "a3": "Başında Ümeyye bin Halef duruyordu: “Ölünceye ya da dininden dönünceye kadar böyle kalacaksın.”",
+  "b3": {
+   "metin": "Başında Ümeyye bin Halef duruyordu: “Ölünceye ya da dininden dönünceye kadar böyle kalacaksın.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma. Tırnak içindeki sözü biraz daha sert ve kuru aktar. Bağırma, alay etme:"
+  },
+  "a4": "Bilâl'in tek cevabı vardı: “Ehad... Ehad.” Allah birdir.",
+  "b4": {
+   "metin": "Bilâl'in tek cevabı vardı: “Ehad... Ehad.” Allah birdir.",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma. Tırnak içindeki sözü sıcak ve kararlı aktar. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "a5": "Müslümanlar azdı ve güçsüzdü.",
+  "b5": {
+   "metin": "Müslümanlar azdı ve güçsüzdü.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "a6": "O yıllarda Mekke'de bir âyet indi:",
+  "b6": {
+   "metin": "O yıllarda Mekke'de bir âyet indi:",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "a7": "Rivayete göre Hz. Ömer (r.a.) duydu, kendi kendine sordu: “Hangi topluluk?”",
+  "b7": {
+   "metin": "Rivayete göre Hz. Ömer (r.a.) duydu, kendi kendine sordu: “Hangi topluluk?”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma. Tırnak içindeki sözü sıcak ve kararlı aktar. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  }
+ },
+ "tilavet": {
+  "t5445": [
+   54,
+   45
+  ]
+ },
+ "muzik": {
+  "bendir": "Dry close studio recording of one large bendir frame drum. Only separate single strokes with the palm in the centre of the skin, a deep warm 'dum', one stroke every four seconds, each stroke fully decays into complete silence before the next one. No rhythm, no pattern, no other instrument, no melody, no voice, no breath, no drone, no reverb. Instrumental only."
+ }
+}
