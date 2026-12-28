@@ -59,3 +59,9 @@ Yeni bölümler (dizi 15 → 19):
 - Ok sahnesi (Yasin'in fikri, Enfâl 17): ok ile çakıllar birlikte uçar; kimsenin vurulduğu gösterilmez.
 - Zülfikar: omurga gibi boğumlu geniş namlu; çatal uç yalnız sancaktaki işlemede.
 - Gider ~6,4 $ (22 kare, 74 sn çekim); çekimler 10, 12, 13, 15 ve 24. bölümlerde yeniden kullanılacak.
+
+## Zülfikar tasarımı: KARAR (Yasin, 28.12.2026)
+- En çok bilinen tasarım çizilir: çatal uçlu, uzun ve zarif namlu. Amaç o duyguyu vermek. Örnek kare çizilmez, bölüm üretilirken yapılır.
+- Üstteki "çatal uç yalnız sancakta" kuralının yerini alır; b22 karesi kullanılmaz.
+- Çatal ucun sonraki tasvirlerden geldiği videoda söylenmez, gönderi metninde tek cümleyle yazılır.
+- Savaş sahnesinde Zülfikar görünmez, yalnız kendi bölümünde (24).
