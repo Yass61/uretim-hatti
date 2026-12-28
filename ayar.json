@@ -73,10 +73,11 @@
   "dagitim": {
     "_not": "Instagram dışındaki hesaplar (dagit.py). Hesap Postproxy'ye bağlanınca 'acik' true yapılır. YouTube ana dili İngilizce: yalnız bolum.json'da 'en' alanı olan bölüm gider.",
     "facebook": {
-      "acik": false
+      "acik": true,
+      "sayfa": "1423097530897991"
     },
     "tiktok": {
-      "acik": false
+      "acik": true
     },
     "youtube": {
       "acik": false,
