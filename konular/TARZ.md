@@ -10,10 +10,10 @@ Yasin: «Bir tarzımız olsa, konularda rastgele üretim ve düzeltmelerle uğra
 6. **Tilavet (varsa):** olay tamamlanınca. Önünde onu hazırlayan cümle («Kur'ân şöyle anlatır:»). Bir kez, kesilmez, altında ses yok, meal ekranda.
 7. **Merak (Yasin 28.12.2026: «mini dizi gibi, izleyen diğer bölümü merak etmeli»):** olay tamamlanır, ardından en çok iki kısa cümle sonraki bölümün kapısını açar: biri öne çıkar, bir haber yola çıkar, biri bir şeyi arar. Olmamış şey uydurulmaz, soru sorulmaz, ders verilmez. Yalnız dizinin son bölümü bağlanarak biter (ya da sonraki diziyi açar).
 
-**Dizi bütünü:** sonraki bölümün soğuk açılışı önceki bölümün merakına cevap verir. Her dizide en az iki uzun iplik vardır; başta atılır, birkaç bölüm sonra çözülür (Furkan: «Hangi topluluk?» 1 → 10 → 15; Ümeyye'nin devesi 4 → 16; kumda gösterilen yerler 7 → 19). Yine de her bölüm tek başına anlaşılır: ilk üç cümlede yer ve kişi söylenir.
+**Dizi bütünü:** sonraki bölümün soğuk açılışı önceki bölümün merakına cevap verir. Her dizide en az iki uzun iplik vardır; başta atılır, birkaç bölüm sonra çözülür (Furkan: «Hangi topluluk?» 1 → 10 → 16; Ümeyye 1 → 4 → 16 → 17; kumda gösterilen yerler 7 → 20; sancaktar kardeşler 11 → 22). Yine de her bölüm tek başına anlaşılır: ilk üç cümlede yer ve kişi söylenir.
 
 ## 2. Ölçüler (`anime/tarz.py` çizimden önce denetler; uymayan çizilmez)
-55-150 sn · 10-23 çekim, ortalama en az 4 sn · en çok 1,6 kelime/sn · cümle en çok 12 kelime · tilavet bölümün son yarısında · çekim başına tek, yumuşak kamera hareketi (elde kamera titremesi yok; yavaşlatılan klipte ara kare hesaplanır).
+55-150 sn · 10-23 çekim, ortalama en az 4 sn · en çok 1,6 kelime/sn · cümle en çok 12 kelime · tilavet bölümün ilk yarısı geçmeden gelmez (%45) · çekim başına tek, yumuşak kamera hareketi (elde kamera titremesi yok; yavaşlatılan klipte ara kare hesaplanır).
 
 ## 3. Söz
 Tek anlatıcı (Enceladus, tempo 1,2), sakin ve tok. Sade Türkçe. (r.a.) ilk geçişte okunur, sonra yalnız ekranda; (s.a.v.) hep okunur. «Mekke'nin büyükleri» değil «Mekkeli müşriklerin önde gelenleri». Rivayetin derecesi gerekiyorsa «rivayete göre». Klişe ve yapay soru yok.
@@ -38,3 +38,8 @@ Yeni fikir üretimin ortasında uygulanmaz; bu dosyaya öneri olarak yazılır, 
 - Sesli okunur: iki anlama gelen söz («Azdılar») değiştirilir, konuşanın kim olduğu cümlede söylenir.
 - «Bu âyet bunun üzerine indi» yalnız kaynak açıkça öyle diyorsa yazılır.
 - Metin bitince kaynağı görmemiş ikinci bir göze okutulur; uyarı kaynaktan bakılmadan uygulanmaz.
+- **Pilot en güçlü görüntüyle açılır;** soyut soruyla değil, bir insanın başına gelen şeyle. Dizinin son bölümü pilottaki görüntüye döner ve dizinin adını açıklar.
+- **Dizinin doruğu anında yaşanır;** geri dönüşle ya da ders çerçevesiyle anlatılmaz. Atılan her ipin bağlandığı bölüm yazılır.
+- **Âyet her bölüme konmaz;** yalnız olayın parçasıysa okunur. Art arda bölümlerde aynı yerde ve aynı cümleyle gelmez.
+- **Birbirine benzeyen adlar:** yan kişinin adı söylenmez («gözcü», «kurada adı çıkan oğul»), kaynak tablosunda yazılır.
+- Hikâye uğruna duygu, bakış ya da hareket uydurulmaz; kaynakta yoksa cümle çıkar.

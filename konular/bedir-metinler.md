@@ -1,34 +1,38 @@
-# Furkan: Bedir dizisi, 24 bölüm
+# Furkan: Bedir dizisi, 25 bölüm
 
 28 Ara 2026 · @Yasin
 
-Mini dizi kalıbında 4. taslak: her bölüm tek olay, sonu bir sonrakini açar. **Kalın** satır soğuk açılıştır, ardından bölüm kartı gelir. *Merak* satırları bölümün son sözleridir. Bütün sözleri tek anlatıcı aktarır.
+Mini dizi kalıbında 5. taslak: her bölüm tek olay, sonu bir sonrakini açar. **Kalın** satır soğuk açılıştır, ardından bölüm kartı gelir. *Merak* satırları bölümün son sözleridir. Bütün sözleri tek anlatıcı aktarır.
 
 ## Yola çıkış
 
 ### 1. Hangi Topluluk?
 
-**“O topluluk bozulacak.”**
+**Öğle sıcağında, göğsüne kocaman bir kaya koydular.**
 
-Bu âyet indiğinde Müslümanlar Mekke’deydi.
+Mekke’de, kızgın kumun üzerinde yatan Bilâl’di (r.a.).
 
-Sayıları azdı. Ortada ne bir ordu vardı ne bir savaş.
+Başında Ümeyye bin Halef duruyordu:
 
-Rivayete göre Hz. Ömer (r.a.) âyeti duydu, kendi kendine sordu: “Hangi topluluk?”
+“Ölünceye ya da dininden dönünceye kadar böyle kalacaksın.”
 
-Cevabı bilen yoktu.
+Bilâl’in tek cevabı vardı: “Ehad. Ehad.” Allah birdir.
 
-Yıllar geçti. Müslümanlar evlerini bıraktı, Medine’ye göç etti.
+Müslümanlar azdı ve güçsüzdü.
 
-Soru da Hz. Ömer’le birlikte gitti.
-
-Âyet şuydu:
+O yıllarda Mekke’de bir âyet indi:
 
 *Tilavet: O topluluk bozulacak, arkalarını dönüp kaçacaklar. (Kamer, 45)*
 
-*Merak:* Hz. Ömer o topluluğu bir gün karşısında görecekti.
+Rivayete göre Hz. Ömer (r.a.) duydu, kendi kendine sordu: “Hangi topluluk?”
 
-*Merak:* Bir gün Bedir yolu göründü. Bir evde baba ile oğul, o yol için kura çekecekti.
+Karşılarında bir ordu yoktu. Kendilerinin de ordusu yoktu.
+
+Yıllar geçti. Müslümanlar Medine’ye göç etti. Soru cevapsız kaldı.
+
+*Merak:* Bir gün Bedir yolu göründü.
+
+*Merak:* Bir evde baba ile oğul, o yol için kura çekecekti.
 
 ### 2. Kura
 
@@ -38,7 +42,7 @@ Soru da Hz. Ömer’le birlikte gitti.
 
 Baba, Hayseme’ydi (r.a.). “Birimiz kalmalı” dedi. “Bırak ben gideyim, sen ailenin yanında kal.”
 
-Oğlu Sa’d (r.a.) kabul etmedi.
+Oğlu (r.a.) kabul etmedi.
 
 “Cennetten başka bir şey olsaydı, onu sana bırakırdım.”
 
@@ -48,7 +52,7 @@ Kura çektiler.
 
 Oğlunun adı çıktı.
 
-Sa’d (r.a.) yola koyuldu. Babası evde kaldı.
+Oğul yola koyuldu. Babası evde kaldı.
 
 *Merak:* Yola çıkanlar bir kervanın peşindeydi.
 
@@ -87,6 +91,8 @@ Müslümanların gönlü kervandaydı. Allah ise onlara başka bir şey hazırla
 **“Vallahi, Mekke’nin en iyi devesini alacağım.”**
 
 Ümeyye bin Halef kararını vermişti. Mekkeli müşriklerin önde gelenlerinden.
+
+Bilâl’in (r.a.) göğsüne kaya koyduran adamdı.
 
 Deveyi savaşmak için istemiyordu. Kaçmak için istiyordu.
 
@@ -136,13 +142,15 @@ Allah Resûlü (s.a.v.) “Siz dönün” buyurdu.
 
 “Onlara verilen sözü tutarız. Onlara karşı Allah’tan yardım dileriz.”
 
-*Merak:* Baba ile oğul savaşa katılmadı.
+Baba ile oğul savaşa katılmadı.
 
-*Merak:* Kervanın peşindekilere bir haber ulaşmak üzereydi.
+*Merak:* Kalanlar hâlâ bir kervan bekliyordu.
+
+*Merak:* Gelen, bin kişilik bir orduydu.
 
 ### 6. Deniz
 
-**Ordunun geldiği haberi ulaştı. Kervan elden kaçmıştı.**
+**Kervan kaçmıştı. Üzerlerine bir ordu geliyordu.**
 
 Bazıları isteksizdi. Savaşa hazırlanmamışlardı.
 
@@ -166,9 +174,9 @@ Sa’d bin Muâz (r.a.) anladı: “Galiba bizi kastediyorsun, yâ Resûlallah.�
 
 “Bir kişi bile geri kalmaz.”
 
-*Merak:* Bedir’e yürüdüler.
+*Merak:* Bedir’e vardılar.
 
-*Merak:* Orada, birkaç adamın düşeceği yer şimdiden belliydi.
+*Merak:* Allah Resûlü (s.a.v.) elini boş bir kuma koydu.
 
 ## Bekleyiş
 
@@ -224,7 +232,7 @@ Sonra o geceyi hatırlatan âyet indi:
 
 **“Medine’nin develeri ölüm taşıyor.”**
 
-Umeyr bin Vehb, Kureyş’in gözcüsüydü.
+Bu söz, Kureyş’in kendi gözcüsünden geldi.
 
 Savaştan önce karşı tarafı saymaya gönderilmişti.
 
@@ -238,17 +246,13 @@ Kimseyi bulamadı.
 
 Bin kişinin karşısında üç yüz kişi vardı. Hepsi bu kadardı.
 
-Kureyş’in sevinmesi gerekirdi. Ama Umeyr sevinmedi:
+Kureyş’in sevinmesi gerekirdi. Ama gözcü sevinmedi:
 
 “Bu insanların kılıçlarından başka sığınağı yok.”
 
 “Vallahi, sizden birini öldürmeden onlardan biri ölmez.”
 
-Asırlar önce Tâlût’un az sayıdaki askeri de şöyle demişti:
-
-*Tilavet: Nice az topluluk, Allah’ın izniyle çok topluluğa galip gelmiştir. Allah sabredenlerle beraberdir. (Bakara, 249)*
-
-*Merak:* Umeyr herkesi saymıştı. Bir şeyi sayamamıştı.
+*Merak:* Gözcü herkesi saymıştı. Bir şeyi sayamamıştı.
 
 *Merak:* Karşı tarafta Allah Resûlü (s.a.v.) ellerini açacaktı.
 
@@ -258,7 +262,7 @@ Asırlar önce Tâlût’un az sayıdaki askeri de şöyle demişti:
 
 Bedir’de savaş sabahıydı. Karşıda bin kişi vardı.
 
-Allah Resûlü (s.a.v.) çadırında kıbleye dönmüş, dua ediyordu:
+Allah Resûlü (s.a.v.) kıbleye dönmüş, dua ediyordu:
 
 “Allah’ım, bana vaat ettiğini ver.”
 
@@ -272,51 +276,47 @@ Hz. Ebû Bekir (r.a.) geldi. Örtüyü aldı, omuzlarına koydu, arkasından sar
 
 “Rabbin, sana verdiği sözü yerine getirecek.”
 
-Allah Resûlü (s.a.v.) zırhını giymiş hâlde çadırdan çıktı.
+Allah Resûlü (s.a.v.) zırhını giymiş hâlde çadırından çıktı.
 
-Bir âyet okuyordu:
+Mekke’de inen o âyeti okuyordu:
 
 *Tilavet: O topluluk bozulacak, arkalarını dönüp kaçacaklar. (Kamer, 45)*
 
-Hz. Ömer (r.a.) yıllar önce Mekke’de sormuştu: “Hangi topluluk?”
+*Merak:* Hz. Ömer (r.a.) “Hangi topluluk?” diye sormuştu. Şimdi karşısındaydı.
 
-*Merak:* Topluluk karşısındaydı.
-
-*Merak:* Ve içinde, Müslümanların babaları ve kardeşleri vardı.
+*Merak:* Ama henüz kimse kaçmıyordu.
 
 ## Savaş
 
 ### 11. Karşı Saf
 
-**Bedir’de bir baba ile oğlu, karşı saflardaydı.**
+**“Oğlu orada. Onun için korkuyor.”**
 
-İki ordu karşı karşıya dizildi.
+Ebû Cehil, Utbe için böyle diyordu. İkisi de Mekkeli müşriklerin önde gelenlerindendi.
 
-Bu yanda üç yüz küsur Müslüman. Karşıda bin kişilik Kureyş ordusu.
-
-Ordunun içinde Mekkeli müşriklerin önde gelenleri vardı: Utbe, kardeşi Şeybe, Ebû Cehil.
+Bedir’de iki ordu karşı karşıya dizilmişti.
 
 Yabancı değillerdi. Aynı evlerde büyümüşlerdi.
-
-Utbe karşı saftaydı. Oğlu Ebû Huzeyfe (r.a.) Müslümanların safında.
 
 Hz. Hamza (r.a.) bu yandaydı, kardeşi Abbas karşıda.
 
 Hz. Ali (r.a.) bu yandaydı, ağabeyi Akîl karşıda.
 
-Müslümanların sancağını Mus’ab bin Umeyr (r.a.) taşıyordu.
+İki ordunun sancağını iki kardeş taşıyordu: Mus’ab (r.a.) burada, Ebû Azîz orada.
 
-Kureyş’in sancağı, kardeşi Ebû Azîz’deydi.
+Utbe’nin oğlu Ebû Huzeyfe (r.a.) de Müslümanların safındaydı.
 
-Kan bağı, onları aynı safta tutmamıştı.
+Utbe ayağa kalktı, Kureyş’e seslendi: “Geri dönün.”
 
-Kur’ân, imanı kan bağının önüne koyanları şöyle anlatır:
+“Bugün kazansanız bile, herkes akrabasını öldürenin yüzüne bakacak.”
 
-*Tilavet: Allah’a ve âhiret gününe inanan bir topluluğun, Allah’a ve Resûlüne düşman olanlarla dostluk ettiğini göremezsin. Babaları, oğulları, kardeşleri ya da akrabaları olsalar bile… (Mücâdele, 22)*
+Ebû Cehil dinlemedi: “Korkudan ciğeri şişmiş.”
 
-*Merak:* Karşı saftan üç kişi öne çıktı.
+Bu söz Utbe’ye ulaştı.
 
-*Merak:* En öndeki, o babaydı.
+*Merak:* “Kimin korktuğunu görecek” dedi. Başına bürdesini sardı.
+
+*Merak:* Az önce “dönün” diyen adam, safın önüne çıktı.
 
 ### 12. Üçe Üç
 
@@ -326,35 +326,35 @@ Utbe, Kureyş safından öne çıkmıştı.
 
 Bir yanında kardeşi Şeybe, öbür yanında diğer oğlu Velîd vardı.
 
-Karşılarına üç Medineli genç yürüdü. Utbe onları istemedi. Kendi kavminden birilerini istiyordu.
+Önce üç Medineli genç çıktı. Utbe onları istemedi.
 
-Allah Resûlü (s.a.v.) seslendi: “Kalk, ey Ubeyde. Kalk, ey Hamza. Kalk, ey Ali.”
+Allah Resûlü (s.a.v.) kendi akrabasını çağırdı:
 
-Üçü de kendi akrabasıydı.
+“Kalk, ey Ubeyde. Kalk, ey Hamza. Kalk, ey Ali.”
 
-Ubeyde bin Hâris (r.a.) altmış üç yaşındaydı.
+Ubeyde (r.a.) altmış üç yaşındaydı.
 
-İki ordu bekledi. Altı kişi karşılaştı.
+İki ordu bekledi.
 
-Hz. Hamza (r.a.) Şeybe’yi yendi. Hz. Ali (r.a.) Velîd’i yendi.
+Hz. Hamza (r.a.) ve Hz. Ali (r.a.) rakiplerini yendi.
 
 Ubeyde’nin bacağı ağır yaralandı.
 
-İki arkadaşı yetişti. Utbe’yi öldürdüler, Ubeyde’yi omuzlayıp döndüler.
+İki arkadaşı yetişti. Utbe düştü. Ubeyde’yi omuzlayıp döndüler.
 
-Ubeyde (r.a.) sordu: “Yâ Resûlallah, ben şehit değil miyim?”
+“Yâ Resûlallah” dedi, “ben şehit değil miyim?”
 
 “Evet, şehitsin.”
 
-Dönüş yolunda vefat etti. Medine’yi bir daha göremedi.
+Medine’yi bir daha göremedi. Dönüş yolunda vefat etti.
 
 Ebû Zer (r.a.), şu âyetin o altı kişi hakkında indiğine yemin ederdi:
 
 *Tilavet: Şu iki taraf, Rableri hakkında çekişen iki hasımdır… (Hac, 19)*
 
-*Merak:* Kureyş, önde gelen üç adamını kaybetmişti.
+*Merak:* Karşıda toz yükseldi.
 
-*Merak:* Karşıda toz yükseldi. Atlar geliyordu.
+*Merak:* Kureyş’in atları geliyordu.
 
 ### 13. Birkaç Hurma
 
@@ -383,10 +383,6 @@ Umeyr torbasından birkaç hurma çıkardı, yemeye başladı.
 Sonra durdu. O sözü o an söyledi.
 
 Hurmaları bıraktı, ileri atıldı. Şehit oldu.
-
-Az olanlara verilen söz şuydu:
-
-*Tilavet: Ey Peygamber! Müminleri savaşa teşvik et. İçinizden sabreden yirmi kişi olursa, iki yüz kişiye galip gelir… (Enfâl, 65)*
 
 *Merak:* Kumun üzerinde birkaç hurma kaldı.
 
@@ -424,23 +420,45 @@ Hüküm isteyenlere cevap şu âyetle geldi:
 
 *Tilavet: Eğer fetih istiyorsanız, işte size fetih geldi… (Enfâl, 19)*
 
-*Merak:* Kureyş’i Bedir’e getiren adam artık yoktu.
+*Merak:* Kureyş hâlâ kalabalıktı. Savaş sürüyordu.
 
-*Merak:* O gün Kureyş’e doğru, bir avuç toprak da savrulmuştu.
+*Merak:* Bir sahabi, önündeki düşmanı kovalarken yukarıdan bir ses duydu.
 
-### 15. Bir Avuç Toprak
+### 15. Yukarıdaki Ses
 
-**“Ben falanı öldürdüm.” “Ben falanı esir aldım.”**
+**“İleri, Hayzûm!”**
 
-Bedir bitmişti. Herkes ne yaptığını anlatıyordu.
+Bu ses, Bedir’de savaşan bir sahabinin başının üzerinden geldi.
 
-Oysa o gün başka bir şey de olmuştu.
+Önündeki bir müşriği kovalıyordu.
 
-İki ordu birbirine girmek üzereydi.
+Yukarıda bir kırbaç şakladı. Bir atlı, atına sesleniyordu.
 
-Allah Resûlü (s.a.v.) yerden bir avuç çakıllı toprak aldı.
+Önüne baktı. Kovaladığı adam yere serilmişti.
 
-Kureyş’e doğru attı: “Yüzler kararsın!”
+Yüzünde bir kırbaç izi vardı.
+
+Gördüğünü Allah Resûlü’ne (s.a.v.) anlattı.
+
+“Doğru söyledin” buyurdu. “Bu, üçüncü kat göğün yardımındandır.”
+
+Sabah, örtüsü omuzlarından düşene kadar istediği yardımdı bu.
+
+Cevabı şu âyet haber vermişti:
+
+*Tilavet: Rabbinizden yardım istiyordunuz. O da, “Ben size birbiri ardınca bin melekle yardım ediyorum” diye karşılık verdi. (Enfâl, 9)*
+
+*Merak:* Gözcü, Müslümanların arkasında yardım aramış, bulamamıştı.
+
+*Merak:* Allah Resûlü (s.a.v.) yere eğildi. Avucuna toprak aldı.
+
+### 16. Bir Avuç Toprak
+
+**Allah Resûlü (s.a.v.) yerden bir avuç çakıllı toprak aldı.**
+
+Bedir’de savaş sürüyordu.
+
+Toprağı Kureyş’e doğru attı: “Yüzler kararsın!”
 
 Sonra ashabına seslendi: “Hücum!”
 
@@ -448,21 +466,27 @@ Toz kalktı.
 
 Rivayete göre o toprağın değmediği göz kalmadı.
 
-Saflar bozuldu. Bin kişi, üç yüz kişinin önünden kaçıyordu.
+Saflar bozuldu.
 
-Hz. Ömer’in yıllar önce sorduğu topluluk buydu.
+Bin kişi arkasını döndü.
 
-On dört Müslüman şehit oldu. Biri, kurada adı çıkan Sa’d’dı (r.a.).
+Kaçıyorlardı.
 
-Geride kalanlar “ben” diyordu. Âyet onlara şöyle dedi:
+Mekke’de inen âyetin son sözü de gerçekleşmişti: “Arkalarını dönüp kaçacaklar.”
+
+O gün Bilâl (r.a.) Ümeyye’yi gördü: “Ümeyye kurtulursa ben kurtulmayayım!”
+
+En iyi deve Ümeyye’yi kurtaramadı.
+
+Savaş bitti. Kur’ân, kazananlara şöyle dedi:
 
 *Tilavet: Onları siz öldürmediniz, Allah öldürdü. Attığında da sen atmadın, Allah attı… (Enfâl, 17)*
 
-*Merak:* “Ben” sözü sustu.
+*Merak:* On dört Müslüman şehit olmuştu. Biri, kurada adı çıkan oğuldu.
 
 *Merak:* Mekke hâlâ haber bekliyordu.
 
-### 16. Mekke’ye Haber
+### 17. Mekke’ye Haber
 
 **“Bu adam aklını yitirmiş. Ona beni sorun.”**
 
@@ -500,7 +524,7 @@ Mekkelinin gördüğünü, Kur’ân müminlere şöyle açıkladı:
 
 ## Savaştan sonra
 
-### 17. Ganimet
+### 18. Ganimet
 
 **Zafer günü Müslümanlar tartıştı.**
 
@@ -516,7 +540,7 @@ Bir de Allah Resûlü’nü (s.a.v.) koruyanlar vardı:
 
 Üçünün de söyleyecek sözü vardı.
 
-Ubâde (r.a.) o günü yıllar sonra saklamadan anlattı:
+Oradaki sahabilerden biri o günü yıllar sonra saklamadan anlattı:
 
 “Ganimette ayrılığa düştük, ahlâkımız bozuldu. Allah onu elimizden aldı.”
 
@@ -530,7 +554,7 @@ Allah Resûlü (s.a.v.) ganimeti eşit paylaştırdı. Tartışma bitti.
 
 *Merak:* Müslümanların arasında bir adamın yüzü değişti.
 
-### 18. Utbe’nin Oğlu
+### 19. Utbe’nin Oğlu
 
 **Kuyuya çekilen adam, babasıydı.**
 
@@ -558,7 +582,7 @@ Allah Resûlü (s.a.v.) ona hayır dua etti.
 
 *Merak:* Allah Resûlü (s.a.v.) devesini hazırlattı. O kuyuya doğru yürüdü.
 
-### 19. Kuyu
+### 20. Kuyu
 
 **“Yâ Resûlallah, ruhsuz bedenlerle mi konuşuyorsun?”**
 
@@ -592,7 +616,7 @@ Bir gün aynı soru, cennetin içinden sorulacak:
 
 *Merak:* Medine’de ise bir kabrin üzerine toprak atılıyordu.
 
-### 20. Müjde ve Toprak
+### 21. Müjde ve Toprak
 
 **Zafer haberi geldiğinde, Medine’de bir kabir kapatılıyordu.**
 
@@ -618,11 +642,41 @@ Hz. Osman’a Bedir’de bulunanlar gibi pay ayırdı.
 
 Bedir’in ecrini de ona müjdeledi.
 
-*Merak:* Mekke’den esirler için fidyeler gelmeye başladı.
+*Merak:* Ordu, esirlerle birlikte Medine’ye dönüyordu.
+
+*Merak:* Esirlerden biri, yolda kendi kardeşini gördü.
+
+### 22. Kardeş
+
+**“Kardeşim, benim için söyleyeceğin bu mu?”**
+
+Soran, Bedir’de Kureyş’in sancağını taşıyan Ebû Azîz’di. Esir düşmüştü.
+
+Medineli bir Müslüman ellerini bağlıyordu.
+
+O sırada kardeşi Mus’ab (r.a.) geçti. Müslümanların sancağını o taşımıştı.
+
+Mus’ab, Medineliye seslendi: “Onu sıkı tut. Annesi zengindir, belki fidyesini verir.”
+
+Ebû Azîz o soruyu sordu.
+
+Mus’ab, ellerini bağlayan adamı gösterdi: “Benim kardeşim o, sen değilsin.”
+
+Ama Allah Resûlü’nün (s.a.v.) bir emri vardı: “Esirlere iyi davranın.”
+
+Ebû Azîz sonrasını kendisi anlattı:
+
+“Yemekte ekmeği bana verirlerdi. Kendileri hurma yerdi.”
+
+“Utanır, geri verirdim. Dokunmadan bana uzatırlardı.”
+
+Annesi dört bin dirhem gönderdi, onu kurtardı.
+
+*Merak:* Mekke’den başka fidyeler de geldi.
 
 *Merak:* İçlerinde, Allah Resûlü’nün (s.a.v.) tanıdığı bir kolye vardı.
 
-### 21. Kolye
+### 23. Kolye
 
 **Fidyelerin arasından bir kolye çıktı. Allah Resûlü (s.a.v.) onu tanıdı.**
 
@@ -650,7 +704,7 @@ Ebü’l-Âs serbest kaldı. Kolye, Hz. Zeyneb’e döndü.
 
 *Merak:* “Malım yok” diyordu.
 
-### 22. O Gece
+### 24. O Gece
 
 **“Bunu benden ve eşimden başka kimse bilmiyordu.”**
 
@@ -682,7 +736,7 @@ Hz. Abbas (r.a.) sonraki yıllarda, “Allah bana, benden alınandan fazlasını
 
 *Merak:* Hz. Ömer (r.a.) onun dişlerini sökmek istiyordu.
 
-### 23. Sökülmeyen Diş
+### 25. Sökülmeyen Diş
 
 **“Bırak, ön dişlerini sökeyim.”**
 
@@ -700,81 +754,52 @@ Yıllar geçti. Süheyl (r.a.) Müslüman oldu.
 
 Allah Resûlü (s.a.v.) vefat edince Mekke karıştı.
 
-Dinden dönmeye niyetlenenler vardı. Vali saklandı.
+Dinden dönmeye niyetlenenler vardı.
 
 Bir adam kalktı, konuştu: “Allah’a kulluk eden bilsin ki Allah diridir, ölmez.”
 
-Konuşan, Süheyl’di.
+Konuşan, Süheyl’di. Mekke durdu.
 
-Mekke durdu. Hz. Ömer’e söylenen “bir gün”, o gündü.
+Bilâl’in göğsüne kaya koyulan şehir, artık onun sözünü söylüyordu: Allah birdir.
 
-Âyet, Bedir’i müminlere şöyle hatırlatır:
+O güne giden yol, bir kuyunun başından geçmişti:
 
 *Tilavet: Andolsun, siz güçsüzken Allah size Bedir’de yardım etmişti. Allah’tan sakının ki şükredesiniz. (Âl-i İmrân, 123)*
 
-*Merak:* Bedir’den geriye bir şey daha kalmıştı.
+*Merak:* Kur’ân o güne bir ad verir: Furkan.
 
-*Merak:* Ganimetin içinde bir kılıç. Adı Zülfikar’dı.
-
-### 24. Zülfikar
-
-**Allah Resûlü (s.a.v.) rüyasında, kılıcının ucunu kırık gördü.**
-
-O kılıç, Bedir’de alınan ganimetin içinden çıkmıştı.
-
-Sahibi, Kureyş’in ileri gelenlerinden Münebbih bin Haccâc’dı.
-
-Namlusunda sıra sıra oyuklar, kabzasının başında gümüş vardı.
-
-Adı Zülfikar’dı.
-
-Allah Resûlü (s.a.v.) onu kendisine ayırdı. Adını değiştirmedi.
-
-Kılıç bir gün Hz. Ali’nin (r.a.) eline geçecekti.
-
-Onun adıyla anılacaktı.
-
-Ama önce o rüya vardı.
-
-Bedir’in üzerinden bir yıl geçmişti.
-
-Allah Resûlü (s.a.v.) sabah ashabına anlattı:
-
-“Kılıcımın kırılması, başıma gelecek bir musibettir.”
-
-*Merak:* Mekke ordusu, Medine’nin önündeydi.
-
-*Merak:* Uhud başlıyordu.
+*Merak:* Hakkı bâtıldan ayıran gün.
 
 ## Kaynaklar
 
-En sağlam bölümler Buhârî ve Müslim’e dayananlar: 4, 5, 6, 7, 10, 12, 13, 14 ve 19. Tek başına siyer kitabına dayananlar aşağıda belli.
+En sağlam bölümler Buhârî ve Müslim’e dayananlar: 4, 5, 6, 7, 10, 12, 13, 14, 15 ve 20. Tek başına siyer kitabına dayananlar aşağıda belli.
 
 Bölümleri bağlayan ve “Merak” diye işaretlenen cümleler bizim anlatımımızdır; Uhud’a kadar olan zincir bölümlerin sırasıdır, kaynakta geçen bir sıra iddiası değildir.
 
 | Bölüm | Kaynak | Dikkat |
 | --- | --- | --- |
-| 1. Hangi Topluluk? | Taberî 22/602; İbn Kesîr 7/481 | Zinciri kopuk, “rivayete göre” deniyor |
+| 1. Hangi Topluluk? | İbn Hişâm 1/317-318; Taberî 22/602; İbn Kesîr 7/481 | Hz. Ömer’in sorusunun zinciri kopuk, “rivayete göre” deniyor. Bilâl’in işkencesiyle âyetin inişi aynı güne ait değildir, “o yıllarda” deniyor |
 | 2. Kura | İbn Sa’d 3/367 | |
 | 3. Kervan | İbn Hişâm 1/618, 3/307; Buhârî 3951; İbn Sa’d 2/8, 2/15 | Üç yüz küsur kişi, 2 at, 70 deve; karşıda bin kişi, 100 at |
-| 4. En İyi Deve | Buhârî 3632, 3950 | Ümeyye’nin ölümü ayrıntısıyla anlatılmıyor |
+| 4. En İyi Deve | Buhârî 3632, 3950; İbn Hişâm 1/317 |  |
 | 5. Verilen Söz | Müslim 1787 |  |
 | 6. Deniz | Buhârî 3952; İbn Hişâm 3/258 | Enfâl 6 anlatıcının sözünde geçer, ayrıca tilavet yok |
 | 7. Burası | Müslim 1779, 2873 |  |
 | 8. Yağmur | Taberî 13/423; İbn Hişâm 3/263; İbn Kesîr 2/144 | Vesveseyi veren şeytandır (Taberî 13/423, İbn Abbas’tan). Âyet ortasından kesilmeden okunur |
-| 9. Gözcü | İbn Hişâm 1/622; İbn Sa’d 2/11 | Bakara 249 Tâlût kıssasındandır, bu olay için inmedi |
+| 9. Gözcü | İbn Hişâm 1/622; İbn Sa’d 2/11 | Gözcü, Umeyr bin Vehb’dir; 13. bölümdeki Umeyr bin Humâm’la karışmasın diye adı söylenmiyor |
 | 10. Düşen Örtü | Müslim 1763; Buhârî 3953, 4875 | Hz. Ömer’in anlayışı 1. bölümün rivayetinden |
-| 11. Karşı Saf | İbn Hişâm 3/282, 3/287; İbn Sa’d 4/32; İbn Kesîr 8/53 | Ebû Ubeyde bin Cerrah’ın (r.a.) babasıyla karşılaşması da anlatılır, ama kaynaklar Bedir mi Uhud mu diye ayrılıyor; metne alınmadı |
+| 11. Karşı Saf | İbn Hişâm 1/623-624, 1/645-646, 3/282; İbn Sa’d 4/32; Buhârî 3965 | Utbe’nin sözü kısaltılarak aktarıldı |
 | 12. Üçe Üç | Buhârî 3965-3969; İbn Hişâm 3/267-268; İbn Sa’d 2/12, 3/38; İstîâb 2/444 | Üçüncü sahabi Ubeyde bin Hâris’tir. Kimin kiminle dövüştüğünde rivayetler ayrılıyor, İbn Hişâm esas alındı. “Şehit değil miyim” sözü siyer rivayetidir |
 | 13. Birkaç Hurma | Müslim 1901; Buhârî 3984; İbn Hişâm 3/270 |  |
 | 14. Kendi Duası | İbn Hişâm 1/628; Taberî 13/454; Buhârî 3141, 3988 |  |
-| 15. Bir Avuç Toprak | İbn Hişâm 1/628, 1/714; Taberî 13/442-443; Kuşeyrî 1/609 | Mücâhid: âyet, “ben öldürdüm” diyen ashaba hitaptır. Süddî rivayetinde çakılın üzerinde toprak vardır; “çakıllı toprak” buradan |
-| 16. Mekke’ye Haber | İbn Hişâm 3/288-289 | Alaca atları anlatan, Kureyş saflarındaki Ebû Süfyân bin Hâris’tir; o gün Müslüman değildi. Kervanın başındaki Ebû Süfyân’la karışmasın diye metinde “bir Mekkeli” deniyor |
-| 17. Ganimet | İbn Hişâm 3/283 | “Eşit paylaştırdı” ve “ahlâkımız bozuldu” sözleri Ubâde rivayetinde geçer (“alâ’s-sevâ”) |
-| 18. Utbe’nin Oğlu | İbn Hişâm 3/282; Üsdü’l-gâbe 5/71 | Aslı: “Babam hakkında da öldürülüşü hakkında da şüphe etmedim” |
-| 19. Kuyu | Buhârî 3976; Müslim 2873, 2874; İbn Kesîr 3/417 | Hz. Âişe (r.anhâ) “duyuyorlar” değil “artık biliyorlar” diye nakleder (Buhârî 3978). A’râf 44 bu olay için inmedi |
-| 20. Müjde ve Toprak | İbn Hişâm 1/642; İbn Sa’d 2/13, 3/41 | Zeyd’in bineği metinde söylenmiyor |
-| 21. Kolye | İbn Hişâm 1/653; İbn Sa’d 8/26 |  |
-| 22. O Gece | İbn Sa’d 4/10; Beyhakî 3/142; Buhârî 4018; Taberî 14/74 | Elindeki yirmi ukiyye altın savaşta alınmıştı; eşine bıraktığı mal için kaynak “mal” der, altın demez. Bu yüzden bölümün adı değişti |
-| 23. Sökülmeyen Diş | İbn Hişâm 1/649, 2/666; İsâbe 3/213 |  |
-| 24. Zülfikar | İbn Sa’d 1/377, 2/13, 2/29; Beyhakî 3/136, 3/204; Üsdü’l-gâbe 1/38; TDV “Zülfikar” | Sahibi Münebbih bin Haccâc’dır. Rüyanın yorumu İbn Sa’d’da “kendi başıma gelecek bir musibet”, İbn Hişâm’da “ailemden bir adamın öldürülmesi”dir. Çatal uç sonraki tasvirlerdendir |
+| 15. Yukarıdaki Ses | Müslim 1763 | 10. bölümdeki duayla aynı hadistir. Hayzûm, atın adıdır |
+| 16. Bir Avuç Toprak | İbn Hişâm 1/628, 1/714; Taberî 13/442-443; Kuşeyrî 1/609; Buhârî 2301, 3971 | Taberî’de Süddî rivayetinde çakılın üzerinde toprak vardır. Ümeyye’nin ölümü ayrıntısıyla anlatılmıyor |
+| 17. Mekke’ye Haber | İbn Hişâm 3/288-289 | Alaca atları anlatan, Kureyş saflarındaki Ebû Süfyân bin Hâris’tir; o gün Müslüman değildi. Kervanın başındaki Ebû Süfyân’la karışmasın diye metinde “bir Mekkeli” deniyor |
+| 18. Ganimet | İbn Hişâm 3/283 | “Eşit paylaştırdı” ve “ahlâkımız bozuldu” sözleri Ubâde rivayetinde geçer (“alâ’s-sevâ”) |
+| 19. Utbe’nin Oğlu | İbn Hişâm 3/282; Üsdü’l-gâbe 5/71 | Aslı: “Babam hakkında da öldürülüşü hakkında da şüphe etmedim” |
+| 20. Kuyu | Buhârî 3976; Müslim 2873, 2874; İbn Kesîr 3/417 | Hz. Âişe (r.anhâ) “duyuyorlar” değil “artık biliyorlar” diye nakleder (Buhârî 3978). A’râf 44 bu olay için inmedi |
+| 21. Müjde ve Toprak | İbn Hişâm 1/642; İbn Sa’d 2/13, 3/41 | Zeyd’in bineği metinde söylenmiyor |
+| 22. Kardeş | İbn Hişâm 1/645-646 |  |
+| 23. Kolye | İbn Hişâm 1/653; İbn Sa’d 8/26 |  |
+| 24. O Gece | İbn Sa’d 4/10; Beyhakî 3/142; Buhârî 4018; Taberî 14/74 | Elindeki yirmi ukiyye altın savaşta alınmıştı; eşine bıraktığı mal için kaynak “mal” der, altın demez. Bu yüzden bölümün adı değişti |
+| 25. Sökülmeyen Diş | İbn Hişâm 1/649, 2/666; İsâbe 3/213; Enfâl 41 | “Furkan günü” Enfâl 41’de geçer. “Artık onun sözünü söylüyordu” cümlesi bizim anlatımımızdır |

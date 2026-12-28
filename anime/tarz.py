@@ -28,7 +28,7 @@ def denetle(F, kapi=False):
     if len(ay) > 1: h.append("tilavet bir kez olur")
     if ay:
         i = ay[0]; bas = sum(c["sure"] for c in C[:i]) / T
-        if bas < .55: h.append(f"tilavet hikâyenin ortasında (%{bas*100:.0f}); olay tamamlanınca gelir")
+        if bas < .45: h.append(f"tilavet hikâyenin ortasında (%{bas*100:.0f}); olay tamamlanınca gelir")
         if C[i].get("soz"): h.append("tilavetin üstünde anlatıcı var")
         if not kapi and not any(s["metin"].rstrip().endswith(":") for s in C[i-1].get("soz", [])[-1:]):
             h.append("tilavetten önce hazırlayan cümle yok (son cümle «:» ile biter)")
