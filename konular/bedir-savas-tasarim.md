@@ -25,3 +25,5 @@ Süre hedefi 2 dk 55 sn (Instagram tavsiye sınırı 3 dk). Üretim öncesi meti
 
 ## Deneme 1 (28.12.2026, Yasin «üret bir göreyim»): safha 2 + 4a
 Kareler zs01–zs10; palet fa1 (soğuk gölge, turuncu ters ışık). Eski sepya düz görünüm bırakıldı.
+- Sonuç: `anime/tarif/deneme/bedir_deneme4.py` + `_ses.py`, 58,6 sn, 17 çekim (6 yeni hareketli, 26 sn). Gider ~2,6 $ (14 kare 0,70 + video 1,82 + ses). Telegram'a gönderildi; Yasin'in görüşü bekleniyor.
+- Öğrenilen: fa1 paleti eski sepyadan belirgin güçlü; bütün film bu paletle. zg08'de 67-80. kareler arasında Zübeyr'in (r.a.) burnu görünüyor, kesildi. zs01 (yürüyen ayaklar) hücum bölümüne saklandı. Fon ve efektte tek geçişli loudnorm kullanılmaz, sessizliği şişiriyor.
