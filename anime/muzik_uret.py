@@ -12,6 +12,10 @@ L = json.load(open(sys.argv[1], encoding="utf-8")); K = sys.argv[2]; os.makedirs
 for ad, m in L.get("soz", {}).items():
     y = f"{K}/{ad}.mp3"
     if not os.path.exists(y): open(y, "wb").write(gemini(okunus(m), dict(L["anlatici"]))); print(ad, "tamam", flush=True)
+for ad, (sure, ayet) in L.get("tilavet", {}).items():      # hep aynı okuyucu (ayar.json), âyet bütün
+    from tilavet import indir
+    y = f"{K}/{ad}.mp3"
+    if not os.path.exists(y): indir(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ayar.json"), encoding="utf-8")).get("tilavet", {}).get("okuyucu", "Ghamadi_40kbps"), sure, ayet, y); print(ad, "tamam", flush=True)
 for ad, m in L.get("muzik", {}).items():
     y = f"{K}/{ad}.mp3"
     if os.path.exists(y): continue

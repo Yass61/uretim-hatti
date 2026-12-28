@@ -33,12 +33,41 @@
   "q3": "Zübeyr bin Avvâm, radıyallâhu anh. Başında sarı sarığı.",
   "q4": "Karşısındaki, baştan ayağa zırhlıydı. Yalnız gözleri görünüyordu.",
   "q5": "Mızrağını geri aldığında, demiri eğrilmişti.",
-  "q6": "Allah Resûlü, sallallâhu aleyhi ve sellem, o mızrağı istedi."
+  "q6": "Allah Resûlü, sallallâhu aleyhi ve sellem, o mızrağı istedi.",
+  "f1": "Bedir. İki ordu karşı karşıya dizildi.",
+  "f2": "Bu yanda, deve kuşu tüyüyle Hazreti Hamza, radıyallâhu anh.",
+  "f3": "Kırmızı bağıyla Ebû Dücâne, radıyallâhu anh.",
+  "f4": "Sarı sarığıyla Zübeyr bin Avvâm, radıyallâhu anh.",
+  "f5": "Karşıda Mekke'nin büyükleri: Utbe, Şeybe, Ebû Cehil.",
+  "f6": "Yabancı değillerdi. Aynı evlerde büyümüşlerdi.",
+  "f7": "Kureyş'ten üç kişi öne çıktı: Utbe, kardeşi Şeybe, oğlu Velîd.",
+  "f8": "Karşılarına Hazreti Hamza, Hazreti Ali ve Ubeyde bin Hâris yürüdü. Radıyallâhu anhüm.",
+  "f9": "Şeybe düştü.",
+  "f10": "Velîd düştü.",
+  "f11": "Ubeyde ağır yaralandı. İki arkadaşı yetişti, onu omuzlayıp döndü.",
+  "f12": "Yâ Resûlallah, ben şehit değil miyim?",
+  "f13": "Evet, şehitsin.",
+  "f14": "Allah Resûlü, sallallâhu aleyhi ve sellem, yerden bir avuç çakıl aldı, Kureyş'e doğru attı: Yüzler kararsın!",
+  "f15": "Sonra ashabına seslendi: Hücum!",
+  "f16": "Dillerinde tek söz vardı: Ehad. Ehad.",
+  "f17": "Zübeyr'in karşısındaki, baştan ayağa zırhlıydı. Yalnız gözleri görünüyordu.",
+  "f18": "Ukkâşe bin Mihsan'ın kılıcı kırıldı. Radıyallâhu anh.",
+  "f19": "Rivayete göre Allah Resûlü, sallallâhu aleyhi ve sellem, ona bir odun verdi.",
+  "f20": "Ukkâşe odunu salladı. Elinde kılıca döndü.",
+  "f21": "İki genç, Ebû Cehil'i arıyordu. Gördüler.",
+  "f22": "İki şahin gibi atıldılar.",
+  "f23": "Sayıları azdı. Yardım Allah'tandı."
  },
  "muzik": {
   "m1": "Percussion only war music for a desert battle film, 30 seconds. Ottoman mehter kös war drums, large frame drums (bendir, def), davul, low taiko-like hits and deep sub booms. 0-6 s: one slow heavy heartbeat drum alone, much silence. 6-12 s: frame drums join, tension rises. From 12 s: full thundering galloping rhythm at 150 BPM, layered drum ensemble, relentless and epic, until a sudden hard stop on one huge hit at 29 s. Strictly no melody instruments, no strings, no brass, no synth melody, no vocals, no choir. Instrumental only.",
   "m2": "Epic cinematic battle percussion, 150 BPM galloping 6/8 rhythm from the very first second at full power, 30 seconds. Ensemble of huge kös kettledrums, davul, bendir frame drums with jingles, deep low drone underneath, wooden stick clicks, massive hits every two bars, rising intensity all the time, abrupt end. Middle Eastern desert war film. No melody, no strings, no brass, no vocals. Instrumental only.",
   "z1": "Sufi dhikr ceremony percussion for a solemn, powerful scene, 30 seconds, tempo exactly 100 BPM, usul sofyan 4/4. Large bendir frame drums played by a circle of dervishes, low kudum kettledrums, deep 'dum' on beat one and three, soft 'tek' between; under the drums the rhythmic breathing of many men, a deep wordless chest breath on every beat like in a standing zikr. Begins with one single bendir and breath, more drums join every four bars, grows into an overwhelming, devotional, trance-like pulse at the end. No words, no singing of words, no melody instruments, no cymbals, no modern drum kit, no epic film taiko, no synth.",
   "z2": "Ottoman Sufi devotional music for a sacred battle scene, 30 seconds, 100 BPM, usul duyek. Bendirs and kudum with a steady zikr pulse from the first second, a deep male choir humming one long low drone note 'mmm' without any words, and a single breathy ney flute with a short, grave, longing phrase in makam segah. Strong forward drive, solemn, no cheerful mood. No lyrics, no words, no strings, no brass, no cymbals, no film taiko, no synth."
+ },
+ "tilavet": {
+  "t817": [
+   8,
+   17
+  ]
  }
 }
