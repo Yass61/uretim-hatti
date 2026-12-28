@@ -43,3 +43,5 @@ Yeni fikir üretimin ortasında uygulanmaz; bu dosyaya öneri olarak yazılır, 
 - **Âyet her bölüme konmaz;** yalnız olayın parçasıysa okunur. Art arda bölümlerde aynı yerde ve aynı cümleyle gelmez.
 - **Birbirine benzeyen adlar:** yan kişinin adı söylenmez («gözcü», «kurada adı çıkan oğul»), kaynak tablosunda yazılır.
 - Hikâye uğruna duygu, bakış ya da hareket uydurulmaz; kaynakta yoksa cümle çıkar.
+- **Her bölümün bir ana nesnesi vardır** (kaya, eşik, yular, örtü…); metnin altına tek satır görüntü notu yazılır. Önemli nesne sonraki bölümlerde geri döner (Fable 5.2 taslağından).
+- Allah Resûlü'nün (s.a.v.) eli, el izi ya da gölgesi de çizilmez; O'nun dokunduğu nesne tek başına görünür. Sahabe için «adam» denmez.

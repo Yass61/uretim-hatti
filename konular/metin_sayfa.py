@@ -14,6 +14,7 @@ for p in g.split('\n\n')[3:]:
     elif p.startswith('**'): o.append(f'<p class="acilis">{e(p.strip("*"))}</p><p class="kart">Furkan · {no}. bölüm · {e(ad)}</p>')
     elif p.startswith('*Tilavet'): o.append(f'<p class="tilavet"><b>Tilavet</b>{e(p.strip("*")[9:])}</p>')
     elif p.startswith('*Merak:*'): o.append(f'<p class="merak">{e(p[9:])}</p>')
+    elif p.startswith('*Görüntü:*'): a, b = p[10:].strip()[2:].split('.** ', 1); o.append(f'<p class="gor"><b>{e(a)}</b>{e(b)}</p>')
     else: o.append(f'<p>{e(p)}</p>')
 o.append('</section>')
 sat = [[c.strip() for c in x.strip('|').split('|')] for x in k.split('\n') if re.match(r'\| \d', x)]

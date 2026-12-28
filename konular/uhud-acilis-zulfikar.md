@@ -35,3 +35,8 @@ Allah Resûlü (s.a.v.) sabah ashabına anlattı:
 | Bölüm | Kaynak | Dikkat |
 | --- | --- | --- |
 | 24. Zülfikar | İbn Sa’d 1/377, 2/13, 2/29; Beyhakî 3/136, 3/204; Üsdü’l-gâbe 1/38; TDV “Zülfikar” | Sahibi Münebbih bin Haccâc’dır. Rüyanın yorumu İbn Sa’d’da “kendi başıma gelecek bir musibet”, İbn Hişâm’da “ailemden bir adamın öldürülmesi”dir. Çatal uç sonraki tasvirlerdendir |
+
+## Fable 5.2 taslağından alınan bağ (kaynaktan doğrulandı)
+Bedir kurasında evde kalan baba Hayseme (r.a.) Uhud’a çıktı, orada şehit oldu (İbn Hişâm 2/124; İbn Sa’d 2/33). Açılışta 2. bölümün eşik karesi tersinden: bu kez kapıdan çıkan babadır.
+Öneri cümleler: Yola çıkanların arasında Hayseme (r.a.) vardı. / Bedir kurasında evde kalan baba. / Bu kez evde kalmadı.
+Ebû Azîz de Uhud’da müşriklerin safında öldü (İbn Sa’d 2/33); Mus’ab’ın (r.a.) şehadetiyle birlikte düşünülebilir.

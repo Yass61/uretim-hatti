@@ -2,7 +2,7 @@
 
 28 Ara 2026 · @Yasin
 
-Mini dizi kalıbında 5. taslak: her bölüm tek olay, sonu bir sonrakini açar. **Kalın** satır soğuk açılıştır, ardından bölüm kartı gelir. *Merak* satırları bölümün son sözleridir. Bütün sözleri tek anlatıcı aktarır.
+Mini dizi kalıbında 6. taslak: her bölüm tek olay, sonu bir sonrakini açar. **Kalın** satır soğuk açılıştır, ardından bölüm kartı gelir. *Merak* satırları bölümün son sözleridir. *Görüntü* satırı okunmaz: bölümün ana nesnesi ve yönetmen notudur. Bütün sözleri tek anlatıcı aktarır.
 
 ## Yola çıkış
 
@@ -34,6 +34,8 @@ Yıllar geçti. Müslümanlar Medine’ye göç etti. Soru cevapsız kaldı.
 
 *Merak:* Bir evde baba ile oğul, o yol için kura çekecekti.
 
+*Görüntü:* **Kaya.** Kızgın kum, kayanın gölgesi, avuçları kuma bastırılmış iki el. Yüz ve acı gösterilmez. Kapanış: bir evin eşiğinde iki gölge.
+
 ### 2. Kura
 
 **Baba ile oğuldan biri evde kalacaktı.**
@@ -58,9 +60,11 @@ Oğul yola koyuldu. Babası evde kaldı.
 
 *Merak:* Karşılarına çıkan, kervan olmayacaktı.
 
+*Görüntü:* **Kapı eşiği.** Tek mekân: evin eşiği. Kapanış: yolda küçülen oğul, eşikte kalan baba. Bu kare Uhud dizisinin açılışında tersinden döner.
+
 ### 3. Kervan
 
-**Bir adam, deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.**
+**Biri, deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.**
 
 “Vallahi bu, Medine’nin yemi” dedi.
 
@@ -84,7 +88,9 @@ Müslümanların gönlü kervandaydı. Allah ise onlara başka bir şey hazırla
 
 *Merak:* Kervan gitti. Geriye ordu kaldı.
 
-*Merak:* O ordunun içinde bir adam vardı. Öldürüleceğini biliyordu.
+*Merak:* O ordunun içinde biri, öldürüleceğini biliyordu.
+
+*Görüntü:* **Hurma çekirdeği.** Avuçta ufalanan gübre, çok yakın plan. Kapanış: kıyıya inen kervan, arkada Mekke yönünden kalkan toz.
 
 ### 4. En İyi Deve
 
@@ -118,6 +124,8 @@ Her konakta devesini yanı başına bağladı.
 
 *Merak:* Medine yolunda ise iki Müslüman, Mekkelilere yakalanmıştı.
 
+*Görüntü:* **Deve.** Her konakta çadırın yanına bağlı aynı deve, her seferinde daha yorgun. Kapanış: Medine yolunda durdurulan iki yolcu.
+
 ### 5. Verilen Söz
 
 **Mekkeliler iki Müslümanın yolunu kesti.**
@@ -147,6 +155,8 @@ Baba ile oğul savaşa katılmadı.
 *Merak:* Kalanlar hâlâ bir kervan bekliyordu.
 
 *Merak:* Gelen, bin kişilik bir orduydu.
+
+*Görüntü:* **Kınında iki kılıç.** İki kılıç hiç çekilmez. Kapanış: ters yöne yürüyen iki siluet, ufukta ordunun tozu.
 
 ### 6. Deniz
 
@@ -178,6 +188,8 @@ Sa’d bin Muâz (r.a.) anladı: “Galiba bizi kastediyorsun, yâ Resûlallah.�
 
 *Merak:* Allah Resûlü (s.a.v.) elini boş bir kuma koydu.
 
+*Görüntü:* **Ufuktaki deniz.** Oturan ashab halkası arkadan; bakışlar kadrajın dışına dönük. “Deniz” sözünde ufuk çizgisi. Kapanış: boş kum.
+
 ## Bekleyiş
 
 ### 7. Burası
@@ -201,6 +213,8 @@ Hz. Ömer (r.a.) oradaydı. Gösterilen yerleri gördü.
 *Merak:* Yarına bir gece kalmıştı.
 
 *Merak:* Ve Müslümanların suyu yoktu.
+
+*Görüntü:* **İşaretli kum.** Akşam ışığında kumda tek tek belirlenmiş yerler. El çizilmez. Rüzgâr izleri silmeye başlar.
 
 ### 8. Yağmur
 
@@ -228,6 +242,8 @@ Sonra o geceyi hatırlatan âyet indi:
 
 *Merak:* Kureyş’in safından bir atlı ayrıldı. Onları saymaya geliyordu.
 
+*Görüntü:* **Yağmur ve kum.** Aynı yağmur iki yere düşer: burada sertleşen kum, karşıda çamura batan nal. Fonda yalnız yağmur.
+
 ### 9. Gözcü
 
 **“Medine’nin develeri ölüm taşıyor.”**
@@ -252,9 +268,15 @@ Kureyş’in sevinmesi gerekirdi. Ama gözcü sevinmedi:
 
 “Vallahi, sizden birini öldürmeden onlardan biri ölmez.”
 
+Sahabe o sayıyı, Tâlût’la nehri geçen orduya benzetirdi. Onlar da bu kadardı.
+
+Kur’ân’da o az topluluk, kendinden çoğunu yenmişti.
+
 *Merak:* Gözcü herkesi saymıştı. Bir şeyi sayamamıştı.
 
 *Merak:* Karşı tarafta Allah Resûlü (s.a.v.) ellerini açacaktı.
+
+*Görüntü:* **Atlı gözcü.** Bölüm gözcünün gözünden: at üstünden, uzakta küçük ve sessiz bir saf. Karşı taraftan bakılan tek bölüm. Vadi bomboş.
 
 ### 10. Düşen Örtü
 
@@ -285,6 +307,8 @@ Mekke’de inen o âyeti okuyordu:
 *Merak:* Hz. Ömer (r.a.) “Hangi topluluk?” diye sormuştu. Şimdi karşısındaydı.
 
 *Merak:* Ama henüz kimse kaçmıyordu.
+
+*Görüntü:* **Örtü.** Yalnız kuma düşen örtü ve onu alan el (Hz. Ebû Bekir). Dua sırasında gökyüzü. Kapanış: toz içinde bin kişilik saf.
 
 ## Savaş
 
@@ -317,6 +341,8 @@ Bu söz Utbe’ye ulaştı.
 *Merak:* “Kimin korktuğunu görecek” dedi. Başına bürdesini sardı.
 
 *Merak:* Az önce “dönün” diyen adam, safın önüne çıktı.
+
+*Görüntü:* **İki sancak.** Rüzgârda iki sancak, arada boş kum. Her çift aynı açıdan: önce burada bir sırt, sonra karşıda bir sırt. Kapanış: safın önüne çıkan tek gölge.
 
 ### 12. Üçe Üç
 
@@ -356,6 +382,8 @@ Ebû Zer (r.a.), şu âyetin o altı kişi hakkında indiğine yemin ederdi:
 
 *Merak:* Kureyş’in atları geliyordu.
 
+*Görüntü:* **Altı kılıç.** İki saf arasındaki boşlukta altı kişi, iki ordu kıpırtısız. Dövüş kısa. Duygu, omuzda taşınan Ubeyde’nin sorusunda. Kapanış: ufukta toz.
+
 ### 13. Birkaç Hurma
 
 **“Bu hurmaları yiyecek kadar yaşarsam, uzun bir hayat olur.”**
@@ -387,6 +415,8 @@ Hurmaları bıraktı, ileri atıldı. Şehit oldu.
 *Merak:* Kumun üzerinde birkaç hurma kaldı.
 
 *Merak:* Safın içinde iki genç, tek bir adamı arıyordu.
+
+*Görüntü:* **Hurmalar.** Gerili yaylar, yaklaşan nal sesi, kıpırdamayan saf. Hurma sahnesinde bütün sesler çekilir. Kapanış: kumda kalan hurmalar.
 
 ### 14. Kendi Duası
 
@@ -424,6 +454,8 @@ Hüküm isteyenlere cevap şu âyetle geldi:
 
 *Merak:* Bir sahabi, önündeki düşmanı kovalarken yukarıdan bir ses duydu.
 
+*Görüntü:* **İki genç.** İki gencin kılıç kabzasındaki elleri. Ebû Cehil’in düşüşü gösterilmez; atılan iki genç ve boş kalan yer görünür.
+
 ### 15. Yukarıdaki Ses
 
 **“İleri, Hayzûm!”**
@@ -451,6 +483,8 @@ Cevabı şu âyet haber vermişti:
 *Merak:* Gözcü, Müslümanların arkasında yardım aramış, bulamamıştı.
 
 *Merak:* Allah Resûlü (s.a.v.) yere eğildi. Avucuna toprak aldı.
+
+*Görüntü:* **Kırbaç sesi.** Melek ve at çizilmez: yalnız ses, yarılan toz ve gökyüzü. Kapanış: çakıllı toprak.
 
 ### 16. Bir Avuç Toprak
 
@@ -485,6 +519,8 @@ Savaş bitti. Kur’ân, kazananlara şöyle dedi:
 *Merak:* On dört Müslüman şehit olmuştu. Biri, kurada adı çıkan oğuldu.
 
 *Merak:* Mekke hâlâ haber bekliyordu.
+
+*Görüntü:* **Çakıllı toprak.** Dizinin doruğu; vurmalı fon yalnız burada, en çok 20 sn. Toprak kadrajı kaplar, açılınca bin kişinin sırtı görünür. Sonra tam sessizlik. Kura için eşik karesi bir an döner.
 
 ### 17. Mekke’ye Haber
 
@@ -522,6 +558,8 @@ Mekkelinin gördüğünü, Kur’ân müminlere şöyle açıkladı:
 
 *Merak:* Bedir’de ise kazananlar tartışmaya tutuşmuştu.
 
+*Görüntü:* **Boş yular.** Kâbe’nin gölgesinde oturan kalabalık, ayakta tek haberci. Deve cümlesinde boş yular. Alaca atlar çizilmez.
+
 ## Savaştan sonra
 
 ### 18. Ganimet
@@ -552,7 +590,9 @@ Allah Resûlü (s.a.v.) ganimeti eşit paylaştırdı. Tartışma bitti.
 
 *Merak:* Kureyş’in ölüleri bir kuyuya taşınıyordu.
 
-*Merak:* Müslümanların arasında bir adamın yüzü değişti.
+*Merak:* Bir sahabinin yüzü değişti.
+
+*Görüntü:* **Ganimet yığını.** Üç grup yığının üç yanında. Paylaşımdan sonra yığın yok, üç grup yan yana.
 
 ### 19. Utbe’nin Oğlu
 
@@ -581,6 +621,8 @@ Allah Resûlü (s.a.v.) ona hayır dua etti.
 *Merak:* Üç gün geçti.
 
 *Merak:* Allah Resûlü (s.a.v.) devesini hazırlattı. O kuyuya doğru yürüdü.
+
+*Görüntü:* **Hırka.** Ebû Huzeyfe arkadan; babasının hırkasını tanıyan el. Kuyu uzakta, net değil. Dizinin en sessiz bölümü.
 
 ### 20. Kuyu
 
@@ -616,6 +658,8 @@ Bir gün aynı soru, cennetin içinden sorulacak:
 
 *Merak:* Medine’de ise bir kabrin üzerine toprak atılıyordu.
 
+*Görüntü:* **Kuyu ağzı.** Kuyunun içi ve bedenler gösterilmez. Boş ordugâh, kuyu ağzı, 7. bölümdeki kum. Kapanış: uzaktan bir haberci.
+
 ### 21. Müjde ve Toprak
 
 **Zafer haberi geldiğinde, Medine’de bir kabir kapatılıyordu.**
@@ -646,6 +690,8 @@ Bedir’in ecrini de ona müjdeledi.
 
 *Merak:* Esirlerden biri, yolda kendi kardeşini gördü.
 
+*Görüntü:* **Kabir toprağı.** Kadraj kabir toprağından ayrılmaz; haberci arkada, bulanık yaklaşır. İki ses üst üste: müjde ve toprak.
+
 ### 22. Kardeş
 
 **“Kardeşim, benim için söyleyeceğin bu mu?”**
@@ -660,7 +706,7 @@ Mus’ab, Medineliye seslendi: “Onu sıkı tut. Annesi zengindir, belki fidyes
 
 Ebû Azîz o soruyu sordu.
 
-Mus’ab, ellerini bağlayan adamı gösterdi: “Benim kardeşim o, sen değilsin.”
+Mus’ab, onu bağlayan Medineliyi gösterdi: “Benim kardeşim o, sen değilsin.”
 
 Ama Allah Resûlü’nün (s.a.v.) bir emri vardı: “Esirlere iyi davranın.”
 
@@ -675,6 +721,8 @@ Annesi dört bin dirhem gönderdi, onu kurtardı.
 *Merak:* Mekke’den başka fidyeler de geldi.
 
 *Merak:* İçlerinde, Allah Resûlü’nün (s.a.v.) tanıdığı bir kolye vardı.
+
+*Görüntü:* **İp ve ekmek.** Önce bileğe dolanan ip, sonra elden ele geri uzatılan ekmek. İkisi aynı kadrajla çizilir.
 
 ### 23. Kolye
 
@@ -703,6 +751,8 @@ Ebü’l-Âs serbest kaldı. Kolye, Hz. Zeyneb’e döndü.
 *Merak:* Esirlerin arasında bir akraba daha vardı: Allah Resûlü’nün (s.a.v.) amcası.
 
 *Merak:* “Malım yok” diyordu.
+
+*Görüntü:* **Kolye.** Kolyenin yolculuğu: Mekke’de bir kese, Medine’de açılan örtü, geri dönen yol. Boyunda ya da Allah Resûlü’nün elinde gösterilmez.
 
 ### 24. O Gece
 
@@ -736,6 +786,8 @@ Hz. Abbas (r.a.) sonraki yıllarda, “Allah bana, benden alınandan fazlasını
 
 *Merak:* Hz. Ömer (r.a.) onun dişlerini sökmek istiyordu.
 
+*Görüntü:* **Toprağa konan kese.** Mekke’de kapalı bir oda, iki gölge, bir kese. Bedir’deki sorudan doğrudan o odaya kesilir.
+
 ### 25. Sökülmeyen Diş
 
 **“Bırak, ön dişlerini sökeyim.”**
@@ -756,7 +808,7 @@ Allah Resûlü (s.a.v.) vefat edince Mekke karıştı.
 
 Dinden dönmeye niyetlenenler vardı.
 
-Bir adam kalktı, konuştu: “Allah’a kulluk eden bilsin ki Allah diridir, ölmez.”
+Biri kalktı, konuştu: “Allah’a kulluk eden bilsin ki Allah diridir, ölmez.”
 
 Konuşan, Süheyl’di. Mekke durdu.
 
@@ -769,6 +821,8 @@ O güne giden yol, bir kuyunun başından geçmişti:
 *Merak:* Kur’ân o güne bir ad verir: Furkan.
 
 *Merak:* Hakkı bâtıldan ayıran gün.
+
+*Görüntü:* **Kaya.** İki zaman tek kesmeyle: bağlı bir esirin sırtı, yıllar sonra kalabalığın önünde aynı sırt. Kapanış: 1. bölümdeki kaya, artık boş; üstünde “Furkan”.
 
 ## Kaynaklar
 
@@ -786,7 +840,7 @@ Bölümleri bağlayan ve “Merak” diye işaretlenen cümleler bizim anlatım�
 | 6. Deniz | Buhârî 3952; İbn Hişâm 3/258 | Enfâl 6 anlatıcının sözünde geçer, ayrıca tilavet yok |
 | 7. Burası | Müslim 1779, 2873 |  |
 | 8. Yağmur | Taberî 13/423; İbn Hişâm 3/263; İbn Kesîr 2/144 | Vesveseyi veren şeytandır (Taberî 13/423, İbn Abbas’tan). Âyet ortasından kesilmeden okunur |
-| 9. Gözcü | İbn Hişâm 1/622; İbn Sa’d 2/11 | Gözcü, Umeyr bin Vehb’dir; 13. bölümdeki Umeyr bin Humâm’la karışmasın diye adı söylenmiyor |
+| 9. Gözcü | İbn Hişâm 1/622; İbn Sa’d 2/11; Buhârî 3957-3959; Bakara 249 | Gözcü, Umeyr bin Vehb’dir; 13. bölümdeki Umeyr bin Humâm’la karışmasın diye adı söylenmiyor. Tâlût benzetmesi Berâ bin Âzib rivayetidir |
 | 10. Düşen Örtü | Müslim 1763; Buhârî 3953, 4875 | Hz. Ömer’in anlayışı 1. bölümün rivayetinden |
 | 11. Karşı Saf | İbn Hişâm 1/623-624, 1/645-646, 3/282; İbn Sa’d 4/32; Buhârî 3965 | Utbe’nin sözü kısaltılarak aktarıldı |
 | 12. Üçe Üç | Buhârî 3965-3969; İbn Hişâm 3/267-268; İbn Sa’d 2/12, 3/38; İstîâb 2/444 | Üçüncü sahabi Ubeyde bin Hâris’tir. Kimin kiminle dövüştüğünde rivayetler ayrılıyor, İbn Hişâm esas alındı. “Şehit değil miyim” sözü siyer rivayetidir |
