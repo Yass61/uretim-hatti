@@ -2,6 +2,8 @@
 import sys, json, os, subprocess; sys.path[:0]=[os.path.dirname(os.path.abspath(__file__)),'/home/claude/uretim-hatti/anime']; import canli
 from bedir_deneme4 import v,s,el,T,siyah,tozlu,K
 import gzip
+def el(sure,z0,z1,x0=.5,y0=.5,x1=None,y1=None,titre=0,hz=0,t=1):   # tek, kesintisiz yumuşak kamera: elde kamera titremesi göz yoruyordu (Yasin 28.12.2026)
+    return [[0,z0,x0,y0],[sure,z1,x0 if x1 is None else x1,y0 if y1 is None else y1]]
 kum=[196,128,70]; B=lambda d,**k: dict(tur='renkten',sure=d,**k)
 C=[
 v('nal','fv4a',.2,1.4),
@@ -14,7 +16,7 @@ s('ara','yk06',4.3,el(4.3,1.18,1.0,.5,.6,.5,.5),[T(40,.35)]),
 v('uc3','yg07',0,4,6.8), v('kar3','yg08',0,4,7.2), s('kar4','yk08',1.2,el(1.2,1.7,1.85,.3,.42,titre=.002,hz=6),[T()]),
 v('hamza','yg09',.5,1.92), v('hamza2','yg09',2.8,4,1.5,vurus=[dict(tur='savrul',t=0,sure=.16,yon=[.2,1])]),
 v('ali','yg10',.2,2.05), v('kilic','yg10',3.12,3.7,.7,kirp=[.56,.0,1,.44]), v('ali2','yg10',4.35,5,1.15,kirp=[0,.08,.8,.88]),
-v('ubeyde','yg11',0,1.4,2.7),
+v('ubeyde','yg11',0,1.15,2.7),
 s('tasima','yk12',7.6,el(7.6,1.55,1.0,.5,.62,.5,.5,.0012,1.5),[T(40,.3)]),
 s('gok','yk25',3.3,el(3.3,1.0,1.06,.5,.45,.5,.38,.0006,1),[T(20,.2)],kirp=[0,0,1,.56]),
 v('bekleyis','zg02',0,4,5.0), s('yaylar','zs03',4.4,el(4.4,1.02,1.32,.5,.5,.62,.33,.0016,3),[T()]), v('geliyor','zg04',0,1.5), s('uc','zs03',1.0,el(1.0,2.5,2.62,.80,.245,titre=.003,hz=14),[T(20,.3)]),
@@ -32,6 +34,18 @@ s('gencler','yk20',2.8,el(2.8,1.35,1.12,.5,.6,.5,.52,.0014,3),[T(60,.5)]), v('sa
 v('sukut','yg22',0,5.8,10.6,kirp=[.33,.22,1,.89]), v('hezimet','yg23',.1,6,11.6),
 s('son','yk25',7.2,el(7.2,1.45,1.0,.5,.72,.5,.5,.0005,1),[T(25,.25),dict(tur='kumas',yer=[.66,.665],yari=[.1,.03],guc=.006,hiz=4)],vurus=[B(1.0,t=6.2,renk=siyah,ters=True)]),
 ]
+for c in C:
+    c['akici']=True
+    for e in c.get('etki',[]):
+        if e['tur']=='kumas': e['guc']*=.55; e['hiz']=e.get('hiz',3.2)*.7
+def akit():   # yavaşlatılan klipler: tekrar eden kare takılma yapıyordu; ara kareler hareketten hesaplanır
+    for c in C:
+        if not c.get('video'): continue
+        hz=(c['vson']-c['vbas'])/c['sure']
+        if hz>=.97: continue
+        y=f"ak_{c['ad']}.mp4"
+        subprocess.run(['ffmpeg','-y','-v','error','-ss',str(c['vbas']),'-t',str(c['vson']-c['vbas']),'-i',K+c['video'],'-an','-vf',f"setpts=(PTS-STARTPTS)/{hz:.5f},minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none,tpad=stop_mode=clone:stop_duration=1",'-t',str(c['sure']+.2),'-c:v','libx264','-crf','12','-preset','veryfast','-pix_fmt','yuv420p',K+y],check=True)
+        c.update(video=y,vbas=0,vson=c['sure'])
 t=0; Z={}
 for c in C: c['sure']=round(c['sure']*24)/24; c['_t']=t; Z[c['ad']]=t; t+=c['sure']
 TOP=t
@@ -59,4 +73,4 @@ def film():
         ayet=dict(arapca=ay['arapca'],meal='Onları siz öldürmediniz, Allah öldürdü. Attığında da sen atmadın, Allah attı. Allah bunu, müminleri güzel bir imtihandan geçirmek için yaptı. Allah işitendir, bilendir. (Enfâl, 17)',bas=TIL-.1,bit=TIL+21.6,yer=230))
 if __name__=='__main__':
     print('toplam',round(TOP,2)); json.dump(film(),open(K+'bedir-film.json','w'),ensure_ascii=False,indent=1)
-    if len(sys.argv)<2: canli.ciz({'cekimler':C},'/tmp/sv',K+'sessiz6.mp4')
+    if len(sys.argv)<2: akit(); canli.ciz({'cekimler':C},'/tmp/sv',K+'sessiz6.mp4')

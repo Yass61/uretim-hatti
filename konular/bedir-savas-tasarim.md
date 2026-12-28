@@ -43,3 +43,17 @@ Kalan gider tahmini ~6,5 $ (18 kare, 70 sn hareketli çekim, düzeltme payı); f
 - `anime/tarif/deneme/bedir_savas.py` (kurgu, söz, ekran yazısı) + `bedir_savas_ses.py` (ses). Kareler yk02–yk25, çekimler yg07–yg23. Yasin'e gönderildi, görüşü bekleniyor.
 - Gider: deneme ~2,6 $ + kalan ~4,6 $ (19 kare 0,95 + 51 sn 3,57 + ses) = ~7,2 $.
 - Yüz için kesilen yerler: yg11'in 1,4. saniyesinden sonrası (Hz. Ali'nin (r.a.) yüzü profilden), yg17'nin sonu, yg22'nin sol üçte biri. fv10'da tek atlı 2. saniyeden sonra beliriyor, çıkarıldı.
+
+## FİLM REDDEDİLDİ (Yasin 28.12.2026 20:54)
+«Kurgunu beğenmedim, hikâye anlaşılmıyor… koşuşturma, kargaşa, rastgele bilgiler gibi. Kapı serisi daha çok hoşuma gitti: soğuk açılış, sonra bölüm adı. "Mekke'nin büyükleri" değil "Mekkeli müşriklerin önde gelenleri". "Aynı evde büyümüşlerdi"den sonra karşılıklı saflarda kimler var söyleyelim. Tilavet hikâyenin ortasında gibi geldi. Görsel teknik fena değil.»
+- Neden: 3 dakikaya yedi olay sığdırıldı; «bir olay, bir soru» kuralı çiğnendi. Âyete hazırlık yoktu.
+- Karar önerisi: tek film yok; Kapı kalıbıyla ayrı bölümler (soğuk açılış → dizi ve bölüm adı → tek olay, sakin → âyete hazırlayan cümle → tilavet → son cümle). Çekimler bölümlere dağıtılır.
+- Teknik not: titremenin nedeni elde kamera titremesi, her ara noktada duran yumuşatma ve yavaşlatılan kliplerde tekrar eden karelerdi. Üçü de bedir_savas.py'de düzeltildi (el, akici, akit); bundan sonra hep böyle.
+
+### Yeni kuruluş önerisi: 10. bölüm «Karşı Saf» (Yasin'in onayını bekliyor, üretilmedi)
+Soğuk açılış: Bedir'de bir baba, karşı safta oğlunu gördü.
+Kart: FURKAN · 10. Bölüm: Karşı Saf
+İki ordu karşı karşıya dizildi. Bu yanda üç yüz küsur Müslüman. Karşıda bin kişilik Kureyş ordusu. / Ordunun içinde Mekkeli müşriklerin önde gelenleri vardı: Utbe, kardeşi Şeybe, Ebû Cehil. / Yabancı değillerdi. Aynı evlerde büyümüşlerdi. / Utbe karşı saftaydı. Oğlu Ebû Huzeyfe (r.a.) Müslümanların safında. / Hz. Hamza (r.a.) bu yandaydı, kardeşi Abbas karşıda. / Hz. Ali (r.a.) bu yandaydı, ağabeyi Akîl karşıda. / Müslümanların sancağını Mus'ab bin Umeyr (r.a.) taşıyordu. Kureyş'in sancağı, kardeşi Ebû Azîz'deydi. / Kan bağı, onları aynı safta tutmamıştı. / Kur'ân, imanı kan bağının önüne koyanları şöyle anlatır:
+Tilavet: Mücâdele 22 (meal ekranda, altında ses yok).
+Son: Karşı saftan üç kişi öne çıktı. En öndeki, o babaydı.
+Sonra: 12 Üçe Üç, 13 Birkaç Hurma, 14 Kendi Duası, 15 Bir Avuç Toprak; her biri tek olay. Zübeyr'in mızrağı ve Ukkâşe'nin odunu bu bölümlere girmez.

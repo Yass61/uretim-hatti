@@ -53,7 +53,7 @@ class Cekim:
         gen = 9 if e.get("arka_kare") else 2; ark = cv2.resize(s.oku(e["arka_kare"]), (W, H)) if e.get("arka_kare") else cv2.inpaint(k, cv2.dilate(a, np.ones((5, 5), np.uint8), iterations=2), 5, cv2.INPAINT_TELEA); g = cv2.dilate(a, np.ones((5, 5), np.uint8), iterations=gen).astype(np.float32); g = cv2.GaussianBlur(cv2.resize(g, (W, H)), (0, 0), 3 if gen == 2 else 14)[..., None]
         al = np.clip((cv2.GaussianBlur(cv2.resize(a.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC), (0, 0), 3.5) - .3) / .4, 0, 1); return np.dstack([s.im.astype(np.float32), al * 255]), (s.im * (1 - g) + cv2.resize(ark, (W, H), interpolation=cv2.INTER_CUBIC) * g).astype(np.uint8)
     def kare(s, t):
-        t2 = math.floor(t * 12) / 12; mx, my = X.copy(), Y.copy(); hareket = False       # çizgi film duygusu: öğe 12, ışık 24 kare/sn
+        t2 = t if s.c.get("akici") else math.floor(t * 12) / 12; mx, my = X.copy(), Y.copy(); hareket = False       # çizgi film duygusu: öğe 12, ışık 24 kare/sn
         for e in s.e:
             if e["tur"] == "it":
                 dx, dy, a, o = egri(e["yol"], t2); cx, cy = (e.get("mil") or e["yer"])[0] * W, (e.get("mil") or e["yer"])[1] * H; a = -math.radians(a); ux, uy = X - cx - dx * W, Y - cy - dy * H
