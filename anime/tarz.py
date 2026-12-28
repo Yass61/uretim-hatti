@@ -1,6 +1,6 @@
 """Tarz denetimi: bir bölümün film.json'u konular/TARZ.md kalıbına uyuyor mu? Çizimden ÖNCE koşulur.
 Sayılar onaylanan 14 Kapı bölümünün ölçümünden (28.12.2026). python anime/tarz.py <film.json> ..."""
-import json, sys
+import json, re, sys
 
 YASAK = ["Mekke'nin büyükleri", "Mekke’nin büyükleri", "Peki ne oldu", "biliyor muydunuz", "İşte o an"]
 
@@ -21,7 +21,8 @@ def denetle(F, kapi=False):
     hiz = sum(len(m.split()) for m in soz) / T
     if hiz > 1.6: h.append(f"söz yoğunluğu en çok 1,6 kelime/sn, {hiz:.2f}")
     for m in soz:
-        if len(m.split()) > 12: h.append(f"cümle 12 kelimeyi aşıyor: {m}")
+        for c_ in re.split(r"(?<=[.!?:…”])\s+", m):
+            if len(c_.split()) > 12: h.append(f"cümle 12 kelimeyi aşıyor: {c_}")
         for y in YASAK:
             if y.lower() in m.lower(): h.append(f"yasak söz «{y}»: {m}")
     ay = [i for i, c in enumerate(C) if c.get("ayet") or c.get("tilavet")]

@@ -65,3 +65,8 @@ Yeni bölümler (dizi 15 → 19):
 - Üstteki "çatal uç yalnız sancakta" kuralının yerini alır; b22 karesi kullanılmaz.
 - Çatal ucun sonraki tasvirlerden geldiği videoda söylenmez, gönderi metninde tek cümleyle yazılır.
 - Savaş sahnesinde Zülfikar görünmez, yalnız kendi bölümünde (24).
+
+## Pilot üretildi (28.12.2026, Yasin'in izlemesi bekleniyor)
+- `anime/tarif/furkan.py` 25 bölümün ortak kalıbı (plan → ses → çizim → tarz denetimi), `furkan1.py` 1. bölüm: 74,9 sn, 14 çekim, 7 klip.
+- Gider ~2,9 $ (13 kare, 31 sn klip, seslendirme). Kare: fp01–fp13, klip: fg01–fg10.
+- Titreme ölçüldü: 0,00–0,35 piksel/kare (önceki filmde 0,7–6).
