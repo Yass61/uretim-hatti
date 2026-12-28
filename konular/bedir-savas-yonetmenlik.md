@@ -25,3 +25,8 @@ Yasin ikinci kurguyu da beğenmedi; üretim durdu, önce yaklaşım konuşulacak
 - Taslak: `anime/tarif/deneme/bedir_taslak3*.py`, 72 sn, tek göz Ebû Huzeyfe (r.a.), kareler hz01–hz12, dört cümle. Solgun sabah rengi, belinde babasının hırkasıyla aynı kumaş (simge, rivayet değil).
 - Resûlullah'ın (s.a.v.) duası söylenirken karede tek kişi yok: saf ve gökyüzü.
 - `taslak-gonder.yml`: `taslak` dalındaki mp4'ü Telegram'a yollar.
+
+## Taslak 3 kabul edilmedi (Yasin 28.12.2026 13:45): «savaş kısmının biraz zirve olmasını istiyorum»
+- Teşhis: taslak 3 bir yas hikâyesi; içine kapanıyor, yükselmiyor. Ebû Huzeyfe'nin (r.a.) hikâyesi 19. bölüme (Utbe'nin Oğlu) kalır.
+- Öneri (onay bekliyor): zirve 15. bölümde, tek yükseliş: bekleyiş → tek ok → bir avuç toprak, toz duvarı → çarpma anında bütün ses kesilir, yalnız Enfâl 17 tilaveti; bozgun ağır çekimde onun altında görünür. Tilavet kesilmez, altında ses yok.
+- Deneme durağan kareyle değil hareketli yapılır (zirve durağan karede hissedilmiyor): yaklaşık 35-40 sn, yaklaşık 2 $ (TAHMİN).
