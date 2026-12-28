@@ -28,7 +28,7 @@ Soru da onunla birlikte gitti.
 
 *Merak:* Hz. Ömer o topluluğu bir gün karşısında görecekti.
 
-*Merak:* O yola kimlerin çıkacağını, bir evde kura belirledi.
+*Merak:* Bir evde ise baba ile oğul, o yol için kura çekecekti.
 
 ### 2. Kura
 
