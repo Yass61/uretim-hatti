@@ -8,10 +8,12 @@ Yasin: «Bir tarzımız olsa, konularda rastgele üretim ve düzeltmelerle uğra
 4. **Tek olay**, sırasıyla. Her söz öncekine «ama» ya da «bu yüzden» ile bağlanabilir. İkinci olay = ikinci bölüm.
 5. **Dönüm anı:** en sakin, en uzun çekim.
 6. **Tilavet (varsa):** olay tamamlanınca. Önünde onu hazırlayan cümle («Kur'ân şöyle anlatır:»). Bir kez, kesilmez, altında ses yok, meal ekranda.
-7. **Kapanış:** açılışa dönen tek cümle ya da sonraki bölümü açan bir eylem. Ders ve soru yok.
+7. **Merak (Yasin 28.12.2026: «mini dizi gibi, izleyen diğer bölümü merak etmeli»):** olay tamamlanır, ardından en çok iki kısa cümle sonraki bölümün kapısını açar: biri öne çıkar, bir haber yola çıkar, biri bir şeyi arar. Olmamış şey uydurulmaz, soru sorulmaz, ders verilmez. Yalnız dizinin son bölümü bağlanarak biter (ya da sonraki diziyi açar).
+
+**Dizi bütünü:** sonraki bölümün soğuk açılışı önceki bölümün merakına cevap verir. Her dizide en az iki uzun iplik vardır; başta atılır, birkaç bölüm sonra çözülür (Furkan: «Hangi topluluk?» 1 → 10 → 15; Ümeyye'nin devesi 4 → 16; kumda gösterilen yerler 7 → 19). Yine de her bölüm tek başına anlaşılır: ilk üç cümlede yer ve kişi söylenir.
 
 ## 2. Ölçüler (`anime/tarz.py` çizimden önce denetler; uymayan çizilmez)
-75-150 sn · 15-23 çekim, ortalama en az 4 sn · en çok 1,6 kelime/sn · cümle en çok 12 kelime · tilavet bölümün son yarısında · çekim başına tek, yumuşak kamera hareketi (elde kamera titremesi yok; yavaşlatılan klipte ara kare hesaplanır).
+55-150 sn · 10-23 çekim, ortalama en az 4 sn · en çok 1,6 kelime/sn · cümle en çok 12 kelime · tilavet bölümün son yarısında · çekim başına tek, yumuşak kamera hareketi (elde kamera titremesi yok; yavaşlatılan klipte ara kare hesaplanır).
 
 ## 3. Söz
 Tek anlatıcı (Enceladus, tempo 1,2), sakin ve tok. Sade Türkçe. (r.a.) ilk geçişte okunur, sonra yalnız ekranda; (s.a.v.) hep okunur. «Mekke'nin büyükleri» değil «Mekkeli müşriklerin önde gelenleri». Rivayetin derecesi gerekiyorsa «rivayete göre». Klişe ve yapay soru yok.

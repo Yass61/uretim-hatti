@@ -16,7 +16,7 @@ def denetle(F, kapi=False):
         b = sum(c["sure"] for c in C[:kart[0]])
         if not 3 <= b <= 9: h.append(f"soğuk açılış 3-9 sn olmalı, {b:.1f} sn")
         if not any(c.get("soz") for c in C[:kart[0]]): h.append("soğuk açılışta söz yok")
-    if not 75 <= T <= 150: h.append(f"süre 75-150 sn olmalı, {T:.0f} sn")
+    if not 55 <= T <= 150: h.append(f"süre 55-150 sn olmalı, {T:.0f} sn")
     if T / len(C) < 4: h.append(f"çekim ortalaması en az 4 sn, {T/len(C):.1f} sn (koşuşturma)")
     hiz = sum(len(m.split()) for m in soz) / T
     if hiz > 1.6: h.append(f"söz yoğunluğu en çok 1,6 kelime/sn, {hiz:.2f}")
@@ -34,6 +34,8 @@ def denetle(F, kapi=False):
             h.append("tilavetten önce hazırlayan cümle yok (son cümle «:» ile biter)")
         if i == len(C) - 1: h.append("tilavetten sonra kapanış cümlesi yok")
     if not kapi:
+        if not C[-1].get("soz"): h.append("son çekimde merak cümlesi yok")
+        elif C[-1]["soz"][-1]["metin"].rstrip("”").endswith("?"): h.append("merak soruyla değil olayla kurulur")
         for c in C:
             k = c.get("kamera")
             if isinstance(k, list) and len(k) > 2: h.append(f"{c.get('ad')}: kamera tek hareket olmalı, {len(k)} nokta (titreme)")
