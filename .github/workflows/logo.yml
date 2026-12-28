@@ -1,0 +1,28 @@
+name: Profil resmini al
+# Instagram profil resmini Postproxy'den okuyup varliklar/marka/logo.jpg olarak kaydeder (öteki hesaplarda aynı logo).
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  logo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { POSTPROXY_API_KEY: "${{ secrets.POSTPROXY_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: |
+          pip install -q requests pillow; mkdir -p varliklar/marka
+          python3 - <<'PY'
+          import io, json, os, requests
+          from PIL import Image
+          pid = json.load(open("ayar.json"))["yayin"]["profiller"][0]
+          l = requests.get("https://api.postproxy.dev/api/profiles", headers={"Authorization": "Bearer " + os.environ["POSTPROXY_API_KEY"]}, timeout=60).json()["data"]
+          p = next(x for x in l if x["id"] == pid)
+          grup = [(x["platform"], x["username"], x["status"]) for x in l if x["profile_group_id"] == p["profile_group_id"]]
+          print("gruptaki hesaplar:", grup)
+          r = requests.get(p["avatar_url"], timeout=60); r.raise_for_status()
+          im = Image.open(io.BytesIO(r.content)).convert("RGB"); print("boyut", im.size)
+          im.save("varliklar/marka/logo.jpg", quality=95)
+          PY
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git add varliklar/marka; git diff --cached --quiet || git commit -qm "Logo (Instagram profil resmi) [skip ci]"; git pull -q --rebase && git push -q
