@@ -25,7 +25,7 @@ def al(yol: str, **p) -> dict:
 
 def bolumler() -> dict[str, str]:
     out = {}
-    for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")):
+    for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")) + glob.glob(os.path.join(KOK, "bolumler", "*", "dagitim.jsonl")):
         for s in open(y, encoding="utf-8"):
             if s.strip():
                 out[str(json.loads(s).get("postproxy"))] = os.path.basename(os.path.dirname(y))
@@ -38,7 +38,7 @@ def topla() -> dict:
         d = al("/posts", page=sayfa, per_page=50).get("data") or []
         for g in d:
             p = (g.get("platforms") or [{}])[0]
-            gonderi[g["id"]] = {"bolum": adlar.get(g["id"]), "durum": g.get("status"), "platform_durum": p.get("status"),
+            gonderi[g["id"]] = {"bolum": adlar.get(g["id"]), "durum": g.get("status"), "platform": p.get("platform"), "platform_durum": p.get("status"),
                                 "hata": p.get("error"), "zaman": g.get("scheduled_at") or g.get("created_at"),
                                 "baglanti": p.get("permalink"), "ilk_satir": (g.get("body") or "").split("\n")[0][:90]}
         if len(d) < 50:
@@ -58,7 +58,7 @@ def topla() -> dict:
 def cikmayanlar(gonderi: dict, simdi: datetime) -> list[tuple[str, str]]:
     """Saati 10 dakikadan fazla geçtiği hâlde Instagram'da yayınlanmamış kayıtlar: [(postproxy kimliği, bölüm)]."""
     out = []
-    for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")):
+    for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")) + glob.glob(os.path.join(KOK, "bolumler", "*", "dagitim.jsonl")):
         for satir in open(y, encoding="utf-8"):
             k = json.loads(satir) if satir.strip() else {}
             kim = k.get("postproxy")
@@ -66,7 +66,7 @@ def cikmayanlar(gonderi: dict, simdi: datetime) -> list[tuple[str, str]]:
                 continue
             gecen = (simdi - datetime.fromisoformat(k["zaman"])).total_seconds()
             if 600 < gecen < 3 * 86400 and (gonderi.get(kim) or {}).get("platform_durum") != "published":
-                out.append((kim, os.path.basename(os.path.dirname(y))))
+                out.append((kim, os.path.basename(os.path.dirname(y)) + (f" ({k['platform']})" if k.get("platform") else "")))
     return out
 
 
@@ -85,6 +85,6 @@ if __name__ == "__main__":
     yeni = [(k, ad) for k, ad in cikmayanlar(g, datetime.now(timezone.utc)) if k not in eski]
     if yeni:
         import telegram
-        telegram.mesaj("⚠️ Saati geçti ama Instagram'da yayınlanmadı:\n" + "\n".join("• " + ad for _, ad in yeni))
+        telegram.mesaj("⚠️ Saati geçti ama yayınlanmadı:\n" + "\n".join("• " + ad for _, ad in yeni))
         json.dump(eski + [k for k, _ in yeni], open(yol, "w"))
     print("yayınlanmayan:", [ad for _, ad in yeni] or "yok")

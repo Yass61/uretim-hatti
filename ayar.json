@@ -50,12 +50,37 @@
       "saat": "19:00"
     },
     "hemen": true,
-    "ara_saat": 2
+    "ara_saat": 2,
+    "duyurular": [
+      {
+        "ilk": "2026-12-28",
+        "son": "2027-01-03",
+        "metin": "KAPI · Hz. Ömer (r.a.) dizisi 4 Ocak Pazartesi 19.00'da bu sayfada başlıyor."
+      },
+      {
+        "ilk": "2027-01-04",
+        "son": "2027-02-12",
+        "metin": "KAPI · Hz. Ömer (r.a.) dizisi bu sayfada, 14 bölüm."
+      }
+    ]
   },
   "haftalik": {
     "adet": 9,
     "aylik_ust": 36,
     "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
   },
-  "aylik_butce_usd": 16
+  "aylik_butce_usd": 16,
+  "dagitim": {
+    "_not": "Instagram dışındaki hesaplar (dagit.py). Hesap Postproxy'ye bağlanınca 'acik' true yapılır. YouTube ana dili İngilizce: yalnız bolum.json'da 'en' alanı olan bölüm gider.",
+    "facebook": {
+      "acik": false
+    },
+    "tiktok": {
+      "acik": false
+    },
+    "youtube": {
+      "acik": false,
+      "kategori": "27"
+    }
+  }
 }

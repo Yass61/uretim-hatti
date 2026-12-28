@@ -336,6 +336,23 @@ def test_cift_onay_ve_bos_slot():
             paylas.KOK = eski_kok
 
 
+def test_dagitim():
+    import dagit, paylas
+    b = {"baslik": "Kapı · 1", "paylasim_metni": "metin", "etiketler": ["siyer"]}
+    uzun = dict(dagit.alanlar("facebook", b, 125.0, "k.jpg", {}, "77"))
+    kisa = dict(dagit.alanlar("facebook", b, 82.0, "k.jpg", {}, "77"))
+    assert uzun["platforms[facebook][format]"] == "post" and kisa["platforms[facebook][format]"] == "reel"   # Reel 90 sn sınırı
+    assert dict(dagit.alanlar("tiktok", b, 125.0, None, {}))["platforms[tiktok][disable_comment]"] == "false"
+    y = dict(dagit.alanlar("youtube", {**b, "en": {"baslik": "T", "aciklama": "D"}}, 60, "tr.jpg", {}))
+    assert y["platforms[youtube][contains_synthetic_media]"] == "true" and "platforms[youtube][cover_url]" not in y
+    p = [{"id": "ig", "platform": "instagram", "profile_group_id": "z"}, {"id": "yt-baska", "platform": "youtube", "profile_group_id": "m"}]
+    assert dagit.hesap_sec(p, "ig", "youtube") is None          # başka kanalın hesabı asla seçilmez
+    assert dagit.hesap_sec(p + [{"id": "yt", "platform": "youtube", "profile_group_id": "z"}], "ig", "youtube") == "yt"
+    assert paylas.temiz_etiket("ihlâs/gizli amel") == "ihlâs" and paylas.temiz_etiket("i̇srâ") == "isrâ"
+    m = paylas.aciklama({"tur": "soz", "baslik": "x", "soyleyen": "Fudayl", "soz": "Söz.", "tefekkur": "t", "kaynak": "K", "yayin_zamani": "2030-01-01"})
+    assert m.startswith("Fudayl\n\n“Söz.”") and "Kaynak: K" in m
+
+
 def test_bekleyenler():
     import tempfile, bekleyen
     with tempfile.TemporaryDirectory() as k:

@@ -1,0 +1,43 @@
+name: Bölümü öteki hesaplara dağıt
+
+# Instagram'da takvimde olan bölümü Facebook/TikTok/YouTube'a aynı saate koyar (dagit.py). Varsayılan: deneme.
+on:
+  workflow_dispatch:
+    inputs:
+      bolumler: { description: "boşlukla ayrılmış bölüm adları", required: true }
+      platform: { description: "boş = açık olanların hepsi", type: choice, options: ["", facebook, tiktok, youtube], default: "" }
+      deneme: { description: "yalnız göster, gönderme", type: boolean, default: true }
+permissions: { contents: write, actions: read }
+concurrency: { group: dagit, cancel-in-progress: false }
+jobs:
+  dagit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      POSTPROXY_API_KEY: "${{ secrets.POSTPROXY_API_KEY }}"
+      GH_TOKEN: "${{ github.token }}"
+      BOLUMLER: "${{ inputs.bolumler }}"
+      PLATFORM: "${{ inputs.platform }}"
+      DENEME: "${{ inputs.deneme }}"
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q requests; which ffprobe >/dev/null || bash ffmpeg-kur.sh
+          kaydet() {
+            git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+            git add bolumler/*/dagitim.jsonl 2>/dev/null || true
+            git diff --cached --quiet || git commit -qm "Dağıtım takvimi [skip ci]"
+            for i in 1 2 3 4 5 6; do git pull -q --rebase --autostash && git push -q && break; [ "$i" = 6 ] && exit 1; sleep $((i*3)); done
+          }
+          trap kaydet EXIT     # yarıda hata olsa da gönderilenler kayda geçsin (çift gönderi olmasın)
+          for B in $BOLUMLER; do
+            echo "$B" | grep -Eq '^[a-z0-9-]{1,60}$'
+            AD=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq ".artifacts[]|select(.name|test(\"^$B-[0-9]+$\"))|select(.expired|not)|[.created_at,.name]|@tsv" | sort | tail -1 | cut -f2)
+            [ -n "$AD" ] || { echo "$B: üretim dosyası bulunamadı"; exit 1; }
+            gh run download -R "$GITHUB_REPOSITORY" -n "$AD" -D "bolumler/$B/uretim"
+            python3 dagit.py "$B" $([ "$DENEME" = true ] && echo --deneme) ${PLATFORM:+--platform "$PLATFORM"}
+            rm -f "bolumler/$B/uretim/video.mp4"
+          done

@@ -11,6 +11,7 @@ from __future__ import annotations
 import glob
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -20,16 +21,47 @@ API = "https://api.postproxy.dev/api"
 ZERNIO = "https://zernio.com/api/v1"
 
 
+def kart_metni(b: dict) -> str:
+    """Kartın gönderi metni: ekrandaki söz/meal ve açıklama düz yazıyla da geçer (arama için), kaynak en altta."""
+    ana = b.get("soz") or b.get("hadis") or b.get("meal")
+    if not ana:
+        return b.get("paylasim_metni") or b["baslik"]
+    bas = b.get("giris") or b.get("soyleyen") or b["baslik"]
+    par = [bas.rstrip(), f"“{ana.strip().strip('“”')}”", b.get("aciklama") or b.get("not") or b.get("tefekkur") or ""]
+    kaynak = b.get("kaynak_ekran") or b.get("kaynak")
+    return "\n\n".join(p for p in par + ([f"Kaynak: {kaynak}"] if kaynak else []) if p)
+
+
+def dizi_duyurusu(gun: str) -> str:
+    """ayar.yayin.duyurular içinden, o gün geçerli olan tek satırlık dizi haberi; yoksa boş."""
+    try:
+        liste = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8"))["yayin"].get("duyurular") or []
+    except (OSError, ValueError, KeyError):
+        return ""
+    return next((d["metin"] for d in liste if d["ilk"] <= gun <= d["son"]), "")
+
+
 def aciklama(bolum: dict) -> str:
-    satirlar = [bolum.get("paylasim_metni") or bolum["baslik"]]
+    if bolum.get("tur") == "soz":
+        satirlar = [kart_metni(bolum)]
+        haber = dizi_duyurusu((bolum.get("yayin_zamani") or datetime.now(timezone.utc).isoformat())[:10])
+        if haber:
+            satirlar += ["", haber]
+    else:
+        satirlar = [bolum.get("paylasim_metni") or bolum["baslik"]]
     if bolum.get("alt_baslik"):
         satirlar.append(bolum["alt_baslik"])
     if bolum.get("kaynak_satirlari"):
         satirlar += ["", "Kaynaklar:"] + [f"• {k}" for k in bolum["kaynak_satirlari"]]
     etiketler = bolum.get("etiketler") or seri_etiketleri(bolum.get("seri"))
     if etiketler:
-        satirlar += ["", " ".join("#" + e.lstrip("#") for e in etiketler[:5])]   # Instagram: 3-5 ilgili etiket
+        satirlar += ["", " ".join("#" + e for e in map(temiz_etiket, etiketler[:5]) if e)]   # Instagram: 3-5 ilgili etiket
     return "\n".join(satirlar)[:2200]
+
+
+def temiz_etiket(e: str) -> str:
+    """Instagram etiketi ilk özel karakterde keser: "ihlâs/gizli amel" → "ihlâs", birleşik noktalı "i̇srâ" → "isrâ"."""
+    return re.split(r"[^\w]", e.replace("\u0307", "").lstrip("#").strip())[0]
 
 
 def seri_etiketleri(seri: str | None) -> list[str]:
@@ -350,9 +382,11 @@ def takvim_denetle() -> list[str]:
     for pid, (ad, z) in yerel.items():
         if pid not in uzak:
             sorun.append(f"{ad} ({z[:16]}) kayıtta var, Postproxy takviminde yok")
+    ek = {k.get("postproxy") for y in glob.glob(os.path.join(KOK, "bolumler", "*", "dagitim.jsonl"))
+          for k in map(json.loads, filter(str.strip, open(y, encoding="utf-8")))}   # öteki hesaplar aynı saatte çıkar
     saatler = {}
     for pid, g in uzak.items():
-        if g.get("status") == "failed":
+        if g.get("status") == "failed" or pid in ek:
             continue
         if pid not in yerel:
             sorun.append(f"Postproxy'de kaydımızda olmayan gönderi: {pid} ({str(g.get('scheduled_at'))[:16]})")

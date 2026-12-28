@@ -1,0 +1,37 @@
+# Zâviye hesap yönetimi (28 Aralık 2026)
+
+Yasin 28.12.2026 13:23: «YouTube, Instagram, Facebook hepsinin en profesyonel şekilde yönetilmesini istiyorum; trafik çekmek için gerekli adımları at.»
+Ölçüler hobi ölçeğinde: hedef faydalı ve izlenen sayfa, gelir yalnız maliyeti karşılasın. Üretim bütçesi ve onay kuralları değişmez.
+
+## Bugünkü durum (konular/olcum, 28.12.2026)
+- Instagram 17 takipçi. Son 7 gün: 1.214 kişiye ulaşıldı (1.200'ü takipçi değil), profile yalnız 9 kez girildi.
+- Kart gönderileri yaklaşık 120-165 görüntülenme, eski uzun videolar 5-15. Asıl açık: gören profile gelmiyor; gönderi metni konuyu da diziyi de söylemiyordu.
+
+## Kim nerede
+| Hesap | Dil | Ne gider | Ne zaman |
+|---|---|---|---|
+| Instagram zaviye.tr | Türkçe | diziler + günlük kartlar | dizi 19.00, kart kendi saati |
+| Facebook sayfası | Türkçe | aynı dizi bölümleri (90 sn altı Reel, uzunu video) | Instagram ile aynı saat |
+| TikTok | Türkçe | aynı dizi bölümleri | aynı saat |
+| YouTube | İngilizce ana dil | İngilizce sürümü hazır bölümler; önce kısa, dizi bitince yatay tam film | karar bekliyor |
+
+Dağıtım: `dagit.py` + «Bölümü öteki hesaplara dağıt» iş akışı. Hesap Postproxy'de Instagram'ın grubuna bağlanınca `ayar.json → dagitim.<ad>.acik = true`, önce deneme, sonra gerçek. Kapı'nın üretim dosyaları 26 Ocak 2027'de silinir: dağıtım o tarihten önce toplu yapılır (sonrası için film ücretsiz yeniden kurulabilir).
+
+## Her gönderide
+1. İlk cümle olayı ve kişinin adını düz yazıyla söyler (arama için).
+2. Kartta söz/meal ve açıklama metinde de yazar, kaynak altta, tek satır dizi haberi (`ayar.yayin.duyurular`).
+3. En çok 5 etiket, konuya ait. Abartı, korkutma, «paylaşmazsan» türü istek yok. Saygı kuralları her hesapta aynı.
+4. Kapak: aynı düzen. Yapay zekâ beyanı her hesapta açık. Başka uygulamanın filigranı yok.
+
+## Haftalık döngü (zamanlanmış görev, Pazartesi)
+Ölç → en iyi ve en kötü iki gönderiyi karşılaştır → TEK değişiklik seç, `konular/YONETIM_GUNLUK.md`'ye yaz → ertesi hafta sonucuna bak. Az sayıyla kesin hüküm yok.
+Bakılan ölçüler: erişim, atlama oranı (reels_skip_rate), ortalama izleme, kaydetme+paylaşma, profil ziyareti, takipçi.
+
+## Eşikler
+- 200 takipçi: Instagram deneme Reels'i (takipçi olmayana önce gösterme) kullanılabilir hâle gelir; iki farklı giriş denenir.
+- Kapı 6. bölüm yayınlanınca: ortalama izleme ve kaydetme kartlarla karşılaştırılır; Bedir'in temposu buna göre ayarlanır.
+- YouTube: ilk 3 İngilizce bölümden önce geçmiş bölüm toplu yüklenmez.
+
+## Yasin'de kalanlar
+Hesap girişleri, yorumlara cevap (Claude taslak yazar), ücretli reklam ve bütçe, yeni dizinin metin onayı.
+**Yapılmaz:** takipçi/beğeni satın alma, toplu takip-bırak, yabancı hesaplara otomatik yorum ya da mesaj.
