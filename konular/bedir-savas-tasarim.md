@@ -38,3 +38,8 @@ Kareler zs01–zs10; palet fa1 (soğuk gölge, turuncu ters ışık). Eski sepya
 5. (Bütün sesler kesilir.) Tilavet: Enfâl 17, meal ekranda.
 6. Sayıları azdı. Yardım Allah'tandı.
 Kalan gider tahmini ~6,5 $ (18 kare, 70 sn hareketli çekim, düzeltme payı); film toplamı ~9 $.
+
+## Film kuruldu (28.12.2026 gece): 3 dk 2 sn, 55 çekim
+- `anime/tarif/deneme/bedir_savas.py` (kurgu, söz, ekran yazısı) + `bedir_savas_ses.py` (ses). Kareler yk02–yk25, çekimler yg07–yg23. Yasin'e gönderildi, görüşü bekleniyor.
+- Gider: deneme ~2,6 $ + kalan ~4,6 $ (19 kare 0,95 + 51 sn 3,57 + ses) = ~7,2 $.
+- Yüz için kesilen yerler: yg11'in 1,4. saniyesinden sonrası (Hz. Ali'nin (r.a.) yüzü profilden), yg17'nin sonu, yg22'nin sol üçte biri. fv10'da tek atlı 2. saniyeden sonra beliriyor, çıkarıldı.
