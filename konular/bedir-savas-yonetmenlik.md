@@ -19,3 +19,9 @@ Yasin ikinci kurguyu da beğenmedi; üretim durdu, önce yaklaşım konuşulacak
 
 ## Süreç değişikliği
 Önce durağan kareler + ses ile taslak (yaklaşık 0,5 $), Yasin beğenirse hareketli çekim.
+
+## Karar ve taslak (28.12.2026)
+- Yasin taslağı istedi; bölüm metinlerini beğendi ("19 bölüm metni güzel").
+- Taslak: `anime/tarif/deneme/bedir_taslak3*.py`, 72 sn, tek göz Ebû Huzeyfe (r.a.), kareler hz01–hz12, dört cümle. Solgun sabah rengi, belinde babasının hırkasıyla aynı kumaş (simge, rivayet değil).
+- Resûlullah'ın (s.a.v.) duası söylenirken karede tek kişi yok: saf ve gökyüzü.
+- `taslak-gonder.yml`: `taslak` dalındaki mp4'ü Telegram'a yollar.
