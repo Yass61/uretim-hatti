@@ -1,0 +1,31 @@
+# TARZ: Zâviye anime dizilerinin tek kalıbı (28.12.2026)
+Yasin: «Bir tarzımız olsa, konularda rastgele üretim ve düzeltmelerle uğraşmasak.» Kaynağı: onayladığı 14 Kapı bölümü ve bugüne kadarki düzeltmeleri. Yeni bir dizi bu kalıpla başlar; kalıp yalnız Yasin'in kararıyla değişir. Öteki dosyalarla çelişirse bu dosya geçerlidir.
+
+## 1. Kuruluş (her bölümde aynı sıra)
+1. **Soğuk açılış** (3-9 sn): hikâyenin en gergin tek anı, tek cümle.
+2. **Bölüm kartı** (2,8 sn): DİZİ ADI / N. Bölüm · Ad, tek vuruş sesi.
+3. **Yer ve kişiler:** kim, nerede, kime karşı. Tanıtılmayan ad geçmez.
+4. **Tek olay**, sırasıyla. Her söz öncekine «ama» ya da «bu yüzden» ile bağlanabilir. İkinci olay = ikinci bölüm.
+5. **Dönüm anı:** en sakin, en uzun çekim.
+6. **Tilavet (varsa):** olay tamamlanınca. Önünde onu hazırlayan cümle («Kur'ân şöyle anlatır:»). Bir kez, kesilmez, altında ses yok, meal ekranda.
+7. **Kapanış:** açılışa dönen tek cümle ya da sonraki bölümü açan bir eylem. Ders ve soru yok.
+
+## 2. Ölçüler (`anime/tarz.py` çizimden önce denetler; uymayan çizilmez)
+75-150 sn · 15-23 çekim, ortalama en az 4 sn · en çok 1,6 kelime/sn · cümle en çok 12 kelime · tilavet bölümün son yarısında · çekim başına tek, yumuşak kamera hareketi (elde kamera titremesi yok; yavaşlatılan klipte ara kare hesaplanır).
+
+## 3. Söz
+Tek anlatıcı (Enceladus, tempo 1,2), sakin ve tok. Sade Türkçe. (r.a.) ilk geçişte okunur, sonra yalnız ekranda; (s.a.v.) hep okunur. «Mekke'nin büyükleri» değil «Mekkeli müşriklerin önde gelenleri». Rivayetin derecesi gerekiyorsa «rivayete göre». Klişe ve yapay soru yok.
+
+## 4. Görüntü
+Mürekkep çizgili, iki tonlu anime; derin lacivert gölge, tek sıcak ışık (kandil, kapı aralığı ya da alçak güneş). Tek kişi ya da tek eşya odakta; arkadan, elden, eşyadan. Her dizinin tekrar eden bir eşyası olur (Kapı: kapı ve kılıç; Furkan: kum ve iki saf). Yüz yok; peygamber ve melek çizilmez; kan ve yara yok; Allah Resûlü'nün (s.a.v.) sözü anlatılırken karede tek kişi yok.
+
+## 5. Ses
+Ortam sesi (rüzgâr, gece, kandil) ve birkaç gerçek ses. Sürekli müzik yok.
+**Savaş bölümü istisnası:** vurmalı fon ve hızlı kesme yalnız tek bir bölümde, en çok 20 sn, dövüşenler önceden tanıtılmışsa. Bölümün kalanı aynı sakin kalıpta.
+
+## 6. İş sırası (düzeltme turunu bitirmek için)
+1. Dizinin bütün metinleri bu kalıpta yazılır → Yasin bir kez okur, onaylar.
+2. Dizinin ilk bölümü üretilir → Yasin izler. Düzeltmesi varsa **önce bu dosyaya** yazılır.
+3. Kalan bölümler onaylı örnek üzerinden toplu üretilir; tek tek deneme yok.
+4. Gönderilmeden önce: `tarz.py`, bütün karelerin gözle kontrolü, ses ölçümü.
+Yeni fikir üretimin ortasında uygulanmaz; bu dosyaya öneri olarak yazılır, sonraki diziye karar verilir.

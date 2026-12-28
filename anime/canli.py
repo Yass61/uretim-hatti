@@ -149,4 +149,8 @@ def ciz(film, kok, cikti, tek=None):
         for i in range(n): p.stdin.write(vu.uygula(q.kare(vu.zaman(i / FPS) * o), i / FPS).tobytes())
         print(c.get("ad", c["kare"]), n, flush=True)
     p.stdin.close(); assert p.wait() == 0
-if __name__ == "__main__": ciz(sys.argv[1], sys.argv[2], sys.argv[3])
+if __name__ == "__main__":
+    import tarz   # tarz kalıbına uymayan bölüm çizilmez (konular/TARZ.md)
+    _h = tarz.denetle(json.load(open(sys.argv[1], encoding="utf-8")), "kapi-" in sys.argv[1])
+    if _h: sys.exit("TARZA UYMUYOR:\n- " + "\n- ".join(_h))
+    ciz(sys.argv[1], sys.argv[2], sys.argv[3])

@@ -365,6 +365,21 @@ def test_bekleyenler():
         assert [a for a, _ in bekleyen.bekleyenler(k)] == ["a", "c"]
     assert "yok" in bekleyen.metin([]) and "(2)" in bekleyen.metin([("a", "A"), ("c", "C")])
 
+
+def test_tarz():
+    import glob, sys
+    sys.path.insert(0, "anime"); import tarz
+    for f in glob.glob("anime/kapi-*-film.json"):
+        assert tarz.denetle(json.load(open(f, encoding="utf-8")), True) == [], f   # onaylı bölümler kalıbın kendisidir
+    def s(m): return [{"metin": m}]
+    iyi = [{"sure": 5, "soz": s("Bir baba oğlunu gördü.")}, {"sure": 3, "baslik": "F"}] + [{"sure": 6, "soz": s("Karşıda duruyorlardı.")}] * 12 + [
+        {"sure": 6, "soz": s("Kur'ân şöyle anlatır:")}, {"sure": 14, "ayet": [58, 22]}, {"sure": 6, "soz": s("Üç kişi öne çıktı.")}]
+    assert tarz.denetle({"cekimler": iyi}) == []
+    kotu = [dict(c) for c in iyi]; kotu[13], kotu[4] = {"sure": 6, "soz": s("Mekke'nin büyükleri.")}, kotu[-2]; kotu = kotu[:-2] + kotu[-1:]; del kotu[1]
+    h = " ".join(tarz.denetle({"cekimler": kotu}))
+    assert all(x in h for x in ("kartı", "ortasında", "hazırlayan", "yasak söz")), h
+
+
 if __name__ == "__main__":
     for ad, f in sorted(globals().items()):
         if ad.startswith("test_"):
