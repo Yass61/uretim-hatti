@@ -16,7 +16,7 @@ jobs:
       - run: pip install -q requests numpy
       - name: Kurumun genel kullanıma açık kayıtlarını listele
         if: inputs.kaynak == 'kfk'
-        run: python3 -u arac_kfk.py
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && python3 -u arac_kfk.py
       - name: Okuyucuları indir ve Telegram'a gönder
         if: inputs.kaynak == ''
         env:
