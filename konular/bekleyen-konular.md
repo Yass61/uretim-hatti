@@ -20,3 +20,7 @@ Araştırması bitmiş, üretimi Yasin'in kararıyla sonraya bırakılan konular
 
 ## Fâtır 5-8 (25.12.2026)
 Araştırma: `konular/fatir-5-8-arastirma.md`. Öneri: "Aynı duada iki isim" (Ebû Cehil ve Hz. Ömer, 8. âyet), Yasin onayı bekleniyor.
+
+## Kart taslakları (Yasin'in soruları, 29.12.2026) – onay bekliyor
+- **Kâfirûn + İhlâs.** Sabah sünneti: Müslim 726; akşam sünneti: Tirmizî 431; tavaf namazı: Müslim (Câbir hadisi); vitir (A'lâ, Kâfirûn, İhlâs): Tirmizî 462. İbn Ömer (r.a.) bir ay izledi: Tirmizî 417. Sebep hadiste yok, âlimlerin yorumu: İbn Teymiyye ve İbnü'l-Kayyim, Kastallânî'nin el-Mevâhib'inde 3/314-315 (iki tevhid sûresi: amelde ve itikadda; sabah sünneti amelin başı, vitir sonu). İbn Kesîr 8/507: Kâfirûn şirkten berâettir. Kayıt: Kâfirûn'da ispat (mâ a'bud), İhlâs'ta nefiy (lem yelid) de var; "yalnız red / yalnız övgü" denmez.
+- **Sâlih rüya 46'da bir.** Buhârî 6983, 6987-6989; Müslim 2263. 23 yıl = 46 yarım yıl, ilk altı ay rüya: Rûhu'l-Beyân (Yûnus 64), Âlûsî 5/210 ve 6/374. İtiraz: Hattâbî, altı ayın nakille sabit olmadığını söyler (Fethu'l-Bârî 12/363-364). 26'da bir: İbn Abdilber rivayeti; İbn Hacer: sabitse hicret vakti, 13 yıl. "23'te bir" rivayeti bulunmadı. Vahyin sâdık rüyayla başlaması: Buhârî 3.
