@@ -1,17 +1,22 @@
-"""Medine Kral Fehd Mushaf Kurumu'nun genel kullanıma açtığı tilavetler: izin metninin arşiv kaydı ve asıl dosyalar (site Kasım 2026'da yenilendi)."""
-import re, requests
-H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/126 Safari/537.36"}
-def al(u):
-    try: r = requests.get(u, headers=H, timeout=90); print("##", u, r.status_code, len(r.text)); return r.text if r.status_code == 200 else ""
-    except Exception as e: print("##", u, "HATA", type(e).__name__, str(e)[:150]); return ""
-def duz(t): return re.sub(r"\s+", " ", re.sub("<[^>]+>", " ", re.sub(r"<(script|style)[\s\S]*?</\1>", " ", t)))
-t = al("https://web.archive.org/web/20261104064619/https://qurancomplex.gov.sa/quran-audios/"); d = duz(t)
-for m in re.finditer("حقوق الاستخدام|للاستخدام العام", d): print("İZİN…", d[max(0, m.start() - 250):m.start() + 700])
-L = sorted(set(re.findall(r'(?:href|src|data-[a-z-]+)="([^"]+)"', t))); print([x for x in L if re.search(r"sound|audio|recit|hafs|mp3|zip", x, re.I)][:60])
-v = al("https://web.archive.org/web/20250219213430/https://qurancomplex.gov.sa/sounds-hafs-muaiqly/"); K = [x for x in sorted(set(re.findall(r'href="([^"]+)"', v))) if re.search(r"download|zip|mp3|rar", x, re.I)]; print(K[:20])
-for x in K[:4]:
-    u = re.sub(r"^https?://web\.archive\.org/web/\d+[a-z_]*/", "", x if x.startswith("http") else "https://web.archive.org" + x)
-    try: r = requests.head(u, headers=H, timeout=40, allow_redirects=True); print("canlı mı:", u, r.status_code, r.headers.get("content-type"), r.headers.get("content-length"))
-    except Exception as e: print("canlı mı:", u, type(e).__name__)
-for i in ("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv2006",):
-    m = requests.get(f"https://archive.org/metadata/{i}", timeout=60).json(); print({k: str(x)[:400] for k, x in m.get("metadata", {}).items() if k in ("title", "description", "licenseurl", "source", "creator", "uploader")}); print([(f["name"], f.get("size"), f.get("format")) for f in m.get("files", []) if "054" in f["name"]])
+"""EveryAyah'taki âyet kesimleri, Medine Kral Fehd Mushaf Kurumu'nun genel kullanıma açtığı kayıtla aynı mı? Dalga karşılaştırması."""
+import json, subprocess, requests, numpy as np
+from tilavet import indir
+H = {"User-Agent": "Mozilla/5.0"}
+def pcm(y): return np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", y, "-ac", "1", "-ar", "8000", "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
+def benzer(kisa, uzun):
+    k = kisa - kisa.mean(); n = 1 << int(np.ceil(np.log2(len(k) + len(uzun))))
+    c = np.fft.irfft(np.fft.rfft(uzun, n) * np.conj(np.fft.rfft(k, n)), n)[:len(uzun) - len(k)]
+    e = np.concatenate([[0], np.cumsum(uzun.astype(float) ** 2)]); e = e[len(k):len(k) + len(c)] - e[:len(c)]
+    r = c / np.sqrt(np.maximum(e, 1e-6) * (k ** 2).sum()); i = int(np.abs(r).argmax()); return round(float(abs(r[i])), 3), round(i / 8000, 2)
+def al(u, y): open(y, "wb").write(requests.get(u, headers=H, timeout=180).content); return y
+U = pcm(al("https://archive.org/download/vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv2006/054.mp3", "u.mp3")); print("kurum sûresi sn", len(U) / 8000)
+for ok in ("MaherAlMuaiqly128kbps", "Ghamadi_40kbps", "Hudhaify_128kbps"):
+    for a in (17, 45, 46):
+        try: k = pcm(indir(ok, 54, a, "k.mp3")); print(ok, a, round(len(k) / 8000, 2), "sn; örtüşme, yer:", benzer(k[1600:-1600], U))
+        except Exception as h: print(ok, a, "HATA", h)
+r = requests.get("https://api.github.com/repos/MashhorSoftware/quran-hifz-models/releases/tags/reciters1", timeout=60); print(r.status_code)
+if r.ok: j = r.json(); print((j.get("body") or "")[:1500]); print([(a["name"], a["size"]) for a in j["assets"]][:40])
+for q in ("مجمع الملك فهد الحذيفي", "مجمع الملك فهد محمد أيوب", "مجمع الملك فهد خالد المهنا", "مجمع الملك فهد إبراهيم الأخضر"):
+    d = requests.get("https://archive.org/advancedsearch.php", params={"q": f"({q}) AND mediatype:audio", "fl[]": ["identifier", "title"], "rows": 8, "output": "json", "sort[]": "downloads desc"}, headers=H, timeout=60)
+    try: print(q, [(x["identifier"], str(x.get("title"))[:90]) for x in d.json()["response"]["docs"]])
+    except Exception as h: print(q, "HATA", d.status_code)
