@@ -1,6 +1,56 @@
 {
- "alindi": "2026-12-29T08:18:27+00:00",
+ "alindi": "2026-12-29T15:40:59+00:00",
  "gonderiler": {
+  "DjtXb7l": {
+   "bolum": "soz-024",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2026-12-30T19:30:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Abdullah b. Mes'ûd (r.a.)"
+  },
+  "YytzWkl": {
+   "bolum": "hadis-005",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2026-12-30T10:00:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Bir adam gelip \"Ey Allah'ın Resûlü, iyi davranmama en çok kim layık?\" diye sordu. Peygambe"
+  },
+  "Pvtkvw1": {
+   "bolum": "soz-023",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2026-12-30T05:30:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Fudayl b. Iyâz"
+  },
+  "4XtnxWo": {
+   "bolum": "ben-kral-degilim",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2027-01-03T15:00:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Mekke'nin fethedildiği gün bir adam Peygamberimiz'in (s.a.v.) huzuruna geldi. Konuşurken t"
+  },
+  "KmtRMbR": {
+   "bolum": "bu-kulu-kim-alir",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2027-01-02T15:00:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Zâhir (r.a.) çölden gelir, getirdiklerini çarşıda satardı. Gösterişli biri değildi. Bir gü"
+  },
   "BatJLnG": {
    "bolum": "peygamberlere-de-sorulacak",
    "durum": "scheduled",
@@ -33,12 +83,12 @@
   },
   "eVtP4y1": {
    "bolum": "tebbet-tek-cumle",
-   "durum": "scheduled",
+   "durum": "processed",
    "platform": "instagram",
-   "platform_durum": "pending",
+   "platform_durum": "published",
    "hata": null,
    "zaman": "2026-12-29T15:00:00.000Z",
-   "baglanti": null,
+   "baglanti": "https://www.instagram.com/p/DhiWc7qB4D1",
    "ilk_satir": "Tebbet sûresi indiğinde Ebû Leheb hayattaydı. Daha yıllarca yaşadı."
   },
   "OEtrGJo": {
@@ -51,27 +101,27 @@
    "baglanti": "https://www.instagram.com/p/DhhVIYOTvKS",
    "ilk_satir": "İmam Gazâlî",
    "olcum": {
-    "saved": 4,
-    "likes": 17,
+    "saved": 149,
+    "likes": 460,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 1272
+    "impressions": 12480
    },
    "ham": {
-    "reach": 818,
-    "shares": 0,
+    "reach": 9290,
+    "shares": 64,
     "comments": 0,
-    "likes": 17,
-    "saved": 4,
-    "views": 1272,
-    "total_interactions": 21,
-    "ig_reels_avg_watch_time": 5829,
-    "ig_reels_video_view_total_time": 4762571,
-    "reels_skip_rate": 27.5
+    "likes": 460,
+    "saved": 149,
+    "views": 12480,
+    "total_interactions": 699,
+    "ig_reels_avg_watch_time": 7304,
+    "ig_reels_video_view_total_time": 69384495,
+    "reels_skip_rate": 36
    },
-   "olcum_zamani": "2026-12-29T06:41:14Z",
-   "olcum_sayisi": 1
+   "olcum_zamani": "2026-12-29T15:21:56Z",
+   "olcum_sayisi": 5
   },
   "E7tPWwj": {
    "bolum": "soz-022",
@@ -85,13 +135,35 @@
   },
   "DjtXkO9": {
    "bolum": "ayet-006",
-   "durum": "scheduled",
+   "durum": "processed",
    "platform": "instagram",
-   "platform_durum": "pending",
+   "platform_durum": "published",
    "hata": null,
    "zaman": "2026-12-29T10:00:00.000Z",
-   "baglanti": null,
-   "ilk_satir": "Hûd Sûresi, 6. ayet"
+   "baglanti": "https://www.instagram.com/p/Dhh0A8JxTkv",
+   "ilk_satir": "Hûd Sûresi, 6. ayet",
+   "olcum": {
+    "saved": 0,
+    "likes": 16,
+    "comments": 0,
+    "profile_visits": 0,
+    "follows": 0,
+    "impressions": 193
+   },
+   "ham": {
+    "reach": 164,
+    "shares": 2,
+    "comments": 0,
+    "likes": 16,
+    "saved": 0,
+    "views": 193,
+    "total_interactions": 18,
+    "ig_reels_avg_watch_time": 6848,
+    "ig_reels_video_view_total_time": 1150520,
+    "reels_skip_rate": 52.3
+   },
+   "olcum_zamani": "2026-12-29T13:21:12Z",
+   "olcum_sayisi": 2
   },
   "WLtoX2W": {
    "bolum": "kapi-14",
@@ -393,13 +465,13 @@
     "post_clicks": 0,
     "post_media_view": 0,
     "post_total_media_view_unique": 0,
-    "post_reactions_by_type_total": [],
+    "post_reactions_by_type_total": {},
     "shares": 0,
     "comments": 0,
     "reactions": 0
    },
-   "olcum_zamani": "2026-12-29T07:25:06Z",
-   "olcum_sayisi": 8
+   "olcum_zamani": "2026-12-29T14:21:34Z",
+   "olcum_sayisi": 11
   },
   "Zkt27p6": {
    "bolum": null,
@@ -421,13 +493,13 @@
     "post_clicks": 0,
     "post_media_view": 0,
     "post_total_media_view_unique": 0,
-    "post_reactions_by_type_total": {},
+    "post_reactions_by_type_total": [],
     "shares": 0,
     "comments": 0,
     "reactions": 0
    },
-   "olcum_zamani": "2026-12-29T05:10:02Z",
-   "olcum_sayisi": 7
+   "olcum_zamani": "2026-12-29T15:21:48Z",
+   "olcum_sayisi": 11
   },
   "Djt8el0": {
    "bolum": "kapi-12",
@@ -579,27 +651,27 @@
    "baglanti": "https://www.instagram.com/p/DhewaCSzpyg",
    "ilk_satir": "Bâyezîd-i Bistâmî",
    "olcum": {
-    "saved": 81,
-    "likes": 185,
+    "saved": 91,
+    "likes": 203,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 6733
+    "impressions": 7254
    },
    "ham": {
-    "reach": 4551,
-    "shares": 43,
+    "reach": 4924,
+    "shares": 46,
     "comments": 0,
-    "likes": 185,
-    "saved": 81,
-    "views": 6733,
-    "total_interactions": 324,
-    "ig_reels_avg_watch_time": 10505,
-    "ig_reels_video_view_total_time": 48388430,
-    "reels_skip_rate": 36.5
+    "likes": 203,
+    "saved": 91,
+    "views": 7254,
+    "total_interactions": 355,
+    "ig_reels_avg_watch_time": 10426,
+    "ig_reels_video_view_total_time": 51828118,
+    "reels_skip_rate": 37.2
    },
-   "olcum_zamani": "2026-12-29T08:02:39Z",
-   "olcum_sayisi": 12
+   "olcum_zamani": "2026-12-29T14:40:09Z",
+   "olcum_sayisi": 15
   },
   "RGt6wa0": {
    "bolum": "soz-020",
@@ -611,27 +683,27 @@
    "baglanti": "https://www.instagram.com/p/DhgQczYSQ0-",
    "ilk_satir": "Cüneyd-i Bağdâdî",
    "olcum": {
-    "saved": 105,
-    "likes": 212,
-    "comments": 3,
+    "saved": 367,
+    "likes": 742,
+    "comments": 4,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 6792
+    "impressions": 19114
    },
    "ham": {
-    "reach": 4761,
-    "shares": 57,
-    "comments": 3,
-    "likes": 212,
-    "saved": 105,
-    "views": 6792,
-    "total_interactions": 384,
-    "ig_reels_avg_watch_time": 9227,
-    "ig_reels_video_view_total_time": 43979244,
-    "reels_skip_rate": 33.3
+    "reach": 13251,
+    "shares": 183,
+    "comments": 4,
+    "likes": 742,
+    "saved": 367,
+    "views": 19114,
+    "total_interactions": 1335,
+    "ig_reels_avg_watch_time": 9344,
+    "ig_reels_video_view_total_time": 123611673,
+    "reels_skip_rate": 34.3
    },
-   "olcum_zamani": "2026-12-29T08:02:40Z",
-   "olcum_sayisi": 6
+   "olcum_zamani": "2026-12-29T14:40:09Z",
+   "olcum_sayisi": 9
   },
   "kZtxMqy": {
    "bolum": "hadis-004",
@@ -644,26 +716,26 @@
    "ilk_satir": "Hadis-i şerif · rızık",
    "olcum": {
     "saved": 1,
-    "likes": 4,
+    "likes": 8,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 187
+    "impressions": 270
    },
    "ham": {
-    "reach": 159,
+    "reach": 222,
     "shares": 0,
     "comments": 0,
-    "likes": 4,
+    "likes": 8,
     "saved": 1,
-    "views": 187,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8208,
-    "ig_reels_video_view_total_time": 1329713,
-    "reels_skip_rate": 44.1
+    "views": 270,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 7903,
+    "ig_reels_video_view_total_time": 1802075,
+    "reels_skip_rate": 38.2
    },
-   "olcum_zamani": "2026-12-29T08:02:39Z",
-   "olcum_sayisi": 10
+   "olcum_zamani": "2026-12-29T14:40:09Z",
+   "olcum_sayisi": 13
   },
   "3wt9z3Z": {
    "bolum": "soz-013",
@@ -676,26 +748,26 @@
    "ilk_satir": "Mevlânâ Celâleddîn-i Rûmî",
    "olcum": {
     "saved": 0,
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 165
+    "impressions": 224
    },
    "ham": {
-    "reach": 130,
-    "shares": 0,
+    "reach": 171,
+    "shares": 1,
     "comments": 0,
-    "likes": 3,
+    "likes": 4,
     "saved": 0,
-    "views": 165,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6110,
-    "ig_reels_video_view_total_time": 824883,
-    "reels_skip_rate": 48.1
+    "views": 224,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6975,
+    "ig_reels_video_view_total_time": 1255534,
+    "reels_skip_rate": 43.3
    },
-   "olcum_zamani": "2026-12-29T04:59:18Z",
-   "olcum_sayisi": 29
+   "olcum_zamani": "2026-12-29T11:19:39Z",
+   "olcum_sayisi": 30
   },
   "rDtyjX9": {
    "bolum": "soz-014",
@@ -707,27 +779,27 @@
    "baglanti": "https://www.instagram.com/p/DhYiEINB-RH",
    "ilk_satir": "Cüneyd-i Bağdâdî",
    "olcum": {
-    "saved": 0,
-    "likes": 1,
+    "saved": 3,
+    "likes": 8,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 159
+    "impressions": 291
    },
    "ham": {
-    "reach": 130,
-    "shares": 0,
+    "reach": 212,
+    "shares": 1,
     "comments": 0,
-    "likes": 1,
-    "saved": 0,
-    "views": 159,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5802,
-    "ig_reels_video_view_total_time": 783318,
-    "reels_skip_rate": 48.5
+    "likes": 8,
+    "saved": 3,
+    "views": 291,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 7454,
+    "ig_reels_video_view_total_time": 1654957,
+    "reels_skip_rate": 40.2
    },
-   "olcum_zamani": "2026-12-29T02:42:18Z",
-   "olcum_sayisi": 27
+   "olcum_zamani": "2026-12-29T15:18:58Z",
+   "olcum_sayisi": 29
   },
   "jdtvjEq": {
    "bolum": "ayet-004",
@@ -739,27 +811,27 @@
    "baglanti": "https://www.instagram.com/p/DhXg2y3TrrI",
    "ilk_satir": "İsrâ Sûresi, 24. ayet",
    "olcum": {
-    "saved": 1,
-    "likes": 6,
+    "saved": 3,
+    "likes": 7,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 162
+    "impressions": 244
    },
    "ham": {
-    "reach": 133,
+    "reach": 197,
     "shares": 0,
     "comments": 0,
-    "likes": 6,
-    "saved": 1,
-    "views": 162,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 7507,
-    "ig_reels_video_view_total_time": 1013571,
-    "reels_skip_rate": 57.5
+    "likes": 7,
+    "saved": 3,
+    "views": 244,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 7966,
+    "ig_reels_video_view_total_time": 1617246,
+    "reels_skip_rate": 53.7
    },
-   "olcum_zamani": "2026-12-29T03:20:24Z",
-   "olcum_sayisi": 29
+   "olcum_zamani": "2026-12-29T15:40:07Z",
+   "olcum_sayisi": 31
   },
   "YytJ0qG": {
    "bolum": "siradan-bir-gunde",
@@ -782,26 +854,26 @@
    "ilk_satir": "Bâyezîd-i Bistâmî",
    "olcum": {
     "saved": 1,
-    "likes": 7,
+    "likes": 10,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 182
+    "impressions": 256
    },
    "ham": {
-    "reach": 148,
+    "reach": 195,
     "shares": 1,
     "comments": 0,
-    "likes": 7,
+    "likes": 10,
     "saved": 1,
-    "views": 182,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 5363,
-    "ig_reels_video_view_total_time": 831295,
-    "reels_skip_rate": 53.2
+    "views": 256,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 6197,
+    "ig_reels_video_view_total_time": 1264257,
+    "reels_skip_rate": 50.5
    },
-   "olcum_zamani": "2026-12-29T02:40:41Z",
-   "olcum_sayisi": 37
+   "olcum_zamani": "2026-12-29T15:03:18Z",
+   "olcum_sayisi": 39
   },
   "DjtwnPo": {
    "bolum": "soz-009",
@@ -813,27 +885,27 @@
    "baglanti": "https://www.instagram.com/p/DhTYfW9hexg",
    "ilk_satir": "Sa'dî-i Şîrâzî",
    "olcum": {
-    "saved": 0,
-    "likes": 2,
+    "saved": 1,
+    "likes": 8,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 166
+    "impressions": 253
    },
    "ham": {
-    "reach": 145,
-    "shares": 0,
+    "reach": 203,
+    "shares": 1,
     "comments": 0,
-    "likes": 2,
-    "saved": 0,
-    "views": 166,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4109,
-    "ig_reels_video_view_total_time": 604139,
-    "reels_skip_rate": 48.6
+    "likes": 8,
+    "saved": 1,
+    "views": 253,
+    "total_interactions": 10,
+    "ig_reels_avg_watch_time": 5124,
+    "ig_reels_video_view_total_time": 1050495,
+    "reels_skip_rate": 45.6
    },
-   "olcum_zamani": "2026-12-29T03:19:06Z",
-   "olcum_sayisi": 35
+   "olcum_zamani": "2026-12-29T15:38:55Z",
+   "olcum_sayisi": 37
   },
   "4Xt3a2m": {
    "bolum": "hadis-002",
@@ -850,22 +922,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 143
+    "impressions": 167
    },
    "ham": {
-    "reach": 126,
+    "reach": 145,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "saved": 0,
-    "views": 143,
+    "views": 167,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6042,
-    "ig_reels_video_view_total_time": 791538,
-    "reels_skip_rate": 51.5
+    "ig_reels_avg_watch_time": 6203,
+    "ig_reels_video_view_total_time": 936800,
+    "reels_skip_rate": 49.3
    },
-   "olcum_zamani": "2026-12-29T04:38:58Z",
-   "olcum_sayisi": 36
+   "olcum_zamani": "2026-12-29T10:39:15Z",
+   "olcum_sayisi": 37
   },
   "yEtDW9Z": {
    "bolum": "ayet-001",
@@ -910,26 +982,26 @@
    "ilk_satir": "“Gece uyuyup sabaha pişman kalkmam, gece ibadet edip sabaha kendimi beğenmiş kalkmamdan ba",
    "olcum": {
     "saved": 0,
-    "likes": 2,
+    "likes": 4,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 122
+    "impressions": 192
    },
    "ham": {
-    "reach": 107,
+    "reach": 152,
     "shares": 0,
     "comments": 0,
-    "likes": 2,
+    "likes": 4,
     "saved": 0,
-    "views": 122,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4096,
-    "ig_reels_video_view_total_time": 442402,
-    "reels_skip_rate": 63.6
+    "views": 192,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 6318,
+    "ig_reels_video_view_total_time": 973018,
+    "reels_skip_rate": 56.9
    },
-   "olcum_zamani": "2026-12-28T14:48:48Z",
-   "olcum_sayisi": 41
+   "olcum_zamani": "2026-12-29T14:58:59Z",
+   "olcum_sayisi": 42
   },
   "70tqKBd": {
    "bolum": "guzel-giyinmek-kibir-mi",
@@ -942,26 +1014,26 @@
    "ilk_satir": "Bir sahabe güzel elbiseyi, Hazreti Ebû Bekir sarkan eteğini sordu. İkisine de verilen ceva",
    "olcum": {
     "saved": 0,
-    "likes": 3,
+    "likes": 4,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 21
+    "impressions": 44
    },
    "ham": {
-    "reach": 16,
+    "reach": 37,
     "shares": 0,
     "comments": 0,
-    "likes": 3,
+    "likes": 4,
     "saved": 0,
-    "views": 21,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 22273,
-    "ig_reels_video_view_total_time": 378651,
-    "reels_skip_rate": 62.5
+    "views": 44,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 24008,
+    "ig_reels_video_view_total_time": 912314,
+    "reels_skip_rate": 67.6
    },
-   "olcum_zamani": "2026-12-29T04:57:38Z",
-   "olcum_sayisi": 37
+   "olcum_zamani": "2026-12-29T11:18:01Z",
+   "olcum_sayisi": 38
   },
   "DjtwDBl": {
    "bolum": "onbir-yemin",
@@ -973,27 +1045,27 @@
    "baglanti": "https://www.instagram.com/p/DhU4mtbgNPk",
    "ilk_satir": "Güneşe, aya, geceye, göğe, yere… On bir kez «ve» diyerek art arda yemin. Ardından tek bir ",
    "olcum": {
-    "saved": 0,
-    "likes": 2,
+    "saved": 1,
+    "likes": 5,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 19
+    "impressions": 88
    },
    "ham": {
-    "reach": 17,
-    "shares": 0,
+    "reach": 65,
+    "shares": 2,
     "comments": 0,
-    "likes": 2,
-    "saved": 0,
-    "views": 19,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 20722,
-    "ig_reels_video_view_total_time": 331563,
-    "reels_skip_rate": 60
+    "likes": 5,
+    "saved": 1,
+    "views": 88,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 17077,
+    "ig_reels_video_view_total_time": 1144160,
+    "reels_skip_rate": 65.7
    },
-   "olcum_zamani": "2026-12-29T03:18:06Z",
-   "olcum_sayisi": 33
+   "olcum_zamani": "2026-12-29T15:38:01Z",
+   "olcum_sayisi": 35
   },
   "bWtrJ0W": {
    "bolum": "soz-001",
@@ -1006,26 +1078,26 @@
    "ilk_satir": "“İnsanlar için ameli bırakmak riyadır; insanlar için amel etmek ise şirktir. İhlâs, Allah'",
    "olcum": {
     "saved": 0,
-    "likes": 8,
+    "likes": 10,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 146
+    "impressions": 186
    },
    "ham": {
-    "reach": 124,
+    "reach": 153,
     "shares": 2,
     "comments": 0,
-    "likes": 8,
+    "likes": 10,
     "saved": 0,
-    "views": 146,
-    "total_interactions": 11,
-    "ig_reels_avg_watch_time": 4484,
-    "ig_reels_video_view_total_time": 560516,
-    "reels_skip_rate": 65.3
+    "views": 186,
+    "total_interactions": 13,
+    "ig_reels_avg_watch_time": 4728,
+    "ig_reels_video_view_total_time": 732855,
+    "reels_skip_rate": 63
    },
-   "olcum_zamani": "2026-12-28T10:47:46Z",
-   "olcum_sayisi": 41
+   "olcum_zamani": "2026-12-29T10:57:31Z",
+   "olcum_sayisi": 42
   },
   "LKtoE93": {
    "bolum": "soz-003",
@@ -1171,22 +1243,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 13
+    "impressions": 32
    },
    "ham": {
-    "reach": 9,
+    "reach": 25,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "saved": 0,
-    "views": 13,
+    "views": 32,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 13555,
-    "ig_reels_video_view_total_time": 149108,
-    "reels_skip_rate": 66.7
+    "ig_reels_avg_watch_time": 14765,
+    "ig_reels_video_view_total_time": 398671,
+    "reels_skip_rate": 72
    },
-   "olcum_zamani": "2026-12-28T13:47:21Z",
-   "olcum_sayisi": 42
+   "olcum_zamani": "2026-12-29T13:57:22Z",
+   "olcum_sayisi": 43
   },
   "M9tkdk8": {
    "bolum": "nisa-95-ibn-ummi-mektum",
@@ -1203,22 +1275,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 14
+    "impressions": 24
    },
    "ham": {
-    "reach": 7,
+    "reach": 16,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "saved": 0,
-    "views": 14,
+    "views": 24,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 17308,
-    "ig_reels_video_view_total_time": 138471,
-    "reels_skip_rate": 87.5
+    "ig_reels_avg_watch_time": 11934,
+    "ig_reels_video_view_total_time": 202886,
+    "reels_skip_rate": 82.4
    },
-   "olcum_zamani": "2026-12-28T08:47:51Z",
-   "olcum_sayisi": 42
+   "olcum_zamani": "2026-12-29T08:58:09Z",
+   "olcum_sayisi": 43
   },
   "54tPbjP": {
    "bolum": "az-ama-devamli",
@@ -1363,22 +1435,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 46
+    "impressions": 127
    },
    "ham": {
-    "reach": 36,
+    "reach": 102,
     "shares": 0,
     "comments": 0,
     "likes": 2,
     "saved": 0,
-    "views": 46,
+    "views": 127,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 29431,
-    "ig_reels_video_view_total_time": 1118414,
-    "reels_skip_rate": 45.9
+    "ig_reels_avg_watch_time": 21995,
+    "ig_reels_video_view_total_time": 2243500,
+    "reels_skip_rate": 47.1
    },
-   "olcum_zamani": "2026-12-29T06:22:57Z",
-   "olcum_sayisi": 18
+   "olcum_zamani": "2026-12-29T14:58:00Z",
+   "olcum_sayisi": 22
   },
   "XBtjZpq": {
    "bolum": "uc-soru-5",
@@ -1390,27 +1462,27 @@
    "baglanti": "https://www.instagram.com/p/Dhau1OeTm1X",
    "ilk_satir": "Delinen bir gemi, yıkılmak üzere bir duvar ve en sonda gelen açıklama.",
    "olcum": {
-    "saved": 0,
+    "saved": 1,
     "likes": 3,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 36
+    "impressions": 136
    },
    "ham": {
-    "reach": 24,
-    "shares": 0,
+    "reach": 103,
+    "shares": 2,
     "comments": 0,
     "likes": 3,
-    "saved": 0,
-    "views": 36,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 18644,
-    "ig_reels_video_view_total_time": 466115,
-    "reels_skip_rate": 76
+    "saved": 1,
+    "views": 136,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 12475,
+    "ig_reels_video_view_total_time": 1334838,
+    "reels_skip_rate": 66.1
    },
-   "olcum_zamani": "2026-12-29T03:17:09Z",
-   "olcum_sayisi": 24
+   "olcum_zamani": "2026-12-29T15:36:56Z",
+   "olcum_sayisi": 26
   },
   "3wt8bYv": {
    "bolum": "uc-soru-4",
@@ -1422,27 +1494,27 @@
    "baglanti": "https://www.instagram.com/p/DhYKCGZuv9A",
    "ilk_satir": "Bir peygamber, bir sepet, bir balık. Ve tek bir şart: soru sormamak.",
    "olcum": {
-    "saved": 0,
-    "likes": 1,
+    "saved": 1,
+    "likes": 2,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 27
+    "impressions": 60
    },
    "ham": {
-    "reach": 22,
+    "reach": 47,
     "shares": 0,
     "comments": 0,
-    "likes": 1,
-    "saved": 0,
-    "views": 27,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 16594,
-    "ig_reels_video_view_total_time": 348484,
-    "reels_skip_rate": 66.7
+    "likes": 2,
+    "saved": 1,
+    "views": 60,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 19019,
+    "ig_reels_video_view_total_time": 874914,
+    "reels_skip_rate": 58.3
    },
-   "olcum_zamani": "2026-12-29T04:37:02Z",
-   "olcum_sayisi": 28
+   "olcum_zamani": "2026-12-29T10:37:24Z",
+   "olcum_sayisi": 29
   },
   "92t01mK": {
    "bolum": "uc-soru-3",
@@ -1459,22 +1531,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 21
+    "impressions": 44
    },
    "ham": {
-    "reach": 17,
+    "reach": 37,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "saved": 0,
-    "views": 21,
+    "views": 44,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 2407,
-    "ig_reels_video_view_total_time": 43337,
-    "reels_skip_rate": 94.1
+    "ig_reels_avg_watch_time": 10122,
+    "ig_reels_video_view_total_time": 384650,
+    "reels_skip_rate": 70.3
    },
-   "olcum_zamani": "2026-12-29T04:37:02Z",
-   "olcum_sayisi": 32
+   "olcum_zamani": "2026-12-29T10:37:24Z",
+   "olcum_sayisi": 33
   },
   "92tdGEd": {
    "bolum": "uc-soru-2",
@@ -1491,22 +1563,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 20
+    "impressions": 43
    },
    "ham": {
-    "reach": 16,
+    "reach": 35,
     "shares": 0,
     "comments": 0,
     "likes": 1,
     "saved": 0,
-    "views": 20,
+    "views": 43,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 2015,
-    "ig_reels_video_view_total_time": 32246,
-    "reels_skip_rate": 93.3
+    "ig_reels_avg_watch_time": 4672,
+    "ig_reels_video_view_total_time": 163544,
+    "reels_skip_rate": 77.1
    },
-   "olcum_zamani": "2026-12-29T04:56:22Z",
-   "olcum_sayisi": 36
+   "olcum_zamani": "2026-12-29T11:16:40Z",
+   "olcum_sayisi": 37
   },
   "a0tZ4J7": {
    "bolum": "uc-soru-1",
@@ -1523,22 +1595,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 23
+    "impressions": 43
    },
    "ham": {
-    "reach": 18,
+    "reach": 38,
     "shares": 0,
     "comments": 0,
     "likes": 2,
     "saved": 0,
-    "views": 23,
+    "views": 43,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 13199,
-    "ig_reels_video_view_total_time": 224393,
-    "reels_skip_rate": 83.3
+    "ig_reels_avg_watch_time": 17944,
+    "ig_reels_video_view_total_time": 663944,
+    "reels_skip_rate": 83.8
    },
-   "olcum_zamani": "2026-12-29T07:17:11Z",
-   "olcum_sayisi": 40
+   "olcum_zamani": "2026-12-29T13:37:20Z",
+   "olcum_sayisi": 41
   },
   "RGt9lmY": {
    "bolum": "en-guzel-kissa-3",
@@ -1551,26 +1623,26 @@
    "ilk_satir": "Rahat bir evde yaşıyordu; «Zindan bana daha sevimli» dedi.",
    "olcum": {
     "saved": 0,
-    "likes": 6,
+    "likes": 7,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 136
+    "impressions": 147
    },
    "ham": {
-    "reach": 118,
+    "reach": 129,
     "shares": 1,
     "comments": 0,
-    "likes": 6,
+    "likes": 7,
     "saved": 0,
-    "views": 136,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 18447,
-    "ig_reels_video_view_total_time": 2213685,
-    "reels_skip_rate": 71.4
+    "views": 147,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 17081,
+    "ig_reels_video_view_total_time": 2237611,
+    "reels_skip_rate": 72.3
    },
-   "olcum_zamani": "2026-12-28T12:57:12Z",
-   "olcum_sayisi": 44
+   "olcum_zamani": "2026-12-29T13:16:49Z",
+   "olcum_sayisi": 45
   },
   "E7tno5V": {
    "bolum": "en-guzel-kissa-6",
@@ -1587,22 +1659,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 6
+    "impressions": 41
    },
    "ham": {
-    "reach": 4,
+    "reach": 37,
     "shares": 0,
     "comments": 0,
     "likes": 2,
     "saved": 0,
-    "views": 6,
+    "views": 41,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 24900,
-    "ig_reels_video_view_total_time": 149405,
-    "reels_skip_rate": 75
+    "ig_reels_avg_watch_time": 7604,
+    "ig_reels_video_view_total_time": 288982,
+    "reels_skip_rate": 80.6
    },
-   "olcum_zamani": "2026-12-28T14:06:30Z",
-   "olcum_sayisi": 42
+   "olcum_zamani": "2026-12-29T14:16:24Z",
+   "olcum_sayisi": 43
   },
   "OEtRvmp": {
    "bolum": "en-guzel-kissa-5",
@@ -1619,22 +1691,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 10
+    "impressions": 26
    },
    "ham": {
-    "reach": 8,
+    "reach": 21,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "saved": 0,
-    "views": 10,
+    "views": 26,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7286,
-    "ig_reels_video_view_total_time": 72868,
-    "reels_skip_rate": 44.4
+    "ig_reels_avg_watch_time": 9712,
+    "ig_reels_video_view_total_time": 223389,
+    "reels_skip_rate": 68.2
    },
-   "olcum_zamani": "2026-12-28T11:26:34Z",
-   "olcum_sayisi": 42
+   "olcum_zamani": "2026-12-29T11:36:43Z",
+   "olcum_sayisi": 43
   },
   "mbt3xzy": {
    "bolum": "en-guzel-kissa-4",
@@ -1651,22 +1723,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 15
+    "impressions": 25
    },
    "ham": {
-    "reach": 7,
+    "reach": 17,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "saved": 0,
-    "views": 15,
+    "views": 25,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 30615,
-    "ig_reels_video_view_total_time": 214306,
-    "reels_skip_rate": 85.7
+    "ig_reels_avg_watch_time": 13878,
+    "ig_reels_video_view_total_time": 235927,
+    "reels_skip_rate": 82.4
    },
-   "olcum_zamani": "2026-12-28T12:57:08Z",
-   "olcum_sayisi": 43
+   "olcum_zamani": "2026-12-29T13:16:45Z",
+   "olcum_sayisi": 44
   },
   "Yyt3ejj": {
    "bolum": "en-guzel-kissa-2",
@@ -1683,22 +1755,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 18
+    "impressions": 25
    },
    "ham": {
-    "reach": 10,
+    "reach": 17,
     "shares": 0,
     "comments": 0,
     "likes": 2,
     "saved": 0,
-    "views": 18,
+    "views": 25,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 24761,
-    "ig_reels_video_view_total_time": 272381,
-    "reels_skip_rate": 45.5
+    "ig_reels_avg_watch_time": 15803,
+    "ig_reels_video_view_total_time": 284454,
+    "reels_skip_rate": 66.7
    },
-   "olcum_zamani": "2026-12-28T13:26:48Z",
-   "olcum_sayisi": 45
+   "olcum_zamani": "2026-12-29T13:37:15Z",
+   "olcum_sayisi": 46
   },
   "pot8EMB": {
    "bolum": "taslarin-arasinda-bir-soz",
@@ -1747,22 +1819,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 19
+    "impressions": 28
    },
    "ham": {
-    "reach": 11,
+    "reach": 20,
     "shares": 0,
     "comments": 0,
     "likes": 7,
     "saved": 0,
-    "views": 19,
+    "views": 28,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 37967,
-    "ig_reels_video_view_total_time": 493579,
-    "reels_skip_rate": 36.4
+    "ig_reels_avg_watch_time": 31209,
+    "ig_reels_video_view_total_time": 655389,
+    "reels_skip_rate": 57.9
    },
-   "olcum_zamani": "2026-12-28T14:47:20Z",
-   "olcum_sayisi": 46
+   "olcum_zamani": "2026-12-29T14:57:24Z",
+   "olcum_sayisi": 47
   },
   "jdtJnk1": {
    "bolum": "kimsenin-inanmadigi-genc-3",
@@ -1779,22 +1851,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 18
+    "impressions": 26
    },
    "ham": {
-    "reach": 9,
+    "reach": 15,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "saved": 0,
-    "views": 18,
+    "views": 26,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 19100,
-    "ig_reels_video_view_total_time": 210104,
-    "reels_skip_rate": 50
+    "ig_reels_avg_watch_time": 18597,
+    "ig_reels_video_view_total_time": 334760,
+    "reels_skip_rate": 64.7
    },
-   "olcum_zamani": "2026-12-28T13:25:38Z",
-   "olcum_sayisi": 47
+   "olcum_zamani": "2026-12-29T13:35:58Z",
+   "olcum_sayisi": 48
   },
   "ZktEK9x": {
    "bolum": "al-i-imran-169-abdullah-b-amr",
@@ -1939,22 +2011,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 18
+    "impressions": 22
    },
    "ham": {
-    "reach": 10,
+    "reach": 14,
     "shares": 1,
     "comments": 0,
     "likes": 4,
     "saved": 0,
-    "views": 18,
+    "views": 22,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 45917,
-    "ig_reels_video_view_total_time": 551014,
-    "reels_skip_rate": 54.5
+    "ig_reels_avg_watch_time": 34796,
+    "ig_reels_video_view_total_time": 556743,
+    "reels_skip_rate": 60
    },
-   "olcum_zamani": "2026-12-28T13:24:55Z",
-   "olcum_sayisi": 51
+   "olcum_zamani": "2026-12-29T13:35:11Z",
+   "olcum_sayisi": 52
   },
   "dztLbOb": {
    "bolum": "malik-b-dinar-ve-kizi",
@@ -1971,22 +2043,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 17
+    "impressions": 21
    },
    "ham": {
-    "reach": 9,
+    "reach": 13,
     "shares": 0,
     "comments": 0,
     "likes": 6,
     "saved": 0,
-    "views": 17,
+    "views": 21,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 21210,
-    "ig_reels_video_view_total_time": 212101,
-    "reels_skip_rate": 66.7
+    "ig_reels_avg_watch_time": 15512,
+    "ig_reels_video_view_total_time": 217176,
+    "reels_skip_rate": 69.2
    },
-   "olcum_zamani": "2026-12-28T11:11:18Z",
-   "olcum_sayisi": 51
+   "olcum_zamani": "2026-12-29T11:14:41Z",
+   "olcum_sayisi": 52
   },
   "PvtVaPe": {
    "bolum": "uc-aylar-sahih-ibadet-zikir",
@@ -2036,22 +2108,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 16
+    "impressions": 18
    },
    "ham": {
-    "reach": 10,
+    "reach": 12,
     "shares": 0,
     "comments": 0,
     "likes": 4,
     "saved": 0,
-    "views": 16,
+    "views": 18,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 43659,
-    "ig_reels_video_view_total_time": 654887,
-    "reels_skip_rate": 58.3
+    "ig_reels_avg_watch_time": 38676,
+    "ig_reels_video_view_total_time": 657500,
+    "reels_skip_rate": 64.3
    },
-   "olcum_zamani": "2026-12-28T09:15:27Z",
-   "olcum_sayisi": 52
+   "olcum_zamani": "2026-12-29T09:34:10Z",
+   "olcum_sayisi": 53
   },
   "6MtyKaR": {
    "bolum": "ahzab-23-enes-b-nadr",
@@ -2132,22 +2204,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 21
+    "impressions": 28
    },
    "ham": {
-    "reach": 13,
+    "reach": 19,
     "shares": 0,
     "comments": 0,
     "likes": 3,
     "saved": 0,
-    "views": 21,
+    "views": 28,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 15711,
-    "ig_reels_video_view_total_time": 251377,
-    "reels_skip_rate": 53.8
+    "ig_reels_avg_watch_time": 11951,
+    "ig_reels_video_view_total_time": 262934,
+    "reels_skip_rate": 68.4
    },
-   "olcum_zamani": "2026-12-28T14:22:21Z",
-   "olcum_sayisi": 50
+   "olcum_zamani": "2026-12-29T14:32:08Z",
+   "olcum_sayisi": 51
   },
   "6MtM2eW": {
    "bolum": "sakik-i-belhi-ve-kole",
@@ -2164,22 +2236,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 16
+    "impressions": 21
    },
    "ham": {
-    "reach": 12,
+    "reach": 17,
     "shares": 0,
     "comments": 0,
     "likes": 4,
     "saved": 0,
-    "views": 16,
+    "views": 21,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 15679,
-    "ig_reels_video_view_total_time": 188159,
-    "reels_skip_rate": 70
+    "ig_reels_avg_watch_time": 13766,
+    "ig_reels_video_view_total_time": 234035,
+    "reels_skip_rate": 73.3
    },
-   "olcum_zamani": "2026-12-28T14:22:21Z",
-   "olcum_sayisi": 52
+   "olcum_zamani": "2026-12-29T14:32:08Z",
+   "olcum_sayisi": 53
   },
   "8WtqJol": {
    "bolum": "nur-22-ebu-bekir-mistah",
@@ -2196,22 +2268,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 28
+    "impressions": 32
    },
    "ham": {
-    "reach": 12,
+    "reach": 16,
     "shares": 0,
     "comments": 0,
     "likes": 4,
     "saved": 0,
-    "views": 28,
+    "views": 32,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 41259,
-    "ig_reels_video_view_total_time": 536370,
-    "reels_skip_rate": 72.7
+    "ig_reels_avg_watch_time": 37319,
+    "ig_reels_video_view_total_time": 634431,
+    "reels_skip_rate": 73.3
    },
-   "olcum_zamani": "2026-12-28T13:22:24Z",
-   "olcum_sayisi": 53
+   "olcum_zamani": "2026-12-29T13:32:28Z",
+   "olcum_sayisi": 54
   },
   "xltkayx": {
    "bolum": "tevbe-118-kab-b-malik",
@@ -2228,22 +2300,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 33
+    "impressions": 37
    },
    "ham": {
-    "reach": 14,
+    "reach": 18,
     "shares": 0,
     "comments": 0,
     "likes": 4,
     "saved": 0,
-    "views": 33,
+    "views": 37,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 29165,
-    "ig_reels_video_view_total_time": 641630,
-    "reels_skip_rate": 52.6
+    "ig_reels_avg_watch_time": 28618,
+    "ig_reels_video_view_total_time": 744091,
+    "reels_skip_rate": 56.5
    },
-   "olcum_zamani": "2026-12-28T13:22:25Z",
-   "olcum_sayisi": 54
+   "olcum_zamani": "2026-12-29T13:32:28Z",
+   "olcum_sayisi": 55
   },
   "Yytnj0w": {
    "bolum": "ahkaf-24-hud-ve-ad",
@@ -2292,22 +2364,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 34
+    "impressions": 40
    },
    "ham": {
-    "reach": 15,
+    "reach": 20,
     "shares": 0,
     "comments": 0,
     "likes": 8,
     "saved": 0,
-    "views": 34,
+    "views": 40,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 15187,
-    "ig_reels_video_view_total_time": 364509,
-    "reels_skip_rate": 45.5
+    "ig_reels_avg_watch_time": 17572,
+    "ig_reels_video_view_total_time": 527186,
+    "reels_skip_rate": 46.4
    },
-   "olcum_zamani": "2026-12-28T15:11:31Z",
-   "olcum_sayisi": 59
+   "olcum_zamani": "2026-12-29T15:30:47Z",
+   "olcum_sayisi": 60
   },
   "dztZ05K": {
    "bolum": "ebu-talha",
@@ -2324,22 +2396,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 33
+    "impressions": 38
    },
    "ham": {
-    "reach": 15,
+    "reach": 20,
     "shares": 0,
     "comments": 0,
     "likes": 7,
     "saved": 0,
-    "views": 33,
+    "views": 38,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 18271,
-    "ig_reels_video_view_total_time": 456799,
-    "reels_skip_rate": 52.4
+    "ig_reels_avg_watch_time": 18365,
+    "ig_reels_video_view_total_time": 550976,
+    "reels_skip_rate": 53.8
    },
-   "olcum_zamani": "2026-12-28T14:41:04Z",
-   "olcum_sayisi": 57
+   "olcum_zamani": "2026-12-29T14:50:51Z",
+   "olcum_sayisi": 58
   },
   "dztZ1Yd": {
    "bolum": "abese-1-ibn-ummi-mektum",
