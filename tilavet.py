@@ -25,6 +25,18 @@ OKUYUCULAR = {
 
 
 def indir(okuyucu: str, sure: int, ayet: int, hedef: str) -> str:
+    """okuyucu kurum_tilavet.OKUYUCULAR içindeyse serbest kullanımlı kurum kaydı: önce depodaki kopya, yoksa kurumun paketi."""
+    import shutil
+
+    import kurum_tilavet
+    if okuyucu in kurum_tilavet.OKUYUCULAR:
+        kok = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ses", "tilavet")
+        yol = os.path.join(kok, okuyucu, f"{sure:03d}{ayet:03d}.mp3")
+        if not os.path.exists(yol):
+            yol = kurum_tilavet.al(okuyucu, [(sure, ayet)], kok)[0]
+        os.makedirs(os.path.dirname(os.path.abspath(hedef)), exist_ok=True)
+        shutil.copyfile(yol, hedef)
+        return hedef
     import requests
 
     url = f"https://everyayah.com/data/{okuyucu}/{sure:03d}{ayet:03d}.mp3"

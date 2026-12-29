@@ -10,7 +10,7 @@ Bu dosya yayın hızından ve büyümeden önce gelir. Kaynaklar 29.12.2026'da o
 6. Metnin yalnız yeri değişen seri üretim. Facebook sayfasına günlük kartlar konmaz, yalnız dizi bölümleri gider.
 
 ## Açık riskler
-- **Tilavet:** âyetli videolarda EveryAyah'tan hazır hâfız kaydı kullanılıyor (Ghamadi). Yazılı izin yok; hak sahibi talebi gelirse video ve geliri durabilir. Para açılmadan önce çözülmeli: yazılı izin ya da kendi kaydımız.
+- **Tilavet:** şu an EveryAyah'taki Ghamadi kaydı kullanılıyor; yazılı izin yok. Çözüm bulundu (29 Aralık): Medine Kral Fehd Mushaf Kurumu'nun genel kullanıma ücretsiz açtığı kayıtlar, izin metni ve dosya kaynağı `konular/TILAVET_IZNI.md`. Okuyucu seçilince `ayar.json` değişir, Kapı'nın âyetli bölümleri yeni kayıtla yeniden kurulur.
 - Müzik, arka plan ve çizimler bizim ürettiğimiz; yine de üretim kaydı (depo) saklanır.
 
 ## Para açılmadan önce
