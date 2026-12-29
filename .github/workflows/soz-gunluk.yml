@@ -19,6 +19,10 @@ on:
         description: "Yayın saatleri (İstanbul, virgüllü; boş: haftalık plan)"
         default: ""
 
+      bolum:
+        description: "Tek kart: bolumler/<ad> hazırsa yalnız onu çizer ve onaya yollar"
+        default: ""
+
 permissions:
   contents: write
 
@@ -35,6 +39,7 @@ jobs:
       POSTPROXY_API_KEY: ${{ secrets.POSTPROXY_API_KEY }}
       ADET: ${{ github.event.inputs.adet || '' }}
       SAAT: ${{ github.event.inputs.saat || '' }}
+      BOLUM: ${{ github.event.inputs.bolum || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,7 +55,12 @@ jobs:
           fi
           git config user.name "uretim-hatti"
           git config user.email "actions@users.noreply.github.com"
-          python3 soz_hazirla.py $PLAN --yarin | tee hazir.txt
+          if [ -n "$BOLUM" ]; then
+            echo "$BOLUM" | grep -Eq '^[a-z0-9-]+$' && [ -f "bolumler/$BOLUM/bolum.json" ] || { echo "bölüm yok"; exit 1; }
+            echo "YENI $BOLUM" > hazir.txt
+          else
+            python3 soz_hazirla.py $PLAN --yarin | tee hazir.txt
+          fi
           for AD in $(grep '^YENI ' hazir.txt | cut -d' ' -f2); do
             python3 soz.py "bolumler/$AD/bolum.json"          # çizer ve onaya Telegram'a yollar
             echo "$AD" >> kartlar.txt
