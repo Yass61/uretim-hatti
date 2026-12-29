@@ -1,0 +1,17 @@
+{
+ "_not": "Furkan 1 kapanışı: doruk ve takip çağrısı (Yasin, 29.12.2026)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+ },
+ "soz": {
+  "b13": {
+   "metin": "O kurayı kazanan, bu eve bir daha dönmeyecekti.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "b14": {
+   "metin": "Furkan dizisinin ilk bölümünü izlediniz. Devamı için takip edin.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  }
+ }
+}
