@@ -20,7 +20,7 @@ on:
         default: ""
 
       bolum:
-        description: "Tek kart: bolumler/<ad> hazırsa yalnız onu çizer ve onaya yollar"
+        description: "Hazır kart(lar): bolumler/<ad>, virgüllü, en çok 4; yalnız onları çizer ve onaya yollar"
         default: ""
 
 permissions:
@@ -56,8 +56,11 @@ jobs:
           git config user.name "uretim-hatti"
           git config user.email "actions@users.noreply.github.com"
           if [ -n "$BOLUM" ]; then
-            echo "$BOLUM" | grep -Eq '^[a-z0-9-]+$' && [ -f "bolumler/$BOLUM/bolum.json" ] || { echo "bölüm yok"; exit 1; }
-            echo "YENI $BOLUM" > hazir.txt
+            : > hazir.txt
+            for B in ${BOLUM//,/ }; do
+              echo "$B" | grep -Eq '^[a-z0-9-]+$' && [ -f "bolumler/$B/bolum.json" ] || { echo "bölüm yok: $B"; exit 1; }
+              echo "YENI $B" >> hazir.txt
+            done
           else
             python3 soz_hazirla.py $PLAN --yarin | tee hazir.txt
           fi
