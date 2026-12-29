@@ -4,6 +4,7 @@ on:
     inputs:
       sure: { description: "Sure no", default: "3" }
       ayet: { description: "Ayet no", default: "92" }
+      kaynak: { description: "kfk: Medine Mushaf Kurumu'nun sesini listele, boş: prova", default: "" }
 jobs:
   prova:
     runs-on: ubuntu-latest
@@ -13,7 +14,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests
+      - name: Kurumun genel kullanıma açık kayıtlarını listele
+        if: inputs.kaynak == 'kfk'
+        run: python3 -u arac_kfk.py
       - name: Okuyucuları indir ve Telegram'a gönder
+        if: inputs.kaynak == ''
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -23,4 +28,5 @@ jobs:
           echo "$SURE$AYET" | grep -Eq '^[0-9]+$' || exit 1
           python3 tilavet.py prova "$SURE" "$AYET"
       - uses: actions/upload-artifact@v4
+        if: inputs.kaynak == ''
         with: { name: tilavet-anahtar, path: tilavet_prova/anahtar.json }
