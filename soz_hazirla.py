@@ -114,10 +114,12 @@ PLAN = {0: [("08:30", "soz"), ("21:30", "ayet")], 1: [("08:30", "soz"), ("21:30"
 
 
 def gun_plani(gun: str) -> tuple[list[str], list[str] | None]:
-    """(saatler, türler). Plan başlamadan önceki günlerde eski düzen: üç kart, orta kart ayet/hadis dönüşümlü."""
+    """(saatler, türler). Plan başlamadan önceki günlerde üç kart; orta kart 30.12'ye kadar ayet/hadis, 31.12'den itibaren söz."""
     from datetime import date
     if gun < PLAN_BASI:
-        return ["08:30", "13:00", "22:30"], None
+        # 29.12.2026 ölçümü: 28-29.12'de üç söz kartı 7-19 bin, aradaki hadis ve ayet 193-270 izlendi. 31.12'den
+        # diziye kadar 13:00'te de söz denenir: fark saatten mi türden mi, 3 Ocak'ta görülür.
+        return ["08:30", "13:00", "22:30"], (["soz"] * 3 if gun >= "2026-12-31" else None)
     p = PLAN[date.fromisoformat(gun).weekday()]
     return [s for s, _ in p], [t for _, t in p]
 

@@ -238,7 +238,7 @@
   "konu": "ihlâs",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": -51,
+  "sira": -88,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -367,7 +367,7 @@
   "konu": "susmak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
-  "sira": -44
+  "sira": -79
  },
  {
   "no": 31,
@@ -612,7 +612,7 @@
   "konu": "şöhret",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88",
-  "sira": -49
+  "sira": -89
  },
  {
   "no": 50,
@@ -738,7 +738,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
-  "sira": -46
+  "sira": -87
  },
  {
   "no": 60,
@@ -750,7 +750,7 @@
   "konu": "övgü",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
-  "sira": -53
+  "sira": -82
  },
  {
   "no": 61,
@@ -1288,7 +1288,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 210",
   "yeni": true,
-  "sira": 49,
+  "sira": -80,
   "denetlendi": true
  },
  {
@@ -2158,7 +2158,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -58
+  "sira": -90
  },
  {
   "no": 154,
@@ -2396,7 +2396,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 50
+  "sira": -86
  },
  {
   "no": 169,
@@ -2425,7 +2425,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": -47
+  "sira": -84
  },
  {
   "no": 171,
@@ -2790,7 +2790,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -45
+  "sira": -85
  },
  {
   "no": 194,
@@ -2972,7 +2972,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -41
+  "sira": -81
  },
  {
   "soyleyen": "Bir ârif",
@@ -3156,7 +3156,7 @@
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -55
+  "sira": -83
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
