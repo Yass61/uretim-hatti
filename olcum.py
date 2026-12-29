@@ -91,7 +91,7 @@ def baglanti_denetimi(gonderi: dict) -> list[str]:
         ilk = al(f"/posts/{idler[-1]}"); oge = (ilk.get("platforms") or [{}])[0]
         print("bekleyen:", pl, len(idler), "örnek", idler[-1], {k: v for k, v in oge.items() if k not in ("insights", "params")})
         if pl == "facebook":                             # kişisel profile değil, Zâviye sayfasına gitmeli
-            sayfa = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8"))["dagitim"]["facebook"].get("sayfa_id") or "1423097530897991"
+            sayfa = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8"))["dagitim"]["facebook"]["sayfa"]
             yerler = [str(y.get("id")) for y in al(f"/profiles/{x['id']}/placements").get("data") or []]
             hedef = {str((((al(f"/posts/{i}").get("platforms") or [{}])[0].get("params")) or {}).get("page_id")) for i in idler}
             print("facebook sayfası erişimde:", sayfa in yerler, "| gönderilerin hedefi:", hedef)
