@@ -70,6 +70,32 @@ def cikmayanlar(gonderi: dict, simdi: datetime) -> list[tuple[str, str]]:
     return out
 
 
+def baglanti_denetimi(gonderi: dict) -> list[str]:
+    """Zâviye grubundaki bağlı hesaplar ile takvimdeki gönderiler hâlâ eşleşiyor mu (hesap yeniden bağlanınca bozulabilir)."""
+    ana = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8"))["yayin"]["profiller"][0]
+    P = al("/profiles").get("data") or []
+    grup = next((x.get("profile_group_id") for x in P if x["id"] == ana), None)
+    if not grup:
+        return ["Instagram hesabımızın kimliği Postproxy'de yok (yeniden bağlanınca değişmiş)"]
+    bizim, sorun = {x.get("platform"): x for x in P if x.get("profile_group_id") == grup}, []
+    for pl, x in sorted(bizim.items()):
+        print("bağlı:", pl, x["id"], x.get("status"), x.get("expires_at"))
+    bekleyen = {}
+    for i, g in gonderi.items():
+        if g["platform_durum"] == "pending":
+            bekleyen.setdefault(g["platform"], []).append(i)
+    for pl, idler in sorted(bekleyen.items()):
+        x = bizim.get(pl)
+        if not x or (x.get("status") or "active") not in ("active", "connected"):
+            sorun.append(f"{pl}: {len(idler)} gönderi bekliyor ama hesap bağlı değil ({(x or {}).get('status')})"); continue
+        ilk = al(f"/posts/{idler[-1]}"); oge = (ilk.get("platforms") or [{}])[0]
+        print("bekleyen:", pl, len(idler), "örnek", idler[-1], {k: v for k, v in oge.items() if k not in ("insights", "params")})
+        kim = oge.get("profile_id") or (oge.get("profile") or {}).get("id")
+        if kim and kim != x["id"]:
+            sorun.append(f"{pl}: bekleyen gönderiler eski hesap kimliğinde ({kim}), yenisi {x['id']}")
+    return sorun
+
+
 if __name__ == "__main__":
     os.makedirs(os.path.join(KOK, "konular", "olcum"), exist_ok=True)
     g = topla()
@@ -79,6 +105,8 @@ if __name__ == "__main__":
     pr = al(f"/profiles/{pid}/stats")
     json.dump(pr, open(os.path.join(KOK, "konular", "olcum", "profil.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(g), "gönderi;", sum(1 for x in g.values() if x.get("olcum")), "ölçümlü")
+    bag = baglanti_denetimi(g)
+    print("bağlantı sorunu:", bag or "yok")
     # yayın denetimi: her aksama bir kez haber verilir
     yol = os.path.join(KOK, "konular", "olcum", "uyarilan.json")
     eski = json.load(open(yol)) if os.path.exists(yol) else []
