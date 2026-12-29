@@ -81,7 +81,19 @@ def al(kod: str, ayetler: list[tuple[int, int]], kok: str = "ses/tilavet") -> li
     return cik
 
 
+def liste() -> None:
+    """Kurumun ses klasöründeki bütün paketleri arşiv dizininden yazar (yeni okuyucu eklemek için)."""
+    for kok in ("download.qurancomplex.gov.sa/new-sounds/", "download.qurancomplex.gov.sa/sounds/", "download.qurancomplex.gov.sa/"):
+        for i in range(4):
+            try:
+                r = requests.get("https://web.archive.org/cdx/search/cdx", params={"url": kok + "*", "fl": "timestamp,original,statuscode,length", "collapse": "urlkey", "limit": "4000", "filter": "original:.*(zip|ayat|ayah).*"}, headers=H, timeout=120)
+                print("##", kok, r.status_code); print(r.text[:14000]); break
+            except requests.RequestException as h: print(kok, h); time.sleep(10)
+
+
 if __name__ == "__main__":
+    if sys.argv[1] == "liste":
+        liste(); sys.exit()
     A = [tuple(int(x) for x in p.split(":")) for p in sys.argv[-1].split(",")]
     if sys.argv[1] == "al": al(sys.argv[2], A)
     else:

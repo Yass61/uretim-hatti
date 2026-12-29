@@ -22,6 +22,7 @@ jobs:
           O: ${{ inputs.okuyucu }}
         run: |
           echo "$A" | grep -Eq '^[0-9]+:[0-9]+(,[0-9]+:[0-9]+)*$' || exit 1
+          if [ "$O" = liste ]; then python3 -u kurum_tilavet.py liste; mkdir -p ses/tilavet; exit; fi
           if [ -z "$O" ]; then python3 -u kurum_tilavet.py ornek "$A"; exit; fi
           echo "$O" | grep -Eq '^[a-z]+$' || exit 1
           python3 -u kurum_tilavet.py al "$O" "$A"
