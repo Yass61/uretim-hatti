@@ -367,7 +367,7 @@
   "konu": "susmak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
-  "sira": 51
+  "sira": -5
  },
  {
   "no": 31,
@@ -612,7 +612,7 @@
   "konu": "şöhret",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88",
-  "sira": 94
+  "sira": -7
  },
  {
   "no": 50,
@@ -738,7 +738,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
-  "sira": 135
+  "sira": -6
  },
  {
   "no": 60,
@@ -750,7 +750,7 @@
   "konu": "övgü",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
-  "sira": 142
+  "sira": -8
  },
  {
   "no": 61,
@@ -3156,7 +3156,7 @@
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": 800
+  "sira": -9
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3201,7 +3201,8 @@
   "no": 220,
   "yeni": true,
   "denetlendi": true,
-  "denetim_notu": "Metin s. 296-297'de birebir (sayfa geçişi); Fudayl b. Iyâz. Çeviri sadık."
+  "denetim_notu": "Metin s. 296-297'de birebir (sayfa geçişi); Fudayl b. Iyâz. Çeviri sadık.",
+  "sira": -10
  },
  {
   "soyleyen": "İmam Gazâlî",
