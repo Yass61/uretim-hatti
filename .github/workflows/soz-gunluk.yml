@@ -79,6 +79,8 @@ jobs:
           if kalan <= 10:
               telegram.mesaj(f"⚠️ Söz kartı havuzunda {kalan} söz kaldı; yeni sözler toplanmalı.")
           PY
+      - name: Sabit mesajları eşitle (yalnız gerçekten onay bekleyenler sabit kalır)
+        run: python3 bekleyen.py guncelle || true
       - name: Kart adları (onaylanınca yayinla videoyu bu çıktılardan alır)
         if: always() && hashFiles('kartlar.txt') != ''
         id: k

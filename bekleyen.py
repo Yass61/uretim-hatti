@@ -68,6 +68,21 @@ def karar_verildi(mesaj_id: int | None) -> None:
             print(yontem, "yapılamadı:", e)
 
 
+def kapandi(klasor: str) -> bool:
+    """Karar kaydı "bekliyor" kalsa da artık onay beklemeyen: takvimde/yayında, iptal, arşivde ya da kart günü geçmiş."""
+    try:
+        b = json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        b = {}
+    if b.get("iptal") or b.get("arsiv"):
+        return True
+    yol = os.path.join(klasor, "yayin.jsonl")
+    if os.path.exists(yol) and any(not json.loads(s).get("iptal") for s in open(yol, encoding="utf-8") if s.strip()):
+        return True
+    z = b.get("yayin_zamani")
+    return bool(b.get("tur") == "soz" and z and datetime.fromisoformat(z) < datetime.now(timezone.utc))
+
+
 def bekleyenler(kok: str = "bolumler") -> list[tuple[str, str]]:
     sonuc = []
     for yol in sorted(glob.glob(os.path.join(kok, "*", "kararlar.jsonl"))):
@@ -80,8 +95,8 @@ def bekleyenler(kok: str = "bolumler") -> list[tuple[str, str]]:
                     continue
                 if k.get("tur") == "video":
                     son = k
-        if son and son.get("karar") in ("bekliyor", "not"):
-            klasor = os.path.dirname(yol)
+        klasor = os.path.dirname(yol)
+        if son and son.get("karar") in ("bekliyor", "not") and not kapandi(klasor):
             try:
                 baslik = json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8")).get("baslik", "")
             except (OSError, ValueError):

@@ -363,6 +363,8 @@ def test_bekleyenler():
                 for x in kararlar:
                     f.write(json.dumps({"tur": "video", "karar": x}) + "\n")
         assert [a for a, _ in bekleyen.bekleyenler(k)] == ["a", "c"]
+        open(os.path.join(k, "a", "yayin.jsonl"), "w").write('{"zaman": "2026-12-01T19:00:00+03:00"}\n')
+        assert [a for a, _ in bekleyen.bekleyenler(k)] == ["c"]      # takvime giren artık beklemez
     assert "yok" in bekleyen.metin([]) and "(2)" in bekleyen.metin([("a", "A"), ("c", "C")])
 
 
