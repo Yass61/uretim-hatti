@@ -336,7 +336,7 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     return sonuc
 
 
-def iptal(bolum_ad: str, post_id: str) -> None:
+def iptal(bolum_ad: str, post_id: str, dosya: str = "yayin.jsonl") -> None:
     """Takvimdeki bir gönderiyi Postproxy'den siler ve yayin.jsonl'de iptal olarak işaretler (slot boşalır)."""
     import requests
 
@@ -344,7 +344,7 @@ def iptal(bolum_ad: str, post_id: str) -> None:
                         headers={"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"})
     if r.status_code >= 400 and r.status_code != 404:
         raise SystemExit(f"Postproxy silme {r.status_code}: {r.text[:300]}")
-    yol = os.path.join(KOK, "bolumler", bolum_ad, "yayin.jsonl")
+    yol = os.path.join(KOK, "bolumler", bolum_ad, dosya)
     satirlar = [json.loads(s) for s in open(yol, encoding="utf-8") if s.strip()]
     for k in satirlar:
         if k.get("postproxy") == post_id:

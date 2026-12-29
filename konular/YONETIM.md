@@ -35,3 +35,8 @@ Bakılan ölçüler: erişim, atlama oranı (reels_skip_rate), ortalama izleme, 
 ## Yasin'de kalanlar
 Hesap girişleri, yorumlara cevap (Claude taslak yazar), ücretli reklam ve bütçe, yeni dizinin metin onayı.
 **Yapılmaz:** takipçi/beğeni satın alma, toplu takip-bırak, yabancı hesaplara otomatik yorum ya da mesaj.
+
+## Yetki (Yasin, 29.12.2026 11:20: «Artık bütün bir sosyal medyanın kontrolü ve paylaşımı sende»)
+- **Claude kendisi yapar:** denetlenmiş havuzdan kart seçimi, sırası, saati ve yayını; onaylı dizilerin dağıtımı; gönderi metni, etiket, kapak; ölçüme göre sıra değişikliği; aksaklık giderme. Kart Telegram'a «Durdur» düğmeli bilgi olarak gider.
+- **Yasin'e sorulur:** yeni dizinin ilk bölümü ve görünüşü; dizi metinleri; tilavet sesi; reklam ve her türlü ödeme; hesap ayarı, şifre, doğrulama; yayınlanmış gönderiyi silme; tartışmalı konu; yorum ve mesajlara cevap (metni Claude yazar, Yasin gönderir).
+- Değişmez: HESAP_GUVENLIGI.md, saygı kuralları, kaynaksız söz yok. Geri dönüş: ayar.yayin.kart_onay = "telegram".

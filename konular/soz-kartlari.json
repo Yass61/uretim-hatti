@@ -238,7 +238,7 @@
   "konu": "ihlâs",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": -55,
+  "sira": -51,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -367,7 +367,7 @@
   "konu": "susmak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
-  "sira": -50
+  "sira": -44
  },
  {
   "no": 31,
@@ -612,7 +612,7 @@
   "konu": "şöhret",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88",
-  "sira": -54
+  "sira": -49
  },
  {
   "no": 50,
@@ -738,7 +738,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
-  "sira": -52
+  "sira": -46
  },
  {
   "no": 60,
@@ -750,7 +750,7 @@
   "konu": "övgü",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
-  "sira": -58
+  "sira": -53
  },
  {
   "no": 61,
@@ -1769,7 +1769,7 @@
   "puan": 5,
   "kaynak_ekran": "Gazâlî, İhyâü Ulûmi'd-Dîn, c. 4, s. 144",
   "yeni": true,
-  "sira": -94,
+  "sira": -54,
   "denetim_notu": "Gerekçenin son halkası (والحب يغلب بالرجاء) eksikti; eklendi. Gazâlî aynı bahiste korku/ümit tercihini kişinin hâline bağlar; kart genel hüküm gibi okunabilir ama Gazâlî'nin kendi cümlesi.",
   "denetlendi": true,
   "kural_v2": true,
@@ -2158,7 +2158,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -95
+  "sira": -58
  },
  {
   "no": 154,
@@ -2425,7 +2425,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": -53
+  "sira": -47
  },
  {
   "no": 171,
@@ -2743,7 +2743,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -46,
+  "sira": -40,
   "baglam": "zühde dair bir kitap yazmasını isteyenlere",
   "aciklama": "Söz, İmam Birgivî'nin Tarîkat-ı Muhammediyye'sinde geçer. Kendisinden zühde dair bir kitap istenen İmam Muhammed, alım satım hükümlerini yazdığı eserini gösterir. Birgivî bunu şöyle açıklar: Zühd ve takva, alışverişte geçersiz ve bozuk akitlerden sakınmadan elde edilmez. Yani zühd, kazancın helal olmasıyla başlar.",
   "kural_v2": true,
@@ -2790,7 +2790,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -51
+  "sira": -45
  },
  {
   "no": 194,
@@ -2972,7 +2972,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -47
+  "sira": -41
  },
  {
   "soyleyen": "Bir ârif",
@@ -3156,7 +3156,7 @@
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -56
+  "sira": -55
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3221,7 +3221,7 @@
   "aciklama": "Gazâlî bu sözü İhyâ'nın riya bölümünde, ihlâslı kulun bile fark etmediği gizli riyayı anlatırken söyler. Hemen ardından bir ayrım yapar: Allah'ın güzel ameli gösterip çirkini örtmesine sevinmek kınanmaz. Kınanan, insanların övgüsüne sevinmektir. Yani mesele sevinmek değil, neye sevindiğimizdir.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -98
+  "sira": -56
  },
  {
   "soyleyen": "Bişr-i Hâfî",
@@ -3272,7 +3272,7 @@
   "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı. | v2 denetim (21.12.2026): son soru cümlesi kesitte düştü; anlam değişmiyor. Tefekkür artık 'her nefes' şerhine değil, söze bağlı.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -48
+  "sira": -42
  },
  {
   "soyleyen": "Seleften biri",
@@ -3324,7 +3324,7 @@
   "aciklama": "Gazâlî bu sözü İhyâ'nın Muhabbet bölümünde, sevginin alametlerini anlatırken aktarır. Hemen öncesinde, günah işlemiş bir sahabî için \"Allah'ı ve Resûlünü seviyor\" buyrulduğunu hatırlatır: Günah sevgiyi değil, sevginin kemalini giderir. Yani Fudayl sevgiyi yasaklamıyor; tehlike, hâlin taşımadığı iddiadadır.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -92
+  "sira": -50
  },
  {
   "soyleyen": "Râbia el-Adeviyye",
@@ -3342,7 +3342,7 @@
   "baglam": "yanında “Allah'ım, benden razı ol” diyen Süfyân es-Sevrî'ye",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -99
+  "sira": -48
  },
  {
   "soyleyen": "Hasan-ı Basrî",
@@ -3359,7 +3359,7 @@
   "denetim_notu": "Metin c. 4 s. 455'te birebir; Hasan-ı Basrî. Çeviri ve tefekkür uygun.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -49
+  "sira": -43
  },
  {
   "soyleyen": "Cüneyd-i Bağdâdî",
@@ -3434,7 +3434,7 @@
   "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 sayfalaması, OpenITI), Kitâbu Âdâbi'l-kesb, II, 62 ('inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ fe'ttekullâhe ve ecmilû fi't-taleb — emera bi'l-icmâli fi't-taleb ve lem yekul utrukû't-taleb', arada üç hadis ve Lokmân'ın sözü, ardından Hz. Ömer'in sözü); hadis: İbn Mâce, Ticârât, no. 2144 (Câbir; 'eyyühe'n-nâs ittekullâhe ve ecmilû fi't-taleb fe-inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ'), kütüphanedeki derece notları: Elbânî, Abdülbâkî, Arnaût 'sahih'; Zevâid'de senedinde tedlis notu var, İbn Hibbân'da başka iki senedi var.",
   "aciklama_denetlendi": true,
   "aciklama_derece": "sahih (İbn Mâce 2144: Elbânî, Abdülbâkî, Arnaût, Zübeyr Ali Zâî 'sahih'; Zevâid: bu senet tedlis yüzünden zayıf, İbn Hibbân'daki iki senetle desteklenir). Gazâlî'deki 'nefese fî rûî' lafzı farklı bir rivayettir; ekrandaki kısa lafız İbn Mâce'ye uyar.",
-  "sira": -93
+  "sira": -52
  },
  {
   "tema": "rızık",

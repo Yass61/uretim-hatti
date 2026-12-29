@@ -62,7 +62,9 @@
         "son": "2027-02-12",
         "metin": "KAPI · Hz. Ömer (r.a.) dizisi bu sayfada, 14 bölüm."
       }
-    ]
+    ],
+    "kart_onay": "otomatik",
+    "_kart_onay_not": "Yasin 29.12.2026: 'Artık bütün bir sosyal medyanın kontrolü ve paylaşımı sende'. otomatik: kart takvime girer, Telegram'a bilgi ve Durdur düğmesiyle gider. telegram: eski düzen, onaysız çıkmaz."
   },
   "haftalik": {
     "adet": 9,

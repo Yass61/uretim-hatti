@@ -1,7 +1,8 @@
 name: Günlük söz kartları
 
 # Her akşam ERTESİ GÜNÜN kartlarını (düzen: soz_hazirla.PLAN) hazırlar (asıl zamanlayıcı sunucu botu, cron yedek) ve onaya
-# Telegram'a yollar. Yalnız Yasin'in onayladığı kart yayına girer (onay → yayinla → takvimdeki saat).
+# Telegram'a yollar. ayar.yayin.kart_onay = otomatik ise (Yasin'in yetkisi, 29.12.2026) kart kendiliğinden takvime girer,
+# Telegram'daki "Durdur" düğmesi yayını iptal eder; "telegram" ise yalnız onaylanan kart yayına girer.
 # Havuzlar hoca denetiminden geçmiştir: konular/soz-kartlari.json, ayet-kartlari.json, hadis-kartlari.json.
 on:
   schedule:
@@ -67,8 +68,12 @@ jobs:
           for AD in $(grep '^YENI ' hazir.txt | cut -d' ' -f2); do
             python3 soz.py "bolumler/$AD/bolum.json"          # çizer ve onaya Telegram'a yollar
             echo "$AD" >> kartlar.txt
+            if python3 -c "import soz,sys; sys.exit(0 if soz.otomatik_mi() else 1)"; then
+              if python3 paylas.py "bolumler/$AD/bolum.json"; then python3 onay.py otomatik "$AD"
+              else python3 -c "import sys,telegram; telegram.mesaj('⚠️ Kart takvime girmedi: ' + sys.argv[1])" "$AD"; fi
+            fi
             git add "bolumler/$AD"
-            git commit -qm "Kart onaya gönderildi: $AD [skip ci]"
+            git commit -qm "Kart: $AD [skip ci]"
             git pull -q --rebase --autostash && git push -q    # hemen: karar düğmesine basılınca bölüm depoda olsun
           done
           for i in 1 2 3 4 5 6; do git pull --rebase --autostash && git push && break; [ "$i" = 6 ] && exit 1; sleep $((i*3)); done   # iki onay yan yana gelince itiş çakışıyordu

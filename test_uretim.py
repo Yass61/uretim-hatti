@@ -382,6 +382,20 @@ def test_tarz():
     assert all(x in h for x in ("kartı", "ortasında", "hazırlayan", "yasak söz")), h
 
 
+def test_durdur():
+    """Durdur düğmesi: bekleyen gönderi silinir, çıkmış olana dokunulmaz; onaylı videoda red yok sayılmaz."""
+    import tempfile, onay, paylas
+    eski, asil, silinen = os.getcwd(), paylas.iptal, []
+    paylas.iptal = lambda ad, pid, dosya="yayin.jsonl": silinen.append((pid, dosya))
+    try:
+        os.chdir(tempfile.mkdtemp()); os.makedirs("bolumler/x"); open("bolumler/x/bolum.json", "w").write("{}")
+        open("bolumler/x/kararlar.jsonl", "w").write('{"tur": "video", "karar": "onay"}\n')
+        open("bolumler/x/yayin.jsonl", "w").write('{"postproxy": "a", "zaman": "2099-01-01T08:30:00+03:00"}\n{"postproxy": "b", "zaman": "2020-01-01T08:30:00+03:00"}\n')
+        assert not onay.coz({"ONAY_KIMLIK": "v:x", "ONAY_KARAR": "red"})["tekrar"] and onay.coz({"ONAY_KIMLIK": "v:x", "ONAY_KARAR": "onay"})["tekrar"]
+        assert "Durduruldu" in onay.durdur("x") and silinen == [("a", "yayin.jsonl")]
+    finally: os.chdir(eski); paylas.iptal = asil
+
+
 def test_kurum_tilavet():
     """Serbest kurum kaydı: âyet dosyası adından bulunur (sure ile âyet karışmaz), depodaki kopya ağa çıkmadan kullanılır."""
     import io, tempfile, zipfile, kurum_tilavet, tilavet

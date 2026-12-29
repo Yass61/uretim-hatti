@@ -44,6 +44,7 @@ def dugmeler(kimlik: str, secenekler: list[tuple[str, str]]) -> str:
     return json.dumps({"inline_keyboard": [satir]})
 
 
+DURDUR = [("⛔ Durdur, yayınlama", "red")]
 ONAY = [("✅ Onayla", "onay"), ("❌ Reddet", "red"), ("✏️ Düzeltme yazacağım", "not")]
 
 
@@ -60,10 +61,10 @@ def ses(yol: str, baslik: str) -> dict:
                       {"audio": f})
 
 
-def video(yol: str, aciklama: str, kimlik: str | None = None) -> dict:
+def video(yol: str, aciklama: str, kimlik: str | None = None, secenekler=None) -> dict:
     veri = {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": aciklama[:1000], "supports_streaming": "true"}
     if kimlik:
-        veri["reply_markup"] = dugmeler(kimlik, ONAY)
+        veri["reply_markup"] = dugmeler(kimlik, secenekler or ONAY)
     yol = onizleme(yol)            # bot API sınırı 50 MB; uzun videolar için küçültülmüş önizleme
     with open(yol, "rb") as f:
         return _cagir("sendVideo", veri, {"video": f}, zaman_asimi=600)

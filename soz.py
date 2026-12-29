@@ -361,6 +361,12 @@ def uret(bolum_yolu: str, cikti: str) -> str:
     return video
 
 
+def otomatik_mi() -> bool:
+    """ayar.yayin.kart_onay = otomatik: Yasin kartların onaysız çıkmasına izin verdi (29.12.2026)."""
+    ayar = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ayar.json"), encoding="utf-8"))
+    return ayar["yayin"].get("kart_onay") == "otomatik"
+
+
 def akis(yol: str, gonder: bool) -> int:
     b = json.load(open(yol, encoding="utf-8"))
     klasor = os.path.dirname(os.path.abspath(yol))
@@ -377,12 +383,16 @@ def akis(yol: str, gonder: bool) -> int:
     import telegram
     tur = "Ayet kartı" if b.get("ayet") else "Söz kartı"
     aciklama = f"{tur}: {b['baslik']}\nmaliyet 0 USD\nKaynak: {b['kaynak']}\n\n{b.get('paylasim_metni', '')}"
-    g = telegram.video(video, aciklama, f"v:{ad}") or {}
+    oto = otomatik_mi()
+    if oto:                                              # bilgi: kart kendiliğinden takvime girer, tek düğme durdurur
+        z = (b.get("yayin_zamani") or "")[:16]
+        aciklama = (f"📅 {z[8:10]}.{z[5:7]} {z[11:]} · kendiliğinden yayınlanacak\n" if z else "📅 Kendiliğinden yayınlanacak\n") + aciklama
+    g = telegram.video(video, aciklama, f"v:{ad}", telegram.DURDUR if oto else None) or {}
     mid = (g.get("result") or g).get("message_id") if isinstance(g, dict) else None
     onceki = bekleyen.son_video_mesaji(klasor)
     bekleyen.kayit_yaz(klasor, "video", "bekliyor", mid)
     bekleyen.karar_verildi(onceki)
-    if mid:
+    if mid and not oto:
         bekleyen.sabitle(mid)
     return 0
 
