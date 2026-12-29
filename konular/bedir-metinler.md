@@ -34,6 +34,10 @@ Yıllar geçti. Müslümanlar Medine’ye göç etti. Soru cevapsız kaldı.
 
 *Merak:* Bir evde baba ile oğul, o yol için kura çekecekti.
 
+*Merak:* O kurayı kazanan, bu eve bir daha dönmeyecekti.
+
+*Bitiş kartı (her bölümde):* FURKAN · sıradaki bölümün adı · Devamı için takip et. Ses: “Furkan dizisinin ilk bölümünü izlediniz. Devamı için takip edin.” (sonraki bölümlerde yalnız kart)
+
 *Görüntü:* **Kaya.** Kızgın kum, kayanın gölgesi, avuçları kuma bastırılmış iki el. Yüz ve acı gösterilmez. Kapanış: bir evin eşiğinde iki gölge.
 
 ### 2. Kura
@@ -383,6 +387,72 @@ Ebû Zer (r.a.), şu âyetin o altı kişi hakkında indiğine yemin ederdi:
 *Merak:* Kureyş’in atları geliyordu.
 
 *Görüntü:* **Altı kılıç.** İki saf arasındaki boşlukta altı kişi, iki ordu kıpırtısız. Dövüş kısa. Duygu, omuzda taşınan Ubeyde’nin sorusunda. Kapanış: ufukta toz.
+
+### YENİ · Baba ve Oğul *(12 ile 13 arası; Yasin'in isteği, 29.12.2026; onay bekliyor)*
+
+**Karşı saftan bir genç çıktı. Bu yandan babası ayağa kalktı.**
+
+Siyer kitaplarına göre Bedir’de, Kureyş safından biri dövüşecek adam istedi.
+
+İyi bir okçuydu, cesurdu. Henüz Müslüman değildi.
+
+Babası, Müslümanların safındaydı: Hz. Ebû Bekir (r.a.).
+
+“Yâ Resûlallah” dedi, “bırak, ben çıkayım.”
+
+Allah Resûlü (s.a.v.) onu bırakmadı:
+
+“Bizi varlığından mahrum etme, ey Ebû Bekir.”
+
+“Bilmez misin, sen benim için göz ve kulak gibisin.”
+
+Baba çıkmadı. O gün ikisi karşılaşmadı.
+
+Yıllar geçti. Oğul Müslüman oldu. Adı artık Abdurrahman’dı (r.a.).
+
+Bir gün babasına başka bir savaşı, Uhud’u anlattı:
+
+“Seni gördüm. Yüzümü çevirdim, senden uzaklaştım.”
+
+Hz. Ebû Bekir (r.a.) dedi ki: “Ben seni görseydim, senden yüz çevirmezdim.”
+
+*Merak:* Bedir’de babasından uzaklaşan bir oğul daha vardı.
+
+*Merak:* Onun babası, peşini bırakmıyordu.
+
+*Görüntü:* **Kılıç kabzası.** İki safın iki ucunda aynı duruşta iki sırt; babanın kabzayı kavrayan eli, sonra açılan parmaklar. Allah Resûlü’nün (s.a.v.) sözünde karede kimse yok, yalnız kumda duran kılıç. Doruk: ekran ortadan bölünür gibi iki gölge birbirine uzanır, değmeden durur.
+
+### YENİ · Uzaklaşan Oğul *(bir önceki bölümün devamı; onay bekliyor)*
+
+**Babası üzerine geldikçe, oğul yönünü değiştiriyordu.**
+
+Rivayete göre bu, Bedir’de oldu.
+
+Oğul, Ebû Ubeyde’ydi (r.a.). Allah Resûlü (s.a.v.) ona “bu ümmetin emini” diyecekti.
+
+Babası Cerrâh, Kureyş safındaydı.
+
+Savaş başladı. Baba, oğlunun önüne çıktı.
+
+Oğul yolunu değiştirdi.
+
+Baba yine önüne çıktı. Oğul yine uzaklaştı.
+
+Baba vazgeçmedi.
+
+Sonunda oğulun gidecek yeri kalmadı.
+
+O gün baba, Bedir’den dönmedi.
+
+Bazı âlimler, şu âyetin bu olay üzerine indiğini nakleder:
+
+*Tilavet: Allah’a ve âhiret gününe inanan bir topluluğun, babaları, oğulları… bile olsa, Allah’a ve Resûlü’ne düşman olanlara sevgi beslediğini göremezsin… (Mücâdele, 22)*
+
+*Merak:* Karşıda toz yükseldi.
+
+*Merak:* Kureyş’in atları geliyordu.
+
+*Görüntü:* **Kumdaki ayak izleri.** Tepeden: bir iz dümdüz gelir, öteki her seferinde yana kıvrılır. Vuruş gösterilmez. Son karede iki iz tek yerde buluşur, rüzgâr örter.
 
 ### 13. Birkaç Hurma
 
@@ -844,6 +914,8 @@ Bölümleri bağlayan ve “Merak” diye işaretlenen cümleler bizim anlatım�
 | 10. Düşen Örtü | Müslim 1763; Buhârî 3953, 4875 | Hz. Ömer’in anlayışı 1. bölümün rivayetinden |
 | 11. Karşı Saf | İbn Hişâm 1/623-624, 1/645-646, 3/282; İbn Sa’d 4/32; Buhârî 3965 | Utbe’nin sözü kısaltılarak aktarıldı |
 | 12. Üçe Üç | Buhârî 3965-3969; İbn Hişâm 3/267-268; İbn Sa’d 2/12, 3/38; İstîâb 2/444 | Üçüncü sahabi Ubeyde bin Hâris’tir. Kimin kiminle dövüştüğünde rivayetler ayrılıyor, İbn Hişâm esas alındı. “Şehit değil miyim” sözü siyer rivayetidir |
+| YENİ · Baba ve Oğul | İstîâb 2/824; Üsdü’l-gâbe 3/363; Kurtubî, Mücâdele 22; Rûhu’l-Beyân 9/413; Vâhidî, Esbâb 1/415; İbn Ebî Şeybe 39559, Hâkim 3/539 (6005) | Siyer rivayeti; Zehebî bu dövüş çağrıları için “sahih bir şey yok” der, bu yüzden “siyer kitaplarına göre” deniyor. Kimin kimi çağırdığında kaynaklar ayrılır: İstîâb’da oğul çağırır, Kurtubî’de baba. ⚠️ “Seni gördüm, yüz çevirdim” konuşması halk arasında Bedir diye anlatılır, kaynakta **Uhud**’dur (mürsel) |
+| YENİ · Uzaklaşan Oğul | İsâbe 3/587 (Taberânî, “ceyyid” senedle İbn Şevzeb’den; kopuk); Âlûsî 14/230; İbn Kesîr 8/54; Kurtubî, Mücâdele 22 | Vâkıdî itiraz eder: Fihrliler babasının İslâm’dan önce öldüğünü söylemiştir. “Rivayete göre” sözü kaldırılmaz |
 | 13. Birkaç Hurma | Müslim 1901; Buhârî 3984; İbn Hişâm 3/270 |  |
 | 14. Kendi Duası | İbn Hişâm 1/628; Taberî 13/454; Buhârî 3141, 3988 |  |
 | 15. Yukarıdaki Ses | Müslim 1763 | 10. bölümdeki duayla aynı hadistir. Hayzûm, atın adıdır |
