@@ -45,3 +45,10 @@ Yeni fikir üretimin ortasında uygulanmaz; bu dosyaya öneri olarak yazılır, 
 - Hikâye uğruna duygu, bakış ya da hareket uydurulmaz; kaynakta yoksa cümle çıkar.
 - **Her bölümün bir ana nesnesi vardır** (kaya, eşik, yular, örtü…); metnin altına tek satır görüntü notu yazılır. Önemli nesne sonraki bölümlerde geri döner (Fable 5.2 taslağından).
 - Allah Resûlü'nün (s.a.v.) eli, el izi ya da gölgesi de çizilmez; O'nun dokunduğu nesne tek başına görünür. Sahabe için «adam» denmez.
+
+## 8. Açılış ve merak (29.12.2026, Yasin'in getirdiği beş maddelik düzen; bizim verimizle karşılaştırıldı)
+Veri: Instagram'ın «ilk 3 saniyede geçti» oranı 100+ izlenmeli gönderilerimizde %41,5-82. En çok izlenen kart (soz-019, 3.291 izlenme) aynı zamanda en düşük oranlısı. Eski hikâye videolarının erişimi ~10 kişi; onlardan sonuç çıkarılmaz.
+- **Alındı:** ilk karede olay **ve** çelişki (iki kısa cümlede) · gerilim üç basamakta artar · düğümü mümkünse anlatıcı değil ana nesne çözer (kolye, örtü, boş yular).
+- **Şartlı:** «yanlış bilineni düzelten cümle» yalnız kaynak açıkça düzeltiyorsa.
+- **Dizide alınmadı:** son cümlenin başa dönmesi. Dizide son söz sonraki bölümü açar. Başa dönen kuruluş yalnız tek başına duran söz/âyet kartlarında denenir.
+- Yayından sonra her bölümde bakılacak iki sayı: ilk 3 sn geçme oranı (hedef %45 altı) ve ortalama izleme / süre.
