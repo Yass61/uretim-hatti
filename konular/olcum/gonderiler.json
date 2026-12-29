@@ -1,6 +1,26 @@
 {
- "alindi": "2026-12-29T05:33:05+00:00",
+ "alindi": "2026-12-29T06:02:48+00:00",
  "gonderiler": {
+  "54tOMM9": {
+   "bolum": "kafirun-ihlas",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2026-12-30T15:00:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Ebû Hureyre (r.a.) anlatıyor:"
+  },
+  "eVtP4y1": {
+   "bolum": "tebbet-tek-cumle",
+   "durum": "scheduled",
+   "platform": "instagram",
+   "platform_durum": "pending",
+   "hata": null,
+   "zaman": "2026-12-29T15:00:00.000Z",
+   "baglanti": null,
+   "ilk_satir": "Tebbet sûresi indiğinde Ebû Leheb hayattaydı. Daha yıllarca yaşadı."
+  },
   "OEtrGJo": {
    "bolum": "soz-021",
    "durum": "processed",
@@ -549,27 +569,27 @@
    "baglanti": "https://www.instagram.com/p/DhgQczYSQ0-",
    "ilk_satir": "Cüneyd-i Bağdâdî",
    "olcum": {
-    "saved": 53,
-    "likes": 107,
+    "saved": 71,
+    "likes": 141,
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 3945
+    "impressions": 4860
    },
    "ham": {
-    "reach": 2903,
-    "shares": 29,
+    "reach": 3433,
+    "shares": 31,
     "comments": 0,
-    "likes": 107,
-    "saved": 53,
-    "views": 3945,
-    "total_interactions": 193,
-    "ig_reels_avg_watch_time": 8303,
-    "ig_reels_video_view_total_time": 24203550,
-    "reels_skip_rate": 36.1
+    "likes": 141,
+    "saved": 71,
+    "views": 4860,
+    "total_interactions": 247,
+    "ig_reels_avg_watch_time": 8517,
+    "ig_reels_video_view_total_time": 29325335,
+    "reels_skip_rate": 34.4
    },
-   "olcum_zamani": "2026-12-29T03:21:35Z",
-   "olcum_sayisi": 4
+   "olcum_zamani": "2026-12-29T05:40:22Z",
+   "olcum_sayisi": 5
   },
   "kZtxMqy": {
    "bolum": "hadis-004",
@@ -2006,22 +2026,22 @@
     "comments": 0,
     "profile_visits": 0,
     "follows": 0,
-    "impressions": 20
+    "impressions": 22
    },
    "ham": {
-    "reach": 11,
+    "reach": 13,
     "shares": 0,
     "comments": 0,
     "likes": 4,
     "saved": 0,
-    "views": 20,
+    "views": 22,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 16504,
-    "ig_reels_video_view_total_time": 247562,
-    "reels_skip_rate": 66.7
+    "ig_reels_avg_watch_time": 14748,
+    "ig_reels_video_view_total_time": 250721,
+    "reels_skip_rate": 71.4
    },
-   "olcum_zamani": "2026-12-28T05:34:13Z",
-   "olcum_sayisi": 53
+   "olcum_zamani": "2026-12-29T05:54:12Z",
+   "olcum_sayisi": 54
   },
   "8Wtm6rG": {
    "bolum": "regaib-peygamber-adina-yalan",
