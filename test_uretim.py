@@ -382,7 +382,7 @@ def test_tarz():
 
 def test_kurum_tilavet():
     """Serbest kurum kaydı: âyet dosyası adından bulunur (sure ile âyet karışmaz), depodaki kopya ağa çıkmadan kullanılır."""
-    import io, zipfile, shutil, kurum_tilavet, tilavet
+    import io, tempfile, zipfile, kurum_tilavet, tilavet
     b = io.BytesIO(); z = zipfile.ZipFile(b, "w")
     for n in ("054/10-054045-A08.mp3", "054/10-054004-A08.mp3", "045/10-045054-A08.mp3"): z.writestr(n, "x")
     assert kurum_tilavet.bul(z, 54, 45) == "054/10-054045-A08.mp3" and kurum_tilavet.bul(z, 45, 54) == "045/10-045054-A08.mp3"
