@@ -238,7 +238,7 @@
   "konu": "ihlâs",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 361",
-  "sira": -82,
+  "sira": -55,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -367,7 +367,7 @@
   "konu": "susmak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
-  "sira": -5
+  "sira": -50
  },
  {
   "no": 31,
@@ -612,7 +612,7 @@
   "konu": "şöhret",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 88",
-  "sira": -7
+  "sira": -54
  },
  {
   "no": 50,
@@ -738,7 +738,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
-  "sira": -6
+  "sira": -52
  },
  {
   "no": 60,
@@ -750,7 +750,7 @@
   "konu": "övgü",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
-  "sira": -8
+  "sira": -58
  },
  {
   "no": 61,
@@ -2425,7 +2425,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": -81
+  "sira": -53
  },
  {
   "no": 171,
@@ -2743,7 +2743,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -80,
+  "sira": -46,
   "baglam": "zühde dair bir kitap yazmasını isteyenlere",
   "aciklama": "Söz, İmam Birgivî'nin Tarîkat-ı Muhammediyye'sinde geçer. Kendisinden zühde dair bir kitap istenen İmam Muhammed, alım satım hükümlerini yazdığı eserini gösterir. Birgivî bunu şöyle açıklar: Zühd ve takva, alışverişte geçersiz ve bozuk akitlerden sakınmadan elde edilmez. Yani zühd, kazancın helal olmasıyla başlar.",
   "kural_v2": true,
@@ -2790,7 +2790,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -79
+  "sira": -51
  },
  {
   "no": 194,
@@ -2972,7 +2972,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -83
+  "sira": -47
  },
  {
   "soyleyen": "Bir ârif",
@@ -3156,7 +3156,7 @@
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -9
+  "sira": -56
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3202,7 +3202,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Metin s. 296-297'de birebir (sayfa geçişi); Fudayl b. Iyâz. Çeviri sadık.",
-  "sira": -10
+  "sira": -60
  },
  {
   "soyleyen": "İmam Gazâlî",
@@ -3272,7 +3272,7 @@
   "denetim_notu": "Metin c. 4 s. 11'de birebir. Çeviri sadeleştirildi; tefekkür Gazâlî'nin hemen ardından gelen 'her nefes bedelsiz cevher' şerhine bağlandı. | v2 denetim (21.12.2026): son soru cümlesi kesitte düştü; anlam değişmiyor. Tefekkür artık 'her nefes' şerhine değil, söze bağlı.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -84
+  "sira": -48
  },
  {
   "soyleyen": "Seleften biri",
@@ -3359,7 +3359,7 @@
   "denetim_notu": "Metin c. 4 s. 455'te birebir; Hasan-ı Basrî. Çeviri ve tefekkür uygun.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -85
+  "sira": -49
  },
  {
   "soyleyen": "Cüneyd-i Bağdâdî",
@@ -3557,7 +3557,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "denetim_notu": "v2 denetim (21.12.2026): İhyâ c. 3 s. 166'da birebir.",
-  "sira": -86
+  "sira": -59
  },
  {
   "tema": "rızık",
@@ -3578,6 +3578,6 @@
   "denetlendi": true,
   "aciklama_denetlendi": true,
   "denetim_notu": "21.12 hoca denetimi (hadis/tefsir): YENİ kart. Arapça Hilye VIII, 69'da (Şâmile 10495, OpenITI) birebir: '…li-ehli meclisihî: e-raeytum in emâtekumullâhu'l-yevme yutâlibukum bi-salâti ğadin? Kâlû: lâ … Kâle Şakîk: fe-kemâ lâ yutâlibukum bi-salâti ğadin fe-entum lâ tatlubû minhu rızka ğadin, asâ en lâ tasîrûne ilâ ğad'. ('lâ tasîrûne' metindeki yazımla aynen bırakıldı.) Soru-cevap bağlama alındı; senet: Ahmed b. Abdullah ez-Zâhid'den nakil (Şakîk'ten doğrudan işitme değil). Açıklamadaki Bursevî bilgisi V, 57'de (Nahl 71) doğrulandı.",
-  "sira": -87
+  "sira": -57
  }
 ]

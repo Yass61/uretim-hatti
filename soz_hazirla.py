@@ -37,8 +37,14 @@ def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
             **({"aciklama": h["aciklama"]} if h.get("aciklama") else {})}
 
 
+def serbest_tilavet() -> bool:
+    """Âyet kartı yalnız kullanımı serbest kayıtla açılır (konular/TILAVET_IZNI.md); okuyucu seçilene kadar yerine hadis ya da söz."""
+    import kurum_tilavet
+    return json.load(open("ayar.json", encoding="utf-8")).get("tilavet", {}).get("okuyucu") in kurum_tilavet.OKUYUCULAR
+
+
 def ayet_sec(adet: int) -> list[dict]:
-    if not os.path.exists(AYET):
+    if not os.path.exists(AYET) or not serbest_tilavet():
         return []
     eski = {b.get("ayet_no") for b in _kartlar("ayet-*")}
     havuz = [a for a in json.load(open(AYET, encoding="utf-8")) if a.get("denetlendi") and a.get("aciklama_denetlendi") and not a.get("cikar")
@@ -99,7 +105,8 @@ def bos_saat(z: str) -> str:
 
 
 # 1 Ocak 2027'den itibaren (Yasin onayı, 23.12.2026): günde iki kart. Anahtar: haftanın günü (0 = Pazartesi).
-PLAN_BASI = "2027-01-01"
+# Yasin, 29.12.2026: dizi (Kapı, 4 Ocak) başlayana kadar günde üç kısa kart sürsün.
+PLAN_BASI = "2027-01-04"
 PLAN = {0: [("08:30", "soz"), ("21:30", "ayet")], 1: [("08:30", "soz"), ("21:30", "hadis")],
         2: [("08:30", "soz"), ("21:30", "ayet")], 3: [("08:30", "soz"), ("21:30", "hadis")],
         4: [("13:00", "ayet"), ("21:30", "soz")], 5: [("08:30", "soz"), ("21:30", "hadis")],

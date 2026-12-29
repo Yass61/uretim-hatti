@@ -37,7 +37,7 @@ def test_arapca_dizgi():
 def test_gun_plani_ve_cikmayan():
     import soz_hazirla
     assert soz_hazirla.gun_plani("2026-12-31") == (["08:30", "13:00", "22:30"], None)
-    assert soz_hazirla.gun_plani("2027-01-01") == (["13:00", "21:30"], ["ayet", "soz"])
+    assert soz_hazirla.gun_plani("2027-01-08") == (["13:00", "21:30"], ["ayet", "soz"])
     prog = json.load(open("sunucu/program.json"))
     assert len({i["ad"] for i in prog}) == len(prog) == 21
 
