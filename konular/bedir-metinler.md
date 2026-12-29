@@ -388,7 +388,7 @@ Ebû Zer (r.a.), şu âyetin o altı kişi hakkında indiğine yemin ederdi:
 
 *Görüntü:* **Altı kılıç.** İki saf arasındaki boşlukta altı kişi, iki ordu kıpırtısız. Dövüş kısa. Duygu, omuzda taşınan Ubeyde’nin sorusunda. Kapanış: ufukta toz.
 
-### YENİ · Baba ve Oğul *(12 ile 13 arası; Yasin'in isteği, 29.12.2026; onay bekliyor)*
+### YENİ · Baba ve Oğul *(12 ile 13 arası; Yasin'in isteği, 29.12.2026; Yasin onayladı 29.12.2026)*
 
 **Karşı saftan bir genç çıktı. Bu yandan babası ayağa kalktı.**
 
@@ -422,7 +422,7 @@ Hz. Ebû Bekir (r.a.) dedi ki: “Ben seni görseydim, senden yüz çevirmezdim.
 
 *Görüntü:* **Kılıç kabzası.** İki safın iki ucunda aynı duruşta iki sırt; babanın kabzayı kavrayan eli, sonra açılan parmaklar. Allah Resûlü’nün (s.a.v.) sözünde karede kimse yok, yalnız kumda duran kılıç. Doruk: ekran ortadan bölünür gibi iki gölge birbirine uzanır, değmeden durur.
 
-### YENİ · Uzaklaşan Oğul *(bir önceki bölümün devamı; onay bekliyor)*
+### YENİ · Uzaklaşan Oğul *(bir önceki bölümün devamı; Yasin onayladı 29.12.2026)*
 
 **Babası üzerine geldikçe, oğul yönünü değiştiriyordu.**
 

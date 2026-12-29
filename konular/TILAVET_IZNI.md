@@ -15,3 +15,5 @@
 Dikkat: EveryAyah'taki Muaykılî ve Huzeyfî kayıtları, kurumun Muaykılî kaydıyla dalga karşılaştırmasında örtüşmedi (0,06-0,15). "Aynı hâfız" diye EveryAyah dosyası bu izne sayılmaz.
 
 **Okuma kuralı:** âyet bütün okunur, kesilmez, altına ses konmaz.
+
+**Seçim (Yasin, 29.12.2026 22:57):** Mâhir el-Muaykılî (`muaykili`); beğenmezse değişir. Kurumun paketleri tarandı: âyet âyet Hafs yalnız Muaykılî, Mühennâ ve Ahdar'da var. Huzeyfî (Kâlûn), Cüheynî (Dûrî) ve Sûsî paketleri başka rivayettir, Türkiye'deki mushafla (Hafs) örtüşmez; kullanılmaz. Huzeyfî'nin Hafs kaydı ile Eyyûb'un paketi bulunamadı.
