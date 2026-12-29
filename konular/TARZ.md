@@ -52,3 +52,12 @@ Veri: Instagram'ın «ilk 3 saniyede geçti» oranı 100+ izlenmeli gönderileri
 - **Şartlı:** «yanlış bilineni düzelten cümle» yalnız kaynak açıkça düzeltiyorsa.
 - **Dizide alınmadı:** son cümlenin başa dönmesi. Dizide son söz sonraki bölümü açar. Başa dönen kuruluş yalnız tek başına duran söz/âyet kartlarında denenir.
 - Yayından sonra her bölümde bakılacak iki sayı: ilk 3 sn geçme oranı (hedef %45 altı) ve ortalama izleme / süre.
+
+## 9. ÖNERİ: IlmNest'ten kurgu dersleri (29.12.2026, Yasin'in beğendiği «Sa'd b. Ebî Vakkâs, 2. Bölüm»; henüz uygulanmadı)
+İncelenen: ekran kaydı, film ~102 sn, yaklaşık 3-4 sn'de bir çekim. Alınabilecekler:
+- **Eşya zinciri:** ok yerden alınır → ele verilir → yaya konur → uçar. Her kesme aynı eşyayı izler; anlatı görüntüden okunur.
+- **Perdeli geçiş:** kalkanlar kareyi karartır, karanlıktan yeni sahne açılır. Bizde: kapı kanadı, örtü, yular, kum.
+- **Zaman atlaması:** kum fırtınası kareyi doldurur, «on yıl sonra» başka yerde açılır.
+- **Ön plan derinliği:** kameranın önünden bulanık ayak ve gövdeler geçer.
+- **Ölçek sıçraması:** yakın plan → tepeden bütün meydan.
+Alınmayacaklar: Allah Resûlü'nü (s.a.v.) ışık silueti olarak göstermek, kan, yüze saplanan ok, parlayan gözler (onların imzası), kesintisiz hızlı tempo.
