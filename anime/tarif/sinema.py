@@ -1,5 +1,5 @@
-"""Sinema kurgusu denemesi (29.12.2026, TARZ.md §9): eşya zinciri, perdeli geçiş, kum fırtınası, ön plan derinliği, ölçek sıçraması.
-Bilâl (r.a.) sahnesi, Furkan 1'in sesleriyle. python anime/tarif/sinema.py <klip klasörü> <ses klasörü> <iş klasörü> <çıktı.mp4> [saniye: tek kare]"""
+"""Furkan 1, sinema kurgusu (29.12.2026, TARZ.md §9): eşya zinciri, perdeli geçiş, kum fırtınası, ön plan derinliği, ölçek sıçraması.
+python anime/tarif/sinema.py <klip klasörü> <ses klasörü> <iş klasörü> <çıktı.mp4> [saniye ...: tek kare | parca i n]   Kareler: <klip klasörü>/../../kare/omer-kare"""
 import json, os, subprocess, sys
 import cv2, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -8,18 +8,23 @@ sys.path[:0] = [KOK, KOK + "/blender"]
 from PIL import Image, ImageFilter
 V, S, G, C = sys.argv[1:5]; W, H, F = 1080, 1920, 24; os.makedirs(G, exist_ok=True)
 # ad, klip, klip başı, klip sonu, süre, büyütme (başta, sonda)
-P = [("kaldir", "gg01", .08, 1.25, 1.8, 1.0, 1.06), ("tasi", "gg02", 1.25, 4.0, 2.75, 1.0, 1.0), ("indir", "gg03", 1.0, 4.0, 3.0, 1.0, 1.0),
+P = [("kaldir", "gg01", .08, 1.25, 1.8, 1.0, 1.06), ("tasi", "gg02b", 1.25, 4.0, 2.75, 1.0, 1.0), ("indir", "gg03b", .9, 4.0, 3.0, 1.0, 1.0),
      ("kart", None, 0, 0, 3.0, 1, 1), ("tepeden", "gg04", 0, 4, 4.4, 1.0, 1.0), ("el", "gg05", 0, 4, 4.2, 1.0, 1.0),
-     ("umeyye", "gg06", 0, 4, 4.2, 1.0, 1.0), ("golge", "gg07", 0, 4, 4.6, 1.0, 1.03), ("ehad", "gg08b", .55, 4, 6.6, 1.0, 1.06), ("hicret", "gg09", 0, 4, 6.6, 1.0, 1.0)]
+     ("umeyye", "gg06", 0, 4, 4.2, 1.0, 1.0), ("golge", "gg07", 0, 4, 4.6, 1.0, 1.03), ("ehad", "gg08b", .55, 4, 6.9, 1.0, 1.08),
+     ("azdi", "gg10", 0, 2.6, 4.7, 1.0, 1.0), ("indi", "gk11.jpg", 0, 0, 11.6, 1.0, 1.09), ("soru", "gg12", 0, 4, 6.2, 1.0, 1.0), ("bos", "gk13.jpg", 0, 0, 7.7, 1.10, 1.0),
+     ("hicret", "gg09", 0, 4, 6.4, 1.0, 1.0), ("cevapsiz", "gk14.jpg", 0, 0, 3.8, 1.0, 1.08), ("yol", "gg15", 0, 4, 5.2, 1.0, 1.0), ("esik", "gk16b.jpg", 0, 0, 8.6, 1.0, 1.12)]
 B = {}; t = 0
 for p in P: B[p[0]] = t; t += p[4]
 T = t; N = round(T * F)
 SOZ = [("b1", "acilis", B["kaldir"] + .75, "Öğle sıcağında, göğsüne|kocaman bir kaya koydular."), ("b2", "duz", B["tepeden"] + .7, "Mekke’de, kızgın kumun|üzerinde yatan Bilâl’di (r.a.)."),
        ("b3", "dusman", B["umeyye"] + .55, "Başında Ümeyye bin Halef duruyordu:|“Ölünceye ya da|dininden dönünceye kadar|böyle kalacaksın.”"),
-       ("b4", "sahabe", B["ehad"] + .15, "Bilâl’in tek cevabı vardı:|“Ehad. Ehad.”|Allah birdir."), ("b9", "duz", B["hicret"] + 1.0, "Yıllar geçti.|Müslümanlar|Medine’ye göç etti.")]
+       ("b4", "sahabe", B["ehad"] + .15, "Bilâl’in tek cevabı vardı:|“Ehad. Ehad.”|Allah birdir."), ("b5", "duz", B["azdi"] + .7, "Müslümanlar azdı|ve güçsüzdü."), ("b6", "duz", B["indi"] + .5, "O yıllarda Mekke’de|bir âyet indi:"),
+       ("b7", "sahabe", B["soru"] + .6, "Rivayete göre|Hz. Ömer (r.a.) duydu,|kendi kendine sordu:|“Hangi topluluk?”"), ("b8", "duz", B["bos"] + 2.1, "Karşılarında bir ordu yoktu.|Kendilerinin de|ordusu yoktu."),
+       ("b9", "duz", B["hicret"] + 1.0, "Yıllar geçti.|Müslümanlar|Medine’ye göç etti."), ("b10", "duz", B["cevapsiz"] + .5, "Soru cevapsız kaldı."), ("b11", "merak", B["yol"] + .7, "Bir gün Bedir yolu göründü."), ("b12", "merak", B["esik"] + .5, "Bir evde baba ile oğul,|o yol için kura çekecekti.")]
 K = []; KON = []
 for y, tip, b, m in SOZ:
     a = soz(f"{S}/{y}.mp3", TIP[tip][0]); K.append((b, a, 1)); KON.append(dict(ad="", metin=m.replace("|", " "), bol=m.split("|"), bas=b, bit=b + len(a) / SR)); print(y, round(b, 2), round(b + len(a) / SR, 2))
+TB = B["indi"] + 5.0; ta = oku(f"{S}/t5445.mp3"); ta = ta * 10 ** ((-17 - lufs(ta)) / 20); K.append((TB, ta, 1)); print("tilavet", round(TB, 2), round(TB + len(ta) / SR, 2), "sahne sonu", B["soru"])
 print({k: round(v, 2) for k, v in B.items()}, round(T, 2))
 r = np.random.default_rng(5)
 def gurultu(h, w, ok):                                          # yumuşak, çok ölçekli doku
@@ -39,6 +44,12 @@ def toz(im, t, g):
 klip = {}
 def al(p, i):
     ad, y, b, e, s, z0, z1 = p
+    if y.endswith(".jpg"):                                       # duran kare: kodla yakınlaşma + sürüklenen pus
+        if ad not in klip: klip.clear(); q = cv2.imread(f"{V}/../../kare/omer-kare/{y}").astype(np.float32); klip[ad] = q; assert q.shape[1] >= 1080
+        q = klip[ad]; u = i / (s * F); z = (z0 + (z1 - z0) * (u * u * (3 - 2 * u) * .5 + u * .5)) * W / q.shape[1]; h, w = q.shape[:2]; cy = {"indi": .46, "esik": .40}.get(ad, .5)
+        a = cv2.warpAffine(q, np.array([[z, 0, W / 2 - z * w / 2], [0, z, H * cy - z * h * cy]]), (W, H), flags=cv2.INTER_CUBIC if z > .85 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE); g = {"bos": .34, "cevapsiz": .30, "indi": .10, "esik": .10}[ad]
+        k = int(i / F * W * {"bos": .30, "cevapsiz": .34}.get(ad, .06)); m = np.clip(KUM[:, k:k + W] - .52, 0, 1)[..., None] * g * 2.2 * np.clip(1.25 - np.abs(Y - .58) * 2.2, 0, 1)[..., None]
+        a = a * (1 - m) + (np.array([110, 84, 60], np.float32) if ad == "indi" else np.array([128, 172, 208], np.float32)) * m; return a + (a - cv2.GaussianBlur(a, (0, 0), 1.6)) * .3
     if ad not in klip:
         klip.clear(); q = (e - b) / s; f = f"setpts=(PTS-STARTPTS)/{q:.5f}" + (",minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none" if q < .97 else ",fps=24") + ",scale=1080:1920:flags=lanczos,tpad=stop_mode=clone:stop_duration=1"
         o = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(b), "-t", str(e - b), "-i", f"{V}/{y}.mp4", "-an", "-vf", f, "-t", str(s + .1), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True, check=True).stdout; klip[ad] = np.frombuffer(o, np.uint8).reshape(-1, H, W, 3)
@@ -46,11 +57,12 @@ def al(p, i):
     if z > 1.001: a = cv2.warpAffine(a, np.array([[z, 0, W / 2 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_CUBIC)
     a = a.astype(np.float32); return a + (a - cv2.GaussianBlur(a, (0, 0), 1.6)) * .35
 from birlestir import altyazilar
-A = altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin="FURKAN\n1. Bölüm · Hangi Topluluk?", bas=B["kart"] + .5, bit=B["tepeden"] - .15)]), G); YAZ = []
+from kurgu import ayet_oku
+A = altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin="FURKAN\n1. Bölüm · Hangi Topluluk?", bas=B["kart"] + .5, bit=B["tepeden"] - .15), dict(tur="kaynak", metin="Kaynak: İbn Hişâm · Taberî", bas=T - 4.2, bit=T - .9)], ayet=dict(arapca=ayet_oku(54, 45)["arapca"], meal="O topluluk bozulacak, arkalarını dönüp kaçacaklar. (Kamer, 45)", bas=TB - .3, bit=B["soru"] - .5, yer=230)), G); YAZ = []
 for y, b, e, u in A:
     im = Image.open(y)
     if "alt" in y: a = im.getchannel("A").filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(26)).point(lambda v: min(215, int(v * 1.15))); z = Image.new("RGBA", im.size, (6, 8, 18, 0)); z.putalpha(a); im = Image.alpha_composite(z, im)
-    YAZ.append((np.asarray(im).astype(np.float32), b, e, u, "ust" in y))
+    YAZ.append((np.asarray(im).astype(np.float32), b, e, u, "ust0" in y, "ayet" in y))
 def kare(n):
     t = n / F; p = next(q for q in reversed(P) if B[q[0]] <= t + 1e-6); ad = p[0]; i = round((t - B[ad]) * F); s = t - B[ad]; kal = p[4] - s
     if ad == "kart":                                             # siyahtan, kayanın karanlığından doğan kart
@@ -65,18 +77,24 @@ def kare(n):
     if ad == "tepeden": im = im * yum(s / .55)
     if ad == "el" and kal < .25: im = im * (1 - .8 * yum(1 - kal / .25))
     if ad == "umeyye": im = im * (.2 + .8 * yum(s / .3))
-    if ad == "ehad" and kal < 1.15: im = firtina(im, 1 - kal / 1.15, t, True)
+    if ad == "ehad" and kal < .5: im = im * (1 - yum(1 - kal / .5))
+    if ad == "azdi": im = im * yum(s / .4) * (1 - yum((s - 4.1) / .6))
+    if ad == "indi": im = im * yum(s / 1.0) * (1 - .9 * yum((s - 11.0) / .6))
+    if ad == "soru": im = im * (.1 + .9 * yum(s / .5))
+    if ad == "bos" and kal < 1.15: im = firtina(im, 1 - kal / 1.15, t, True)
+    if ad == "yol": im = im * yum(s / .6)
+    if ad == "esik": im = im * (.15 + .85 * yum(s / .5)) * (1 - yum((s - 7.7) / .8))
     if ad == "hicret":
         if s < 1.25: im = firtina(im, s / 1.25, t, False)
-        im = im * (1 - yum((s - 5.7) / .8))
+        im = im
     im = im * VIN
-    for a, b, e, u, bas in YAZ:
+    for a, b, e, u, bas, ay in YAZ:
         if b <= t < e:
-            q = a; o = min(1, (t - b) / .12, (e - t) / .1)
+            q = a; o = min(1, (t - b) / (.8 if ay else .12), (e - t) / (.6 if ay else .1))
             if bas: v = yum((t - b) / .8); o = v * yum((e - t) / .35); q = cv2.GaussianBlur(a, (0, 0), 1 + 26 * (1 - v)) if v < 1 else a
             h = q.shape[0]; al_ = q[..., 3:4] / 255 * o; im[u:u + h] = im[u:u + h] * (1 - al_) + q[..., 2::-1] * al_
     return np.clip(im + r.normal(0, 2.2, (H // 2, W // 2)).repeat(2, 0).repeat(2, 1)[..., None], 0, 255).astype(np.uint8)
-if len(sys.argv) > 5:
+if len(sys.argv) > 5 and sys.argv[5] != "parca":
     for q in sys.argv[5:]: cv2.imwrite(f"{G}/k_{float(q):05.2f}.jpg", kare(round(float(q) * F)))
     sys.exit()
 # --- ses ---
@@ -90,13 +108,20 @@ g = e("gumbur", "lowpass=f=900"); n = int(2.7 * SR); g = np.resize(g, n) * np.li
 ek(k_ - .05, e("gum_genis", "lowpass=f=2500"), -2); ek(k_ + .55, bendir(), -4)
 ek(B["el"] + 1.3, e("adim_cakil", "lowpass=f=3500"), -17); ek(B["el"] + 3.35, e("savur2", "lowpass=f=1300"), -10); ek(B["umeyye"] + .1, e("kumas"), -15); ek(B["umeyye"] + 2.5, e("adim_agir", "lowpass=f=1200"), -8)
 f_ = np.random.default_rng(2).standard_normal(int(3.2 * SR)); q = np.fft.rfftfreq(len(f_), 1 / SR); f_ = np.fft.irfft(np.fft.rfft(f_) * np.exp(-((np.log(q + 1) - np.log(700)) / .9) ** 2), len(f_)); z = np.arange(len(f_)) / SR; ek(B["hicret"] - 1.5, f_ * np.interp(z, [0, 1.4, 1.7, 3.2], [0, 1, .9, 0]) ** 1.6, -9)   # kum fırtınası
-ek(B["hicret"] + 5.0, bendir(False), -8)
+ek(B["cevapsiz"] + .02, e("ruzgar_acik", "atrim=0:3,lowpass=f=1500"), -22); ek(B["yol"] + .1, bendir(False), -10); ek(B["esik"] + 6.5, bendir(False), -7); ek(B["soru"] + 6.0, e("ruzgar_acik", "atrim=0:3,highpass=f=300"), -19)
 M = int(T * SR); x = np.zeros(M + 6 * SR)
 for b, a, h in K: j = max(0, int(b * SR)); x[j:j + len(a)] += a[:len(x) - j] * h
 x = x[:M]; tt = np.arange(M) / SR; ru = np.resize(ortam_oku("ruzgar"), M); si = np.resize(ortam_oku("sicak"), M)
-x += si * 10 ** (-20 / 20) * np.interp(tt, [0, .4, k_ - .1, k_ + .02, B["tepeden"], B["tepeden"] + .8, B["ehad"], B["ehad"] + 1.2, T], [0, 1, 1, 0, 0, 1, 1, .45, 0]); x += ru * 10 ** (-19 / 20) * np.interp(tt, [0, k_, k_ + .5, B["tepeden"] + 1, B["hicret"] - 1.6, B["hicret"], T - 1, T], [.25, .25, .7, .25, .3, 1, .9, 0])
-x[-SR // 2:] *= np.linspace(1, 0, SR // 2); x *= 10 ** ((-15 - lufs(x)) / 20)
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "alimiter=limit=0.89:level=0", "-ac", "2", f"{G}/ses.wav"], input=x.astype(np.float32).tobytes(), check=True)
-p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-i", f"{G}/ses.wav", "-c:v", "libx264", "-crf", "19", "-maxrate", "9M", "-bufsize", "18M", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.3f}", "-movflags", "+faststart", C], stdin=subprocess.PIPE)
-for n in range(N): p.stdin.write(kare(n).tobytes())
-p.stdin.close(); assert p.wait() == 0; print("bitti", C)
+def zarf(q): return np.interp(tt, [a for a, _ in q], [b for _, b in q])
+x += si * 10 ** (-20 / 20) * zarf([(0, 0), (.4, 1), (k_ - .1, 1), (k_ + .02, 0), (B["tepeden"], 0), (B["tepeden"] + .8, 1), (B["ehad"], 1), (B["ehad"] + 1.2, .45), (B["azdi"], .3), (B["azdi"] + .6, .9), (B["indi"] - .5, .8), (B["indi"] + .3, 0), (T, 0)])
+x += ru * 10 ** (-19 / 20) * zarf([(0, .25), (k_, .25), (k_ + .5, .7), (B["tepeden"] + 1, .25), (B["indi"], .3), (B["indi"] + 1, .6), (TB - 1.7, .6), (TB - .7, 0), (B["soru"] - .1, 0), (B["soru"] + .7, .55), (B["bos"], .8), (B["hicret"], 1), (B["cevapsiz"], .8), (B["yol"], .7), (B["esik"], .35), (T - 1, .3), (T, 0)])
+if len(sys.argv) <= 5:
+    x[-SR // 2:] *= np.linspace(1, 0, SR // 2); x *= 10 ** ((-15 - lufs(x)) / 20)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "alimiter=limit=0.89:level=0", "-ac", "2", f"{G}/ses.wav"], input=x.astype(np.float32).tobytes(), check=True)
+    n_ = min(8, os.cpu_count() or 2); q = [subprocess.Popen([sys.executable, *sys.argv, "parca", str(i), str(n_)], stdout=subprocess.DEVNULL) for i in range(n_)]; assert not any(z.wait() for z in q)
+    open(f"{G}/parca.txt", "w").write("".join(f"file '{G}/p{i}.mp4'\n" for i in range(n_)))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{G}/parca.txt", "-i", f"{G}/ses.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.3f}", "-movflags", "+faststart", C], check=True); print("bitti", C); sys.exit()
+i_, n_ = int(sys.argv[6]), int(sys.argv[7]); a_, b_ = N * i_ // n_, N * (i_ + 1) // n_
+p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", "24", "-i", "-", "-c:v", "libx264", "-crf", "20", "-maxrate", "6M", "-bufsize", "12M", "-preset", "medium", "-pix_fmt", "yuv420p", f"{G}/p{i_}.mp4"], stdin=subprocess.PIPE)
+for n in range(a_, b_): p.stdin.write(kare(n).tobytes())
+p.stdin.close(); assert p.wait() == 0

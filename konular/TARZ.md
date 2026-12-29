@@ -62,3 +62,4 @@ Veri: Instagram'ın «ilk 3 saniyede geçti» oranı 100+ izlenmeli gönderileri
 - **Ölçek sıçraması:** yakın plan → tepeden bütün meydan.
 Alınmayacaklar: Allah Resûlü'nü (s.a.v.) ışık silueti olarak göstermek, kan, yüze saplanan ok, parlayan gözler (onların imzası), kesintisiz hızlı tempo.
 - **Örnek (29.12.2026 21:30):** `anime/tarif/sinema.py`, Bilâl (r.a.) sahnesi, 41 sn, 9 çekim, yaklaşık 3,35 $ (11 kare, 10 klip). Kare tarifinde işi değiştiren: uzun odak, merceğe çok yakın bulanık ön plan, katmanlı toz, ezilmiş gölge (`gk*` kareleri). Klip tarifinin son saniyesine perde (etek, kaya) yazılır. Yasin'in kararı: parlayan göz yok; insanlar bugüne kadarki gibi. Beğenirse Furkan bu kalıpla yapılır.
+- **Furkan 1 tamamı (22:20):** `anime/tarif/sinema.py`, 89 sn, 17 sahne, yaklaşık 5,6 $ (21 kare, 16 klip). Beş durağan kare kodla canlandırıldı. Video modeli rüzgârı altın ışık şeridi olarak çizebiliyor (gg10, gg16): tarife "no light streaks" yaz.
