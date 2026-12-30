@@ -23,6 +23,12 @@ OKUYUCULAR = {
     "Abdurrahmaan_As-Sudais_192kbps": "Abdurrahmân es-Sudeys",
 }
 
+# Kullanım dayanağı olan okuyucular ve açıklamaya yazılması gereken künye (konular/TILAVET_IZNI.md)
+KUNYE = {
+    "Ghamadi_40kbps": "Tilavet: Sa'd el-Gâmidî · Quran Foundation",
+    "muaykili": "Tilavet: Mâhir el-Muaykılî (Kral Fehd Mushaf Basım Kurumu)",
+}
+
 
 def indir(okuyucu: str, sure: int, ayet: int, hedef: str) -> str:
     """okuyucu kurum_tilavet.OKUYUCULAR içindeyse serbest kullanımlı kurum kaydı: önce depodaki kopya, yoksa kurumun paketi."""

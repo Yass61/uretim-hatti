@@ -1,5 +1,15 @@
 # Tilavet kaydının izni
 
+## Güncel seçim: Sa'd el-Gâmidî (Yasin, 30.12.2026 11:51)
+
+- **Dayanak:** Quran Foundation geliştirici şartları md. 2.2 ve 3.1 ile SSS sayfası (30.12.2026'da okundu): vakfın içeriği sosyal medya videosunda, vakfın adı (video ya da açıklamada) ve okuyucunun adı yazılarak kullanılabilir; biten video süresiz yayında kalabilir. SSS sayfası EveryAyah'ı da kapsanan ses adresleri arasında sayıyor; şartlar sayfasının kendi listesinde EveryAyah yok.
+  https://api-docs.quran.foundation/legal/developer-terms/ · https://api-docs.quran.foundation/docs/tutorials/faq/
+- **Şartlar:** künye her açıklamada (`tilavet.KUNYE`); inen ses dosyası en çok 1 hafta tutulur, depoya konmaz (yeniden barındırma yasak).
+- **Sınır:** vakıf üçüncü kişilerin hakkı için garanti vermiyor; Gâmidî'nin kendi izin yazısı bulunamadı. Bir video sessize alınır ya da engellenirse aynı bölüm Muaykılî ile yeniden üretilir (`ayar.json` → `muaykili`, `degistir.yml`).
+- **Bakılan, kullanılmayan:** Muhammed el-Fakîh (Yemen): hakları Hope Media'da saklı.
+
+## Yedek: Mâhir el-Muaykılî (kurum kaydı)
+
 **Hak sahibi:** Medine Kral Fehd Mushaf Basım Kurumu (مجمع الملك فهد لطباعة المصحف الشريف).
 
 **İzin (kurumun "التلاوات الصوتية" sayfası, "حقوق الاستخدام" bölümü, özeti):** Kurumun genel sorumlusu olan Suudi İslâmî İşler Bakanı'nın onayıyla, sayfadaki tilavetlerin dijital kopyaları genel kullanıma ücretsiz açılmıştır: bilgisayar uygulamaları, yayın kanalları, internet siteleri, devlet kurumları ve özel kuruluşların işleri; Suudi Arabistan içinde ve dışında.

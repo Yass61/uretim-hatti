@@ -37,14 +37,14 @@ def hadis_bolumu(h: dict, arka: str, ezgi: str) -> dict:
             **({"aciklama": h["aciklama"]} if h.get("aciklama") else {})}
 
 
-def serbest_tilavet() -> bool:
-    """Âyet kartı yalnız kullanımı serbest kayıtla açılır (konular/TILAVET_IZNI.md); okuyucu seçilene kadar yerine hadis ya da söz."""
-    import kurum_tilavet
-    return json.load(open("ayar.json", encoding="utf-8")).get("tilavet", {}).get("okuyucu") in kurum_tilavet.OKUYUCULAR
+def tilavet_kunyesi() -> str:
+    """Seçili okuyucunun açıklamaya yazılacak künyesi; dayanağı yoksa boş (o zaman âyet kartı açılmaz, konular/TILAVET_IZNI.md)."""
+    import tilavet
+    return tilavet.KUNYE.get(json.load(open("ayar.json", encoding="utf-8")).get("tilavet", {}).get("okuyucu"), "")
 
 
 def ayet_sec(adet: int) -> list[dict]:
-    if not os.path.exists(AYET) or not serbest_tilavet():
+    if not os.path.exists(AYET) or not tilavet_kunyesi():
         return []
     eski = {b.get("ayet_no") for b in _kartlar("ayet-*")}
     havuz = [a for a in json.load(open(AYET, encoding="utf-8")) if a.get("denetlendi") and a.get("aciklama_denetlendi") and not a.get("cikar")
@@ -61,6 +61,7 @@ def ayet_bolumu(a: dict, arka: str) -> dict:
             "baslik": a.get("baslik") or a["sure_adi"], "soyleyen": f"{a['sure_adi']}, {ayet_yazi}. ayet",
             "kanca": a.get("kanca", ""),
             "paylasim_metni": f"{a['sure_adi']}, {ayet_yazi}. ayet\n{etiket}: {a.get('kaynak_ekran') or a['kaynak']}",
+            "kaynak_satirlari": [tilavet_kunyesi()],
             "etiketler": ["kuran", "tefsir", "zaviye", a["sure_adi"].split()[0].lower()],
             **({"aciklama": a["aciklama"]} if a.get("aciklama") else {})}
 

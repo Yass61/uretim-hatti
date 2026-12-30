@@ -336,6 +336,30 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     return sonuc
 
 
+def metin_guncelle(ad: str) -> None:
+    """Takvimde bekleyen gönderilerin (Instagram, Facebook, TikTok) yalnız metnini bolum.json'daki güncel haline getirir."""
+    import requests
+
+    klasor, b = os.path.join(KOK, "bolumler", ad), {"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"}
+    metin, n = aciklama(json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8"))), 0
+    for dosya in ("yayin.jsonl", "dagitim.jsonl"):
+        yol = os.path.join(klasor, dosya)
+        for k in ([json.loads(s) for s in open(yol, encoding="utf-8") if s.strip()] if os.path.exists(yol) else []):
+            if k.get("iptal") or not k.get("postproxy"):
+                continue
+            u = f"{API}/posts/{k['postproxy']}"
+            once = requests.get(u, headers=b, timeout=60).json()
+            r = requests.patch(u, headers=b, timeout=120, json={"post": {"body": metin}})
+            if r.status_code >= 400:
+                raise SystemExit(f"Postproxy {r.status_code}: {r.text[:400]}")
+            son = requests.get(u, headers=b, timeout=60).json()
+            if son.get("scheduled_at") != once.get("scheduled_at") or len(son.get("media") or []) != len(once.get("media") or []) or son.get("body") != metin:
+                raise SystemExit(f"DİKKAT: gönderi beklenmedik: {json.dumps(son, ensure_ascii=False)[:600]}")
+            print("metin güncellendi:", ad, k.get("platform", "instagram"), k["postproxy"], son.get("scheduled_at")); n += 1
+    if not n:
+        raise SystemExit(f"takvimde gönderi yok: {ad}")
+
+
 def iptal(bolum_ad: str, post_id: str, dosya: str = "yayin.jsonl") -> None:
     """Takvimdeki bir gönderiyi Postproxy'den siler ve yayin.jsonl'de iptal olarak işaretler (slot boşalır)."""
     import requests
@@ -458,6 +482,9 @@ if __name__ == "__main__":
     if sys.argv[1] == "kapak":
         kapak_ekle(sys.argv[2])
         raise SystemExit(0)
+    if sys.argv[1] == "metin":
+        metin_guncelle(sys.argv[2])
+        sys.exit(0)
     if sys.argv[1] == "iptal":
         iptal(sys.argv[2], sys.argv[3])
         raise SystemExit(0)

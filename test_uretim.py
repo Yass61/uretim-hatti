@@ -408,6 +408,15 @@ def test_kurum_tilavet():
     finally: os.remove(y)
 
 
+def test_tilavet_kunyesi():
+    """Seçili okuyucunun künyesi vardır ve tilavetli Kapı bölümlerinin açıklamasında yazar."""
+    import glob, paylas, soz_hazirla
+    k = soz_hazirla.tilavet_kunyesi(); assert k
+    for f in glob.glob("anime/kapi-[0-9]*-film.json"):
+        if '"tilavet": [' in open(f, encoding="utf-8").read():
+            ad = os.path.basename(f)[:-10]; assert k in paylas.aciklama(json.load(open(f"bolumler/{ad}/bolum.json", encoding="utf-8"))), ad
+
+
 if __name__ == "__main__":
     for ad, f in sorted(globals().items()):
         if ad.startswith("test_"):
