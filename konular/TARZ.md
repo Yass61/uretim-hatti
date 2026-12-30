@@ -66,3 +66,4 @@ Alınmayacaklar: Allah Resûlü'nü (s.a.v.) ışık silueti olarak göstermek, 
 - **Furkan 1 tamamı (22:20):** `anime/tarif/sinema.py`, 89 sn, 17 sahne, yaklaşık 5,6 $ (21 kare, 16 klip). Beş durağan kare kodla canlandırıldı. Video modeli rüzgârı altın ışık şeridi olarak çizebiliyor (gg10, gg16): tarife "no light streaks" yaz.
 
 - **Bitiş (Yasin 30.12.2026: «sondaki devamını anlatan sahne hızlı geçiyor»):** sonraki bölümü açan son sahne en az 8 sn, bitiş kartı en az 6 sn.
+- **Ses denetimi (30.12.2026):** üretilen her ses yazıya dökülüp metinle karşılaştırılır (`gozden-gecir.yml`, `sesler`). Okuma talimatına «tırnak içindeki sözü» gibi okunabilecek ifade yazılmaz; ses bunu metne katıp okudu. «Sa'd» adı seslendirmeye «Saad» diye verilir, altyazıda «Sa'd» kalır.
