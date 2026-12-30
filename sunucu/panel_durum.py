@@ -91,7 +91,7 @@ def durum(d: str, simdi: datetime, sorun: list) -> dict:
             pl = ", ".join(dict.fromkeys(PLATFORM.get(p, p) for _, p, _ in gelecek))
             takvim.append({"kanal": KANAL, "ad": y["ad"], "bas": gelecek[0][0].strftime("%Y-%m-%d"), "not": f"{gelecek[0][0]:%H.%M} · {pl}"})
             if y["tur"] != "soz":                                # kısa söz kartları film sayılmaz, yalnız takvimde görünür
-                film.append({"id": y["id"], "kanal": KANAL, "ad": y["ad"], "tur": "Dizi bölümü" if y["id"].startswith(("kapi-", "furkan-")) else "Video", "asama": 6, "kisa": "Takvimde", "not": f"Hazır, {ilk:%H.%M}'de yayınlanacak", "yuzde": 100, "yayin": ilk.strftime("%Y-%m-%d")})
+                film.append({"id": y["id"], "kanal": KANAL, "ad": y["ad"], "tur": "Dizi bölümü" if y["id"].startswith(("kapi-", "furkan-")) else "Video", "asama": 6, "kisa": "Takvimde", "not": f"Hazır, saat {ilk:%H.%M} yayını bekliyor", "yuzde": 100, "yayin": ilk.strftime("%Y-%m-%d")})
         for z, p, kim in y["kayit"]:
             cikti = (gonderi.get(kim) or {}).get("platform_durum") == "published"
             if cikti and z.date() == simdi.date() and z <= simdi:
