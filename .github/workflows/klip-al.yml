@@ -1,0 +1,23 @@
+name: vidIQ kliplerini al
+# vidIQ'da üretilen klipler anime-kare dalına, video/omer-video/<ad>.mp4 olarak konur.
+on:
+  workflow_dispatch:
+    inputs:
+      klipler: { description: "ad=https://videogen.vidiq.com/… (boşlukla ayrılmış)", required: true }
+permissions: { contents: write }
+concurrency: anime-kare
+jobs:
+  al:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { KLIPLER: "${{ inputs.klipler }}" }
+    steps:
+      - run: |
+          git clone -q --depth 1 -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d
+          for K in $KLIPLER; do
+            A="${K%%=*}"; U="${K#*=}"
+            echo "$A" | grep -Eq '^[a-z0-9-]{1,40}$'; echo "$U" | grep -Eq '^https://videogen\.vidiq\.com/[A-Za-z0-9_.:/%-]+\.mp4$'
+            curl -fsS --max-time 120 -o "video/omer-video/$A.mp4" "$U"; ls -l "video/omer-video/$A.mp4"; [ "$(head -c 12 "video/omer-video/$A.mp4" | tail -c 8 | head -c 4)" = ftyp ]
+          done
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "vidIQ klipleri" && for i in 1 2 3 4; do git push -q && exit 0; git pull -q --rebase; sleep 4; done; exit 1
