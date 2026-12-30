@@ -2,8 +2,8 @@
  "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
  "bekleyen": [
   {
-   "ad": "Furkan 2 «Kura»: düzelen sesi dinle",
-   "not": "54. saniyedeki «kura» okunuşu; uygunsa bölüm biter"
+   "ad": "Furkan 3 «Kervan»: metin ve sahne planı",
+   "not": "Sohbette; onaylarsan çizim başlar"
   },
   {
    "ad": "TikTok'ta iki adımlı doğrulamayı aç",
@@ -35,10 +35,10 @@
    "id": "furkan-2",
    "ad": "Furkan · 2. Bölüm: Kura",
    "tur": "Dizi bölümü",
-   "asama": 5,
-   "kisa": "Onay bekliyor",
-   "not": "Görüntü uygun bulundu; kura okunuşu düzeltildi, son dinleme bekliyor",
-   "yuzde": 95
+   "asama": 4,
+   "kisa": "Bitti",
+   "not": "Onaylandı (30.12); Kapı'dan sonra yayınlanacak",
+   "yuzde": 100
   },
   {
    "id": "furkan-3",
@@ -46,8 +46,8 @@
    "tur": "Dizi bölümü",
    "asama": 1,
    "kisa": "Senaryo",
-   "not": "Metin hazır, sırada",
-   "yuzde": 15
+   "not": "Metin ve sahne planı onay bekliyor",
+   "yuzde": 20
   }
  ],
  "biten": [
@@ -56,12 +56,8 @@
    "ad": "Kapı bölümleri Gâmidî tilavetiyle takvimde"
   },
   {
-   "z": 1798625380,
-   "ad": "Furkan 2 «Kura» ilk sürümü"
-  },
-  {
-   "z": 1798635629,
-   "ad": "Furkan 2 «Kura» ikinci sürümü"
+   "z": 1798637876,
+   "ad": "Furkan 2 «Kura» onaylandı"
   }
  ],
  "abonelik": [
