@@ -1,0 +1,57 @@
+{
+ "_not": "Furkan 2 · Kura (onaylı metin: konular/bedir-metinler.md)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin, tok, gerilim kuran bir hikâye anlatıcısı erkek sesiyle, doğal hızda oku:"
+ },
+ "soz": {
+  "c1": {
+   "metin": "Baba ile oğuldan biri evde kalacaktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Yavaşça, önemli bir şeyi ilk kez söyler gibi. Cümle sonunda sesi yükseltme, düşür:"
+  },
+  "c2": {
+   "metin": "İkisi de Allah Resûlü (s.a.v.) ile yola çıkmak istiyordu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "c3": {
+   "metin": "Baba, Hayseme'ydi (r.a.). “Birimiz kalmalı” dedi. “Bırak ben gideyim, sen ailenin yanında kal.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma. Tırnak içindeki sözü sıcak ve kararlı aktar. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "c4": {
+   "metin": "Oğlu (r.a.) kabul etmedi.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "c5": {
+   "metin": "“Cennetten başka bir şey olsaydı, onu sana bırakırdım.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma. Tırnak içindeki sözü sıcak ve kararlı aktar. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "c6": {
+   "metin": "“Ben bu yolda şehit olmayı umuyorum.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma. Tırnak içindeki sözü sıcak ve kararlı aktar. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "c7": {
+   "metin": "Kura çektiler.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "c8": {
+   "metin": "Oğlunun adı çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "c9": {
+   "metin": "Oğul yola koyuldu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "c10": {
+   "metin": "Babası evde kaldı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "c11": {
+   "metin": "Yola çıkanlar bir kervanın peşindeydi.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Sesi biraz alçalt ve yavaşla. Yarım kalmış gibi bitir, soru tonu kullanma:"
+  },
+  "c12": {
+   "metin": "Karşılarına çıkan, kervan olmayacaktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  }
+ }
+}
