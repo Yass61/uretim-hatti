@@ -353,6 +353,35 @@ def iptal(bolum_ad: str, post_id: str, dosya: str = "yayin.jsonl") -> None:
     print("silindi:", bolum_ad, post_id, r.status_code)
 
 
+def degistir(ad: str) -> None:
+    """Takvimdeki bölümün videosunu değiştirir: eski gönderiler silinir, yenisi aynı ana konur (Instagram, sonra dagit.py)."""
+    import dagit
+
+    klasor = os.path.join(KOK, "bolumler", ad)
+    video = os.path.join(klasor, "uretim", "video.mp4")
+    if not os.path.exists(video) or os.path.getsize(video) < 1_000_000:
+        raise SystemExit(f"{ad}: yeni video yok, takvime dokunulmadı")
+    an = datetime.now(timezone.utc) + timedelta(hours=1)
+    eski = []
+    for dosya in ("yayin.jsonl", "dagitim.jsonl"):
+        yol = os.path.join(klasor, dosya)
+        for k in ([json.loads(x) for x in open(yol, encoding="utf-8") if x.strip()] if os.path.exists(yol) else []):
+            if not k.get("iptal"):
+                if datetime.fromisoformat(k["zaman"]) < an:
+                    raise SystemExit(f"{ad}: yayınlanmış ya da yayına bir saatten az kalmış, dokunulmadı")
+                eski.append((k["postproxy"], dosya, k["zaman"]))
+    if not eski or len({z for _, _, z in eski}) != 1:
+        raise SystemExit(f"{ad}: beklenmeyen takvim {eski}")
+    for kimlik, dosya, _ in eski:
+        iptal(ad, kimlik, dosya)
+    paylas(os.path.join(klasor, "bolum.json"))
+    yeni = json.loads(open(os.path.join(klasor, "yayin.jsonl"), encoding="utf-8").readlines()[-1])
+    print(ad, "instagram", yeni["postproxy"], yeni["zaman"])
+    print("\n".join(dagit.dagit(ad)))
+    if yeni["zaman"] != eski[0][2]:
+        raise SystemExit(f"{ad}: saat kaydı {eski[0][2]} → {yeni['zaman']}")
+
+
 def takvim_denetle() -> list[str]:
     """Postproxy'deki takvim ile bolumler/*/yayin.jsonl kayıtlarını karşılaştırır. Sorunları liste olarak döndürür:
     aynı saate iki gönderi, kayıtta olup Postproxy'de olmayan, Postproxy'de olup kayıtta olmayan, başarısız gönderi."""
@@ -431,6 +460,9 @@ if __name__ == "__main__":
         raise SystemExit(0)
     if sys.argv[1] == "iptal":
         iptal(sys.argv[2], sys.argv[3])
+        raise SystemExit(0)
+    if sys.argv[1] == "degistir":
+        degistir(sys.argv[2])
         raise SystemExit(0)
     s = paylas(sys.argv[1], "--deneme" in sys.argv)
     print(json.dumps(s, ensure_ascii=False, indent=1)[:1500])
