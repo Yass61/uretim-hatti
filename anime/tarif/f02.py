@@ -1,5 +1,5 @@
 """Furkan 2 · Kura (ikinci metin, 30.12.2026). Ana nesne: evin eşiği ve iki kura oku. Plan: konular/denetim/furkan-2.md.
-Sesler: ses/furkan-2 (c1, c7, c10) + ses/furkan-2b (d*); d6'nın uzun durakları kısaltıldı. mg20'nin yalnız ilk 0,95 sn'si kullanılır (sonrasında ok karışıyor)."""
+Sesler: anime-kare dalı ses/furkan-2-son (d6 durakları kısaltıldı, d9 sonundaki talimat kesildi). mg20'nin yalnız ilk 0,95 sn'si kullanılır (sonrasında ok karışıyor)."""
 AD = "FURKAN"; BOLUM = "2. Bölüm · Kura"; SIRADAKI = "3. Bölüm · Kervan"; KAYNAK = "Kaynak: İbn Sa’d, et-Tabakāt 3/367"
 KUM = (128, 172, 208)
 P = [dict(ad="acilis", y="hg01", e=4, s=4.0, kapat=.2), dict(ad="kart", s=1.8),

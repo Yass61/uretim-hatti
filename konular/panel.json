@@ -2,12 +2,8 @@
  "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
  "bekleyen": [
   {
-   "ad": "Furkan 2 «Kura»: yeni metin ve düzeltmeler",
+   "ad": "Furkan 2 «Kura»: ikinci sürümü izle",
    "not": "Uygunsa sohbette onayla"
-  },
-  {
-   "ad": "Gemini'ye 20 dolar yükle",
-   "not": "Yeni çizim ve ses için gerekli; takvimdeki yayınlar etkilenmez"
   },
   {
    "ad": "TikTok'ta iki adımlı doğrulamayı aç",
@@ -24,13 +20,7 @@
    "not": "Uygulamadan elle eklenir, acele değil"
   }
  ],
- "uyari": [
-  {
-   "duzey": "sari",
-   "ad": "Gemini bakiyesi bitti",
-   "not": "Yeni bölüm üretimi bekliyor; takvimdeki yayınlar sürüyor"
-  }
- ],
+ "uyari": [],
  "film": [
   {
    "id": "furkan-1",
@@ -47,8 +37,8 @@
    "tur": "Dizi bölümü",
    "asama": 5,
    "kisa": "Onay bekliyor",
-   "not": "İlk sürüm hazır; yeni metin ve kura sahnesi düzeltmesi onay bekliyor",
-   "yuzde": 70
+   "not": "İkinci sürüm hazır, izleme ve onay bekliyor",
+   "yuzde": 90
   },
   {
    "id": "furkan-3",
@@ -68,13 +58,17 @@
   {
    "z": 1798625380,
    "ad": "Furkan 2 «Kura» ilk sürümü"
+  },
+  {
+   "z": 1798635629,
+   "ad": "Furkan 2 «Kura» ikinci sürümü"
   }
  ],
  "abonelik": [
   {
    "ad": "vidIQ",
    "ne": "Video klibi ve YouTube araştırması",
-   "deger": "1.197 / 2.000 kredi",
+   "deger": "1.119 / 2.000 kredi",
    "duzey": "iyi",
    "yenilenme": "2027-01-29",
    "kaynak": "30.12 ölçümü"
@@ -82,9 +76,9 @@
   {
    "ad": "Gemini",
    "ne": "Çizim, ses ve klip",
-   "deger": "Bakiye bitti",
-   "duzey": "kirmizi",
-   "kaynak": "30.12 üretim kaydı"
+   "deger": "Yüklendi (30.12)",
+   "duzey": "iyi",
+   "kaynak": "Yasin bildirdi"
   }
  ]
 }
