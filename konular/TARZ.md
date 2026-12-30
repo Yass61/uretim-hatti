@@ -3,7 +3,7 @@ Yasin: «Bir tarzımız olsa, konularda rastgele üretim ve düzeltmelerle uğra
 
 ## 1. Kuruluş (her bölümde aynı sıra)
 1. **Soğuk açılış** (3-9 sn): hikâyenin en gergin tek anı, tek cümle.
-2. **Bölüm kartı** (2,8 sn): DİZİ ADI / N. Bölüm · Ad, tek vuruş sesi.
+2. **Bölüm kartı** (Kapı 2,8 sn; Furkan'dan itibaren 1,8 sn): DİZİ ADI / N. Bölüm · Ad, tek vuruş sesi.
 3. **Yer ve kişiler:** kim, nerede, kime karşı. Tanıtılmayan ad geçmez.
 4. **Tek olay**, sırasıyla. Her söz öncekine «ama» ya da «bu yüzden» ile bağlanabilir. İkinci olay = ikinci bölüm.
 5. **Dönüm anı:** en sakin, en uzun çekim.
@@ -29,7 +29,8 @@ Ortam sesi (rüzgâr, gece, kandil) ve birkaç gerçek ses. Sürekli müzik yok;
 1. Dizinin bütün metinleri bu kalıpta yazılır → Yasin bir kez okur, onaylar.
 2. Dizinin ilk bölümü üretilir → Yasin izler. Düzeltmesi varsa **önce bu dosyaya** yazılır.
 3. Kalan bölümler onaylı örnek üzerinden toplu üretilir; tek tek deneme yok.
-4. Gönderilmeden önce: `tarz.py`, bütün karelerin gözle kontrolü, ses ölçümü.
+4. **İkinci göz (30.12.2026):** `gozden-gecir.yml`; çizimden önce metin ve sahne planı (`konular/denetim/<bölüm>.md`), gönderilmeden önce bitmiş video. Uyarılar kaynakla ve kurallarla süzülür.
+5. Gönderilmeden önce: `tarz.py`, bütün karelerin gözle kontrolü, ses ölçümü.
 Yeni fikir üretimin ortasında uygulanmaz; bu dosyaya öneri olarak yazılır, sonraki diziye karar verilir.
 
 ## 7. Metin denetimi (28.12.2026, Gemini okumasından alınanlar)
@@ -63,3 +64,5 @@ Veri: Instagram'ın «ilk 3 saniyede geçti» oranı 100+ izlenmeli gönderileri
 Alınmayacaklar: Allah Resûlü'nü (s.a.v.) ışık silueti olarak göstermek, kan, yüze saplanan ok, parlayan gözler (onların imzası), kesintisiz hızlı tempo.
 - **Örnek (29.12.2026 21:30):** `anime/tarif/sinema.py`, Bilâl (r.a.) sahnesi, 41 sn, 9 çekim, yaklaşık 3,35 $ (11 kare, 10 klip). Kare tarifinde işi değiştiren: uzun odak, merceğe çok yakın bulanık ön plan, katmanlı toz, ezilmiş gölge (`gk*` kareleri). Klip tarifinin son saniyesine perde (etek, kaya) yazılır. Yasin'in kararı: parlayan göz yok; insanlar bugüne kadarki gibi. Beğenirse Furkan bu kalıpla yapılır.
 - **Furkan 1 tamamı (22:20):** `anime/tarif/sinema.py`, 89 sn, 17 sahne, yaklaşık 5,6 $ (21 kare, 16 klip). Beş durağan kare kodla canlandırıldı. Video modeli rüzgârı altın ışık şeridi olarak çizebiliyor (gg10, gg16): tarife "no light streaks" yaz.
+
+- **Bitiş (Yasin 30.12.2026: «sondaki devamını anlatan sahne hızlı geçiyor»):** sonraki bölümü açan son sahne en az 8 sn, bitiş kartı en az 6 sn.

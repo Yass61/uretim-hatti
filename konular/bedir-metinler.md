@@ -42,29 +42,33 @@ Yıllar geçti. Müslümanlar Medine’ye göç etti. Soru cevapsız kaldı.
 
 ### 2. Kura
 
+*(Yasin'in onayladığı ikinci metin, 30.12.2026: kervan için çıkanların savaş beklemediği anlatılır.)*
+
 **Baba ile oğuldan biri evde kalacaktı.**
 
-İkisi de Allah Resûlü (s.a.v.) ile yola çıkmak istiyordu.
+Kureyş’in büyük kervanı Şam’dan dönüyordu.
 
-Baba, Hayseme’ydi (r.a.). “Birimiz kalmalı” dedi. “Bırak ben gideyim, sen ailenin yanında kal.”
+Mekkeli müşrikler, hicret edenleri yurtlarından ve mallarından çıkarmıştı.
 
-Oğlu (r.a.) kabul etmedi.
+Allah Resûlü (s.a.v.) Müslümanları o kervana çağırdı. Kimse savaş beklemiyordu.
 
-“Cennetten başka bir şey olsaydı, onu sana bırakırdım.”
+Hayseme (r.a.) ile oğlu Sa’d (r.a.), ikisi de gitmek istiyordu.
 
-“Ben bu yolda şehit olmayı umuyorum.”
+Babası “Birimiz kalmalı” dedi. “Bu defa beni kendine tercih et. Ben gideyim, sen ailenin yanında kal.”
 
-Kura çektiler.
+Sa’d kabul etmedi. “Cennetten başka bir şey olsaydı, onu sana bırakırdım. Ben bu yolda şehit olmayı umuyorum.”
 
-Oğlunun adı çıktı.
+Kura çektiler. Sa’d’ın adı çıktı.
 
-Oğul yola koyuldu. Babası evde kaldı.
+Sa’d yola çıkanlara katıldı. Babası evde kaldı.
 
-*Merak:* Yola çıkanlar bir kervanın peşindeydi.
+*Merak:* Bir kervan için çıkmışlardı.
 
-*Merak:* Karşılarına çıkan, kervan olmayacaktı.
+*Merak:* Bedir’de karşılarında bir ordu bulacaklardı.
 
-*Görüntü:* **Kapı eşiği.** Tek mekân: evin eşiği. Kapanış: yolda küçülen oğul, eşikte kalan baba. Bu kare Uhud dizisinin açılışında tersinden döner.
+*Kaynak:* İbn Sa’d 3/367; İbn Hişâm 1/607; Buhârî 3951, 4418; Haşr 8.
+
+*Görüntü:* **Kapı eşiği ve kura oku.** Sahne planı: `konular/denetim/furkan-2.md`. Kapanış: yolda küçülen oğul, eşikte kalan baba. Bu kare Uhud dizisinin açılışında tersinden döner.
 
 ### 3. Kervan
 
