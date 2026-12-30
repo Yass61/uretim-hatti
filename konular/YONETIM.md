@@ -44,3 +44,8 @@ Hesap girişleri, yorumlara cevap (Claude taslak yazar), ücretli reklam ve büt
 
 ## Sunucu paneli (30.12.2026, Yasin'in isteği)
 Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu/panel_durum.py`, kurulum `sunucu/panel-kur.sh`). Takvim, yayınlananlar ve takipçi kendiliğinden gelir. Bizden elle: `konular/panel.json` (bekleyen, film aşaması, uyarı, abonelik). **Yasin'den beklenen bir iş açılınca, kapanınca ya da bölümün aşaması değişince bu dosya aynı turda güncellenir.** Anahtar, adres ve kişisel bilgi yazılmaz; depo herkese açık.
+
+## Klip aracı: vidIQ (Yasin kararı, 30.12.2026)
+- Dizi klipleri artık vidIQ MiniMax H3 ile yapılır (768p, `draft:false`, ilk kare bizim çizimimiz); 4 sn 24, 5 sn 30 kredi. Klip `klip-al.yml` ile anime-kare dalına alınır. Çizim ve anlatım sesi Gemini'de kalır.
+- Aynı kredi araştırma için de kullanılır (rakip, konu, Reels incelemesi). Aylık 2.000 kredi; önce onaylı bölümün klipleri ayrılır, kalan araştırmaya gider.
+- 20 kredi ve üstü her iş öncesinde Yasin'e toplam söylenir; bölüm onayında klip toplamı tek seferde onaylatılır.
