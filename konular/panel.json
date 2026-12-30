@@ -2,8 +2,8 @@
  "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
  "bekleyen": [
   {
-   "ad": "Furkan 2 «Kura»: ikinci sürümü izle",
-   "not": "Uygunsa sohbette onayla"
+   "ad": "Furkan 2 «Kura»: düzelen sesi dinle",
+   "not": "54. saniyedeki «kura» okunuşu; uygunsa bölüm biter"
   },
   {
    "ad": "TikTok'ta iki adımlı doğrulamayı aç",
@@ -37,8 +37,8 @@
    "tur": "Dizi bölümü",
    "asama": 5,
    "kisa": "Onay bekliyor",
-   "not": "İkinci sürüm hazır, izleme ve onay bekliyor",
-   "yuzde": 90
+   "not": "Görüntü uygun bulundu; kura okunuşu düzeltildi, son dinleme bekliyor",
+   "yuzde": 95
   },
   {
    "id": "furkan-3",

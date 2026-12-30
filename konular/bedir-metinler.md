@@ -58,7 +58,7 @@ Babası “Birimiz kalmalı” dedi. “Bu defa beni kendine tercih et. Ben gide
 
 Oğlu kabul etmedi. “Cennetten başka bir şey olsaydı, onu sana bırakırdım. Ben bu yolda şehit olmayı umuyorum.”
 
-Kura çektiler. Kura, oğluna çıktı.
+Kura çektiler. Kura oğluna çıktı.
 
 Oğlu, yola çıkanlara katıldı. Babası evde kaldı.
 

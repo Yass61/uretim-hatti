@@ -67,3 +67,4 @@ Alınmayacaklar: Allah Resûlü'nü (s.a.v.) ışık silueti olarak göstermek, 
 
 - **Bitiş (Yasin 30.12.2026: «sondaki devamını anlatan sahne hızlı geçiyor»):** sonraki bölümü açan son sahne en az 8 sn, bitiş kartı en az 6 sn.
 - **Ses denetimi (30.12.2026):** üretilen her ses yazıya dökülüp metinle karşılaştırılır (`gozden-gecir.yml`, `sesler`). Okuma talimatına «tırnak içindeki sözü» gibi okunabilecek ifade yazılmaz; ses bunu metne katıp okudu. «Sa'd» adı seslendirmeye «Saad» diye verilir, altyazıda «Sa'd» kalır.
+- **«kura» (30.12.2026):** yavaş okutulunca «kur a» diye bölünüyor. Kısa tek kelimelik özneden sonra virgül konmaz, «kelimeyi bölmeden» denir; ses izine bakılır.

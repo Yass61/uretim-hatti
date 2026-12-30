@@ -15,7 +15,7 @@ Dizi: Bedir. 1. bölüm Mekke'deki işkenceleri ve hicreti hazırladı. 3. böl�
 | 10 | Duvarda baba ile oğlun iki gölgesi | “Cennetten başka bir şey olsaydı, onu sana bırakırdım.” |
 | 11 | Oğul dışarıda, arkadan, yola bakıyor | “Ben bu yolda şehit olmayı umuyorum.” |
 | 12 | Babanın eli dik tutulan sadağı tutar, içinde iki ok; birine koyu ip sarılı. Oğulun eli ipli oku çeker, öteki sadakta kalır | Kura çektiler. |
-| 13 | Oğulun yumruğunda ipli ok | Kura, oğluna çıktı. |
+| 13 | Oğulun yumruğunda ipli ok | Kura oğluna çıktı. |
 | 14 | Oğul yolda uzaklaşır | Oğlu, yola çıkanlara katıldı. |
 | 15 | Baba eşikte tek başına, arkadan | Babası evde kaldı. |
 | 16 | Uzakta kervan, çöl | Bir kervan için çıkmışlardı. |
