@@ -41,3 +41,6 @@ Hesap girişleri, yorumlara cevap (Claude taslak yazar), ücretli reklam ve büt
 - **Yasin'e sorulur:** yeni dizinin ilk bölümü ve görünüşü; dizi metinleri; tilavet sesi; reklam ve her türlü ödeme; hesap ayarı, şifre, doğrulama; yayınlanmış gönderiyi silme; tartışmalı konu; yorum ve mesajlara cevap (metni Claude yazar, Yasin gönderir).
 - Değişmez: HESAP_GUVENLIGI.md, saygı kuralları, kaynaksız söz yok. Geri dönüş: ayar.yayin.kart_onay = "telegram".
 - **Çalışma düzeni (Yasin, 29.12.2026 11:23: «Konuları ve senaryoları burada hallederiz, direkt yayına gider»):** konu ve metin sohbette kararlaştırılır; kararlaştırılan içerik Telegram onayı beklemeden üretilir ve yayına girer. Havuz kartlarının listesi önceden sohbete yazılır. Yeni dizinin ilk bölümü yine önce izletilir.
+
+## Sunucu paneli (30.12.2026, Yasin'in isteği)
+Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu/panel_durum.py`, kurulum `sunucu/panel-kur.sh`). Takvim, yayınlananlar ve takipçi kendiliğinden gelir. Bizden elle: `konular/panel.json` (bekleyen, film aşaması, uyarı, abonelik). **Yasin'den beklenen bir iş açılınca, kapanınca ya da bölümün aşaması değişince bu dosya aynı turda güncellenir.** Anahtar, adres ve kişisel bilgi yazılmaz; depo herkese açık.

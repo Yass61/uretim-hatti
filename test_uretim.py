@@ -417,6 +417,19 @@ def test_tilavet_kunyesi():
             ad = os.path.basename(f)[:-10]; assert k in paylas.aciklama(json.load(open(f"bolumler/{ad}/bolum.json", encoding="utf-8"))), ad
 
 
+def test_panel_durum():
+    """Sunucu paneli: biçim doğru, kimlikler tek, geçersiz alan yok; gerçek kayıtlarla çalışır."""
+    import sys
+    from datetime import datetime
+    sys.path.insert(0, "sunucu"); import panel_durum as p
+    v = p.durum(os.path.dirname(os.path.abspath(__file__)), datetime(2026, 12, 30, 15, 0, tzinfo=p.TZ), []); json.dumps(v)
+    assert v["surum"] == 1 and isinstance(v["zaman"], int) and v["kanal"][0]["renk"] == "zv"
+    assert len({f["id"] for f in v["film"]}) == len(v["film"]) and all(f["asama"] in range(7) and 0 <= f["yuzde"] <= 100 for f in v["film"])
+    assert all(u["duzey"] in ("sari", "kirmizi") for u in v.get("uyari", [])) and all(a["duzey"] in ("iyi", "bilgi", "sari", "kirmizi") for a in v["abonelik"])
+    for t in v["takvim"]: datetime.strptime(t["bas"], "%Y-%m-%d")
+    assert all(x["kanal"] == "zaviye" for k in ("bekleyen", "film", "takvim", "biten", "sayi") for x in v.get(k, []))
+
+
 if __name__ == "__main__":
     for ad, f in sorted(globals().items()):
         if ad.startswith("test_"):

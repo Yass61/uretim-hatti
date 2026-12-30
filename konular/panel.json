@@ -1,0 +1,94 @@
+{
+ "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
+ "bekleyen": [
+  {
+   "ad": "Furkan 2 «Kura»: yeni metin ve düzeltmeler",
+   "not": "Uygunsa sohbette onayla"
+  },
+  {
+   "ad": "Klipler vidIQ'dan yapılsın mı?",
+   "not": "Karşılaştırma videosu gönderildi; bölüm maliyeti düşer"
+  },
+  {
+   "ad": "Gemini'ye 20 dolar yükle",
+   "not": "Yeni çizim ve ses için gerekli; takvimdeki yayınlar etkilenmez"
+  },
+  {
+   "ad": "TikTok'ta iki adımlı doğrulamayı aç",
+   "not": "Kapı dizisi başlamadan",
+   "son": "2027-01-03",
+   "gizle": "2027-01-20"
+  },
+  {
+   "ad": "YouTube'da telefon doğrulaması",
+   "not": "Uzun video ve özel kapak için"
+  },
+  {
+   "ad": "Aralık'taki 17 âyetli gönderiye tilavet satırı",
+   "not": "Uygulamadan elle eklenir, acele değil"
+  }
+ ],
+ "uyari": [
+  {
+   "duzey": "sari",
+   "ad": "Gemini bakiyesi bitti",
+   "not": "Yeni bölüm üretimi bekliyor; takvimdeki yayınlar sürüyor"
+  }
+ ],
+ "film": [
+  {
+   "id": "furkan-1",
+   "ad": "Furkan · 1. Bölüm: Hangi Topluluk?",
+   "tur": "Dizi bölümü",
+   "asama": 4,
+   "kisa": "Son rötuş",
+   "not": "Onaylandı; kart süreleri kısaltılacak, Kapı'dan sonra yayınlanacak",
+   "yuzde": 90
+  },
+  {
+   "id": "furkan-2",
+   "ad": "Furkan · 2. Bölüm: Kura",
+   "tur": "Dizi bölümü",
+   "asama": 5,
+   "kisa": "Onay bekliyor",
+   "not": "İlk sürüm hazır; yeni metin ve kura sahnesi düzeltmesi onay bekliyor",
+   "yuzde": 70
+  },
+  {
+   "id": "furkan-3",
+   "ad": "Furkan · 3. Bölüm: Kervan",
+   "tur": "Dizi bölümü",
+   "asama": 1,
+   "kisa": "Senaryo",
+   "not": "Metin hazır, sırada",
+   "yuzde": 15
+  }
+ ],
+ "biten": [
+  {
+   "z": 1798622520,
+   "ad": "Kapı bölümleri Gâmidî tilavetiyle takvimde"
+  },
+  {
+   "z": 1798625380,
+   "ad": "Furkan 2 «Kura» ilk sürümü"
+  }
+ ],
+ "abonelik": [
+  {
+   "ad": "vidIQ",
+   "ne": "Video klibi ve YouTube araştırması",
+   "deger": "1.197 / 2.000 kredi",
+   "duzey": "iyi",
+   "yenilenme": "2027-01-29",
+   "kaynak": "30.12 ölçümü"
+  },
+  {
+   "ad": "Gemini",
+   "ne": "Çizim, ses ve klip",
+   "deger": "Bakiye bitti",
+   "duzey": "kirmizi",
+   "kaynak": "30.12 üretim kaydı"
+  }
+ ]
+}
