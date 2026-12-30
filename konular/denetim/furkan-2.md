@@ -11,12 +11,12 @@ Dizi: Bedir. 1. bölüm Mekke'deki işkenceleri ve hicreti hazırladı. 3. böl�
 | 6 | Duvar dibinde birbirinin eşi iki yol takımı | Hayseme (r.a.) ile oğlu Sa'd (r.a.), ikisi de gitmek istiyordu. |
 | 7 | Baba kapıda, arkadan | Babası “Birimiz kalmalı” dedi. “Bu defa beni kendine tercih et.” |
 | 8 | Evin içi: ocak, ekmek, küçük ve büyük sandalet | “Ben gideyim, sen ailenin yanında kal.” |
-| 9 | Genç eller kırba kayışını sıkar | Sa'd kabul etmedi. |
+| 9 | Genç eller kırba kayışını sıkar | Oğlu kabul etmedi. |
 | 10 | Duvarda baba ile oğlun iki gölgesi | “Cennetten başka bir şey olsaydı, onu sana bırakırdım.” |
 | 11 | Oğul dışarıda, arkadan, yola bakıyor | “Ben bu yolda şehit olmayı umuyorum.” |
 | 12 | Babanın eli dik tutulan sadağı tutar, içinde iki ok; birine koyu ip sarılı. Oğulun eli ipli oku çeker, öteki sadakta kalır | Kura çektiler. |
-| 13 | Oğulun yumruğunda ipli ok | Kura Sa'd'a çıktı. |
-| 14 | Oğul yolda uzaklaşır | Sa'd yola çıkanlara katıldı. |
+| 13 | Oğulun yumruğunda ipli ok | Kura, oğluna çıktı. |
+| 14 | Oğul yolda uzaklaşır | Oğlu, yola çıkanlara katıldı. |
 | 15 | Baba eşikte tek başına, arkadan | Babası evde kaldı. |
 | 16 | Uzakta kervan, çöl | Bir kervan için çıkmışlardı. |
 | 17 | Tepenin ardında toz ve mızrak uçları (uzun tutulur) | Bedir'de karşılarında bir ordu bulacaklardı. |

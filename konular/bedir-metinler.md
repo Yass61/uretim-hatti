@@ -56,11 +56,11 @@ Hayseme (r.a.) ile oğlu Sa’d (r.a.), ikisi de gitmek istiyordu.
 
 Babası “Birimiz kalmalı” dedi. “Bu defa beni kendine tercih et. Ben gideyim, sen ailenin yanında kal.”
 
-Sa’d kabul etmedi. “Cennetten başka bir şey olsaydı, onu sana bırakırdım. Ben bu yolda şehit olmayı umuyorum.”
+Oğlu kabul etmedi. “Cennetten başka bir şey olsaydı, onu sana bırakırdım. Ben bu yolda şehit olmayı umuyorum.”
 
-Kura çektiler. Kura Sa’d’a çıktı.
+Kura çektiler. Kura, oğluna çıktı.
 
-Sa’d yola çıkanlara katıldı. Babası evde kaldı.
+Oğlu, yola çıkanlara katıldı. Babası evde kaldı.
 
 *Merak:* Bir kervan için çıkmışlardı.
 
