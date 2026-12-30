@@ -1,0 +1,41 @@
+{
+ "_not": "Furkan 2: «kura» bölünmeden okunsun diye denemeler (Yasin 30.12.2026: «kur a diye okuyor»)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+ },
+ "soz": {
+  "k1": {
+   "metin": "Aralarında kura çektiler.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "k2": {
+   "metin": "Kura çektiler.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "k3": {
+   "metin": "Kuraa çektiler.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "k4": {
+   "metin": "Kuura çektiler.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "m1": {
+   "metin": "Kura oğluna çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "m2": {
+   "metin": "Kuraa oğluna çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "m3": {
+   "metin": "Kuura oğluna çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "m4": {
+   "metin": "Çekilen kura oğluna çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; alçak sesle, ağır bir haberi verir gibi. Sonunda sesi düşür, soru tonu kullanma:"
+  }
+ }
+}
