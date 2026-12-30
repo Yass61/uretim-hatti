@@ -1,0 +1,65 @@
+{
+ "_not": "Furkan 2 · Kura, ikinci metin (30.12.2026). c1, c7, c10 ilk sesten kalır.",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "soz": {
+  "d1": {
+   "metin": "Kureyş'in büyük kervanı Şam'dan dönüyordu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "d2": {
+   "metin": "Mekkeli müşrikler, hicret edenleri yurtlarından ve mallarından çıkarmıştı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "d3": {
+   "metin": "Allah Resûlü (s.a.v.) Müslümanları o kervana çağırdı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "d4": {
+   "metin": "Kimse savaş beklemiyordu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Sesi biraz alçalt ve yavaşla. Soru tonu kullanma:"
+  },
+  "d5": {
+   "metin": "Hayseme (r.a.) ile oğlu Sa'd (r.a.), ikisi de gitmek istiyordu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "d6": {
+   "metin": "Babası “Birimiz kalmalı” dedi. “Bu defa beni kendine tercih et.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Tırnak içindeki sözü biraz daha yumuşak, alçak ve içten aktar; tırnak dışını düz oku. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "d7": {
+   "metin": "“Ben gideyim, sen ailenin yanında kal.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Tırnak içindeki sözü biraz daha yumuşak, alçak ve içten aktar; tırnak dışını düz oku. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "d8": {
+   "metin": "Sa'd kabul etmedi.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "d9": {
+   "metin": "“Cennetten başka bir şey olsaydı, onu sana bırakırdım.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Tırnak içindeki sözü biraz daha yumuşak, alçak ve içten aktar; tırnak dışını düz oku. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "d10": {
+   "metin": "“Ben bu yolda şehit olmayı umuyorum.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Tırnak içindeki sözü biraz daha yumuşak, alçak ve içten aktar; tırnak dışını düz oku. Duyguyu abartma, ağlamaklı olma, bağırma:"
+  },
+  "d11": {
+   "metin": "Kura Sa'd'a çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  },
+  "d12": {
+   "metin": "Sa'd yola çıkanlara katıldı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "d13": {
+   "metin": "Bir kervan için çıkmışlardı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Sesi biraz alçalt ve yavaşla. Yarım kalmış gibi bitir, soru tonu kullanma:"
+  },
+  "d14": {
+   "metin": "Bedir'de karşılarında bir ordu bulacaklardı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Çok yavaş ve alçak sesle, ağır bir haberi verir gibi. Virgülde belirgin dur. Sonunda sesi düşür, soru tonu kullanma:"
+  }
+ }
+}

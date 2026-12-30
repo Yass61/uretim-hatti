@@ -58,7 +58,7 @@ Babası “Birimiz kalmalı” dedi. “Bu defa beni kendine tercih et. Ben gide
 
 Sa’d kabul etmedi. “Cennetten başka bir şey olsaydı, onu sana bırakırdım. Ben bu yolda şehit olmayı umuyorum.”
 
-Kura çektiler. Sa’d’ın adı çıktı.
+Kura çektiler. Kura Sa’d’a çıktı.
 
 Sa’d yola çıkanlara katıldı. Babası evde kaldı.
 
