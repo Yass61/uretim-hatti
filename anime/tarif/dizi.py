@@ -48,9 +48,9 @@ def al(p, i):
         g, hz, renk = p["pus"]; k = int(i / F * W * hz) % (W * 4); m = np.clip(KUM[:, k:k + W] - .52, 0, 1)[..., None] * g * 2.2 * np.clip(1.25 - np.abs(Y - .58) * 2.2, 0, 1)[..., None]; a = a * (1 - m) + np.array(renk, np.float32) * m
     if p.get("ton"): d, kr = p["ton"]; a = (a * d + a.mean(2, keepdims=True) * (1 - d)) * np.array(kr, np.float32)   # doygunluk, renk çarpanı (BGR)
     return a + (a - cv2.GaussianBlur(a, (0, 0), 1.6)) * .33
-KA, SO = B["kart"], B["son"]
+KA, SO = B["kart"], B["son"]; KS = next(p["s"] for p in P if p["ad"] == "kart"); HK = KS < 2.5   # kısa kart: hızlı açılış
 YAZ = []
-for y, b, e, u in altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin=f"{M.AD}\n{M.BOLUM}", bas=KA + .5, bit=KA + 2.85), dict(tur="kaynak", metin=M.KAYNAK, bas=SO + .8, bit=T - .4)]), G):
+for y, b, e, u in altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin=f"{M.AD}\n{M.BOLUM}", bas=KA + .25, bit=KA + KS - .12), dict(tur="kaynak", metin=M.KAYNAK, bas=SO + .8, bit=T - .4)]), G):
     im = Image.open(y)
     if "alt" in y: a = im.getchannel("A").filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(26)).point(lambda v: min(215, int(v * 1.15))); z = Image.new("RGBA", im.size, (6, 8, 18, 0)); z.putalpha(a); im = Image.alpha_composite(z, im)
     YAZ.append((np.asarray(im).astype(np.float32), b, e, u, "ust0" in y))
@@ -60,7 +60,7 @@ YAZ.append((np.asarray(_golgeli(_golgeli(_a))).astype(np.float32), SO + .55, T -
 def kare(n):
     t = n / F; p = next(q for q in reversed(P) if B[q["ad"]] <= t + 1e-6); ad = p["ad"]; s = t - B[ad]; i = round(s * F); kal = p["s"] - s
     if ad in ("son", "kart"):
-        g = yum((s - .35) / .8) * (1 - yum((s - p["s"] + .55) / .45)); d = KUM[:, int(s * 50):int(s * 50) + W]; im = toz(np.clip(d - .38, 0, 1)[..., None] * np.array([18, 48, 86], np.float32) * g, s, .9 * g)
+        hk = HK and ad == "kart"; g = yum((s - (.1 if hk else .35)) / (.35 if hk else .8)) * (1 - yum((s - p["s"] + (.35 if hk else .55)) / (.3 if hk else .45))); d = KUM[:, int(s * 50):int(s * 50) + W]; im = toz(np.clip(d - .38, 0, 1)[..., None] * np.array([18, 48, 86], np.float32) * g, s, .9 * g)
     else:
         im = al(p, i); im = toz(im, t, p.get("toz", .28)); im = im + np.clip(cv2.GaussianBlur(cv2.resize(im, (270, 480)), (0, 0), 7) - 150, 0, 255).repeat(4, 0).repeat(4, 1) * p.get("isik", .20)
         if p.get("ac"): im = im * yum(s / p["ac"])
@@ -70,9 +70,9 @@ def kare(n):
         if "kapat" in fi.split() and kal < 1.15: im = firtina(im, 1 - kal / 1.15, t, True)
     im = im * VIN
     for a, b, e, u, bas in YAZ:
-        if b <= t < e:
-            q = a; o = min(1, (t - b) / .12, (e - t) / .1)
-            if bas: v = yum((t - b) / .8); o = v * yum((e - t) / .35); q = cv2.GaussianBlur(a, (0, 0), 1 + 26 * (1 - v)) if v < 1 else a
+        if (b if b > .6 else 0) <= t < e:                       # ilk söz ilk karede tam okunur (akıştaki kapak)
+            q = a; o = min(1, (t - b) / .12 if b > .6 else 1, (e - t) / .1)
+            if bas: v = yum((t - b) / (.4 if HK and t < SO else .8)); o = v * yum((e - t) / .35); q = cv2.GaussianBlur(a, (0, 0), 1 + 26 * (1 - v)) if v < 1 else a
             h = q.shape[0]; al_ = q[..., 3:4] / 255 * o; im[u:u + h] = im[u:u + h] * (1 - al_) + q[..., 2::-1] * al_
     return np.clip(im + np.random.default_rng(n).normal(0, 2.2, (H // 2, W // 2)).repeat(2, 0).repeat(2, 1)[..., None], 0, 255).astype(np.uint8)
 if EK and EK[0] != "parca":
@@ -91,11 +91,12 @@ def tahta(f0=950, tohum=1):                                       # iki ağaç �
 def kumf(): f_ = np.random.default_rng(2).standard_normal(int(3.2 * SR)); q = np.fft.rfftfreq(len(f_), 1 / SR); f_ = np.fft.irfft(np.fft.rfft(f_) * np.exp(-((np.log(q + 1) - np.log(700)) / .9) ** 2), len(f_)); z = np.arange(len(f_)) / SR; return f_ * np.interp(z, [0, 1.4, 1.7, 3.2], [0, 1, .9, 0]) ** 1.6
 for sah, sn, ne, db, *k in M.EFEKT:
     t_ = B[sah] + sn; a = bendir() if ne == "bendir" else bendir(False) if ne == "bendir_kuru" else gumbur(*k) if ne == "gumbur" else tahta(*k) if ne == "tahta" else kumf() if ne == "kum" else oku(D + ne + ".ogg", *(k or ["anull"])); ek(t_, a, db)
-ek(KA - .02, oku(D + "gum_genis.ogg", "lowpass=f=2500"), -3); ek(KA + .55, bendir(), -4); ek(SO - .02, oku(D + "gum_genis.ogg", "lowpass=f=2500"), -2); ek(SO + .6, bendir(), -5)
+ek(KA - .02, oku(D + "gum_genis.ogg", "lowpass=f=2500"), -3); ek(KA + (.25 if HK else .55), bendir(), -4); ek(SO - .02, oku(D + "gum_genis.ogg", "lowpass=f=2500"), -2); ek(SO + .6, bendir(), -5)
 m_ = int(T * SR); x = np.zeros(m_ + 8 * SR)
 for b, a, h in K: j = max(0, int(b * SR)); x[j:j + len(a)] += a[:len(x) - j] * h
 x = x[:m_]; tt = np.arange(m_) / SR
-for ad, db, z in M.ORTAM: z = [(B[q] + s if q != "SON" else T, g) for q, s, g in z]; assert all(b[0] >= a[0] for a, b in zip(z, z[1:])), ad; x += np.resize(ortam_oku(ad), m_) * 10 ** (db / 20) * np.interp(tt, [a for a, _ in z], [b for _, b in z])
+def ugultu(): f_ = np.random.default_rng(9).standard_normal(24 * SR); q = np.fft.rfftfreq(len(f_), 1 / SR); f_ = np.fft.irfft(np.fft.rfft(f_) * np.exp(-((np.log(q + 1) - np.log(95)) / .32) ** 2), len(f_)); return f_ / np.sqrt(np.mean(f_ ** 2)) * 10 ** (-16 / 20)   # sessizliğin altında çok hafif, alçak uğultu
+for ad, db, z in M.ORTAM: z = [(B[q] + s if q != "SON" else T, g) for q, s, g in z]; assert all(b[0] >= a[0] for a, b in zip(z, z[1:])), ad; x += np.resize(ugultu() if ad == "ugultu" else ortam_oku(ad), m_) * 10 ** (db / 20) * np.interp(tt, [a for a, _ in z], [b for _, b in z])
 x[-SR // 2:] *= np.linspace(1, 0, SR // 2); x *= 10 ** ((-15 - lufs(x)) / 20)
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "alimiter=limit=0.89:level=0", "-ac", "2", f"{G}/ses.wav"], input=x.astype(np.float32).tobytes(), check=True)
 n_ = min(8, os.cpu_count() or 2); q = [subprocess.Popen([sys.executable, *sys.argv, "parca", str(i), str(n_)], stdout=subprocess.DEVNULL) for i in range(n_)]; assert not any([z.wait() for z in q])
