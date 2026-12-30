@@ -4,17 +4,21 @@ on:
     inputs:
       bolum: { description: "konular/denetim altındaki ad (uzantısız)", required: true }
       video: { description: "taslak dalındaki video adı (boşsa yalnız metin ve plan)", required: false }
+      sesler: { description: "ses listesi adı (anime/<ad>-ses.json); verilirse yalnız sesler dökülür", required: false }
 permissions: { contents: read }
 jobs:
   bak:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env: { BOLUM: "${{ inputs.bolum }}", VIDEO: "${{ inputs.video }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    env: { BOLUM: "${{ inputs.bolum }}", VIDEO: "${{ inputs.video }}", SESLER: "${{ inputs.sesler }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
           echo "$BOLUM" | grep -Eq '^[a-z0-9-]{1,60}$'; echo "$VIDEO" | grep -Eq '^[a-z0-9-]{0,60}$'; pip install -q requests
-          if [ -n "$VIDEO" ]; then
+          echo "$SESLER" | grep -Eq '^[a-z0-9-]{0,60}$'
+          if [ -n "$SESLER" ]; then
+            git fetch -q --depth 1 origin anime-kare; mkdir -p /tmp/a; git archive FETCH_HEAD "ses/$SESLER" | tar x -C /tmp/a; python3 -u anime/gozden_gecir.py sesler "anime/$SESLER-ses.json" "/tmp/a/ses/$SESLER"
+          elif [ -n "$VIDEO" ]; then
             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; git fetch -q --depth 1 origin taslak; git show "FETCH_HEAD:$VIDEO.mp4" > /tmp/a.mp4
             ffmpeg -y -v error -i /tmp/a.mp4 -vf scale=540:-2 -crf 30 -b:a 96k /tmp/v.mp4; python3 -u anime/gozden_gecir.py "konular/denetim/$BOLUM.md" /tmp/v.mp4
           else python3 -u anime/gozden_gecir.py "konular/denetim/$BOLUM.md"; fi
