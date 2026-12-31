@@ -2,7 +2,7 @@
  "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
  "bekleyen": [
   {
-   "ad": "Tarayıcıyı aç, Claude 8 işi bitirsin",
+   "ad": "Tarayıcıyı aç, Claude 9 işi bitirsin",
    "not": "Profil, sabit gönderi, abonelik; kodları sen girersin",
    "son": "2027-01-05"
   },

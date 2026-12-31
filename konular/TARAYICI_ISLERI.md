@@ -10,3 +10,4 @@ Yasin 31.12.2026 10:10: «Bütün işlemleri senin yapmanı istiyorum. Tarayıc�
 6. **Postproxy → Billing:** plan adı ve aylık gönderi sınırı okunur.
 7. **Aralık'taki 17 âyetli gönderi:** açıklamaya tilavet satırı.
 8. **TikTok iki adımlı doğrulama, YouTube telefon doğrulaması:** Claude sayfayı açar, kodu Yasin girer. TikTok ayarı bilgisayarda görünmüyordu; telefon gerekebilir.
+9. **Kara Sicil'in Instagram ve Facebook hesap adımları:** Kara Sicil planlayıcısının listesi (gorev/kuyruk dalı, notlar/sosyal/PLAN_2026-12-28.md). O sohbet yapmadıysa aynı oturumda; başlamadan durumu oradan okunur.
