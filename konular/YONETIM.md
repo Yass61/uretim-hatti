@@ -51,3 +51,5 @@ Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu
 - 20 kredi ve üstü her iş öncesinde Yasin'e toplam söylenir; bölüm onayında klip toplamı tek seferde onaylatılır.
 
 - **Âyet merkezli kart tilavetli olur (Yasin, 31.12.2026):** konusu bir âyet olan kartta 1. sayfa Arapça âyet + meal, ses yalnız Gâmidî tilaveti (müzik yok, bir kez, kesilmez); 2. sayfa âyeti açıklar, sonra rivayet. `bolum.json`'da `ayet`, `meal`, `sure_adi` alanları. Tilavet yalnız üretim hattında iner (sohbet ortamından everyayah.com kapalı). Âyet yalnız dayanak olarak geçiyorsa ezgili söz kartı kalır.
+
+- **Boş saat kalmaz (Yasin, 31.12.2026):** 14 Şubat 2027'ye kadar her gün dört yer: 08:30, 13:00, 19:00, 21:30 (1-3 Ocak: 08:30, 13:00, 18:00, 22:30). Elle konan kart ve dizi bölümü önceliklidir; kalan yeri akşam koşusu denetlenmiş havuzdan doldurur (`soz_hazirla.gun_plani`, `DOLU_SON`). Elle yeni kart ararken boş yer: takvimde bir saat yakınında paylaşım olmayan yer. Süre bitmeden Yasin'e sorulur.

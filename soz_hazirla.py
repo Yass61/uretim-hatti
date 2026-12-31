@@ -105,27 +105,53 @@ def bos_saat(z: str) -> str:
     return t.isoformat()
 
 
-# 1 Ocak 2027'den itibaren (Yasin onayı, 23.12.2026): günde iki kart. Anahtar: haftanın günü (0 = Pazartesi).
-# Yasin, 29.12.2026: dizi (Kapı, 4 Ocak) başlayana kadar günde üç kısa kart sürsün.
+# Yasin, 31.12.2026: 14 Şubat'a kadar hiçbir paylaşım saati boş kalmasın. 4 Ocak'tan itibaren günde dört yer:
+# 08:30, 13:00, 19:00, 21:30. Elle takvime konan kart ya da dizi bölümü hangi yeri tuttuysa o yer atlanır, kalanını
+# havuz doldurur. 14 Şubat'tan sonra yalnız 08:30 ve 21:30 (yeni karar gelene kadar).
 PLAN_BASI = "2027-01-04"
-PLAN = {0: [("08:30", "soz"), ("21:30", "ayet")], 1: [("08:30", "soz"), ("21:30", "hadis")],
-        2: [("08:30", "soz"), ("21:30", "ayet")], 3: [("08:30", "soz"), ("21:30", "hadis")],
-        4: [("13:00", "ayet"), ("21:30", "soz")], 5: [("08:30", "soz"), ("21:30", "hadis")],
-        6: [("08:30", "soz"), ("21:30", "ayet")]}
+DOLU_SON = "2027-02-14"
+GECE = {0: "ayet", 1: "hadis", 2: "ayet", 3: "hadis", 4: "ayet", 5: "hadis", 6: "ayet"}   # 21:30; anahtar: haftanın günü (0 = Pazartesi)
 
 
-def gun_plani(gun: str) -> tuple[list[str], list[str] | None]:
-    """(saatler, türler). Plan başlamadan önceki günlerde üç kart; orta kart 30.12'ye kadar ayet/hadis, 31.12'den itibaren söz."""
+def takvim_saatleri(gun: str) -> list[str]:
+    """O gün takvime girmiş paylaşımların saatleri (bölüm başına son kayıt; ertelenen eski saatini tutmaz)."""
+    out = []
+    for y in glob.glob("bolumler/*/yayin.jsonl"):
+        son = ""
+        for satir in open(y, encoding="utf-8"):
+            try:
+                son = json.loads(satir).get("zaman") or son
+            except ValueError:
+                pass
+        if son.startswith(gun):
+            out.append(son[11:16])
+    return sorted(out)
+
+
+def _yakin(a: str, b: str) -> bool:
+    dk = lambda s: int(s[:2]) * 60 + int(s[3:5])
+    return abs(dk(a) - dk(b)) <= 60
+
+
+def gun_plani(gun: str, dolu: list[str] | None = None) -> tuple[list[str], list[str] | None]:
+    """(saatler, türler): günün yerlerinden, takvimde bir saat yakınında paylaşım olmayanlar."""
     from datetime import date
     if gun < PLAN_BASI:
-        # 29.12.2026 ölçümü: 28-29.12'de üç söz kartı 7-19 bin, aradaki hadis ve ayet 193-270 izlendi. 31.12'den
-        # diziye kadar 13:00'te de söz denenir: fark saatten mi türden mi, 3 Ocak'ta görülür.
-        return ["08:30", "13:00", "22:30"], (["soz"] * 3 if gun >= "2026-12-31" else None)
-    p = PLAN[date.fromisoformat(gun).weekday()]
-    return [s for s, _ in p], [t for _, t in p]
+        # 29.12.2026 ölçümü: söz kartları 7-19 bin, hadis ve ayet 193-270 izlendi; 31.12'den diziye kadar 13:00'te de söz.
+        yerler = [("08:30", "soz"), ("13:00", "soz"), ("22:30", "soz")]
+        if gun < "2026-12-31":
+            return [s for s, _ in yerler], None
+    else:
+        yerler = [("08:30", "soz"), ("13:00", "soz"), ("19:00", "soz"), ("21:30", GECE[date.fromisoformat(gun).weekday()])]
+        if gun > DOLU_SON:
+            yerler = [yerler[0], yerler[3]]
+    yerler = [(s, t) for s, t in yerler if not any(_yakin(s, d) for d in dolu or [])]
+    return [s for s, _ in yerler], [t for _, t in yerler]
 
 
 def hazirla(adet: int, saatler: list[str] | None = None, turler: list[str] | None = None) -> list[str]:
+    if adet < 1:
+        return []
     if saatler and gun_dolu(saatler[0][:10]):
         print(f"{saatler[0][:10]} için kartlar zaten hazır; yeni kart açılmadı.")
         return []
@@ -209,7 +235,7 @@ if __name__ == "__main__":
     saat, turler = None, None
     adet = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 1
     if "--plan" in sys.argv:
-        saat, turler = gun_plani(gun)
+        saat, turler = gun_plani(gun, takvim_saatleri(gun))
         adet = len(saat)
     elif "--saat" in sys.argv:
         saat = sys.argv[sys.argv.index("--saat") + 1].split(",")
