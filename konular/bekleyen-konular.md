@@ -43,7 +43,7 @@ Araştırma: `konular/fatir-5-8-arastirma.md`. Öneri: "Aynı duada iki isim" (E
 - **Hallâc-ı Mansûr (Yasin, 31.12.2026: «gerek yok», yapılmayacak).** Yasin'in hatırladığı söz iki sözün birleşimi: (a) Cüneyd → ŞİBLÎ'ye (Hallâc'a değil): «نحن حبرنا هذا العلم تحبيرا ثم خبأناه في السراديب فجئت أنت فأظهرته على رؤوس الملأ», Kelâbâzî, Taarruf 1/144; Câmî, Nefehât 1/33. (b) Abdülkâdir Geylânî: «Hallâc'ın ayağı kaydı, zamanında elinden tutacak kimse yoktu; ben olsaydım elinden tutardım», Kalâidü'l-Cevâhir (Ömer el-Bezzâz). (c) Ali Râmîtenî: «Abdülhâlık Gucdüvânî'nin evlatlarından biri olsaydı Mansûr darağacına gitmezdi», Nefehât 1/380. (d) Şiblî: «Ben de onun söylediğini söylüyorum; beni deliliğim kurtardı, onu aklı düşürdü», Nefehât 2/185. Tartışmalı konu: «ene'l-Hak» savunulmaz, taklit edilmez; vurgu mürşid ve edeb.
 - **Dinî günler 2027 (Diyanet):** Miraç Kandili 4 Ocak, Berat Kandili 22 Ocak, Ramazan 8 Şubat-8 Mart, Kadir Gecesi 5 Mart, Ramazan Bayramı 9-11 Mart, Kurban Bayramı 16-19 Mayıs.
 
-## Peygamberimizin (s.a.v.) namaza verdiği önem (Yasin sordu, 31.12.2026 13:43; seçim bekliyor)
+## Peygamberimizin (s.a.v.) namaza verdiği önem (Yasin 31.12.2026 13:54 «Hepsini hazırla»: nuru-1…10, 4-13 Ocak 19:00)
 Kaynaklar kütüphanedeki metinden okundu. Önerilen yer: 4 Ocak'tan (Miraç) itibaren 19:00. Namaz-1…8 kartlarıyla çakışmaz.
 1. Son sözü namaz: Ebû Dâvûd 5156 (sahih), İbn Mâce 1625 (Ümmü Seleme; dili dönmeyinceye kadar), 2697.
 2. Ayaklarını sürüyerek mescide: Buhârî 664.
@@ -56,4 +56,4 @@ Kaynaklar kütüphanedeki metinden okundu. Önerilen yer: 4 Ocak'tan (Miraç) it
 9. Baygınlıktan ayılınca ilk soru «namaz vakti geldi mi»: İbn Mâce 1234 (sahih), Müslim 936.
 10. Gözümün nuru namazda: Nesâî 3939 (hasen), 3940. Türkçesi kütüphanede boş, Arapçadan okunacak.
 Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hendek'te kaçan ikindi Buhârî 2931 (beddua içerir, kart için ağır); sabahın iki rekâtı Müslim 1688; beş nehir Buhârî 528.
-## Kadem-i şerif kartı: bolumler/kadem-i-serif (metin onayı bekliyor; şairi kesin değil)
+## Kadem-i şerif kartı: bolumler/kadem-i-serif (3 Ocak 13:00; şairi kesin değil)
