@@ -28,3 +28,5 @@ Ek (Yasin, 31.12): Mekke'nin galeyana gelişi. Damdam b. Amr, ters semer, yırt�
 Kaynaklar: İbn Hişâm, Bedir bölümü (kervandan önce gidip su başında gübreyi ufalaması, «vallahi bu Yesrib'in yemi», Bedir'i solunda bırakıp kıyıya inmesi; orduya «dönün» haberi; Ebû Cehil'in cevabı; Damdam'ın Mekke'ye gönderilmesi) · Buhârî 3951 · Enfâl 7 · sayılar: TDV «Bedir Gazvesi» (1000 kişi, Müslümanlarda 2 at; Müslümanların sayısı için 305), «üç yüz küsur».
 Not: Ebû Süfyân (r.a.) sonradan Müslüman oldu; kötü adam gibi çizilmez.
 İkinci göz (30.12): «Yesrib», «küsur» ve ordugâh sahnesi önerileri alındı. «Henüz Müslüman değildi» kalır: Ebû Süfyân'a (r.a.) hürmet için.
+
+Yasin 31.12.2026 20:10: «Instagram a yüklemesek bile YouTube a yükleriz belki» (Furkan 3 Kervan ve dizi bölümleri için; kesin karar değil).

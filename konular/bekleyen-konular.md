@@ -71,7 +71,7 @@ Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hend
 «Namaz müminin mi'racıdır»: hadis diye YAZILMAZ, hadis kitaplarımızda yok; Bursevî'nin sözü olarak verilebilir (Rûhu'l-Beyân 1/257).
 Peygamber çizilmez, Burak çizilmez; yalnız yazı kartı.
 
-## Teheccüd dizisi (Yasin 31.12.2026 18:43; araştırma bitti, seçim bekliyor)
+## Teheccüd dizisi (Yasin 31.12.2026 18:43; 20:10 onay, sekizi takvime gönderildi)
 Önerilen günler: 19:00 boş akşamlar: 14,16,17,18,20,21 (15,19,22 dolu) ve sonrası.
 1. Teheccüd nedir: İsrâ 79 (tilavetli); uykudan kalkıp kılınan gece namazı. En faziletli nafile: Müslim 2755.
 2. Gecenin son üçte biri: Buhârî 1145 (teşbih edilmez: «rahmetiyle tecelli» izahı); Tirmizî 3579 (sahih); Müslim 1770 (her gece bir saat).
@@ -85,7 +85,7 @@ Pratik: ikişer rekât Buhârî 990; on âyet Ebû Dâvûd 1398; kolaylaştıran
 KULLANMA: «dâbü's-sâlihîn» Tirmizî 3549 Bilâl rivayeti zayıf (Tirmizî: isnadı sahih değil).
 Kullanılmış: ayaklar şişinceye kadar (nuru-5), tek âyet (nuru-6).
 
-## «Na'leynini çıkar» (Tâhâ 12) ve Miraç kıyası (Yasin 31.12.2026 19:02; araştırıldı, karar bekliyor)
+## «Na'leynini çıkar» (Tâhâ 12) ve Miraç kıyası (Yasin 31.12.2026 19:02; iki kart taslağı mirac-10, mirac-11: Yasin 20:10 «dursun», yayınlanmaz)
 - Feridüddin Attâr (şiiri Rûhu'l-Beyân 2/324, Nisâ 164'te; Mantıku't-Tayr na't bölümü): Mûsâ'ya (a.s.) «na'leynini çıkar» denildi; Miraç'ta ise Bilâl'in (r.a.) nalın sesi duyuldu. Mûsâ (a.s.) «beni O'nun ümmetinden kıl» der. Dayandığı hadis: Buhârî 1149 (metinde Miraç kaydı yok).
 - Rûhu'l-Beyân 5/370 (Tâhâ 12): «kîle» (denildi ki) kalıbıyla «Arş'a nalınlarınla bas» sözü. HADİS DEĞİL; Leknevî, el-Âsârü'l-merfûa 92-93'te reddeder. Kartta hadis diye YAZILMAZ.
 - Üslup: iki peygamber yarıştırılmaz (Bakara 285).
