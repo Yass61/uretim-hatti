@@ -79,3 +79,4 @@ Kapaklar 1-3'e eklendi, etiketler yenilendi (26.12.2026).
 - Takvimden çekildi; Yasin 'tamam' deyince konacak (4 Ocak - 12 Şubat).
 
 - 27.12 20.32: Yasin 14 bölümü onayladı, hepsi takvimde (4 Ocak - 12 Şubat). YouTube için tek uzun video sordu; önerim: bölümler Shorts, sonda yatay tek film.
+- 31.12: Yasin'in kararıyla 8-23 Şubat 2027'ye (Ramazan) taşındı.

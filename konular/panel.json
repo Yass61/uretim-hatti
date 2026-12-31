@@ -2,14 +2,18 @@
  "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
  "bekleyen": [
   {
+   "ad": "Instagram biyografisini değiştir",
+   "not": "«Şimdi: KAPI» yerine «Ramazan'da: KAPI»"
+  },
+  {
    "ad": "Furkan 3 «Kervan»: metin ve sahne planı",
    "not": "Sohbette; onaylarsan çizim başlar"
   },
   {
    "ad": "TikTok'ta iki adımlı doğrulamayı aç",
    "not": "Kapı dizisi başlamadan",
-   "son": "2027-01-03",
-   "gizle": "2027-01-20"
+   "son": "2027-02-07",
+   "gizle": "2027-02-20"
   },
   {
    "ad": "YouTube'da telefon doğrulaması",
@@ -28,7 +32,7 @@
    "tur": "Dizi bölümü",
    "asama": 4,
    "kisa": "Son rötuş",
-   "not": "Onaylandı; kart süreleri kısaltılacak, Kapı'dan sonra yayınlanacak",
+   "not": "Onaylandı; kart süreleri kısaltılacak, 24 Şubat'tan sonra yayınlanacak",
    "yuzde": 90
   },
   {
@@ -37,7 +41,7 @@
    "tur": "Dizi bölümü",
    "asama": 4,
    "kisa": "Bitti",
-   "not": "Onaylandı (30.12); Kapı'dan sonra yayınlanacak",
+   "not": "Onaylandı (30.12); 24 Şubat'tan sonra yayınlanacak",
    "yuzde": 100
   },
   {
@@ -58,6 +62,10 @@
   {
    "z": 1798637876,
    "ad": "Furkan 2 «Kura» onaylandı"
+  },
+  {
+   "z": 1798700417,
+   "ad": "Kapı 8 Şubat'a taşındı, kartlar Facebook'a açıldı"
   }
  ],
  "abonelik": [

@@ -11,7 +11,7 @@ Yasin 28.12.2026 13:23: «YouTube, Instagram, Facebook hepsinin en profesyonel �
 | Hesap | Dil | Ne gider | Ne zaman |
 |---|---|---|---|
 | Instagram zaviye.tr | Türkçe | diziler + günlük kartlar | dizi 19.00, kart kendi saati |
-| Facebook sayfası | Türkçe | aynı dizi bölümleri (90 sn altı Reel, uzunu video) | Instagram ile aynı saat |
+| Facebook sayfası | Türkçe | dizi bölümleri + bütün kartlar (31.12.2026'dan beri; 90 sn altı Reel, uzunu video) | Instagram ile aynı saat; Instagram'da çok izlenmiş eski kartlar 16.00 |
 | TikTok | Türkçe | aynı dizi bölümleri | aynı saat |
 | YouTube | İngilizce ana dil | İngilizce sürümü hazır bölümler; önce kısa, dizi bitince yatay tam film | karar bekliyor |
 
@@ -53,3 +53,6 @@ Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu
 - **Âyet merkezli kart tilavetli olur (Yasin, 31.12.2026):** konusu bir âyet olan kartta 1. sayfa Arapça âyet + meal, ses yalnız Gâmidî tilaveti (müzik yok, bir kez, kesilmez); 2. sayfa âyeti açıklar, sonra rivayet. `bolum.json`'da `ayet`, `meal`, `sure_adi` alanları. Tilavet yalnız üretim hattında iner (sohbet ortamından everyayah.com kapalı). Âyet yalnız dayanak olarak geçiyorsa ezgili söz kartı kalır.
 
 - **Boş saat kalmaz (Yasin, 31.12.2026):** 14 Şubat 2027'ye kadar her gün dört yer: 08:30, 13:00, 19:00, 21:30 (1-3 Ocak: 08:30, 13:00, 18:00, 22:30). Elle konan kart ve dizi bölümü önceliklidir; kalan yeri akşam koşusu denetlenmiş havuzdan doldurur (`soz_hazirla.gun_plani`, `DOLU_SON`). Elle yeni kart ararken boş yer: takvimde bir saat yakınında paylaşım olmayan yer. Süre bitmeden Yasin'e sorulur.
+
+- **Kapı Ramazan'da (Yasin, 31.12.2026: «Tamam taşıyalım… küçük kartların sayısını 4'e çıkartabiliriz»):** 14 bölüm 8-23 Şubat 19:00, pazar günleri (14, 21) hariç. Furkan 24 Şubat'ta (17 Ramazan) başlar. O güne kadar öncelik küçük kart, günde dört. Ocak'ta 2.000 takipçi geçilirse erken başlatma yeniden konuşulur. Saat taşıma: `degistir.yml` → `tasi` (video yeniden yüklenmez).
+- **Kartlar Facebook'a da gider (Yasin, 31.12.2026):** akşam koşusu ve elle konan kart kendiliğinden (`soz-gunluk.yml` → `dagit.py --platform facebook`). Instagram'da öne çıkan eski kart: `dagit.yml`, bolumler = `ad@2027-01-01T16:00`. Haftalık ölçümde yeni öne çıkanlar bu listeye eklenir.

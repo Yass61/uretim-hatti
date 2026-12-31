@@ -351,6 +351,7 @@ def test_dagitim():
     p = [{"id": "ig", "platform": "instagram", "profile_group_id": "z"}, {"id": "yt-baska", "platform": "youtube", "profile_group_id": "m"}]
     assert dagit.hesap_sec(p, "ig", "youtube") is None          # başka kanalın hesabı asla seçilmez
     assert dagit.hesap_sec(p + [{"id": "yt", "platform": "youtube", "profile_group_id": "z"}], "ig", "youtube") == "yt"
+    assert paylas.ayni_an("2027-02-08T16:00:00.000Z", "2027-02-08T19:00:00+03:00") and not paylas.ayni_an(None, "2027-02-08T19:00:00+03:00")
     assert paylas.temiz_etiket("ihlâs/gizli amel") == "ihlâs" and paylas.temiz_etiket("i̇srâ") == "isrâ"
     m = paylas.aciklama({"tur": "soz", "baslik": "x", "soyleyen": "Fudayl", "soz": "Söz.", "tefekkur": "t", "kaynak": "K", "yayin_zamani": "2030-01-01"})
     assert m.startswith("Fudayl\n\n“Söz.”") and "Kaynak: K" in m
