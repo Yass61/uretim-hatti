@@ -1,4 +1,10 @@
 # YouTube planı (araştırma 31.12.2026; dil ve çizim kararı Yasin'de)
+
+**DİL KARARI (31.12.2026 21:37, Yasin: «profesyonel olarak en doğrusu ne ise onu yapalım»; amaç çok izlenme ve gelir):** YouTube'un ana dili İNGİLİZCE; Türkçe anlatım aynı videoya ikinci ses. Aşağıdaki «önce Türkçe» önerisi geçersizdir. Instagram, Facebook, TikTok Türkçe kalır.
+- Dayanak: 1.000 izlenme başına tipik gelir ABD ~9 $, Türkiye ~1,1 $ (revenuelab.fyi, Ekim 2026; tahminî pazar verisi). İngilizce dinî izleyicinin çoğu düşük gelirli ülkelerden de gelebilir; gerçek oran ilk filmden ölçülür.
+- İkinci ses özelliği kanalda açılmazsa: Türkçe film ayrı video olarak yüklenir.
+- Para kazanma eşiği 1 Şubat 2027'den sonra başvuranlara 1.000 abone + 8.000 saat (bugün 4.000).
+- Yapılacak: Kapı'nın İngilizce metni ve sesi (ana dili İngilizce birinin kulağıyla denetim gibi ikinci göz), İngilizce başlık/kapak, Türkçe başlık yerelleştirmesi. `dagit.py`'nin İngilizce şartı kalır.
 ## Ölçülenler (vidIQ, 31.12.2026)
 - Shorts uzun videoyu kendiliğinden taşımıyor: Sahabe Vakti (10.11'de açıldı) 82 video, 5,57 mn izlenme, 4.570 abone; Shorts'ları 20-525 bin, 6-12 dk'lık uzunları 218-1.472. Müminin Dünyası 14,7 mn izlenme; uzunları 237-1.479.
 - Tek parça «hayatı» filmi tutuyor: Bir Kıssa Bir Işık (2,1 bin abone) Hz. Osman 25:54 293.686, Hz. Ömer 41:40 90.505, Hz. Hamza 20:35 68.209; aynı kanalın 2-5 dk'lık yatayları 22-364. Beğeni oranı çok düşük (%0,2), sebebi bilinmiyor.
