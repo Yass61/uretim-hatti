@@ -1,6 +1,7 @@
 # YouTube planı (araştırma 31.12.2026; dil ve çizim kararı Yasin'de)
 
 **DİL KARARI (31.12.2026 21:37, Yasin: «profesyonel olarak en doğrusu ne ise onu yapalım»; amaç çok izlenme ve gelir):** YouTube'un ana dili İNGİLİZCE; Türkçe anlatım aynı videoya ikinci ses. Aşağıdaki «önce Türkçe» önerisi geçersizdir. Instagram, Facebook, TikTok Türkçe kalır.
+- **Üçüncü ses Arapça (Yasin 31.12 21:41):** «Türkçe isteyen Türkçe izler, İngilizce isteyen İngilizce, hatta Arapça da yaparız». Sıra: İngilizce (ana), Türkçe, Arapça. Kanalın telefon doğrulaması TAMAM (31.12 21:51): 15 dk üstü video ve özel kapak açık.
 - Dayanak: 1.000 izlenme başına tipik gelir ABD ~9 $, Türkiye ~1,1 $ (revenuelab.fyi, Ekim 2026; tahminî pazar verisi). İngilizce dinî izleyicinin çoğu düşük gelirli ülkelerden de gelebilir; gerçek oran ilk filmden ölçülür.
 - İkinci ses özelliği kanalda açılmazsa: Türkçe film ayrı video olarak yüklenir.
 - Para kazanma eşiği 1 Şubat 2027'den sonra başvuranlara 1.000 abone + 8.000 saat (bugün 4.000).

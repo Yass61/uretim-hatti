@@ -17,6 +17,11 @@ T = t; N = round(T * F); K = []; KON = []
 for y, tip, (sah, once), m in M.SOZ:
     b = B[sah] + once; a = soz(f"{S}/{y}.mp3", TIP[tip][0]); K.append((b, a, 1)); KON.append(dict(ad="", metin=m.replace("|", " "), bol=m.split("|"), bas=b, bit=b + len(a) / SR)); EK or print(y, round(b, 2), round(b + len(a) / SR, 2))
 for a, b in zip(KON, KON[1:]): assert b["bas"] > a["bit"] + .15, (a["metin"], b["metin"])
+AY = None; TL = getattr(M, "TILAVET", None)
+if TL:                                                            # (sahne, once, ses, sure, ayet, meal, yer): bir kez, bütün, altında hiçbir ses yok
+    from kurgu import ayet_oku
+    ta = oku(f"{S}/{TL[2]}.mp3"); ta = ta * 10 ** ((-17 - lufs(ta)) / 20); tb = B[TL[0]] + TL[1]; K.append((tb, ta, 1)); te = tb + len(ta) / SR; AY = dict(arapca=ayet_oku(TL[3], TL[4])["arapca"], meal=TL[5], bas=tb - .3, bit=te + .7, yer=TL[6])
+    assert all(q["bit"] < tb - 1.5 or q["bas"] > te + 1.4 for q in KON), "tilavetin çevresi boş kalmalı"; EK or print("tilavet", round(tb, 2), round(te, 2))
 EK or print({k: round(v, 2) for k, v in B.items()}, round(T, 2))
 r = np.random.default_rng(5)
 def gurultu(h, w, ok): a = sum(cv2.resize(r.random((max(2, h // o), max(2, w // o))).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC) * g for o, g in ok); a -= a.min(); return a / a.max()
@@ -41,7 +46,7 @@ def al(p, i):
         else:
             b, e = p.get("b", 0), p["e"]; q = (e - b) / s; f = f"setpts=(PTS-STARTPTS)/{q:.5f}" + (",minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1:scd=none" if q < .97 else ",fps=24") + ",scale=1080:1920:flags=lanczos,tpad=stop_mode=clone:stop_duration=1"
             o = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(b), "-t", str(e - b), "-i", f"{V}/{y}.mp4", "-an", "-vf", f, "-t", str(s + .1), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True, check=True).stdout; klip[ad] = np.frombuffer(o, np.uint8).reshape(-1, H, W, 3)
-    q = klip[ad]; duran = q.ndim == 3; q = q if duran else q[min(i, len(q) - 1)]; h, w = q.shape[:2]; v = u * u * (3 - 2 * u) * .5 + u * .5; z = (z0 + (z1 - z0) * v) * W / w; cx = x0 + (x1 - x0) * v
+    q = klip[ad]; duran = q.ndim == 3; q = q if duran else q[min(i, len(q) - 1)]; h, w = q.shape[:2]; v = u * u * (3 - 2 * u) * .5 + u * .5; cy = cy[0] + (cy[1] - cy[0]) * v if isinstance(cy, tuple) else cy; z = (z0 + (z1 - z0) * v) * W / w; cx = x0 + (x1 - x0) * v
     tx = min(0, max(W - z * w, W / 2 - z * w * cx)); ty = min(0, max(H - z * h, H * cy - z * h * cy))
     a = q.astype(np.float32) if z == 1 else cv2.warpAffine(q, np.array([[z, 0, tx], [0, z, ty]]), (W, H), flags=cv2.INTER_CUBIC if z > .85 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
     if p.get("pus"):
@@ -50,7 +55,7 @@ def al(p, i):
     return a + (a - cv2.GaussianBlur(a, (0, 0), 1.6)) * .33
 KA, SO = B["kart"], B["son"]; KS = next(p["s"] for p in P if p["ad"] == "kart"); HK = KS < 2.5   # kısa kart: hızlı açılış
 YAZ = []
-for y, b, e, u in altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin=f"{M.AD}\n{M.BOLUM}", bas=KA + .25, bit=KA + KS - .12), dict(tur="kaynak", metin=M.KAYNAK, bas=SO + .8, bit=T - .4)]), G):
+for y, b, e, u in altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin=f"{M.AD}\n{M.BOLUM}", bas=KA + .25, bit=KA + KS - .12), dict(tur="kaynak", metin=M.KAYNAK, bas=SO + .8, bit=T - .4)], **(dict(ayet=AY) if AY else {})), G):
     im = Image.open(y)
     if "alt" in y: a = im.getchannel("A").filter(ImageFilter.MaxFilter(25)).filter(ImageFilter.GaussianBlur(26)).point(lambda v: min(215, int(v * 1.15))); z = Image.new("RGBA", im.size, (6, 8, 18, 0)); z.putalpha(a); im = Image.alpha_composite(z, im)
     YAZ.append((np.asarray(im).astype(np.float32), b, e, u, "ust0" in y))
