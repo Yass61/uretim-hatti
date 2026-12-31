@@ -84,3 +84,8 @@ Peygamber çizilmez, Burak çizilmez; yalnız yazı kartı.
 Pratik: ikişer rekât Buhârî 990; on âyet Ebû Dâvûd 1398; kolaylaştıran sebepler İhyâ 1/356 (az yemek, gündüz aşırı yorulmamak, günahtan sakınmak); eşini uyandırmak Ebû Dâvûd 1308.
 KULLANMA: «dâbü's-sâlihîn» Tirmizî 3549 Bilâl rivayeti zayıf (Tirmizî: isnadı sahih değil).
 Kullanılmış: ayaklar şişinceye kadar (nuru-5), tek âyet (nuru-6).
+
+## «Na'leynini çıkar» (Tâhâ 12) ve Miraç kıyası (Yasin 31.12.2026 19:02; araştırıldı, karar bekliyor)
+- Feridüddin Attâr (şiiri Rûhu'l-Beyân 2/324, Nisâ 164'te; Mantıku't-Tayr na't bölümü): Mûsâ'ya (a.s.) «na'leynini çıkar» denildi; Miraç'ta ise Bilâl'in (r.a.) nalın sesi duyuldu. Mûsâ (a.s.) «beni O'nun ümmetinden kıl» der. Dayandığı hadis: Buhârî 1149 (metinde Miraç kaydı yok).
+- Rûhu'l-Beyân 5/370 (Tâhâ 12): «kîle» (denildi ki) kalıbıyla «Arş'a nalınlarınla bas» sözü. HADİS DEĞİL; Leknevî, el-Âsârü'l-merfûa 92-93'te reddeder. Kartta hadis diye YAZILMAZ.
+- Üslup: iki peygamber yarıştırılmaz (Bakara 285).
