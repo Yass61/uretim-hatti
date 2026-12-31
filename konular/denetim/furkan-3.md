@@ -10,8 +10,11 @@ Dizi: Bedir. 2. bölüm: Müslümanlar kervan için çıktı, savaş beklemiyord
 | 5 | Yüklü develer (2. bölümdeki kervan) | Kureyş'in kervanını Şam'dan getiriyordu. |
 | 6 | Kumda deve izleri, izlerin ucunda uzak tepeler | Demek ki Müslümanlar yakındaydı. |
 | 7 | Kervan yoldan ayrılır, deniz kıyısına iner; arkada deniz | Kervanı yoldan çevirdi, deniz kıyısından kaçırdı. |
-| 8 | Gece dörtnala giden tek deveci, çok uzaktan, siluet | Ama daha önce Mekke'den yardım istemişti. |
-| 9 | Toz içinde yürüyen kalabalık ayaklar, mızrak sapları, at bacakları | Bin kişilik bir ordu çoktan yola çıkmıştı. |
+| 8 | Gece dörtnala giden tek deveci, çok uzaktan, siluet | Ama daha önce Mekke'ye bir haberci göndermişti. |
+| 8a | Mekke vadisi, sabah; devenin üstünde ayakta duran adam arkadan, semeri ters, gömleğinin sırtı yırtık (devenin burnu gösterilmez, kan yok) | Adam devesinin semerini ters çevirdi, gömleğini yırttı. |
+| 8b | Aynı adamın kolları havada, aşağıda evlerden çıkan insanlar, uzaktan (hareketli klip) | “Ey Kureyş! Mallarınız gidiyor! Yetişin, yetişin!” |
+| 8c | Hızlı kesmeler: duvardan alınan kılıç, sıkılan eyer kayışı, sırtlanan mızraklar; yalnız eller | Mekke ayağa kalktı. Müşriklerin önde gelenleri hemen silahlandı. Gelemeyen, yerine adam gönderdi. |
+| 9 | Toz içinde yürüyen kalabalık ayaklar, mızrak sapları, at bacakları; arada bir def | Bin kişilik ordu, defler ve şarkıcılarla yola çıktı. |
 | 10 | Kıyıda ağır ağır giden kervan, arkadan; sakin | Kervan kurtulunca orduya haber gönderdi: “Malınız kurtuldu, geri dönün.” |
 | 11 | Karşılıklı duran atların dizginleri; bir el dizgini Bedir yönüne çeker | Ebû Cehil dönmedi: “Bedir'e varmadan dönmeyiz.” |
 | 12 | Çölde sırayla binilen birkaç deve, yanında yürüyenler, çok uzaktan, küçük siluetler | Müslümanlar üç yüz kişiden biraz fazlaydı. İki atları vardı. |
@@ -21,6 +24,7 @@ Dizi: Bedir. 2. bölüm: Müslümanlar kervan için çıktı, savaş beklemiyord
 | 16 | Gece ordugâhı; bir çadırın yanı başına bağlı tek deve; ateşin ışığı oynar, deve başını kaldırır (uzun tutulur, 8 sn) | O orduda biri, öldürüleceği haberini almıştı. |
 | 17 | Bitiş kartı: FURKAN, Sıradaki bölüm: En İyi Deve (6 sn) | (sessiz) |
 
+Ek (Yasin, 31.12): Mekke'nin galeyana gelişi. Damdam b. Amr, ters semer, yırtık gömlek, çağrısı («Kervan, kervan! Mallarınız… Yetişebileceğinizi sanmıyorum. İmdat, imdat!» sadeleştirildi), «ya çıktı ya yerine adam gönderdi»: İbn Hişâm 1/606-609. Def ve şarkıcılar: İbn Sa'd 2/8-9 (Cuhfe'den geri gönderildiler). Ümeyye'nin buhurdanla utandırılması 4. bölüme saklandı. Süre ~115 sn, tavan 200 kredi.
 Kaynaklar: İbn Hişâm, Bedir bölümü (kervandan önce gidip su başında gübreyi ufalaması, «vallahi bu Yesrib'in yemi», Bedir'i solunda bırakıp kıyıya inmesi; orduya «dönün» haberi; Ebû Cehil'in cevabı; Damdam'ın Mekke'ye gönderilmesi) · Buhârî 3951 · Enfâl 7 · sayılar: TDV «Bedir Gazvesi» (1000 kişi, Müslümanlarda 2 at; Müslümanların sayısı için 305), «üç yüz küsur».
 Not: Ebû Süfyân (r.a.) sonradan Müslüman oldu; kötü adam gibi çizilmez.
 İkinci göz (30.12): «Yesrib», «küsur» ve ordugâh sahnesi önerileri alındı. «Henüz Müslüman değildi» kalır: Ebû Süfyân'a (r.a.) hürmet için.
