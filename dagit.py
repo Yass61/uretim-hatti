@@ -70,12 +70,14 @@ def gonderilmis(klasor: str) -> set[str]:
     return {x["platform"] for x in k if not x.get("iptal")}
 
 
-def dagit(ad: str, deneme: bool = False, yalniz: str | None = None) -> list[str]:
+def dagit(ad: str, deneme: bool = False, yalniz: str | None = None, zaman: str | None = None) -> list[str]:
     import requests
 
     klasor = os.path.join(KOK, "bolumler", ad)
     bolum = json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8"))
     ayar = json.load(open(os.path.join(KOK, "ayar.json"), encoding="utf-8"))
+    if zaman:                                        # Instagram'da çıkmış kart öteki hesapta kendi saatinde
+        bolum["yayin_zamani"] = zaman
     if bolum.get("iptal") or bolum.get("arsiv"):
         raise SystemExit(f"{ad}: iptal ya da arşivde")
     if not os.path.exists(os.path.join(klasor, "yayin.jsonl")):
@@ -132,5 +134,6 @@ def dagit(ad: str, deneme: bool = False, yalniz: str | None = None) -> list[str]
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("bolum"); ap.add_argument("--deneme", action="store_true"); ap.add_argument("--platform")
+    ap.add_argument("--zaman", help="bolum.json'daki saat yerine (ISO, ör. 2027-01-01T16:00:00+03:00)")
     g = ap.parse_args()
-    print("\n".join(dagit(g.bolum, g.deneme, g.platform)))
+    print("\n".join(dagit(g.bolum, g.deneme, g.platform, g.zaman)))

@@ -7,6 +7,7 @@ on:
       bolumler: { description: "boşlukla ayrılmış bölüm adları", required: true }
       en_erken: { description: "üretim dosyası bu andan yeni olmalı (UTC, ör. 2026-12-30T07:30:00Z)", required: true }
       yalniz_metin: { description: "video değişmez, yalnız açıklama güncellenir", type: boolean, default: false }
+      tasi: { description: "video değişmez, gönderiler bolum.json'daki yeni saate taşınır", type: boolean, default: false }
 permissions: { contents: write, actions: read }
 concurrency: { group: dagit, cancel-in-progress: false }
 jobs:
@@ -19,6 +20,7 @@ jobs:
       BOLUMLER: "${{ inputs.bolumler }}"
       EN_ERKEN: "${{ inputs.en_erken }}"
       YALNIZ_METIN: "${{ inputs.yalniz_metin }}"
+      TASI: "${{ inputs.tasi }}"
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -35,6 +37,7 @@ jobs:
           trap kaydet EXIT
           for B in $BOLUMLER; do
             echo "$B" | grep -Eq '^[a-z0-9-]{1,60}$'
+            if [ "$TASI" = true ]; then python3 -u paylas.py tasi "$B"; continue; fi
             if [ "$YALNIZ_METIN" = true ]; then python3 -u paylas.py metin "$B"; continue; fi
             S=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq ".artifacts[]|select(.name|test(\"^$B-[0-9]+$\"))|select(.expired|not)|[.created_at,.name]|@tsv" | sort | tail -1)
             [[ "$(echo "$S" | cut -f1)" > "$EN_ERKEN" ]] || { echo "$B: yeni üretim yok ($S), takvime dokunulmadı"; exit 1; }

@@ -69,7 +69,9 @@ jobs:
             python3 soz.py "bolumler/$AD/bolum.json"          # çizer ve onaya Telegram'a yollar
             echo "$AD" >> kartlar.txt
             if python3 -c "import soz,sys; sys.exit(0 if soz.otomatik_mi() else 1)"; then
-              if python3 paylas.py "bolumler/$AD/bolum.json"; then python3 onay.py otomatik "$AD"
+              if python3 paylas.py "bolumler/$AD/bolum.json"; then
+                python3 onay.py otomatik "$AD"
+                python3 dagit.py "$AD" --platform facebook || python3 -c "import sys,telegram; telegram.mesaj('⚠️ Kart Facebook takvimine girmedi: ' + sys.argv[1])" "$AD"
               else python3 -c "import sys,telegram; telegram.mesaj('⚠️ Kart takvime girmedi: ' + sys.argv[1])" "$AD"; fi
             fi
             git add "bolumler/$AD"

@@ -120,7 +120,8 @@ def takvim_saatleri(gun: str) -> list[str]:
         son = ""
         for satir in open(y, encoding="utf-8"):
             try:
-                son = json.loads(satir).get("zaman") or son
+                k = json.loads(satir)
+                son = "" if k.get("iptal") else k.get("zaman") or son
             except ValueError:
                 pass
         if son.startswith(gun):

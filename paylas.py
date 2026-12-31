@@ -336,26 +336,42 @@ def paylas(bolum_yolu: str, deneme: bool = False) -> dict:
     return sonuc
 
 
-def metin_guncelle(ad: str) -> None:
-    """Takvimde bekleyen gönderilerin (Instagram, Facebook, TikTok) yalnız metnini bolum.json'daki güncel haline getirir."""
+def ayni_an(a: str | None, b: str | None) -> bool:
+    def c(z): return datetime.fromisoformat(str(z).replace("Z", "+00:00"))
+    return bool(a and b) and c(a) == c(b)
+
+
+def metin_guncelle(ad: str, tasi: bool = False) -> None:
+    """Takvimde bekleyen gönderilerin (Instagram, Facebook, TikTok) metnini bolum.json'daki güncel haline getirir.
+    tasi: saat de bolum.json → yayin_zamani olur (video yeniden yüklenmez) ve kayıtlara yazılır."""
     import requests
 
     klasor, b = os.path.join(KOK, "bolumler", ad), {"Authorization": f"Bearer {os.environ['POSTPROXY_API_KEY']}"}
-    metin, n = aciklama(json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8"))), 0
+    bolum = json.load(open(os.path.join(klasor, "bolum.json"), encoding="utf-8"))
+    n, yeni, simdi = 0, bolum.get("yayin_zamani"), datetime.now(timezone.utc)
+    if tasi and datetime.fromisoformat(yeni) < simdi + timedelta(hours=1):
+        raise SystemExit(f"{ad}: yeni saat geçmişte ya da çok yakın: {yeni}")
     for dosya in ("yayin.jsonl", "dagitim.jsonl"):
         yol = os.path.join(klasor, dosya)
-        for k in ([json.loads(s) for s in open(yol, encoding="utf-8") if s.strip()] if os.path.exists(yol) else []):
-            if k.get("iptal") or not k.get("postproxy"):
-                continue
+        satirlar = [json.loads(s) for s in open(yol, encoding="utf-8") if s.strip()] if os.path.exists(yol) else []
+        for k in satirlar:
+            if k.get("iptal") or not k.get("postproxy") or not k.get("zaman") or datetime.fromisoformat(k["zaman"]) < simdi:
+                continue                                 # yayınlanmışa dokunulmaz
+            hedef = yeni if tasi else k["zaman"]
+            metin = aciklama({**bolum, "yayin_zamani": hedef})
             u = f"{API}/posts/{k['postproxy']}"
             once = requests.get(u, headers=b, timeout=60).json()
-            r = requests.patch(u, headers=b, timeout=120, json={"post": {"body": metin}})
+            r = requests.patch(u, headers=b, timeout=120, json={"post": {"body": metin, **({"scheduled_at": yeni} if tasi else {})}})
             if r.status_code >= 400:
                 raise SystemExit(f"Postproxy {r.status_code}: {r.text[:400]}")
             son = requests.get(u, headers=b, timeout=60).json()
-            if son.get("scheduled_at") != once.get("scheduled_at") or len(son.get("media") or []) != len(once.get("media") or []) or son.get("body") != metin:
+            if not ayni_an(son.get("scheduled_at"), hedef) or len(son.get("media") or []) != len(once.get("media") or []) or son.get("body") != metin:
                 raise SystemExit(f"DİKKAT: gönderi beklenmedik: {json.dumps(son, ensure_ascii=False)[:600]}")
             print("metin güncellendi:", ad, k.get("platform", "instagram"), k["postproxy"], son.get("scheduled_at")); n += 1
+            if tasi and not ayni_an(k["zaman"], yeni):   # hemen yaz: yarıda kalırsa kayıt gerçeği göstersin
+                k.update(eski_zaman=k["zaman"], zaman=yeni)
+                with open(yol, "w", encoding="utf-8") as f:
+                    f.write("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in satirlar))
     if not n:
         raise SystemExit(f"takvimde gönderi yok: {ad}")
 
@@ -482,8 +498,8 @@ if __name__ == "__main__":
     if sys.argv[1] == "kapak":
         kapak_ekle(sys.argv[2])
         raise SystemExit(0)
-    if sys.argv[1] == "metin":
-        metin_guncelle(sys.argv[2])
+    if sys.argv[1] in ("metin", "tasi"):
+        metin_guncelle(sys.argv[2], tasi=sys.argv[1] == "tasi")
         sys.exit(0)
     if sys.argv[1] == "iptal":
         iptal(sys.argv[2], sys.argv[3])

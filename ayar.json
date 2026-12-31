@@ -52,17 +52,22 @@
     "hemen": true,
     "ara_saat": 2,
     "duyurular": [
-      {
-        "ilk": "2026-12-28",
-        "son": "2027-01-03",
-        "metin": "KAPI · Hz. Ömer (r.a.) dizisi 4 Ocak Pazartesi 19.00'da bu sayfada başlıyor."
-      },
-      {
-        "ilk": "2027-01-04",
-        "son": "2027-02-12",
-        "metin": "KAPI · Hz. Ömer (r.a.) dizisi bu sayfada, 14 bölüm."
-      }
-    ],
+ {
+  "ilk": "2026-12-31",
+  "son": "2027-01-31",
+  "metin": "Ramazan'da bu sayfada: KAPI · Hz. Ömer (r.a.) dizisi."
+ },
+ {
+  "ilk": "2027-02-01",
+  "son": "2027-02-07",
+  "metin": "KAPI · Hz. Ömer (r.a.) dizisi Ramazan'ın ilk günü, 8 Şubat 19.00'da bu sayfada başlıyor."
+ },
+ {
+  "ilk": "2027-02-08",
+  "son": "2027-02-23",
+  "metin": "KAPI · Hz. Ömer (r.a.) dizisi bu sayfada, 14 bölüm."
+ }
+],
     "kart_onay": "otomatik",
     "_kart_onay_not": "Yasin 29.12.2026: 'Artık bütün bir sosyal medyanın kontrolü ve paylaşımı sende'. otomatik: kart takvime girer, Telegram'a bilgi ve Durdur düğmesiyle gider. telegram: eski düzen, onaysız çıkmaz."
   },
