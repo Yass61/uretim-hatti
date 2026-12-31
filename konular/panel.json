@@ -7,8 +7,8 @@
    "son": "2027-01-05"
   },
   {
-   "ad": "Furkan 3 «Kervan»: metin ve sahne planı",
-   "not": "Sohbette; onaylarsan çizim başlar"
+   "ad": "Furkan 3 «Kervan»: ilk sürümü izle",
+   "not": "Telegram'da; düzeltmeni sohbete yaz"
   }
  ],
  "uyari": [],
@@ -35,10 +35,10 @@
    "id": "furkan-3",
    "ad": "Furkan · 3. Bölüm: Kervan",
    "tur": "Dizi bölümü",
-   "asama": 1,
-   "kisa": "Senaryo",
-   "not": "Metin ve sahne planı onay bekliyor",
-   "yuzde": 20
+   "asama": 3,
+   "kisa": "İlk sürüm hazır",
+   "not": "Yasin izleyecek; 6 sahnenin hareketli klibi MiniMax açılınca eklenecek",
+   "yuzde": 75
   }
  ],
  "biten": [

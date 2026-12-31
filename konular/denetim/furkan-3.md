@@ -30,3 +30,7 @@ Not: Ebû Süfyân (r.a.) sonradan Müslüman oldu; kötü adam gibi çizilmez.
 İkinci göz (30.12): «Yesrib», «küsur» ve ordugâh sahnesi önerileri alındı. «Henüz Müslüman değildi» kalır: Ebû Süfyân'a (r.a.) hürmet için.
 
 Yasin 31.12.2026 20:10: «Instagram a yüklemesek bile YouTube a yükleriz belki» (Furkan 3 Kervan ve dizi bölümleri için; kesin karar değil).
+
+Üretim (31.12.2026 22:40): ilk sürüm 139 sn, Telegram'a gönderildi, yayında değil. 24 kare (18 + 6 düzeltme) ≈ 1,25 $; ses 25 cümle; vidIQ 65 kredi (Muse, çağrı sahnesi `kg08m`). MiniMax H3 vidIQ'da geçici kapalıydı: kk01b, kk05, kk06, kk12, kk14b, kk18 klipleri YAPILMADI (istemler sohbet kaydında; ~150 kredi H3 ya da ~330 Muse), o sahneler kodla canlandırıldı. Onaylı tavandan kalan: 200 kredi.
+İkinci göz (video, 8/10): kalp biçimli deve izi → ilk çizime dönüldü (kk04; düzeltme istemi iki kez kalp verdi) · çağrı «ayrı karakter sesi» gibi → v11b sakin anlatıcı tonuyla yeniden · «hayalet altyazı» → kareye bakıldı, yok (geçiş karesi).
+Kurgu: `anime/tarif/f03.py`; yavaş makinede `dizi.py … parca i 10` ikişer ikişer, sonra `PARCA_HAZIR=10`. Tilavet: `TILAVET`, künye `KUNYE` (bitiş kartı).
