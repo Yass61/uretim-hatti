@@ -1,0 +1,22 @@
+{
+  "tur": "soz",
+  "kanca": "En kötü hırsız kim?",
+  "giris": "Peygamberimiz (s.a.v.) buyurdu:",
+  "soyleyen": "Ta'dîl-i erkân",
+  "soz": "Hırsızların en kötüsü, namazından çalandır.",
+  "tefekkur": "",
+  "aciklama_etiketi": "Namazından nasıl çalar?",
+  "aciklama": "Sahâbe sordu: “Ey Allah'ın Resûlü, insan namazından nasıl çalar?” Buyurdu ki: “Rükûunu ve secdesini tam yapmaz.”\nMal çalan başkasından alır. Namazından çalan, kendinden.",
+  "kaynak": "Ahmed b. Hanbel, Müsned 22642 (Ebû Katâde r.a.; Arnaût: sahih); Rûhu'l-Beyân 2/393. Son iki cümle bizimdir.",
+  "kaynak_ekran": "Ahmed b. Hanbel, 22642",
+  "arkaplan": "varliklar/arkaplan/09.jpg",
+  "ezgi": "varliklar/ezgi/08.mp3",
+  "baslik": "En kötü hırsız kim?",
+  "etiketler": [
+    "namaz",
+    "hadis",
+    "tadilierkan",
+    "zaviye"
+  ],
+  "yayin_zamani": "2027-02-09T13:00:00+03:00"
+}

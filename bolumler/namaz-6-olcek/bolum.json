@@ -1,0 +1,22 @@
+{
+  "tur": "soz",
+  "kanca": "Namaz bir ölçektir",
+  "giris": "İbn Mes'ûd ve Selmân-ı Fârisî (r.anhümâ) der ki:",
+  "soyleyen": "Ölçü ve tartı",
+  "soz": "Namaz bir ölçektir. Tam ölçen, karşılığını tam alır. Eksik ölçen ise, Allah'ın eksik ölçenler için ne dediğini bilir.",
+  "tefekkur": "",
+  "aciklama_etiketi": "Allah ne diyor?",
+  "aciklama": "“Eksik ölçüp tartanların vay hâline!” (Mutaffifîn, 1)\nTerazide birkaç gram, namazda birkaç saniye. İkisi de eksik ölçmektir.",
+  "kaynak": "Gazâlî, İhyâ, 1/148; Kûtü'l-Kulûb 2/167; Mutaffifîn 1. Son iki cümle bizimdir. Meal: Diyanet ve Elmalılı esas alınarak sadeleştirildi.",
+  "kaynak_ekran": "İhyâ, 1/148 · Mutaffifîn, 1",
+  "arkaplan": "varliklar/arkaplan/08.jpg",
+  "ezgi": "varliklar/ezgi/06.mp3",
+  "baslik": "Namaz bir ölçektir",
+  "etiketler": [
+    "namaz",
+    "ihya",
+    "selmanıfarisi",
+    "zaviye"
+  ],
+  "yayin_zamani": "2027-02-12T13:00:00+03:00"
+}
