@@ -42,3 +42,18 @@ Araştırma: `konular/fatir-5-8-arastirma.md`. Öneri: "Aynı duada iki isim" (E
 - **Namaz ve ta'dîl-i erkân (Yasin, 31.12.2026).** ✅ Sekizi de alındı: namaz-1 (Bilâl) 4 Ocak, Miraç Kandili günü; namaz-2…8, 8-14 Şubat 13:00 (Ramazan 8 Şubat'ta başlar, Diyanet). İlk tamamen boş gün 15 Şubat. (1) «Dön, yeniden kıl; çünkü sen namaz kılmadın»: Buhârî 757, Müslim Salât 45 (kütüphane 885). (2) En kötü hırsız namazından çalan: Ahmed 22642 (Arnaût: sahih), İbn Hibbân 1888, Rûhu'l-Beyân 2/393. (3) Mü'minûn 1-2, TİLAVETLİ; Hz. Ömer minberde: İhyâ 1/172 (senetsiz). (4) «Secdeyi unuttu» sanırlardı, Hz. Enes: Buhârî 821. (5) Namaz ölçektir, İbn Mes'ûd ve Selmân: İhyâ 1/148; Mutaffifîn 1. (6) Hâtim'in namazı: Rûhu'l-Beyân 1/33-34. (7) «Kalk Bilâl, bizi namazla rahatlat»: Ebû Dâvûd 4985. (8) Kişiye namazının onda biri, yarısı yazılır: Ebû Dâvûd 796 (hasen). Kullanılmaz: namazın «Allah seni zayi etsin» deyip eski elbise gibi yüze çarpılması (zayıf), «kalbi huşû duysaydı azaları da duyardı» (merfû olarak zayıf/uydurma); denetlenmeden konmaz.
 - **Hallâc-ı Mansûr (Yasin, 31.12.2026: «gerek yok», yapılmayacak).** Yasin'in hatırladığı söz iki sözün birleşimi: (a) Cüneyd → ŞİBLÎ'ye (Hallâc'a değil): «نحن حبرنا هذا العلم تحبيرا ثم خبأناه في السراديب فجئت أنت فأظهرته على رؤوس الملأ», Kelâbâzî, Taarruf 1/144; Câmî, Nefehât 1/33. (b) Abdülkâdir Geylânî: «Hallâc'ın ayağı kaydı, zamanında elinden tutacak kimse yoktu; ben olsaydım elinden tutardım», Kalâidü'l-Cevâhir (Ömer el-Bezzâz). (c) Ali Râmîtenî: «Abdülhâlık Gucdüvânî'nin evlatlarından biri olsaydı Mansûr darağacına gitmezdi», Nefehât 1/380. (d) Şiblî: «Ben de onun söylediğini söylüyorum; beni deliliğim kurtardı, onu aklı düşürdü», Nefehât 2/185. Tartışmalı konu: «ene'l-Hak» savunulmaz, taklit edilmez; vurgu mürşid ve edeb.
 - **Dinî günler 2027 (Diyanet):** Miraç Kandili 4 Ocak, Berat Kandili 22 Ocak, Ramazan 8 Şubat-8 Mart, Kadir Gecesi 5 Mart, Ramazan Bayramı 9-11 Mart, Kurban Bayramı 16-19 Mayıs.
+
+## Peygamberimizin (s.a.v.) namaza verdiği önem (Yasin sordu, 31.12.2026 13:43; seçim bekliyor)
+Kaynaklar kütüphanedeki metinden okundu. Önerilen yer: 4 Ocak'tan (Miraç) itibaren 19:00. Namaz-1…8 kartlarıyla çakışmaz.
+1. Son sözü namaz: Ebû Dâvûd 5156 (sahih), İbn Mâce 1625 (Ümmü Seleme; dili dönmeyinceye kadar), 2697.
+2. Ayaklarını sürüyerek mescide: Buhârî 664.
+3. Perdeyi açıp tebessüm, son sabah: Buhârî 680, Müslim 944.
+4. Ayakları şişinceye kadar; «şükreden bir kul olmayayım mı»: Buhârî 1130, Müslim 7124.
+5. Göğsünden değirmen sesi gibi ses: Ebû Dâvûd 904 (sahih), Nesâî 1214.
+6. Bir gece tek âyet, Mâide 118: İbn Mâce 1350, Nesâî 1010 (hasen). Tilavetli olabilir.
+7. Ev işinde, namaz vakti gelince kalkardı: Buhârî 676, 6039.
+8. Çocuk ağlayınca namazı kısaltırdı: Buhârî 707, 708.
+9. Baygınlıktan ayılınca ilk soru «namaz vakti geldi mi»: İbn Mâce 1234 (sahih), Müslim 936.
+10. Gözümün nuru namazda: Nesâî 3939 (hasen), 3940. Türkçesi kütüphanede boş, Arapçadan okunacak.
+Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hendek'te kaçan ikindi Buhârî 2931 (beddua içerir, kart için ağır); sabahın iki rekâtı Müslim 1688; beş nehir Buhârî 528.
+## Kadem-i şerif kartı: bolumler/kadem-i-serif (metin onayı bekliyor; şairi kesin değil)
