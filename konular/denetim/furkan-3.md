@@ -1,4 +1,4 @@
-# FURKAN · 3. Bölüm: Kervan (taslak, onay bekliyor, 30.12.2026)
+# FURKAN · 3. Bölüm: Kervan (onaylı metin, Yasin 31.12.2026 21:23)
 Dizi: Bedir. 2. bölüm: Müslümanlar kervan için çıktı, savaş beklemiyordu; «Bedir'de karşılarında bir ordu bulacaklardı». 4. bölüm: En İyi Deve (Ümeyye bin Halef; öldürüleceği haberini almıştı, savaşa gelmek istemiyordu).
 
 | # | Görüntü | Söz |
@@ -15,7 +15,7 @@ Dizi: Bedir. 2. bölüm: Müslümanlar kervan için çıktı, savaş beklemiyord
 | 8b | Aynı adamın kolları havada, aşağıda evlerden çıkan insanlar, uzaktan (hareketli klip) | “Ey Kureyş! Mallarınız gidiyor! Yetişin, yetişin!” |
 | 8c | Hızlı kesmeler: duvardan alınan kılıç, sıkılan eyer kayışı, sırtlanan mızraklar; yalnız eller | Mekke ayağa kalktı. Müşriklerin önde gelenleri hemen silahlandı. Gelemeyen, yerine adam gönderdi. |
 | 9 | Toz içinde yürüyen kalabalık ayaklar, mızrak sapları, at bacakları; arada bir def | Bin kişilik ordu, defler ve şarkıcılarla yola çıktı. |
-| 10 | Kıyıda ağır ağır giden kervan, arkadan; sakin | Kervan kurtulunca orduya haber gönderdi: “Malınız kurtuldu, geri dönün.” |
+| 10 | Kıyıda ağır ağır giden kervan, arkadan; sakin | Kervan kurtulunca Ebû Süfyân orduya haber gönderdi: “Malınız kurtuldu, geri dönün.” |
 | 11 | Karşılıklı duran atların dizginleri; bir el dizgini Bedir yönüne çeker | Ebû Cehil dönmedi: “Bedir'e varmadan dönmeyiz.” |
 | 12 | Çölde sırayla binilen birkaç deve, yanında yürüyenler, çok uzaktan, küçük siluetler | Müslümanlar üç yüz kişiden biraz fazlaydı. İki atları vardı. |
 | 13 | İki yol: birinde kervanın izi, ötekinde yükselen toz; insan yok | Onlar kervanı istiyordu. Allah ise başka bir şey dilemişti: |
