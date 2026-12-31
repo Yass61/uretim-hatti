@@ -61,6 +61,7 @@ for y, b, e, u in altyazilar(dict(konusma=KON, ust=[dict(tur="baslik", metin=f"{
     YAZ.append((np.asarray(im).astype(np.float32), b, e, u, "ust0" in y))
 _a = Image.new("RGBA", (W, 900), (0, 0, 0, 0)); _d = ImageDraw.Draw(_a); _d.text((540, 150), "\u2009".join(M.AD), font=yazi(F_KLASIK, 150), fill=ALTIN, anchor="mm"); _d.text((540, 330), "Sıradaki bölüm", font=yazi(F_KLASIK, 44), fill=KREM, anchor="mm")
 _d.text((540, 410), M.SIRADAKI, font=yazi(F_KLASIK, 72), fill=KREM, anchor="mm"); _d.line((420, 520, 660, 520), fill=ALTIN, width=2); _d.text((540, 620), "Devamı için takip et", font=yazi(F_KLASIK, 60), fill=ALTIN, anchor="mm"); _d.text((540, 710), "Zâviye", font=yazi(F_KLASIK, 50), fill=KREM, anchor="mm")
+if getattr(M, "KUNYE", ""): _d.text((540, 800), M.KUNYE, font=yazi(F_KLASIK, 34), fill=KREM, anchor="mm")   # tilavet künyesi bitiş kartında
 YAZ.append((np.asarray(_golgeli(_golgeli(_a))).astype(np.float32), SO + .55, T - .25, 480, True))
 def kare(n):
     t = n / F; p = next(q for q in reversed(P) if B[q["ad"]] <= t + 1e-6); ad = p["ad"]; s = t - B[ad]; i = round(s * F); kal = p["s"] - s
@@ -104,6 +105,7 @@ def ugultu(): f_ = np.random.default_rng(9).standard_normal(24 * SR); q = np.fft
 for ad, db, z in M.ORTAM: z = [(B[q] + s if q != "SON" else T, g) for q, s, g in z]; assert all(b[0] >= a[0] for a, b in zip(z, z[1:])), ad; x += np.resize(ugultu() if ad == "ugultu" else ortam_oku(ad), m_) * 10 ** (db / 20) * np.interp(tt, [a for a, _ in z], [b for _, b in z])
 x[-SR // 2:] *= np.linspace(1, 0, SR // 2); x *= 10 ** ((-15 - lufs(x)) / 20)
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "alimiter=limit=0.89:level=0", "-ac", "2", f"{G}/ses.wav"], input=x.astype(np.float32).tobytes(), check=True)
-n_ = min(8, os.cpu_count() or 2); q = [subprocess.Popen([sys.executable, *sys.argv, "parca", str(i), str(n_)], stdout=subprocess.DEVNULL) for i in range(n_)]; assert not any([z.wait() for z in q])
+n_ = int(os.environ.get("PARCA_HAZIR", 0)) or min(8, os.cpu_count() or 2)   # PARCA_HAZIR=n: parçalar önceden çizildi (yavaş makinede adım adım)
+if not os.environ.get("PARCA_HAZIR"): q = [subprocess.Popen([sys.executable, *sys.argv, "parca", str(i), str(n_)], stdout=subprocess.DEVNULL) for i in range(n_)]; assert not any([z.wait() for z in q])
 open(f"{G}/parca.txt", "w").write("".join(f"file '{os.path.abspath(G)}/p{i}.mp4'\n" for i in range(n_)))
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{G}/parca.txt", "-i", f"{G}/ses.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{T:.3f}", "-movflags", "+faststart", C], check=True); print("bitti", C)
