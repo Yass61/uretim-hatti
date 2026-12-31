@@ -57,3 +57,16 @@ Kaynaklar kütüphanedeki metinden okundu. Önerilen yer: 4 Ocak'tan (Miraç) it
 10. Gözümün nuru namazda: Nesâî 3939 (hasen), 3940. Türkçesi kütüphanede boş, Arapçadan okunacak.
 Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hendek'te kaçan ikindi Buhârî 2931 (beddua içerir, kart için ağır); sabahın iki rekâtı Müslim 1688; beş nehir Buhârî 528.
 ## Kadem-i şerif kartı: bolumler/kadem-i-serif (3 Ocak 13:00; şairi kesin değil)
+
+## Miraç dizisi (Yasin 31.12.2026 13:57; Miraç Kandili 4 Ocak 2027 akşamı; seçim bekliyor)
+1. Miraç nedir: İsrâ 1 (tilavetli). İsrâ = Mekke-Kudüs, mi'rac = göklere yükseliş. 2 Ocak 20:30
+2. Kudüs'te peygamberlere imam: Müslim 430 (namaz kılan Mûsâ, Îsâ, İbrâhîm a.s.); süt kâsesi Buhârî 4709. 3 Ocak 10:30
+3. Yedi kat gök, sekiz peygamber: Buhârî 3887; «merhaba, ne güzel geliş». 3 Ocak 15:30
+4. Hz. İbrahim'in ümmete selamı: Tirmizî 3462 (hasen; bir âlim zayıf demiş). 3 Ocak 20:30
+5. Elli vakitten beşe: Buhârî 349, «hem beştir hem ellidir», «Rabbimden utandım». 4 Ocak 10:30
+6. Üç hediye: Müslim 431. 4 Ocak 15:30
+7. Âmenerrasûlü: Müslim 431; Rûhu'l-Beyân 1/449 (Efendimiz'in o gecedeki duaları ve «kaldırdım» cevabı); Buhârî 5040 (gece okuyana yeter). Bakara 285 tilavetli. Not: sûre Medine'de indi, bu iki âyetin Miraç'ta verildiği sahih rivayettir; Müslim 1877'de melek müjdesi ayrıca var. 4 Ocak 17:30
+8. Hz. Ebû Bekir: «O söylediyse doğrudur»: İbn Hişâm 1/399, Beyhakî Delâil 2/360-361; Kudüs'ün gösterilmesi Buhârî 4710. 5 Ocak 10:30
+9. Bakır tırnaklar, gıybet: Ebû Dâvûd 4878 (sahih). 5 Ocak 15:30
+«Namaz müminin mi'racıdır»: hadis diye YAZILMAZ, hadis kitaplarımızda yok; Bursevî'nin sözü olarak verilebilir (Rûhu'l-Beyân 1/257).
+Peygamber çizilmez, Burak çizilmez; yalnız yazı kartı.
