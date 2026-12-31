@@ -1,0 +1,111 @@
+{
+ "_not": "Furkan 3 · Kervan (onaylı metin 31.12.2026)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "soz": {
+  "v1": {
+   "metin": "Deve gübresini avucunda ufaladı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  },
+  "v2": {
+   "metin": "İçinden hurma çekirdeği çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  },
+  "v3": {
+   "metin": "“Vallahi bu, Yesrib'in yemi” dedi.",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Biraz daha kuru ve kararlı aktar. Bağırma:"
+  },
+  "v4": {
+   "metin": "Yesrib, Medine'nin eski adıydı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v5": {
+   "metin": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v6": {
+   "metin": "Kureyş'in kervanını Şam'dan getiriyordu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v7": {
+   "metin": "Demek ki Müslümanlar yakındaydı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Sesi biraz alçalt ve yavaşla. Soru tonu kullanma:"
+  },
+  "v8": {
+   "metin": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v9": {
+   "metin": "Ama daha önce Mekke'ye bir haberci göndermişti.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Sesi biraz alçalt ve yavaşla. Soru tonu kullanma:"
+  },
+  "v10": {
+   "metin": "Adam devesinin semerini ters çevirdi, gömleğini yırttı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v11": {
+   "metin": "“Ey Kureyş! Mallarınız gidiyor! Yetişin, yetişin!”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Telaşlı ve hızlıca aktar, ama bağırma:"
+  },
+  "v12": {
+   "metin": "Mekke ayağa kalktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  },
+  "v13": {
+   "metin": "Müşriklerin önde gelenleri hemen silahlandı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v14": {
+   "metin": "Gelemeyen, yerine adam gönderdi.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v15": {
+   "metin": "Bin kişilik ordu, defler ve şarkıcılarla yola çıktı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v16": {
+   "metin": "Kervan kurtulunca Ebû Süfyân orduya haber gönderdi:",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v17": {
+   "metin": "“Malınız kurtuldu, geri dönün.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Biraz daha kuru ve kararlı aktar. Bağırma:"
+  },
+  "v18": {
+   "metin": "Ebû Cehil dönmedi: “Bedir'e varmadan dönmeyiz.”",
+   "stil": "Aşağıdaki cümleyi Türkçe oku. Aynı anlatıcı sesini koru, taklit yapma, ses değiştirme. Biraz daha kuru ve kararlı aktar. Bağırma:"
+  },
+  "v19": {
+   "metin": "Müslümanlar üç yüz kişiden biraz fazlaydı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v20": {
+   "metin": "İki atları vardı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  },
+  "v21": {
+   "metin": "Onlar kervanı istiyordu.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+  },
+  "v22": {
+   "metin": "Allah ise başka bir şey dilemişti:",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  },
+  "v23": {
+   "metin": "Kervan gitmişti. Geriye ordu kaldı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  },
+  "v24": {
+   "metin": "O orduda biri, öldürüleceği haberini almıştı.",
+   "stil": "Aşağıdaki cümleyi Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, alçak sesle ve yavaşça, önemli bir şeyi ilk kez söyler gibi oku. Sonunda sesi düşür:"
+  }
+ },
+ "tilavet": {
+  "t87": [
+   8,
+   7
+  ]
+ }
+}
