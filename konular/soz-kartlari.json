@@ -148,7 +148,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 278",
-  "sira": 32
+  "sira": -179
  },
  {
   "no": 13,
@@ -264,7 +264,7 @@
   "konu": "ahlak",
   "puan": 4,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 400",
-  "sira": 77,
+  "sira": -189,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -278,7 +278,7 @@
   "konu": "fakr",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 432",
-  "sira": 8
+  "sira": -181
  },
  {
   "no": 24,
@@ -304,7 +304,7 @@
   "konu": "ahlak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 534",
-  "sira": 66
+  "sira": -185
  },
  {
   "no": 26,
@@ -367,7 +367,7 @@
   "konu": "susmak",
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 247",
-  "sira": -79
+  "sira": -188
  },
  {
   "no": 31,
@@ -738,7 +738,7 @@
   "konu": "kibir-tevazu",
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 348",
-  "sira": -87
+  "sira": -194
  },
  {
   "no": 60,
@@ -750,7 +750,7 @@
   "konu": "övgü",
   "puan": 4,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 8, s. 344",
-  "sira": -82
+  "sira": -190
  },
  {
   "no": 61,
@@ -867,7 +867,7 @@
   "konu": "nasihat",
   "puan": 5,
   "kaynak_ekran": "Gazâlî, Eyyühe'l-Veled",
-  "sira": 53,
+  "sira": -193,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -1288,7 +1288,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 210",
   "yeni": true,
-  "sira": -80,
+  "sira": -199,
   "denetlendi": true
  },
  {
@@ -1332,7 +1332,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 398",
   "yeni": true,
-  "sira": 5,
+  "sira": -195,
   "denetlendi": true
  },
  {
@@ -1346,7 +1346,7 @@
   "puan": 5,
   "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 2, s. 401",
   "yeni": true,
-  "sira": 71,
+  "sira": -180,
   "denetlendi": true,
   "baglam": "başını yaran asker özür dilemeye gelince",
   "kural_v2": true,
@@ -1617,7 +1617,7 @@
   "puan": 5,
   "kaynak_ekran": "Ebû Nuaym, Hilyetü'l-Evliyâ, c. 9, s. 395",
   "yeni": true,
-  "sira": 43,
+  "sira": -177,
   "denetlendi": true
  },
  {
@@ -2049,7 +2049,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 10
+  "sira": -176
  },
  {
   "no": 147,
@@ -2396,7 +2396,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -86
+  "sira": -200
  },
  {
   "no": 169,
@@ -2425,7 +2425,7 @@
   "yeni": true,
   "denetlendi": true,
   "denetim_notu": "Söyleyen düzeltildi (İhyâ'da aynen).",
-  "sira": -84
+  "sira": -192
  },
  {
   "no": 171,
@@ -2456,7 +2456,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 54
+  "sira": -191
  },
  {
   "no": 173,
@@ -2628,7 +2628,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 58,
+  "sira": -183,
   "kural_v2": true,
   "v2_denetlendi": true
  },
@@ -2790,7 +2790,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": -85
+  "sira": -198
  },
  {
   "no": 194,
@@ -2849,7 +2849,7 @@
   "puan": 5,
   "yeni": true,
   "denetlendi": true,
-  "sira": 46
+  "sira": -187
  },
  {
   "no": 198,
@@ -2972,7 +2972,7 @@
   "denetlendi": true,
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -81
+  "sira": -175
  },
  {
   "soyleyen": "Bir ârif",
@@ -3156,7 +3156,7 @@
   "denetim_notu": "Metin s. 342'de birebir (dizgi hatası notlu). Söyleyen ve çeviri doğru.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -83
+  "sira": -196
  },
  {
   "soyleyen": "Bâyezîd-i Bistâmî",
@@ -3221,7 +3221,7 @@
   "aciklama": "Gazâlî bu sözü İhyâ'nın riya bölümünde, ihlâslı kulun bile fark etmediği gizli riyayı anlatırken söyler. Hemen ardından bir ayrım yapar: Allah'ın güzel ameli gösterip çirkini örtmesine sevinmek kınanmaz. Kınanan, insanların övgüsüne sevinmektir. Yani mesele sevinmek değil, neye sevindiğimizdir.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -56
+  "sira": -182
  },
  {
   "soyleyen": "Bişr-i Hâfî",
@@ -3324,7 +3324,7 @@
   "aciklama": "Gazâlî bu sözü İhyâ'nın Muhabbet bölümünde, sevginin alametlerini anlatırken aktarır. Hemen öncesinde, günah işlemiş bir sahabî için \"Allah'ı ve Resûlünü seviyor\" buyrulduğunu hatırlatır: Günah sevgiyi değil, sevginin kemalini giderir. Yani Fudayl sevgiyi yasaklamıyor; tehlike, hâlin taşımadığı iddiadadır.",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -50
+  "sira": -186
  },
  {
   "soyleyen": "Râbia el-Adeviyye",
@@ -3342,7 +3342,7 @@
   "baglam": "yanında “Allah'ım, benden razı ol” diyen Süfyân es-Sevrî'ye",
   "kural_v2": true,
   "v2_denetlendi": true,
-  "sira": -48
+  "sira": -197
  },
  {
   "soyleyen": "Hasan-ı Basrî",
@@ -3434,7 +3434,7 @@
   "aciklama_kaynak": "Gazâlî, İhyâü Ulûmi'd-Dîn (Şâmile 9472 sayfalaması, OpenITI), Kitâbu Âdâbi'l-kesb, II, 62 ('inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ fe'ttekullâhe ve ecmilû fi't-taleb — emera bi'l-icmâli fi't-taleb ve lem yekul utrukû't-taleb', arada üç hadis ve Lokmân'ın sözü, ardından Hz. Ömer'in sözü); hadis: İbn Mâce, Ticârât, no. 2144 (Câbir; 'eyyühe'n-nâs ittekullâhe ve ecmilû fi't-taleb fe-inne nefsen len temûte hattâ testevfiye rızkahâ ve in ebta'e anhâ'), kütüphanedeki derece notları: Elbânî, Abdülbâkî, Arnaût 'sahih'; Zevâid'de senedinde tedlis notu var, İbn Hibbân'da başka iki senedi var.",
   "aciklama_denetlendi": true,
   "aciklama_derece": "sahih (İbn Mâce 2144: Elbânî, Abdülbâkî, Arnaût, Zübeyr Ali Zâî 'sahih'; Zevâid: bu senet tedlis yüzünden zayıf, İbn Hibbân'daki iki senetle desteklenir). Gazâlî'deki 'nefese fî rûî' lafzı farklı bir rivayettir; ekrandaki kısa lafız İbn Mâce'ye uyar.",
-  "sira": -52
+  "sira": -178
  },
  {
   "tema": "rızık",
@@ -3578,6 +3578,6 @@
   "denetlendi": true,
   "aciklama_denetlendi": true,
   "denetim_notu": "21.12 hoca denetimi (hadis/tefsir): YENİ kart. Arapça Hilye VIII, 69'da (Şâmile 10495, OpenITI) birebir: '…li-ehli meclisihî: e-raeytum in emâtekumullâhu'l-yevme yutâlibukum bi-salâti ğadin? Kâlû: lâ … Kâle Şakîk: fe-kemâ lâ yutâlibukum bi-salâti ğadin fe-entum lâ tatlubû minhu rızka ğadin, asâ en lâ tasîrûne ilâ ğad'. ('lâ tasîrûne' metindeki yazımla aynen bırakıldı.) Soru-cevap bağlama alındı; senet: Ahmed b. Abdullah ez-Zâhid'den nakil (Şakîk'ten doğrudan işitme değil). Açıklamadaki Bursevî bilgisi V, 57'de (Nahl 71) doğrulandı.",
-  "sira": -57
+  "sira": -184
  }
 ]

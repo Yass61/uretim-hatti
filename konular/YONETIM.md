@@ -56,3 +56,11 @@ Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu
 
 - **Kapı Ramazan'da (Yasin, 31.12.2026: «Tamam taşıyalım… küçük kartların sayısını 4'e çıkartabiliriz»):** 14 bölüm 8-23 Şubat 19:00, pazar günleri (14, 21) hariç. Furkan 24 Şubat'ta (17 Ramazan) başlar. O güne kadar öncelik küçük kart, günde dört. Ocak'ta 2.000 takipçi geçilirse erken başlatma yeniden konuşulur. Saat taşıma: `degistir.yml` → `tasi` (video yeniden yüklenmez).
 - **Kartlar Facebook'a da gider (Yasin, 31.12.2026):** akşam koşusu ve elle konan kart kendiliğinden (`soz-gunluk.yml` → `dagit.py --platform facebook`). Instagram'da öne çıkan eski kart: `dagit.yml`, bolumler = `ad@2027-01-01T16:00`. Haftalık ölçümde yeni öne çıkanlar bu listeye eklenir.
+
+## Büyüme planı (Yasin, 31.12.2026: «kapsamlı araştırma yap ve hızlı büyüyelim»)
+- **Yön gösteren ölçü: gönderme oranı (shares / reach), sonra kaydetme oranı.** 31.12 ölçümü: yayılan dört kartta gönderme %0,86-1,57 ve kaydetme %1,5-2,5; duranlarda %0-0,31 ve %0,6-0,9. İlk saniye atlama oranı ikisinde de %38-42, yani ayırmıyor. 8 kart: gözlem, kanıt değil.
+- **Kart seçimi:** kişinin kendine çevirdiği, beklenmedik dönüşü olan söz öne (kibir, riya, merhamet, dostluk, öfke, nasihat). Havuz sırası 31.12'de buna göre değişti.
+- **Dönüşüm:** 72.656 erişim → yaklaşık 323 yeni takipçi (%0,45). Bu oranla 1.000 takipçi ≈ 150 bin, 2.000 ≈ 370 bin ek erişim.
+- **Denemeler, sırayla ve teker teker:** (1) 1-11 Ocak öne çıkan 11 kart TikTok'ta 21.00; (2) 12 Ocak'tan sonra tek sayfalık 8-10 sn kısa kart, 6 adet, aynı saatte iki sayfalıyla karşılaştırma; (3) haftada bir kaydırmalı kart.
+- **Alınmadı:** kaynaksız söz, «3 kez oku, gönder», «kesin olur» vaatleri (rakipte çok izleniyor); takip-bırak, etkileşim grubu.
+- **Her Pazartesi:** gönderme oranı %0,8 üstü kartlar Facebook ve TikTok'a, aynı kişiden ya da konudan iki kart sıranın başına.
