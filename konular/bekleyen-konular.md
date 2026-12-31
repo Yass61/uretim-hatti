@@ -70,3 +70,17 @@ Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hend
 9. Bakır tırnaklar, gıybet: Ebû Dâvûd 4878 (sahih). 5 Ocak 15:30
 «Namaz müminin mi'racıdır»: hadis diye YAZILMAZ, hadis kitaplarımızda yok; Bursevî'nin sözü olarak verilebilir (Rûhu'l-Beyân 1/257).
 Peygamber çizilmez, Burak çizilmez; yalnız yazı kartı.
+
+## Teheccüd dizisi (Yasin 31.12.2026 18:43; araştırma bitti, seçim bekliyor)
+Önerilen günler: 14-21 Ocak 19:00 (namaz dizisi 13 Ocak'ta biter).
+1. Teheccüd nedir: İsrâ 79 (tilavetli); uykudan kalkıp kılınan gece namazı. En faziletli nafile: Müslim 2755.
+2. Gecenin son üçte biri: Buhârî 1145 (teşbih edilmez: «rahmetiyle tecelli» izahı); Tirmizî 3579 (sahih); Müslim 1770 (her gece bir saat).
+3. Üç düğüm: Buhârî 1142.
+4. Yataktan uzaklaşan yanlar: Secde 16-17 (tilavetli).
+5. Arı kovanı gibi evler: Rûhu'l-Beyân 6/313 (Şuarâ 219; tefsir rivayeti); farzdan nafileye: Müslim 1739.
+6. «Abdullah ne iyi adam, bir de gece namazı kılsa»: Buhârî 1121-1122.
+7. Kalkamıyorum: Hasan-ı Basrî «günahların seni bağlamış» İhyâ 1/356; ferahlatan karşılık Nesâî 1787 (sahih): niyet edip uyuyakalana sevabı yazılır, uykusu sadakadır; telafi Müslim 1743-1744.
+8. Cüneyd rüyası: Eyyühe'l-veled, Rûhu'l-Beyân 4/41 (rüya; daha önce kullanıldıysa atla).
+Pratik: ikişer rekât Buhârî 990; on âyet Ebû Dâvûd 1398; kolaylaştıran sebepler İhyâ 1/356 (az yemek, gündüz aşırı yorulmamak, günahtan sakınmak); eşini uyandırmak Ebû Dâvûd 1308.
+KULLANMA: «dâbü's-sâlihîn» Tirmizî 3549 Bilâl rivayeti zayıf (Tirmizî: isnadı sahih değil).
+Kullanılmış: ayaklar şişinceye kadar (nuru-5), tek âyet (nuru-6).
