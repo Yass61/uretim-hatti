@@ -58,7 +58,7 @@ Kaynaklar kütüphanedeki metinden okundu. Önerilen yer: 4 Ocak'tan (Miraç) it
 Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hendek'te kaçan ikindi Buhârî 2931 (beddua içerir, kart için ağır); sabahın iki rekâtı Müslim 1688; beş nehir Buhârî 528.
 ## Kadem-i şerif kartı: bolumler/kadem-i-serif (3 Ocak 13:00; şairi kesin değil)
 
-## Miraç dizisi (Yasin 31.12.2026 13:57; Miraç Kandili 4 Ocak 2027 akşamı; seçim bekliyor)
+## Miraç dizisi (Yasin 31.12.2026 13:57; Miraç Kandili 4 Ocak 2027 akşamı; 31.12.2026 dokuzu da takvime girdi, IG+FB)
 1. Miraç nedir: İsrâ 1 (tilavetli). İsrâ = Mekke-Kudüs, mi'rac = göklere yükseliş. 2 Ocak 20:30
 2. Kudüs'te peygamberlere imam: Müslim 430 (namaz kılan Mûsâ, Îsâ, İbrâhîm a.s.); süt kâsesi Buhârî 4709. 3 Ocak 10:30
 3. Yedi kat gök, sekiz peygamber: Buhârî 3887; «merhaba, ne güzel geliş». 3 Ocak 15:30
