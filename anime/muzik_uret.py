@@ -11,7 +11,7 @@ def dinle(y):
 L = json.load(open(sys.argv[1], encoding="utf-8")); K = sys.argv[2]; os.makedirs(K, exist_ok=True); hata = 0
 for ad, m in L.get("soz", {}).items():
     y = f"{K}/{ad}.mp3"
-    if not os.path.exists(y): open(y, "wb").write(gemini(okunus(m if isinstance(m, str) else m["metin"]), {**L["anlatici"], **({} if isinstance(m, str) else {"stil": m["stil"]})}))   # cümleye özel okuma talimatı verilebilir; print(ad, "tamam", flush=True)
+    if not os.path.exists(y): open(y, "wb").write(gemini(okunus(m if isinstance(m, str) else m["metin"]), {**L["anlatici"], **({} if isinstance(m, str) else {k: m[k] for k in ("stil", "model") if k in m})}))   # cümleye özel okuma talimatı verilebilir; print(ad, "tamam", flush=True)
 for ad, (sure, ayet) in L.get("tilavet", {}).items():      # hep aynı okuyucu (ayar.json), âyet bütün
     from tilavet import indir
     y = f"{K}/{ad}.mp3"

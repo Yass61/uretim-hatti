@@ -1,0 +1,17 @@
+{
+ "_not": "Ses provası 31.12.2026: aynı ses (Enceladus), eski ve yeni model",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Aşağıdaki metni Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle oku. Kelimeleri bölmeden, akıcı ve doğal oku; merak uyandır ama efekt yapma. Cümle sonlarında sesi düşür:"
+ },
+ "soz": {
+  "bugunku": {
+   "metin": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı. “Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı. Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi. Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+   "model": "gemini-3.1-flash-tts-preview"
+  },
+  "yeni": {
+   "metin": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı. “Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı. Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi. Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+   "model": "gemini-3.8-flash-tts"
+  }
+ }
+}
