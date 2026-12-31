@@ -4,7 +4,7 @@ AD = "FURKAN"; BOLUM = "3. Bölüm · Kervan"; SIRADAKI = "4. Bölüm · En İyi
 KUM = (128, 172, 208); GECE = (120, 96, 70)
 P = [dict(ad="acilis", y="kk01b.jpg", s=7.4, z=(1.0, 1.22), cy=.5, x=(.5, .47), pus=(.08, .05, KUM), kapat=.2), dict(ad="kart", s=1.8),
      dict(ad="iz", y="kk02b.jpg", s=6.7, z=(1.0, 1.12), cy=.52, ac=.3, pus=(.14, .07, KUM)), dict(ad="adam", y="kk03.jpg", s=5.2, z=(1.12, 1.0), cy=.42, pus=(.14, .08, KUM)),
-     dict(ad="develer", y="mg18", e=4.0, s=3.9), dict(ad="yakin", y="kk04c.jpg", s=4.2, z=(1.0, 1.14), cy=.40, pus=(.20, .12, KUM), kapat=.2),
+     dict(ad="develer", y="mg18", e=4.0, s=3.9), dict(ad="yakin", y="kk04.jpg", s=4.2, z=(1.0, 1.14), cy=.40, pus=(.20, .12, KUM), kapat=.2),
      dict(ad="kiyi", y="kk05.jpg", s=5.0, z=(1.10, 1.0), cy=.40, ac=.2, pus=(.10, .05, KUM)), dict(ad="haberci", y="kk06.jpg", s=5.2, z=(1.0, 1.10), cy=.48, ac=.4, kapat=.3),
      dict(ad="mekke", y="kk07b.jpg", s=5.6, z=(1.0, 1.10), cy=.40, ac=.3, pus=(.12, .06, (170, 160, 140))), dict(ad="cagri", y="kg08m", e=5, s=4.4),
      dict(ad="kilic", y="kk09.jpg", s=3.3, z=(1.06, 1.16), cy=.42), dict(ad="kayis", y="kk10.jpg", s=4.0, z=(1.0, 1.10), cy=.42), dict(ad="mizrak", y="kk11.jpg", s=3.4, z=(1.12, 1.02), cy=.45, pus=(.14, .10, KUM)),
