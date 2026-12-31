@@ -72,7 +72,7 @@ Yedek: sıkıntıda namaza dururdu Ebû Dâvûd 1319 (derecesi ihtilaflı); Hend
 Peygamber çizilmez, Burak çizilmez; yalnız yazı kartı.
 
 ## Teheccüd dizisi (Yasin 31.12.2026 18:43; araştırma bitti, seçim bekliyor)
-Önerilen günler: 14-21 Ocak 19:00 (namaz dizisi 13 Ocak'ta biter).
+Önerilen günler: 19:00 boş akşamlar: 14,16,17,18,20,21 (15,19,22 dolu) ve sonrası.
 1. Teheccüd nedir: İsrâ 79 (tilavetli); uykudan kalkıp kılınan gece namazı. En faziletli nafile: Müslim 2755.
 2. Gecenin son üçte biri: Buhârî 1145 (teşbih edilmez: «rahmetiyle tecelli» izahı); Tirmizî 3579 (sahih); Müslim 1770 (her gece bir saat).
 3. Üç düğüm: Buhârî 1142.
