@@ -2,26 +2,13 @@
  "_not": "Panelde görünen, kayıtlardan çıkarılamayan bilgiler. İş durumu değişince elle güncellenir (konular/YONETIM.md). gizle: o günden itibaren gösterilmez.",
  "bekleyen": [
   {
-   "ad": "Instagram biyografisini değiştir",
-   "not": "«Şimdi: KAPI» yerine «Ramazan'da: KAPI»"
+   "ad": "Tarayıcıyı aç, Claude 8 işi bitirsin",
+   "not": "Profil, sabit gönderi, abonelik; kodları sen girersin",
+   "son": "2027-01-05"
   },
   {
    "ad": "Furkan 3 «Kervan»: metin ve sahne planı",
    "not": "Sohbette; onaylarsan çizim başlar"
-  },
-  {
-   "ad": "TikTok'ta iki adımlı doğrulamayı aç",
-   "not": "Kapı dizisi başlamadan",
-   "son": "2027-02-07",
-   "gizle": "2027-02-20"
-  },
-  {
-   "ad": "YouTube'da telefon doğrulaması",
-   "not": "Uzun video ve özel kapak için"
-  },
-  {
-   "ad": "Aralık'taki 17 âyetli gönderiye tilavet satırı",
-   "not": "Uygulamadan elle eklenir, acele değil"
   }
  ],
  "uyari": [],
