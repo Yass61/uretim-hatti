@@ -357,6 +357,16 @@ def test_dagitim():
     assert m.startswith("Fudayl\n\n“Söz.”") and "Kaynak: K" in m
 
 
+def test_hikaye():
+    import hikaye
+    from datetime import datetime, timezone
+    s = datetime(2027, 1, 1, 9, tzinfo=timezone.utc)
+    g = lambda b, e, p, k=0, z="2026-12-30T19:30:00.000Z", **x: {"bolum": b, "platform": "instagram", "platform_durum": "published", "zaman": z, "ham": {"reach": e, "shares": p, "saved": k}, **x}
+    G = {"1": g("cok-izlenen", 40000, 100), "2": g("cok-gonderilen", 5000, 200), "3": g("az", 400, 90), "4": g("eski", 9000, 900, z="2026-12-20T19:30:00.000Z"),
+         "5": g("fb", 9000, 900, platform="facebook"), "6": g("kondu", 9000, 900), "7": g(None, 9000, 900)}
+    assert hikaye.adaylar(G, {"kondu"}, s) == ["cok-gonderilen", "cok-izlenen", "az"]
+
+
 def test_bekleyenler():
     import tempfile, bekleyen
     with tempfile.TemporaryDirectory() as k:

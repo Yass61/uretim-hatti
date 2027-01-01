@@ -459,6 +459,8 @@ def takvim_denetle() -> list[str]:
             sorun.append(f"{ad} ({z[:16]}) kayıtta var, Postproxy takviminde yok")
     ek = {k.get("postproxy") for y in glob.glob(os.path.join(KOK, "bolumler", "*", "dagitim.jsonl"))
           for k in map(json.loads, filter(str.strip, open(y, encoding="utf-8")))}   # öteki hesaplar aynı saatte çıkar
+    from hikaye import kayitlar
+    ek |= {k.get("postproxy") for k in kayitlar()}                                  # akşam hikâyesi
     saatler = {}
     for pid, g in uzak.items():
         if g.get("status") == "failed" or pid in ek:

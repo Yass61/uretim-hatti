@@ -57,7 +57,9 @@ def topla() -> dict:
 
 def cikmayanlar(gonderi: dict, simdi: datetime) -> list[tuple[str, str]]:
     """Saati 10 dakikadan fazla geçtiği hâlde Instagram'da yayınlanmamış kayıtlar: [(postproxy kimliği, bölüm)]."""
-    out = []
+    from hikaye import kayitlar
+    out = [(k["postproxy"], f"{k['bolum']} (hikâye)") for k in kayitlar() if not k.get("iptal") and 600 < (simdi - datetime.fromisoformat(k["zaman"])).total_seconds() < 3 * 86400
+           and (gonderi.get(k["postproxy"]) or {}).get("platform_durum") != "published"]
     for y in glob.glob(os.path.join(KOK, "bolumler", "*", "yayin.jsonl")) + glob.glob(os.path.join(KOK, "bolumler", "*", "dagitim.jsonl")):
         for satir in open(y, encoding="utf-8"):
             k = json.loads(satir) if satir.strip() else {}
