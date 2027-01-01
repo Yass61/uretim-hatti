@@ -23,7 +23,7 @@ def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest", bas=0, ek=
     m = {**({"startOffset": f"{bas}s", "endOffset": f"{ilk}s"} if ilk else {}), **({"fps": fps} if fps else {})}
     if m: p["videoMetadata"] = m
     for d in range(4):
-        r = requests.post(KOK + model + ":generateContent", params={"key": anahtar()}, timeout=900, json={"contents": [{"parts": [p, *([{"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(open(ek, "rb").read()).decode()}}] if ek else []), {"text": soru}]}], "generationConfig": {**({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if dusuk else {}), "responseMimeType": "application/json", "temperature": 0.1, "maxOutputTokens": 60000}})
+        r = requests.post(KOK + model + ":generateContent", params={"key": anahtar()}, timeout=900, json={"contents": [{"parts": [p, *([{"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(open(ek, "rb").read()).decode()}}] if ek and os.path.exists(ek) else [{"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + ek.rsplit(":", 2)[0], "mimeType": "video/mp4"}, "videoMetadata": {"startOffset": ek.rsplit(":", 2)[1] + "s", "endOffset": ek.rsplit(":", 2)[2] + "s", "fps": .5}}] if ek else []), {"text": soru}]}], "generationConfig": {**({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if dusuk else {}), "responseMimeType": "application/json", "temperature": 0.1, "maxOutputTokens": 60000}})
         if r.status_code in (429, 500, 503): print("bekleniyor", r.status_code); time.sleep(40 * (d + 1)); continue
         if r.status_code != 200: raise SystemExit(f"{r.status_code} {r.text[:400]}")
         c = r.json(); t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"]); u = c.get("usageMetadata", {}); print(video, c.get("modelVersion"), u.get("promptTokenCount"), u.get("candidatesTokenCount"), u.get("thoughtsTokenCount"), c["candidates"][0].get("finishReason"))
@@ -70,12 +70,12 @@ def kiyas(k, sesler):
     from concurrent.futures import ThreadPoolExecutor
     os.makedirs(k, exist_ok=True)
     def bir(i):
-        f, n = i; ad = os.path.basename(f).replace("-butun.mp3", ""); y = f"{k}/{ad}.{n}.kiyas.json"; (ref, kim) = KIYAS[ad[0]]; v, b, e = ref.rsplit(":", 2)
+        f, n = i; ad = f.split("=")[0] if "=" in f else os.path.basename(f).replace("-butun.mp3", ""); y = f"{k}/{ad}.{n}.kiyas.json"; (ref, kim) = KIYAS[ad[0]]; v, b, e = ref.rsplit(":", 2)
         if os.path.exists(y): return
         soru = f"Usta ve acımasız bir dublaj yönetmenisin. Önce video parçasında {kim} okumasını dinle: bu, ustalık ölçün. Sonra ekteki ayrı ses kaydını dinle (aynı rol için yeni aday, başka replikler). Ses rengi benzerliğini DEĞİL okuma ustalığını kıyasla. Yalnız JSON, Türkçe: " + """{"ritim_10": 0, "vurgu_10": 0, "cumle_sonu_10": 0, "yansitma_10": "sesi karşısındakine atıyor mu", "dogallik_10": 0, "kasinti_10": "10 çok kasıntılı", "karakter_10": 0, "genel_10": 0, "yapay_duran_an": "", "en_buyuk_eksik": "", "duzeltme": "tek cümle"}"""
-        try: json.dump(sor(v, soru, ilk=int(e), bas=int(b), fps=.5, ek=f, dusuk=True), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        try: json.dump(sor(v, soru, ilk=int(e), bas=int(b), fps=.5, ek=f.split("=")[-1], dusuk=True), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         except (SystemExit, Exception) as h: print("ALINAMADI", ad, str(h)[:200])
-    with ThreadPoolExecutor(4) as h: list(h.map(bir, [(f, n) for f in sesler if f.endswith("-butun.mp3") for n in (1, 2, 3)]))
+    with ThreadPoolExecutor(4) as h: list(h.map(bir, [(f, n) for f in sesler if f.endswith("-butun.mp3") or "=" in f for n in (1, 2, 3)]))
 def kanal(kid, k):
     """Kanalın herkese açık Videolar ve Shorts sayfalarındaki liste. RSS beslemesi robots ile kapalı olduğundan kullanılmaz."""
     o = {}
