@@ -1,0 +1,13 @@
+{
+ "_not": "Masal anlatımı provası, 01.01.2027 (Yasin: «anlatıcı çok fazla kasıyor, biraz masal anlatımı gibi olmalı»). Metin tek nefeste okunur, cümle cümle değil.",
+ "anlatici": {
+  "ses": "Enceladus",
+  "stil": "Bir kış akşamı, soba başında, ailesine ve misafirlere gerçek bir hikâye anlatan, sevilen bir dede gibi oku. Sesin sıcak, rahat ve yakın; gülümsemen sese yansıyor. Sesini kalınlaştırma, kasma, belgesel ya da fragman tonu yapma. Cümleleri birbirine bağla, doğal nefes al, merak edilecek yerde hafifçe yavaşla, konuşmaları o kişi söylüyormuş gibi canlandır ama abartma. Türkçe oku:"
+ },
+ "soz": {
+  "masal-a": {"metin": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı. “Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı. Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi. Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı. Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.", "ses": "Enceladus", "model": "gemini-3.8-flash-tts"},
+  "masal-b": {"metin": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı. “Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı. Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi. Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı. Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.", "ses": "Umbriel", "model": "gemini-3.8-flash-tts"},
+  "masal-c": {"metin": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı. “Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı. Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi. Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı. Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.", "ses": "Algieba", "model": "gemini-3.8-flash-tts"},
+  "masal-d": {"metin": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı. “Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı. Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi. Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı. Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.", "ses": "Achird", "model": "gemini-3.8-flash-tts"}
+ }
+}
