@@ -1,0 +1,137 @@
+{
+ "u3-algenib-1": {
+  "once": null,
+  "sure": 3.7,
+  "eslesme": 1.0
+ },
+ "u3-algenib-2": {
+  "once": 0.44,
+  "sure": 5.2,
+  "eslesme": 1.0
+ },
+ "u3-algenib-3": {
+  "once": 1.34,
+  "sure": 2.96,
+  "eslesme": 1.0
+ },
+ "u3-charon-1": {
+  "once": null,
+  "sure": 2.6,
+  "eslesme": 1.0
+ },
+ "u3-charon-2": {
+  "once": 0.42,
+  "sure": 4.46,
+  "eslesme": 1.0
+ },
+ "u3-charon-3": {
+  "once": 0.54,
+  "sure": 2.88,
+  "eslesme": 1.0
+ },
+ "u3-rasalgethi-1": {
+  "once": null,
+  "sure": 2.84,
+  "eslesme": 1.0
+ },
+ "u3-rasalgethi-2": {
+  "once": 0.6,
+  "sure": 4.52,
+  "eslesme": 1.0
+ },
+ "u3-rasalgethi-3": {
+  "once": 0.96,
+  "sure": 2.6,
+  "eslesme": 1.0
+ },
+ "u3-algenibx-1": {
+  "once": null,
+  "sure": 2.94,
+  "eslesme": 1.0
+ },
+ "u3-algenibx-2": {
+  "once": 0.42,
+  "sure": 5.04,
+  "eslesme": 1.0
+ },
+ "u3-algenibx-3": {
+  "once": 0.44,
+  "sure": 2.78,
+  "eslesme": 1.0
+ },
+ "c3-zubenelgenubi-1": {
+  "once": null,
+  "sure": 4.62,
+  "eslesme": 1.0
+ },
+ "c3-zubenelgenubi-2": {
+  "once": 0.3,
+  "sure": 3.22,
+  "eslesme": 1.0
+ },
+ "c3-orus-1": {
+  "once": null,
+  "sure": 4.68,
+  "eslesme": 1.0
+ },
+ "c3-orus-2": {
+  "once": 0.38,
+  "sure": 3.3,
+  "eslesme": 1.0
+ },
+ "c3-fenrir-1": {
+  "once": null,
+  "sure": 5.56,
+  "eslesme": 1.0
+ },
+ "c3-fenrir-2": {
+  "once": 0.38,
+  "sure": 3.44,
+  "eslesme": 1.0
+ },
+ "c3-puck-1": {
+  "once": null,
+  "sure": 4.16,
+  "eslesme": 1.0
+ },
+ "c3-puck-2": {
+  "once": 0.2,
+  "sure": 3.08,
+  "eslesme": 1.0
+ },
+ "c3-algieba-1": {
+  "once": null,
+  "sure": 4.12,
+  "eslesme": 1.0
+ },
+ "c3-algieba-2": {
+  "once": 0.16,
+  "sure": 2.76,
+  "eslesme": 1.0
+ },
+ "c3-zubenelgenubix-1": {
+  "once": null,
+  "sure": 4.52,
+  "eslesme": 1.0
+ },
+ "c3-zubenelgenubix-2": {
+  "once": 0.28,
+  "sure": 3.48,
+  "eslesme": 1.0
+ },
+ "k3-despina-1": {
+  "once": null,
+  "sure": 4.2,
+  "eslesme": 1.0
+ },
+ "k3-gacrux-1": {
+  "once": null,
+  "sure": 4.42,
+  "eslesme": 1.0
+ },
+ "k3-kore-1": {
+  "once": null,
+  "sure": 4.66,
+  "eslesme": 1.0
+ }
+}
