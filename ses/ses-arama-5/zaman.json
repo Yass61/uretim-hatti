@@ -1,0 +1,27 @@
+{
+ "q0": {
+  "once": null,
+  "sure": 5.1,
+  "eslesme": 1.0
+ },
+ "q1": {
+  "once": 0.88,
+  "sure": 5.7,
+  "eslesme": 1.0
+ },
+ "q2": {
+  "once": 0.36,
+  "sure": 3.94,
+  "eslesme": 1.0
+ },
+ "q3": {
+  "once": 0.46,
+  "sure": 4.6,
+  "eslesme": 1.0
+ },
+ "q4": {
+  "once": 0.54,
+  "sure": 3.08,
+  "eslesme": 1.0
+ }
+}
