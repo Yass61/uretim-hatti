@@ -68,3 +68,12 @@ Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu
 - **Akşam hikâyesi (Yasin, 01.01.2027: «Hikayeye koymaya başla»):** `hikaye.py`, ölçüm koşusunun sonunda; son 7 günün en çok gönderilen/kaydedilen kartı 20:45'te hikâyeye girer, günde bir, aynı kart bir kez. Kayıt `konular/hikaye.jsonl`. 59 sn üstü kart konmaz (bölünür).
 - **Cüneyd-i Bağdâdî denemesi (Yasin, 01.01.2027: «daha çok beğeniliyor sanki»):** 3 kartı 446 / 41.385 / 5.335 kişiye ulaştı; ilk kart sayfa yayılmadan önceydi. 28.12'den sonra yayılan yedi söz kartının konusu riya, ihlâs, kibir, öfke: kişi değil konu da olabilir. 57 ve 191 numaralı sözleri öne alındı (2 ve 4 Ocak 08:30); aynı saatteki öteki sözlerle karşılaştırılacak.
 - Ortak gönderi: Yasin'in tanıdığı sayfa yok. 1.000 takipçide uygun sayfa listesi çıkarılır; davet metnini Claude yazar, Yasin gönderir.
+
+## Platform başına düzen (Yasin, 02.01.2027: «her bir platform profesyonel şekilde yönetilmeli»)
+Ölçülen durum 2 Ocak: Instagram ve Facebook ocak boyunca dolu (günde 3-5), TikTok günde 1-2 kart, **YouTube'da takvime girmiş hiçbir şey yok**.
+- **YouTube Shorts:** hedef haftada 5 (önceki «2-3» az). İngilizce. İlk stok elde: Kapı 14 bölüm + Furkan; İngilizce ses ve ekran yazısı ister, yeni çizim istemez. İlk bölümü Yasin izler, ilk 3'ün sonucu görülmeden toplu yükleme yok. Kart konmaz. Ölçü: izlemeyi seçen oranı, tutma, abone.
+- **TikTok:** hikâyeli video önde, kart en çok günde 1. Giriş ilk 2 sn'de olay. Ölçü: tamamlama, paylaşma. 11 Ocak'ta karar.
+- **Instagram:** günde 3-4 kart sürer; Ramazan'da dizi. Ölçü: gönderme ve kaydetme oranı.
+- **Facebook:** günde 1-2 en iyi kart + dizi. Instagram'ın kopyası değil; öne çıkanlar. 11 Ocak'ta günde 4-5'ten indirilip indirilmeyeceğine bakılır.
+- Her platformun metni, kapağı, saati ayrı yazılır. Pazartesi raporu dört ayrı satır: ne tuttu, ne değişecek.
+- Kalite kapısı: denetimden geçmeyen Short yerine boş gün tercih edilir.

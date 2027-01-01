@@ -47,4 +47,4 @@ Film: ilk 30 sn tutma, ortalama izleme, tıklama oranı. Shorts: izlemeyi seçen
 1. Filmden önce sınama: Kapı 1-3 tek olay olarak en çok 3 dk'lık Short (açılış Erkam'ın kapısı, başlık karakter sözü). Yayından önce Yasin izler.
 2. 7 Şubat: 25 dk+ film. Kısa yatay film yapılmaz.
 3. Her Short filme bağlanır. 7 gün sonra ölçülür; tutan olay ve kişiden ikinci iş çıkar, tutmayan kalıp tekrarlanmaz.
-4. Ayda 1-2 büyük film, arada haftada 2-3 Short.
+4. Ayda 1-2 büyük film, haftada 5 Short (2 Ocak'ta 2-3'ten çıkarıldı; bkz. YONETIM.md).
