@@ -89,3 +89,7 @@ Kullanılmış: ayaklar şişinceye kadar (nuru-5), tek âyet (nuru-6).
 - Feridüddin Attâr (şiiri Rûhu'l-Beyân 2/324, Nisâ 164'te; Mantıku't-Tayr na't bölümü): Mûsâ'ya (a.s.) «na'leynini çıkar» denildi; Miraç'ta ise Bilâl'in (r.a.) nalın sesi duyuldu. Mûsâ (a.s.) «beni O'nun ümmetinden kıl» der. Dayandığı hadis: Buhârî 1149 (metinde Miraç kaydı yok).
 - Rûhu'l-Beyân 5/370 (Tâhâ 12): «kîle» (denildi ki) kalıbıyla «Arş'a nalınlarınla bas» sözü. HADİS DEĞİL; Leknevî, el-Âsârü'l-merfûa 92-93'te reddeder. Kartta hadis diye YAZILMAZ.
 - Üslup: iki peygamber yarıştırılmaz (Bakara 285).
+
+## Cüneyd-i Bağdâdî: yeni söz adayları (01.01.2027, Yasin'e gösterildi; seçim bekliyor)
+Kaynak: OpenITI metinleri, Kuşeyrî er-Risâle (Shamela0009953) ve Ebû Nuaym Hilye (Shamela0010495). Tercümeler bizim.
+1. Kibrin en yükseği kendini görmen, en hafifi aklına gelmesi (Hilye 10/273) · 2. Yakînle su üstünde yürüyenler, susuz ölen daha üstünleri (Risâle 1/320) · 3. Yalnız yalanın kurtaracağı yerde doğru söylemek (2/365) · 4. Karşılık için sevgi (2/491) · 5. «Kendinden ümit kesme» (Hilye 10/267) · 6. Sabır: acıyı yüz ekşitmeden içmek (1/322) · 7. Ârif: toprak, bulut, yağmur (2/480) · 8. Dünya nedir (Hilye 10/274) · 9. Kıssa: cenaze bekleyen dilenci ve içinden geçen gıybet (1/292)
