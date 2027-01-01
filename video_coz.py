@@ -18,12 +18,12 @@ ANLATI = GENEL + """{"ozet": "2 cümle", "sure_sn": 0,
 "en_guclu_5_sahne": [{"sn": 0, "ne": "", "neden_etkili": ""}], "zayif_5": [{"sn": 0, "ne": ""}], "kapanis": "son 30 sn", "izleten_3_neden": [], "tekrarlanabilir_kurallar": ["bir ekibin bu düzeye çıkması için 10 somut kural"]}"""
 SAHNE = GENEL + """Her çekimi (kesmeden kesmeye) sırayla yaz, hiçbirini atlama: {"cekimler": [{"n": 1, "bas": 0.0, "bit": 0.0, "olcek": "çok geniş/geniş/orta/yakın/çok yakın", "aci": "göz/alt/üst/kuş/omuz üstü/öznel", "kamera": "sabit/ileri/geri/kaydırma/dönme/titrek", "hareket": "karede gerçekten ne hareket ediyor; yalnız kamera mı", "icerik": "kısa", "isik": "", "ses": "anlatıcı/diyalog/efekt/müzik/sessiz", "soz_goruntu": "görüntü sözü aynen mi gösteriyor, tamamlıyor mu, karşıt mı", "gecis": "kesme/eritme/karartma/benzer şekil"}], "ritim": "nerede hızlanıyor, nerede duruyor", "tekrar_eden_gorsel_motifler": []}"""
 SENARYO = GENEL + """Bu bir siyer bölümü. Senaryoyu bir senarist gibi sök: {"tek_cumle": "bölüm ne hakkında", "bas_kisi_ve_istegi": "", "engel": "", "acilis": {"ilk_soz_kimin": "anlatıcı/kişi", "ilk_15sn": "", "zaman": "olayın neresinden başlıyor (baştan/ortadan)"}, "sahneler": [{"bas": 0, "bit": 0, "yer": "", "kisiler": "", "ne_olur": "", "ne_degisti": "sahne sonunda ne değişti", "anlatici_mi_diyalog_mu": "", "gerilim_1_10": 0, "sonraki_sahneye_bag": ""}], "tarihi_iddialar": [{"sn": 0, "iddia": "tarih, sayı, isim, olay, rüya, diyalogdaki bilgi", "kaynak_soyleniyor_mu": ""}], "uydurma_gorunen_diyalog_ve_ayrinti": [{"sn": 0, "ne": ""}], "kaynak_gosterimi": "", "onceki_sonraki_bolume_bag": "", "ders_nasil_veriliyor": "", "son_30sn": "", "gereksiz_uzayan_yerler": [], "en_iyi_3_senaryo_hamlesi": [], "zayif_3_nokta": []}"""
-def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest"):
+def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest", bas=0, ek=None, dusuk=False):
     p = {"inlineData": {"mimeType": "audio/mp3" if video.endswith(".mp3") else "video/mp4", "data": base64.b64encode(open(video, "rb").read()).decode()}} if os.path.exists(video) else {"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + video, "mimeType": "video/mp4"}}
-    m = {**({"startOffset": "0s", "endOffset": f"{ilk}s"} if ilk else {}), **({"fps": fps} if fps else {})}
+    m = {**({"startOffset": f"{bas}s", "endOffset": f"{ilk}s"} if ilk else {}), **({"fps": fps} if fps else {})}
     if m: p["videoMetadata"] = m
     for d in range(4):
-        r = requests.post(KOK + model + ":generateContent", params={"key": anahtar()}, timeout=900, json={"contents": [{"parts": [p, {"text": soru}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.1, "maxOutputTokens": 60000}})
+        r = requests.post(KOK + model + ":generateContent", params={"key": anahtar()}, timeout=900, json={"contents": [{"parts": [p, *([{"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(open(ek, "rb").read()).decode()}}] if ek else []), {"text": soru}]}], "generationConfig": {**({"mediaResolution": "MEDIA_RESOLUTION_LOW"} if dusuk else {}), "responseMimeType": "application/json", "temperature": 0.1, "maxOutputTokens": 60000}})
         if r.status_code in (429, 500, 503): print("bekleniyor", r.status_code); time.sleep(40 * (d + 1)); continue
         if r.status_code != 200: raise SystemExit(f"{r.status_code} {r.text[:400]}")
         c = r.json(); t = "".join(x.get("text", "") for x in c["candidates"][0]["content"]["parts"]); u = c.get("usageMetadata", {}); print(video, c.get("modelVersion"), u.get("promptTokenCount"), u.get("candidatesTokenCount"), u.get("thoughtsTokenCount"), c["candidates"][0].get("finishReason"))
@@ -53,6 +53,17 @@ def karakter(k, v):
     if os.path.exists(y): return
     soru = GENEL + "Bu bir Türkçe animasyon dizisi için karakter sesi adayı. Rol — " + ROL[ad[0]] + """. Sert ve dürüst değerlendir: {"algilanan_yas": "", "cinsiyet": "", "rol_uyumu_10": 0, "oyunculuk_10": 0, "dogallik_10": "gerçek dublaj sanatçısı gibi 10, yapay makine sesi 1", "turkce_telaffuz_10": 0, "yanlis_okunan": ["yanlış ya da tuhaf okunan kelimeler"], "kusur": "patlama, cızırtı, yutma, abartı var mı", "tek_cumle": ""}"""
     json.dump(sor(v, soru), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+DUBLAJ = "Usta bir dublaj yönetmenisin. Bu parçayı ses için dinle; görüntü yalnız kimin konuştuğunu anlamaya yarar. YALNIZ duyduğuna dayan, emin olmadığına null yaz. Yanıt Türkçe ve yalnız JSON. Replikleri aynen dökme. Zaman: videonun başından saniye.\n" + """{"dil": "konuşulan dil", "kisiler": [{"kim": "karakter adı (emin değilsen tarif)", "en_iyi_anlar": [{"bas": 0, "bit": 0, "durum": "kızgın/alaycı/ikna/korku/sakin emir vb."}], "yas": "", "perde": "çok kalın/kalın/orta/ince", "ses_dokusu": "pürüzlü, temiz, göğüsten, genizden vb.", "hiz": "saniyede yaklaşık sözcük", "sozcuk_arasi_durak": "var mı, nerede", "cumle_sonu": "düşüyor/asılı/keskin kesiyor", "vurgu": "hangi sözcüğe, nasıl", "nefes": "", "ses_yuksekligi": "uzağa mı yakına mı konuşuyor", "duygu_nasil_veriliyor": "", "yapay_sesle_taklit_talimati": "aynı ETKİYİ verecek, oyuncu adı anmayan 2 cümlelik okuma yönergesi"}], "ortak_kurallar": ["bu seslendirmeyi inandırıcı kılan somut, uygulanabilir kurallar"], "konusma_gecisleri": "karşılıklı konuşmada iki replik arası kaç saniye, üst üste binme var mı", "mekan_sesi": "yankı, oda, ortam sesi", "muzik": "konuşma altında var mı"}"""
+def dublaj(k, isler):
+    """isler: «videoid:bas:bit» (sn). Tanınmış dublajların OKUMA üslubu çıkarılır; gerçek kişinin sesi kopyalanmaz (02.01.2027)."""
+    from concurrent.futures import ThreadPoolExecutor
+    os.makedirs(k, exist_ok=True)
+    def bir(i):
+        v, b, e = i.rsplit(":", 2); y = f"{k}/{v}-{int(b):05d}.dublaj.json"
+        if os.path.exists(y): return
+        try: json.dump(sor(v, DUBLAJ, ilk=int(e), bas=int(b), fps=.5, dusuk=True), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        except (SystemExit, Exception) as h: print("ALINAMADI", i, str(h)[:200])
+    with ThreadPoolExecutor(4) as h: list(h.map(bir, isler))
 def kanal(kid, k):
     """Kanalın herkese açık Videolar ve Shorts sayfalarındaki liste. RSS beslemesi robots ile kapalı olduğundan kullanılmaz."""
     o = {}
@@ -77,6 +88,7 @@ def kanal(kid, k):
     for i, v in o.items(): print(i, "|", v["baslik"], "|", v["izlenme"], "|", v["sure"])
 if __name__ == "__main__":
     if sys.argv[1] == "kanal": kanal(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "dublaj": dublaj(sys.argv[2], sys.argv[3:])
     elif sys.argv[1] == "karakter": [karakter(sys.argv[2], v) for v in sys.argv[3:]]
     elif sys.argv[1] == "ses": [ses(sys.argv[2], v) for v in sys.argv[3:]]
     else: [coz(sys.argv[2], v) for v in sys.argv[3:]]
