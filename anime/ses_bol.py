@@ -35,6 +35,7 @@ def bol(y, cumleler, adlar, K, model):
         x = a[int(kes[i] * SR):int(kes[i + 1] * SR)].copy(); k = int(.008 * SR); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "160k", f"{K}/{ad}.mp3"], input=x.tobytes(), check=True)
         Z[ad] = dict(once=round(S[i][0] - S[i - 1][1], 2) if i else None, sure=round(S[i][1] - S[i][0], 2), eslesme=round(S[i][2], 2)); print(ad, Z[ad], flush=True)
+    x = a[int(kes[0] * SR):int(kes[-1] * SR)]; subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-16:TP=-1.5", "-b:a", "160k", y.replace("-ham.mp3", "-butun.mp3")], input=x.tobytes(), check=True)   # kesilmemiş paragraf
     return Z
 if __name__ == "__main__":
     from faster_whisper import WhisperModel
@@ -45,7 +46,7 @@ if __name__ == "__main__":
         if all(a in Z and os.path.exists(f"{K}/{a}.mp3") for a in adlar): continue
         c = [okunus(L["soz"][a]) for a in adlar]
         for d in range(3):                                         # okuma metne uymuyorsa yeniden okutulur
-            open(f"{K}/{p}-ham.mp3", "wb").write(gemini(" ".join(c), L["anlatici"]))
+            open(f"{K}/{p}-ham.mp3", "wb").write(gemini(" ".join(c), {**L["anlatici"], **L.get("ozel", {}).get(p, {})}))
             try: Z.update(bol(f"{K}/{p}-ham.mp3", c, adlar, K, W)); break
             except ValueError as h: print("yeniden:", h, flush=True)
         else: sys.exit(f"DUR: {p} üç kez metne uymadı")

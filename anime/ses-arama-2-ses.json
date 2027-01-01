@@ -1,0 +1,125 @@
+{
+ "_not": "Ses araması 2 (Yasin 01.01.2027 19:49: «sesi beğenmedim yine»). Sade okuma tarifi.",
+ "anlatici": {
+  "ses": "Charon",
+  "stil": "Sakin, doğal bir sesle anlat. Rol yapma, acele etme:"
+ },
+ "paragraf": {
+  "a": [
+   "a0",
+   "a1",
+   "a2",
+   "a3",
+   "a4"
+  ],
+  "b": [
+   "b0",
+   "b1",
+   "b2",
+   "b3",
+   "b4"
+  ],
+  "c": [
+   "c0",
+   "c1",
+   "c2",
+   "c3",
+   "c4"
+  ],
+  "d": [
+   "d0",
+   "d1",
+   "d2",
+   "d3",
+   "d4"
+  ],
+  "e": [
+   "e0",
+   "e1",
+   "e2",
+   "e3",
+   "e4"
+  ],
+  "f": [
+   "f0",
+   "f1",
+   "f2",
+   "f3",
+   "f4"
+  ],
+  "g": [
+   "g0",
+   "g1",
+   "g2",
+   "g3",
+   "g4"
+  ]
+ },
+ "ozel": {
+  "a": {
+   "ses": "Charon",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "b": {
+   "ses": "Sadaltager",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "c": {
+   "ses": "Rasalgethi",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "d": {
+   "ses": "Iapetus",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "e": {
+   "ses": "Algenib",
+   "model": "gemini-3.8-flash-tts"
+  },
+  "f": {
+   "ses": "Umbriel",
+   "model": "gemini-3.1-flash-tts-preview"
+  },
+  "g": {
+   "ses": "Charon",
+   "model": "gemini-3.1-flash-tts-preview"
+  }
+ },
+ "soz": {
+  "a0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "a1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "a2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "a3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "a4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "b0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "b1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "b2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "b3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "b4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "c0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "c1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "c2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "c3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "c4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "d0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "d1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "d2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "d3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "d4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "e0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "e1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "e2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "e3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "e4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "f0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "f1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "f2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "f3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "f4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "g0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "g1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "g2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "g3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "g4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı."
+ }
+}
