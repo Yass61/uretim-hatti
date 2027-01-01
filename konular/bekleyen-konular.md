@@ -100,3 +100,7 @@ Anne baba: (1) Câhime, «cennet annenin ayakları altında» Nesâî 3104 hasen
 Evlat: (5) Akra' b. Hâbis, on çocuk, Buhârî 5997 · (6) Ümâme ile namaz, Buhârî 516 · (7) Hz. Fâtıma'ya ayağa kalkması, Ebû Dâvûd 5217 sahih · (8) Nu'mân b. Beşîr, evlatlar arasında adalet, Buhârî 2587
 Eş: (9) Ümmü Seleme'nin Hudeybiye'deki görüşü, Buhârî 2731 · (10) koşu yarışı, Ebû Dâvûd 2578 sahih · (11) Hz. Ömer, «ailesinin içinde çocuk gibi», İhyâ 2/44 (havuz 237) · (12) ailene harcadığın dinar, Müslim 995
 Kullanılmaz: Tirmizî 1952 (güzel terbiye; zayıf), Ebû Dâvûd 5142 (vefattan sonra iyilik; derecesi tartışmalı).
+
+## Hz. Ebû Bekir'in (r.a.) güzellikleri: on kart (01.01.2027, Yasin istedi; ilk kartın metni ve liste gösterildi)
+(1) Babası Müslüman olurken ağladı: İbn Hacer, İsâbe 7/238 (Enes; «senedi sahih»; Hâkim: Şeyhayn şartınca sahih). «Yaşlıyı evinde bıraksaydın» İbn Hişâm 2/406 · (2) Süt: «içti, ben hoşnut oldum» Buhârî 3652 · (3) «Ailene ne bıraktın?» Tirmizî 3675 hasen sahih · (4) Zayıf köleler ve babasının sorusu: İbn Hişâm 1/319 · (5) Herkes anlamadı, o ağladı: Buhârî 466, 3654 · (6) Hz. Ömer'le kırgınlık: Buhârî 3661 · (7) Bugün kim oruçlu? Müslim 1028 · (8) Halife oldu, koyun sağmaya devam etti: İbn Sa'd 3/138-139 · (9) Övülünce duası: Üsdü'l-gâbe 3/221 (Asmaî, senedi kopuk) · (10) «En hayırlınız olmadığım hâlde» İbn Hişâm 2/661
+Zaten var, tekrar edilmez: mirac-8 (o söylediyse), nur-22 (Mistah), tevekkül-2 (mağara), güzel giyinmek kibir mi.
