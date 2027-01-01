@@ -46,3 +46,9 @@ Ummaz ×2, Bir Kıssa Bir Işık ×2: tek erkek ses, 40-55 yaş, tok; dakikada 9
 ## Kararlar (01.01.2027 akşam)
 - Yasin: Replicate'e GEÇİLMİYOR («gerek yok o zaman geçmeye»); klipler vidIQ'dan, sohbetten başlatılır. Bant'ın klip adımı anahtar olmadığı için atlar.
 - Yasin sesi beğenmedi, «patlama var». Sebep: gemini-3.8 WAV veriyor, ses_provasi.gemini ham ses sanıyordu (başta/sonda patlama; 1-4 numaralı ilk örneklerde de vardı); ayrıca tanh ezmesi. İkisi düzeltildi, test var. Yeni örnekler ses-arama-2: 1 Charon, 2 Sadaltager, 3 Rasalgethi, 4 Iapetus, 5 Algenib, 6 Umbriel (eski 2, temiz).
+
+## Ses araştırması 2 (01.01.2027 20:00; 7 Türkçe video daha; toplam 13, açılışında anlatıcı olan 11)
+- Hepsi erkek, orta-kalın ses. İki ayrı tarz var: UZUN FİLM belgesel/epik, yavaş (dk'da 42-124 kelime), 1-4 sn es, müzik susunca yükselir (Sözler Köşkü 3,4-4,2 mn; Hayalhanem; Ummaz; Bir Kıssa Bir Işık). KISA VİDEO canlı, 130-165 kelime: İslam Kahramanları 809 bin (sohbet hocası gibi, sözleri canlandırıyor, 165), Nurdan Hatıralar (vaiz, 155), Hurma Gölgesinde 518 bin (sakin-dinî, 130).
+- Ortak yoran yan: aynı gerginliğin hiç düşmemesi. Sakin «dede masalı» tarzını kullanan çıkmadı.
+- Motor: Edebiyattan Sinemaya açıklamasında «Ses: Gemini TTS» yazıyor (bizimkiyle aynı). Gemini dinleyici o sesi «insan» sandı → «yapay mı» yargısı GÜVENİLMEZ. Dastaan Vibes insan seslendirmen (Jameel Aslam) kullanıyor.
+- ElevenLabs anahtarımız 401 (geçersiz/boş). vidIQ'da ElevenLabs sesleri var: 1.000 harf en çok 28 kredi.

@@ -1,0 +1,73 @@
+{
+ "_not": "Ses araması 4: sohbet tarzı, canlı (kısa videoda öne çıkan kanalların tarzı).",
+ "anlatici": {
+  "model": "gemini-3.8-flash-tts",
+  "stil": "Dostlarına heyecanlı bir olayı anlatan, sohbeti tatlı bir hoca gibi anlat. Canlı, içten, akıcı; cümleleri birbirine bağla, hızlı orta tempoda:"
+ },
+ "paragraf": {
+  "m": [
+   "m0",
+   "m1",
+   "m2",
+   "m3",
+   "m4"
+  ],
+  "n": [
+   "n0",
+   "n1",
+   "n2",
+   "n3",
+   "n4"
+  ],
+  "o": [
+   "o0",
+   "o1",
+   "o2",
+   "o3",
+   "o4"
+  ],
+  "p": [
+   "p0",
+   "p1",
+   "p2",
+   "p3",
+   "p4"
+  ]
+ },
+ "ozel": {
+  "m": {
+   "ses": "Umbriel"
+  },
+  "n": {
+   "ses": "Sadaltager"
+  },
+  "o": {
+   "ses": "Algieba"
+  },
+  "p": {
+   "ses": "Achird"
+  }
+ },
+ "soz": {
+  "m0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "m1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "m2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "m3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "m4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "n0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "n1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "n2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "n3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "n4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "o0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "o1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "o2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "o3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "o4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "p0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "p1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "p2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "p3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "p4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı."
+ }
+}
