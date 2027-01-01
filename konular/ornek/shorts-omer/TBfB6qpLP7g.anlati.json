@@ -1,0 +1,173 @@
+{
+ "ozet": "Ömer bin Hattab, kız kardeşi ve eniştesinin Müslüman olduğunu öğrenip öfkeyle evlerini basar ve onlara şiddet uygular. Yerdeki Kuran ayetlerini okuyunca kalbi yumuşar ve gizlenen sahabinin Peygamber'in kendisi hakkındaki duasını müjdelemesiyle İslam'a yönelir.",
+ "sure_sn": 51,
+ "kanca": {
+  "ilk_kare": "Ömer'in odanın ortasında öfkeyle hesap sorduğu an ve üstte 'Hz Ömer nasıl müslüman oldu?' başlığı.",
+  "ilk_10sn": "Ömer içeri girip İslam'a girdiklerini teyit ederek eniştesine saldırır, kız kardeşi araya girerken Ömer onu da yere savurur.",
+  "soru": "Büyük bir öfkeyle saldıran Ömer, nasıl ve neyin etkisiyle İslam'ı kabul edecek?",
+  "soru_kac_sn": 0,
+  "cevap_kac_sn": 35
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 8,
+   "islev": "kanca",
+   "ne_olur": "Ömer içeri girip hesap sorar, fiziksel saldırı ve kavga yaşanır.",
+   "duygu": "Öfke ve dehşet"
+  },
+  {
+   "bas": 8,
+   "bit": 15,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Yere düşen kız kardeşi korkusuzca şehadet getirerek meydan okur.",
+   "duygu": "Kararlılık ve şaşkınlık"
+  },
+  {
+   "bas": 15,
+   "bit": 21,
+   "islev": "dönüm",
+   "ne_olur": "Ömer yerdeki sayfayı fark eder, sakinleşmeye başlar ve sayfayı ister.",
+   "duygu": "Merak ve duraksama"
+  },
+  {
+   "bas": 21,
+   "bit": 34,
+   "islev": "doruk",
+   "ne_olur": "Ömer ayetleri okur ve sözlerin ilahi azametinden derinden etkilenir.",
+   "duygu": "Huşu ve aydınlanma"
+  },
+  {
+   "bas": 34,
+   "bit": 51,
+   "islev": "sonuç",
+   "ne_olur": "Gizlenen sahabi ortaya çıkarak Resulullah'ın duasını haber verir.",
+   "duygu": "Umut ve teslimiyet"
+  }
+ ],
+ "merak_zinciri": [
+  "Ömer'in şiddetine karşı aile ne tepki verecek? (08. saniyede şehadetle kapandı)",
+  "Ömer yerdeki sayfayı yakınca mı yoksa okuyunca mı tepki verecek? (21. saniyede okumaya başlamasıyla kapandı)",
+  "Ömer okuduğu sözleri inkâr mı edecek teslim mi olacak? (33. saniyede ibadete layık tek ilahı ikrar etmesiyle kapandı)",
+  "Ortaya çıkan kişinin getirdiği haber Ömer'i nasıl etkileyecek? (48. saniyede şaşkınlıkla kabul yönelimiyle kapandı)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 0,
+  "diyalog_payi_yuzde": 85,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 15,
+  "konusan_ses_sayisi": 4,
+  "cumle_uzunlugu": "Kısa ve vurgulu cümleler ile monolog şeklinde içsel sorgulama.",
+  "zaman_kipi": "Görülen geçmiş zaman ve geniş zaman",
+  "dil_ozellikleri": [
+   "Karşıtlık (öfke vs. teslimiyet)",
+   "Retorik soru (Orada duran şeyden mi okuyordunuz?)",
+   "Yakarış ve dua aktarımı"
+  ],
+  "didaktik_mi": "Ders 23-34 sn arasında Ömer'in ayetleri okuyup putperestliğin anlamsızlığını ve tek ilah gerçeğini idrak etmesiyle veriliyor."
+ },
+ "ses": {
+  "anlatici_tonu": "Yok (doğrudan karakter replikleri ve iç ses aktarımı)",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gerilim ve dramatik yaylılar / ney temelli hüzünlü Doğu ezgisi",
+    "islev": "Sahnedeki şiddet ve manevi dönüşümün atmosferini destekleme"
+   }
+  ],
+  "sessizlik_anlari": [
+   16,
+   21
+  ],
+  "efektler": [
+   "03. sn itme ve boğuşma hışırtısı",
+   "07. sn kadının feryadı ve darbe sesi",
+   "15. sn parşömenin hışırtısı",
+   "22. sn iç ses yankısı"
+  ],
+  "kuran_tilaveti": "22-25 sn arasında Taha Suresi'nin ilgili ayetinin Türkçe meali iç ses/dış ses olarak okunmaktadır."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Animasyon değil; yüksek bütçeli tarihi drama canlı çekim (live-action dizi sahnesi).",
+  "renk_paleti": "Sarı, kahverengi, kum beji ve zeytin yeşili sıcak çöl tonları.",
+  "isik": "Pencerelerden sızan doğal sert çöl ışığı ile gölgeli iç mekan.",
+  "arka_plan_ayrintisi": "Döneme uygun ahşap kafes pencereler, hasır zemin, kaba taş duvarlar.",
+  "karakter_tasarimi": "Dönem kıyafetleri, sarıklar, cübbeler ve sakallı tarihi karakter tiplemeleri.",
+  "karakter_tutarliligi": "Canlı oyuncu performansı olduğu için karakterler sahneler boyunca tamamen tutarlıdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Ömer yüzü ve bedeni gösterilerek canlandırılmıştır; sahabe doğrudan ekranda yer almaktadır.",
+  "yazi_kullanimi": "Üstte sarı çerçeveli 'Hz Ömer nasıl müslüman oldu?' sorusu ve altta sarı vurgulu Türkçe altyazı."
+ },
+ "teknik": {
+  "hareket_turu": "Tam canlı çekim sinematik kamera hareketleri (omuz kamerası, yakın plan ve karşı açı kesmeleri).",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Türkçe dublaj ile oyuncunun Arapça dudak hareketleri arasında kısmi uyum mevcut.",
+  "ortalama_klip_sn": 3.2,
+  "yontem_tahmini": "Profesyonel televizyon dizisi prodüksiyonu (MBC yapımı Hz. Ömer dizisi) üzerine sosyal medya altyazı ve kırpma uygulaması."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 7,
+   "ne": "Kız kardeşinin aldığı darbeye rağmen gözünü kırpmadan şehadet getirmesi.",
+   "neden_etkili": "Korkunun yerini mutlak imanın alması Ömer'in öfkesini kıran ilk kırılma noktasıdır."
+  },
+  {
+   "sn": 16,
+   "ne": "Yerdeki küçük sarı parşömene yapılan yakın plan odaklanma.",
+   "neden_etkili": "Gerilimi durduran ve sahnenin yönünü tamamen değiştiren odak nesnesidir."
+  },
+  {
+   "sn": 22,
+   "ne": "Ömer'in ayetleri okurken yüz ifadesinin sertlikten hayrete evrilmesi.",
+   "neden_etkili": "İçsel dönüşümün mimiklerle çok iyi yansıtılması."
+  },
+  {
+   "sn": 33,
+   "ne": "Ömer'in 'Ondan başka kimseye ibadet edilmemeli' itirafı.",
+   "neden_etkili": "Karakterin kibrinin ve şirk inancının çöktüğü anı simgeler."
+  },
+  {
+   "sn": 40,
+   "ne": "Sahabinin Resulullah'ın duasını aktardığı an.",
+   "neden_etkili": "Olayın kader planındaki yerini açıklayarak anlatıyı zirveye taşır."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 1,
+   "ne": "Dikey video formatına uydurulurken üst ve alt kısımlara kalın siyah boşluklar bırakılması."
+  },
+  {
+   "sn": 5,
+   "ne": "Fiziksel temas anındaki hızlı kurgunun yer yer takip edilebilirlikten uzaklaşması."
+  },
+  {
+   "sn": 18,
+   "ne": "Dublaj tonlamasının bazı yerlerde oyuncunun sert beden diliyle tam örtüşmemesi."
+  },
+  {
+   "sn": 26,
+   "ne": "Arka plandaki fon müziğinin repliklerin duygusunu bazen bastıracak kadar öne çıkması."
+  },
+  {
+   "sn": 50,
+   "ne": "Videonun doruk noktasında, Ömer'in cevabı henüz tamamlanmadan aniden kesilmesi."
+  }
+ ],
+ "kapanis": "Sahabi, Resulullah'ın İslam'ı güçlendirmek için Ömer veya Ebu Cehil'den birini hidayete erdirmesi yönündeki duasını aktarır; Ömer şaşkınlıkla 'Gerçekten öyle mi dedi?' diye sorar.",
+ "izleten_3_neden": [
+  "Tarihin en bilinen ve dramatik hidayet anlarından birini canlandırması.",
+  "Şiddetli öfkeden derin bir huşuya geçişteki ani duygu değişimi.",
+  "Güçlü oyunculuk performansı ve etkileyici dublaj replikleri."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Karakterin ilk saniyede yüksek bir çatışma ve öfkeyle sahneye girmesini sağla.",
+  "Fiziksel gerilimi aniden durduran gizemli/anlamlı bir nesneye (parşömen) odaklan.",
+  "Karakterin dönüşümünü dışsal bir nasihatle değil, kendi içsel okuması ve sorgulamasıyla başlat.",
+  "Replikleri kısa, keskin ve vurucu tut; düşünme payı için kısa esler bırak.",
+  "Dönüm noktasında karakterin yüzündeki mikro mimik değişimlerini yakın planla yakala.",
+  "Metin içinde doğrudan merak unsuru barındıran başlığı video boyunca görünür kıl.",
+  "Dramatik zirveyi kaderî/ruhsal bir referansla (Peygamber duası gibi) taçlandır.",
+  "Arka plan müziğini karakterin duygu değişimine paralel olarak yükselt veya yumuşat.",
+  "Karakterin mağlup olduğu anı kendi isteğiyle teslim oluşu şeklinde kurgula.",
+  "Kurguyu bir sonraki adımı merak ettirecek bir soru veya şaşkınlık repliğiyle sonlandır."
+ ]
+}

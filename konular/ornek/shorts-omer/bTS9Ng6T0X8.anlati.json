@@ -1,0 +1,186 @@
+{
+ "ozet": "Hz. Ömer'in İslam Peygamberi'ni öldürmek üzere çıktığı yolda kız kardeşi ve eniştesinin Müslüman olduğunu öğrenip Kur'an ayetlerinden etkilenerek İslamiyet'i kabul etmesi anlatılmaktadır. Video, Hz. Ömer ve Hz. Hamza'nın Müslüman oluşlarıyla İslam davasının kazandığı manevi gücü ve samimiyeti vurgulayarak sonlanır.",
+ "sure_sn": 180,
+ "kanca": {
+  "ilk_kare": "Kabe ve Mekke evlerinin kuşbakışı 3 boyutlu modellemesi.",
+  "ilk_10sn": "Daru'n-Nedve meclisi toplanıp Hz. Muhammed'in öldürülmesi kararını alır ve bu görevi Hz. Ömer üstlenir.",
+  "soru": "Hz. Ömer Peygamber'i öldürme kastıyla çıktığı bu tehlikeli yolculukta ne ile karşılaşacak ve nasıl durdurulacak?",
+  "soru_kac_sn": 9,
+  "cevap_kac_sn": 144
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 16,
+   "islev": "kanca",
+   "ne_olur": "Daru'n-Nedve suikast kararı alır, Hz. Ömer kılıcını kuşanıp yola çıkar.",
+   "duygu": "Gergin, tehditkar"
+  },
+  {
+   "bas": 17,
+   "bit": 37,
+   "islev": "kuruluş",
+   "ne_olur": "Nuaym bin Abdullah ile karşılaşır; kız kardeşi ve eniştesinin Müslüman olduğunu öğrenir.",
+   "duygu": "Şaşkınlık, öfke"
+  },
+  {
+   "bas": 38,
+   "bit": 99,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Kız kardeşinin evine yönelir, Taha suresinin okunduğunu duyar, kapıyı kırıp içeri dalar ve şiddet uygular.",
+   "duygu": "Hiddet, çatışma"
+  },
+  {
+   "bas": 100,
+   "bit": 134,
+   "islev": "dönüm",
+   "ne_olur": "Akan kanı görünce kalbi yumuşar, temizlenip Taha suresi ayetlerini okur.",
+   "duygu": "Merhamet, uyanış"
+  },
+  {
+   "bas": 135,
+   "bit": 226,
+   "islev": "doruk",
+   "ne_olur": "Daru'l-Erkam'a gider, Hz. Hamza onu karşılar, Efendimiz'in huzurunda şehadet getirir.",
+   "duygu": "Huşu, teslimiyet, zafer"
+  },
+  {
+   "bas": 227,
+   "bit": 300,
+   "islev": "sonuç",
+   "ne_olur": "Hz. Hamza ve Hz. Ömer'in İslam'a katılışının büyüklüğü ve imandaki samimiyet vurgulanır.",
+   "duygu": "Coşku, ilham, kararlılık"
+  }
+ ],
+ "merak_zinciri": [
+  "Hz. Ömer Resulullah'ı öldürebilecek mi? (09. saniyede açılır, 37. saniyede hedefi evine dönünce ötelenir)",
+  "Kız kardeşinin evinde ne yapacak? (39. saniyede açılır, 107. saniyede vicdan azabıyla yatışınca kapanır)",
+  "Kur'an ayetlerini okuyunca ne tepki verecek? (118. saniyede açılır, 131. saniyede etkilenmesiyle kapanır)",
+  "Daru'l-Erkam'a girdiğinde çatışma çıkacak mı? (153. saniyede açılır, 214. saniyede barışçıl teslimiyetle kapanır)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 85,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 0,
+  "konusan_ses_sayisi": 1,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta, dinamik ve anlatıyı hızlandıran cümleler",
+  "zaman_kipi": "Şimdiki zaman ve geniş zaman hikaye kipi (-iyor, -ir)",
+  "dil_ozellikleri": [
+   "Retorik sorular: 'Ve bu vazife kime düşüyor?' (00:09), 'Siz ne okuyordunuz diyor' (01:14)",
+   "Dramatik tekrarlar: 'Ömer geliyor Ömer' (01:59)",
+   "Karşıtlıklar: Kılıçla öldürmeye gitmek ile teslim olup iman etmek (00:15 - 02:25)"
+  ],
+  "didaktik_mi": "Ders 02:40 ile 03:00 arasında doğrudan anlatıcı yorumuyla verilir; imanın gücünün ve fedakarlığın ancak 'samimiyet' ile açıklanabileceği belirtilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Heyecanlı, sürükleyici, hitabeti güçlü ve duygusal tonlamalı",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Ortadoğu tınılı yaylılar ve vurmalılar eşliğinde tempolu fon müziği",
+    "islev": "Gerilimi ve tarihi anlatı atmosferini beslemek"
+   },
+   {
+    "sn": 140,
+    "tur": "Tasavvufi ve ilahi ezgisi içeren koro vokalleri (Salavat / ilahi fonu)",
+    "islev": "Huşu ve teslimiyet hissini zirveye taşımak"
+   }
+  ],
+  "sessizlik_anlari": [],
+  "efektler": [
+   "Ateş çıtırtısı (00:03)",
+   "Kılıç kınından çıkma sesi (00:12)",
+   "Rüzgar ve çöl uğultusu (00:14)",
+   "Kapı yumruklama / vurma sesi (00:51)",
+   "Yumruk ve darbe sesi (01:04)",
+   "Su dökülme / abdest sesi (01:29)",
+   "Mum alevi / yanma sesi (01:40)",
+   "Kapı gıcırtısı ve çarpması (02:13)"
+  ],
+  "kuran_tilaveti": "00:47-00:49 arasında Taha Suresi 1-2. ayetleri ekranda hat yazısıyla gösterilirken arka planda hafif tilavet duyulur."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Hücre gölgelendirmeli (cel-shaded) 3B animasyon, hafif çizgi roman / gravür dokusuyla birleştirilmiş stilize realizm.",
+  "renk_paleti": "Çöl beji, kum sarısı, gece laciverti, kan kırmızısı ve parlak beyaz ışık tonları.",
+  "isik": "Sahabe ve önemli şahsiyetlerin yüzlerinden yayılan yoğun ilahi hale/nur ışığı; iç mekanlarda mum ve şömine aydınlatması.",
+  "arka_plan_ayrintisi": "Mekke mimarisi, kerpiç evler, kilim desenleri, palmiyeler ve çöl dokusu yeterli düzeyde detaylandırılmış.",
+  "karakter_tasarimi": "Döneme uygun cübbe, sarık ve kuşaklar; yüz hatları kutsal figürlerde nurla örtülü, diğerlerinde stilize 3B model.",
+  "karakter_tutarliligi": "Ana karakterlerin (Hz. Ömer, Nuaym, Said vb.) modelleri sahne geçişlerinde tutarlıdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Ömer, Hz. Hamza ve Efendimiz'in yüz kısımları İslami gelenek gereği yoğun beyaz bir nur ve ışık hüzmesiyle parlatılarak yüz hatları gizlenmiştir.",
+  "yazi_kullanimi": "Videoda konuşulanları kelime kelime vurgulayan dinamik sarı/beyaz Türkçe altyazılar ve Kur'an ayeti için Arapça hat metni (00:48)."
+ },
+ "teknik": {
+  "hareket_turu": "3B modellerin canlandırıldığı hibrit animasyon (%70 karakter rig animasyonu, %30 durağan planlarda kamera kaydırması/zoom).",
+  "yapay_zeka_izleri": null,
+  "dudak_senkronu": "Yüzü açık olan yan karakterlerde temel düzeyde ağız hareketleri mevcut ancak tam fonetik senkron içermiyor.",
+  "ortalama_klip_sn": 3.5,
+  "yontem_tahmini": "Blender veya benzeri bir 3B yazılımında 'cel-shaded' (çizgi film) shader'lar kullanılarak modellenip sahnelenmiş ve kurgulanmış."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 12,
+   "ne": "Hz. Ömer'in kılıcını kuşanıp kararlı adımlarla ilerlediği sahne.",
+   "neden_etkili": "Karakterin azametini ve niyetinin ciddiyetini güçlü bir görsel dille hissettirir."
+  },
+  {
+   "sn": 104,
+   "ne": "Hz. Ömer'in vuruşunun gölge silüeti üzerinden verilmesi ve kağıda damlayan kan.",
+   "neden_etkili": "Şiddeti doğrudan göstermeyip sanatsal bir dramatik gerilimle sunması etkileyicidir."
+  },
+  {
+   "sn": 142,
+   "ne": "Hz. Ömer'in yere diz çöküp eriyen mum metaforuyla kalbinin yumuşaması.",
+   "neden_etkili": "Görsel benzetme yoluyla karakterdeki içsel dönüşümü çok başarılı anlatır."
+  },
+  {
+   "sn": 210,
+   "ne": "Kapının iki yanında Hz. Hamza ile Hz. Ömer'in yüz yüze geldiği an.",
+   "neden_etkili": "İki büyük heybetli figürün karşılaşmasındaki statik güç dengesi görsel olarak çok çarpıcıdır."
+  },
+  {
+   "sn": 236,
+   "ne": "Kabe'nin önünde Hz. Hamza ve Hz. Ömer'in ordunun önünde yürümesi.",
+   "neden_etkili": "İslam'ın kazandığı açık izzet ve zafer atmosferini net biçimde resmeder."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 52,
+   "ne": "Kapının kırılıp içeri girilme anındaki tahta parçalanma fiziğinin zayıflığı."
+  },
+  {
+   "sn": 101,
+   "ne": "Tek eliyle deve yatırma anlatımındaki devenin çöküş animasyonunun sertliği."
+  },
+  {
+   "sn": 129,
+   "ne": "İbrikten su dökülme akışkanlık fiziğinin yapay durması."
+  },
+  {
+   "sn": 201,
+   "ne": "Hz. Bilal'in içeri koşuşundaki koşu döngüsü (run cycle) animasyonunun mekanikliği."
+  },
+  {
+   "sn": 220,
+   "ne": "Yakadan tutulma anındaki birinci şahıs el modellerinin hareket eksikliği."
+  }
+ ],
+ "kapanis": "Son 30 saniyede, Hz. Hamza'nın henüz üçüncü gününde, Hz. Ömer'in ise dakikalar içinde hayatını feda edecek bir bağlılığa ulaşması sorgulanır ve bu durumun ancak 'samimiyet' kavramıyla izah edilebileceği vurgulanarak kılıçların duvara dayandığı huzurlu bir kareyle tamamlanır.",
+ "izleten_3_neden": [
+  "Son derece tempolu, sürükleyici ve merak uyandıran seslendirme performansı.",
+  "İslami hassasiyetlere (yüzlerin nurla örtülmesi) dikkat ederken 3B çizgi roman estetiğini başarıyla koruması.",
+  "Dönüm noktalarının (mum metaforu, kan damlası, kapı karşılaşması) doğru dramatik görsel öğelerle desteklenmesi."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Girişte hemen öldürücü/yüksek riskli bir çatışma unsuru ortaya koy.",
+  "Dini hassasiyet gerektiren sahnelerde nur/hale efektini estetik bir aydınlatma unsuru yap.",
+  "Şiddeti doğrudan göstermek yerine silüet ve gölge oyunlarına başvur.",
+  "Duygusal kırılmaları mum erimesi gibi güçlü görsel metaforlarla aktar.",
+  "Konuşma metnini şimdiki zaman kipiyle dinamik ve nefes nefese bir tonda tut.",
+  "Karakterler arasındaki güç dengesini simetrik kamera açılarıyla kur.",
+  "Her sahne geçişinde yeni bir engelle merak unsurunu diri tut.",
+  "Ses tasarımında ortam seslerini (kılıç, rüzgar, kapı) vurucu anlarda öne çıkar.",
+  "Dönüm noktalarında müziğin türünü/enstrümanını değiştirerek duygu geçişini güçlendir.",
+  "Videoyu kuru bir tarih anlatısı yerine tek bir çarpıcı felsefi/manevi anahtar kavramla (örn: samimiyet) bağla."
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "tek_cumle": "Hz. Ömer'in İslam Peygamberi'ni öldürmek üzere yola çıkıp kız kardeşinin evindeki Kuran ayetlerinden ve Dârü'l-Erkam'daki karşılaşmadan etkilenerek Müslüman oluşu anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; başlangıçta Hz. Muhammed'i öldürmek isterken sonrasında hakikati arayıp iman etmeyi arzular.",
+ "engel": "Kureyş meclisinin kışkırtması ve kendi öfkesi; ardından kız kardeşinin direnişi ve şüpheleri.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Mekke'de Dârü'n-Nedve meclisinde Hz. Muhammed'in öldürülmesi kararının alınması ve bu görevin Hz. Ömer'e verilmesi anlatılır.",
+  "zaman": "baştan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 16,
+   "yer": "Mekke sokakları ve Dârü'n-Nedve",
+   "kisiler": "Müşrik liderler, Hz. Ömer",
+   "ne_olur": "Dârü'n-Nedve'de suikast kararı alınır, Hz. Ömer kılıcını kuşanıp yola çıkar.",
+   "ne_degisti": "Hz. Ömer suikast niyetini fiiliyata döker.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Yolda karşılaştığı kişiyle diyalog başlar."
+  },
+  {
+   "bas": 17,
+   "bit": 37,
+   "yer": "Mekke sokakları",
+   "kisiler": "Hz. Ömer, Nuaym bin Abdullah",
+   "ne_olur": "Nuaym, Hz. Ömer'i durdurmak için kız kardeşi ve eniştesinin Müslüman olduğunu söyler.",
+   "ne_degisti": "Hz. Ömer hedef değiştirip kız kardeşinin evine yönelir.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Öfkeyle kız kardeşinin evine gider."
+  },
+  {
+   "bas": 38,
+   "bit": 57,
+   "yer": "Fatıma binti Hattab'ın evi",
+   "kisiler": "Hz. Ömer, Fatıma binti Hattab, Said bin Zeyd, Habbab bin Eret",
+   "ne_olur": "Hz. Ömer kapıya dayanır; içeride Tâhâ Suresi okunmaktadır, Habbab saklanır.",
+   "ne_degisti": "İçerideki gizli Kuran dersi bölünür.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "İçeri zorla girer ve çatışma başlar."
+  },
+  {
+   "bas": 58,
+   "bit": 136,
+   "yer": "Fatıma binti Hattab'ın evi",
+   "kisiler": "Hz. Ömer, Fatıma binti Hattab, Said bin Zeyd, Habbab bin Eret",
+   "ne_olur": "Hz. Ömer kardeşini ve eniştesini yaralar; kanı görünce yumuşar, yıkanıp Kuran sahifesini okur ve Habbab ortaya çıkar.",
+   "ne_degisti": "Hz. Ömer'in kalbi yumuşar ve Hz. Peygamber'in yanına gitmeye karar verir.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Habbab onu Dârü'l-Erkam'a götürür."
+  },
+  {
+   "bas": 137,
+   "bit": 151,
+   "yer": "Mekke sokakları ve Dârü'l-Erkam yolu",
+   "kisiler": "Hz. Ömer, Habbab bin Eret",
+   "ne_olur": "Habbab, Peygamber'in onun için dua ettiğini söyler ve onu Dârü'l-Erkam'a götürür.",
+   "ne_degisti": "Hz. Ömer'in direnci tamamen kırılır, teslimiyet başlar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Dârü'l-Erkam kapısına varılır."
+  },
+  {
+   "bas": 152,
+   "bit": 213,
+   "yer": "Dârü'l-Erkam kapısı ve içi",
+   "kisiler": "Bilal-i Habeşi, Hz. Hamza, Sahabeler, Hz. Ömer",
+   "ne_olur": "Bilal kapıda Ömer'i görünce panikler; Hz. Hamza cesaretle kapının açılmasını emreder.",
+   "ne_degisti": "Korku havası Hz. Hamza'nın kararlılığıyla dağılır.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Hz. Ömer içeri adım atar."
+  },
+  {
+   "bas": 214,
+   "bit": 236,
+   "yer": "Dârü'l-Erkam içi ve Kabe",
+   "kisiler": "Hz. Muhammed, Hz. Ömer, Hz. Hamza, Sahabeler",
+   "ne_olur": "Hz. Peygamber, Hz. Ömer'in yakasından tutup uyarır; Hz. Ömer şehadet getirir ve Müslümanlar Kabe'ye yürür.",
+   "ne_degisti": "Hz. Ömer Müslüman olur, Müslümanlar açıktan ibadete başlar.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Anlatıcının değerlendirme ve kapanış konuşması."
+  },
+  {
+   "bas": 237,
+   "bit": 259,
+   "yer": "Dârü'l-Erkam / Çöl",
+   "kisiler": "Hz. Hamza, Hz. Ömer",
+   "ne_olur": "Hz. Hamza'nın imanının henüz üçüncü gününde gösterdiği fedakarlık ve samimiyet vurgulanır.",
+   "ne_degisti": "Olayın ahlaki ve manevi dersi özetlenir.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "null"
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 3,
+   "iddia": "Müşriklerin toplandığı istişare yerinin Dârü'n-Nedve olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 18,
+   "iddia": "Hz. Ömer'in yolda Nuaym bin Abdullah ile karşılaşması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 31,
+   "iddia": "Kız kardeşinin Fatıma binti Hattab, eniştesinin Said bin Zeyd olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 45,
+   "iddia": "Evde Kuran öğreten sahabinin Habbab bin Eret olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 48,
+   "iddia": "Okunan ayetlerin Tâhâ Suresi'nden olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 149,
+   "iddia": "Müslümanların gizlice toplandığı evin Dârü'l-Erkam olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 156,
+   "iddia": "Kapıyı gözleyen kişinin Bilal bin Rebah olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 243,
+   "iddia": "Hz. Hamza'nın o sırada iman edişinin henüz üçüncü günü olması",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 101,
+   "ne": "Hz. Ömer'in 'tek eliyle deveyi yatıran adam' olarak tasvir edilmesi (halk rivayeti / abartılı anlatım üslubu)"
+  },
+  {
+   "sn": 228,
+   "ne": "'Resulullah beni salladıkça imanın sineme yerleştiğini hissettim' ifadesinin dramatize aktarımı"
+  }
+ ],
+ "kaynak_gosterimi": "hiçbir yazılı veya sözlü kaynak adı zikredilmiyor",
+ "onceki_sonraki_bolume_bag": "null",
+ "ders_nasil_veriliyor": "Doğrudan anlatıcının son kısımda 'Bunun tek bir açıklaması var: Samimiyet' diyerek didaktik çıkarım yapmasıyla.",
+ "son_30sn": "Hz. Hamza'nın henüz üçüncü gününde canını feda edecek kadar teslimiyet göstermesinden bahsedilerek samimiyet vurgusu yapılır ve duvara yaslı iki kılıç görüntüsüyle biter.",
+ "gereksiz_uzayan_yerler": [
+  "1:01 - 1:05 arası tek elle deve devirme metaforu",
+  "1:37 - 1:43 arası gökyüzü ve eriyen mum metaforu geçişi"
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Nuaym bin Abdullah karşılaşmasının yön saptırıcı bir olay (plot twist) olarak kullanılması.",
+  "Evdeki şiddet sonrası kan lekesinin öfkeyi vicdana dönüştüren görsel tetikleyici yapılması.",
+  "Dârü'l-Erkam kapısında Hz. Hamza ile Hz. Ömer arasındaki güç dengesinin karşılaştırılması."
+ ],
+ "zayif_3_nokta": [
+  "Karakter yüzlerinin tamamının nur efektiyle silinmesi sebebiyle duygu ve mimik aktarımının zayıf kalması.",
+  "Olayların dramatik akışında kaynak belirtilmeden menkıbevi abartılara yer verilmesi.",
+  "Diyalogların çoğunun anlatıcı tarafından özetlenerek aktarılması, sahne içi gerilim diyaloglarının potansiyelini düşürmesi."
+ ]
+}

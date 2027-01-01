@@ -1,0 +1,197 @@
+{
+ "ozet": "Hz. Ömer'in İslamiyet'i kabul etmeden önce Hz. Muhammed'i öldürmek üzere yola çıkışını ve kız kardeşinin evinde dinlediği Kur'an ayetleriyle hidayete erişini anlatan yapay zekâ üretimi kısa bir animasyon videosudur. Öfkeyle başlayan yolculuk, ilahi kelamın etkisiyle derin bir teslimiyet ve İslam'ın güçlenmesiyle sonuçlanır.",
+ "sure_sn": 72,
+ "kanca": {
+  "ilk_kare": "Çöl ortamında gün batımında duran sakallı, sarıklı genç bir adamın portresi.",
+  "ilk_10sn": "Hz. Ömer'in nasıl Müslüman olduğunun sorulması ve ardından Mekke sokaklarında kılıcıyla kararlı adımlarla yürüyerek peygamberi öldürme niyetiyle ilerlemesi gösterilir ve anlatılır.",
+  "soru": "Hazreti Ömer nasıl Müslüman oldu biliyor musunuz?",
+  "soru_kac_sn": 2,
+  "cevap_kac_sn": 103
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 3,
+   "islev": "kanca",
+   "ne_olur": "Doğrudan izleyiciye soru yöneltilerek anlatıya giriş yapılır.",
+   "duygu": "Merak"
+  },
+  {
+   "bas": 3,
+   "bit": 12,
+   "islev": "kuruluş",
+   "ne_olur": "Mekke sokaklarında Ömer'in elinde kılıçla öldürme kastıyla yürüdüğü gösterilir.",
+   "duygu": "Gerilim ve tehdit"
+  },
+  {
+   "bas": 12,
+   "bit": 26,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Yolda karşılaştığı kişi ailesinin Müslüman olduğunu söyler; Ömer öfkeyle kız kardeşinin evine yönelir.",
+   "duygu": "Öfke ve hırs"
+  },
+  {
+   "bas": 26,
+   "bit": 36,
+   "islev": "doruk",
+   "ne_olur": "Eve baskın yapar, ayet okuyanları darp eder, ardından yerdeki ayet sahifesini fark eder ve uyarılır.",
+   "duygu": "Şiddet ve şaşkınlık"
+  },
+  {
+   "bas": 36,
+   "bit": 52,
+   "islev": "dönüm",
+   "ne_olur": "Yıkanıp Tâhâ suresinin ayetlerini okur; kalbi yumuşar ve sözlerin beşer kelamı olmadığını anlar.",
+   "duygu": "Duygulanma ve aydınlanma"
+  },
+  {
+   "bas": 52,
+   "bit": 104,
+   "islev": "sonuç",
+   "ne_olur": "Dârü'l-Erkam'a giderek diz çöker, şehadet getirir ve İslam'a katılır.",
+   "duygu": "Huzur ve teslimiyet"
+  },
+  {
+   "bas": 104,
+   "bit": 110,
+   "islev": "ders",
+   "ne_olur": "Ömer'in Müslüman oluşuyla İslam'ın güçlendiği ve Mekke'nin çalkalandığı vurgulanır.",
+   "duygu": "Zafer ve gurur"
+  }
+ ],
+ "merak_zinciri": [
+  "Ömer peygamberi öldürme kastından nasıl vazgeçecek? (03-36 sn)",
+  "Kız kardeşinin evindeki ayetleri okuyunca ne tepki verecek? (26-48 sn)",
+  "Dârü'l-Erkam kapısını çaldığında içeridekilerle ne yaşanacak? (52-101 sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 80,
+  "diyalog_payi_yuzde": 20,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 0,
+  "konusan_ses_sayisi": 1,
+  "cumle_uzunlugu": "Kısa ve vurucu cümleler",
+  "zaman_kipi": "Görülen geçmiş zaman (-di'li geçmiş zaman)",
+  "dil_ozellikleri": [
+   "04. sn: Karşıtlık ('sessiz ama gergindi')",
+   "10. sn: Kısa ve kesin hüküm cümlesi ('Niyeti kesindi...')",
+   "30. sn: Duraksama ve geçiş ('Ama sonra...')",
+   "41. sn: Ayet alıntısı ile doğrudan aktarım",
+   "51. sn: İç monolog aktarımı ('Bu söz, beşerin sözü değil...')"
+  ],
+  "didaktik_mi": "Ders doğrudan söylenmeyip Hz. Ömer'in dönüşüm hikâyesi üzerinden Kur'an'ın kalpleri yumuşatan dönüştürücü gücü şeklinde dolaylı olarak verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Epik, vakur, dramatik ve derin anlatıcı sesi",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Dramatik ve hafif yaylı/çöl temalı fon müziği",
+    "islev": "Tarihi ve gerilimli atmosfer oluşturma"
+   },
+   {
+    "sn": 37,
+    "tur": "Daha yumuşak, duygusal ney/yaylı tonları",
+    "islev": "Kalbin yumuşamasını ve hidayet anını hissettirme"
+   }
+  ],
+  "sessizlik_anlari": [],
+  "efektler": [
+   "12. sn: Kılıç çıngırtısı/çekilme hışırtısı",
+   "22. sn: Ayak sesleri ve gerilim yükseltici pes ton",
+   "27. sn: Darbe/arbede efekti",
+   "38. sn: Kağıt/sahife hışırtısı",
+   "55. sn: Kapı vurma tokmağı sesi"
+  ],
+  "kuran_tilaveti": "Yok, ayetin Türkçe meali anlatıcı tarafından dramatik şekilde okunmuştur."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Gerçekçi yapay zekâ dijital illüstrasyonu (Midjourney/Stable Diffusion tarzı yarı gerçekçi 3D sinematik illüstrasyon)",
+  "renk_paleti": "Sıcak çöl tonları, sarı, bej, toprak kahvesi, kızıl gün batımı ışığı",
+  "isik": "Yandan vuran dramatik güneş ışığı, iç mekanlarda pencereden süzülen hüzme ışık",
+  "arka_plan_ayrintisi": "Geleneksel kerpiç Mekke evleri, dar tozlu sokaklar, otantik iç mekân minderleri ve kapı kemerleri",
+  "karakter_tasarimi": "Arap coğrafyasına uygun sakallı, sarıklı ve cübbeli erkekler ile örtülü kadın karakterler",
+  "karakter_tutarliligi": "Genel hatlarıyla korunmuş ancak farklı planlarda Ömer karakterinin yüz yapısı ve kıyafet detayları hafif farklılık göstermektedir (özellikle 03. sn ile 37. sn ve 59. sn arasında yüz mimikleri ve sakal yapısı değişmektedir).",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Muhammed'in yüzü net olarak gösterilmemekte, Dârü'l-Erkam sahnesinde Ömer'in karşısındaki kişi sahabelerden biri olarak resmedilmekte ya da arkadan/omuz üstü kadrajla temsil edilmektedir.",
+  "yazi_kullanimi": "Ekranın alt kısmında sarı ve beyaz fontlu, kelime kelime senkronize olan dinamik altyazı mevcuttur; sağ altta AI filigranı yer alır."
+ },
+ "teknik": {
+  "hareket_turu": "Durağan üretilmiş yapay zekâ görsellerine hafif kamera kaydırma (pan/zoom) ve yapay hareket motoru (Runway/Pika tarzı) ile yapılan sınırlı canlandırma; %90 görsel üstü kamera hareketi/morfoz, %10 tam hareket.",
+  "yapay_zeka_izleri": [
+   "06. sn: Yürüyen bacaklar ve kılıç tutuşundaki fiziksel dengesizlik",
+   "13. sn: Kılıcın kabzası ve el parmaklarındaki hafif erime/şekil bozukluğu",
+   "28. sn: Yerde yatan karakterin uzuv oranlarındaki gariplik",
+   "38. sn: Kağıdı tutan ellerin parmak detaylarında yapaylık",
+   "59. sn: Karakterlerin bakış yönü ve el temasındaki yapay birleşim"
+  ],
+  "dudak_senkronu": "Yok; karakterlerin ağızları konuşmayla senkronize değildir, anlatım dış sestir.",
+  "ortalama_klip_sn": 8.5,
+  "yontem_tahmini": "Metinden görsele yapay zekâ üretimi (Midjourney vb.) ardından görselden videoya yapay zekâ araçları (Runway Gen-2 / Pika) ile kamera hareketlendirmesi ve CapCut ile kurgu ve altyazı ekleme."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 3,
+   "ne": "Ömer'in elinde kılıçla ıssız sokakta doğrudan kameraya doğru yürümesi",
+   "neden_etkili": "Tehditkâr atmosferi ve karakterin niyetindeki kararlılığı görsel olarak mükemmel hissettiriyor."
+  },
+  {
+   "sn": 22,
+   "ne": "Ömer'in kılıçla kapıda belirdiği ve içeridekilerin sahife okuduğu an",
+   "neden_etkili": "Işık hüzmesi altında Kur'an okuyan aile ile kapıdaki tehlike arasındaki görsel tezat çok başarılı."
+  },
+  {
+   "sn": 37,
+   "ne": "Pencereden gelen ilahi ışık altında sahifeyi okuma sahnesi",
+   "neden_etkili": "Öfkenin yerini teslimiyete bırakışının simgesi olan ışık kullanımı duygu geçişini güçlendiriyor."
+  },
+  {
+   "sn": 59,
+   "ne": "Ömer'in diz çöküp ellerini omuzlara koyduğu şehadet anı",
+   "neden_etkili": "Karakterin mağrur duruşundan mutlak tevazuya geçişini vurgulayan güçlü bir kompozisyon."
+  },
+  {
+   "sn": 14,
+   "ne": "Sokakta Ömer'in yolunun kesildiği yüzleşme karesi",
+   "neden_etkili": "Kılıcın çekilmiş vaziyetteki duruşu gerilimi zirveye taşıyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 7,
+   "ne": "Yürüyüş animasyonundaki süzülme hissi ve ayakların yere tam basmaması"
+  },
+  {
+   "sn": 27,
+   "ne": "Darp sahnesinde hareketin gösterilmeyip sadece sonrasındaki durağan tablonun verilmesi"
+  },
+  {
+   "sn": 45,
+   "ne": "Ömer'in yüz ifadesinin hüzün/etkilenme anında donuk kalması"
+  },
+  {
+   "sn": 71,
+   "ne": "CapCut logosuyla videonun aniden kesilmesi"
+  },
+  {
+   "sn": 17,
+   "ne": "Yüz detaylarındaki yapay pürüzsüzlük ve plastik deri dokusu"
+  }
+ ],
+ "kapanis": "Hz. Ömer'in Dârü'l-Erkam'da şehadet getirerek Müslüman oluşu, İslam'ın onunla güç kazandığı ve Mekke'nin bu haberle çalkalandığı epik bir vurguyla anlatılır ve video CapCut kapanış ekranıyla biter.",
+ "izleten_3_neden": [
+  "İslam tarihinin en bilinen ve dramatik dönüm noktalarından birini odaklı anlatması",
+  "Görsel atmosferin ve sinematik ışıklandırmanın izleyiciyi dönemin Mekke'sine çekmesi",
+  "Dış sesin etkileyici tonlaması ve merak unsurunu diri tutan hızlı kurgu"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "İlk 3 saniyede doğrudan izleyiciye hitap eden merak uyandırıcı soru sorulmalı.",
+  "Karakterin dönüşüm yolculuğu 'Öfke -> Tezat/Şok -> Yumuşama -> Teslimiyet' arkıyla kurgulanmalı.",
+  "Görsellerde dramatik hacimsel ışık (volumetric light/god rays) duygusal anlarda devreye sokulmalı.",
+  "Müzik ritmi karakterin iç dünyasındaki değişimle (öfkeden huşuya) eşzamanlı değişmeli.",
+  "Cümleler kısa, vurucu ve eylem bildiren geçmiş zaman kipiyle kurulmalı.",
+  "Tarihi sahnelerde renk paleti sıcak çöl ve kerpiç tonlarıyla sınırlandırılmalı.",
+  "Kritik aksiyon anlarında ses efektleri (kılıç, tokmak, sayfa hışırtısı) ile görsel desteklenmeli.",
+  "Dinamik ve kelime vurgulu altyazılar ekranın odak noktasını kapatmayacak şekilde konumlandırılmalı.",
+  "Yapay zekâ görsel üretiminde 'prompt' tutarlılığı için referans karakter yüzleri sabit tutulmalı.",
+  "Sonuç cümlesi olayın tarihsel etkisini özetleyen epik ve tatmin edici bir hükümle bitmeli."
+ ]
+}

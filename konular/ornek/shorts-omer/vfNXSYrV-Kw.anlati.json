@@ -1,0 +1,165 @@
+{
+ "ozet": "Kılıcını kuşanıp gelen Ömer bin Hattab'ın kapıya dayanması içeride büyük bir tedirginlik yaratırken, Hz. Hamza onu içeri alarak yüzleşir. Karşılaşmanın ardından Ömer'in iman ettiğini açıklamasıyla ortamdaki gerilim yerini büyük bir sevince ve kucaklaşmaya bırakır.",
+ "sure_sn": 118,
+ "kanca": {
+  "ilk_kare": "Geleneksel kıyafetler içinde endişeli bir adamın kapı eşiğinde belirmesi.",
+  "ilk_10sn": "Kapıya gelen kişinin kılıcını kuşanmış Ömer bin Hattab olduğu telaşla haber verilir, Hz. Hamza ise korkmadan kapının açılmasını emreder.",
+  "soru": "Kılıcıyla gelen Ömer içeri girince bir çatışma mı çıkacak yoksa teslim mi olacak?",
+  "soru_kac_sn": 2,
+  "cevap_kac_sn": 55
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 20,
+   "islev": "kanca",
+   "ne_olur": "Ömer'in gelişi haber verilir, Hamza kapının açılmasını ister.",
+   "duygu": "Gerilim ve tedirginlik"
+  },
+  {
+   "bas": 21,
+   "bit": 50,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Ömer içeri girer, Hamza yakasından tutarak niyetini sertçe sorgular.",
+   "duygu": "Çatışma tehdidi, sertlik"
+  },
+  {
+   "bas": 51,
+   "bit": 63,
+   "islev": "dönüm",
+   "ne_olur": "Ömer iman etmeye ve vahiylere inanmaya geldiğini bildirir.",
+   "duygu": "Şaşkınlık ve rahatlama"
+  },
+  {
+   "bas": 64,
+   "bit": 124,
+   "islev": "doruk",
+   "ne_olur": "Topluluk tekbir getirir, Ömer ile kucaklaşmalar başlar ve kardeşlik pekişir.",
+   "duygu": "Coşku, sevinç, zafer hissi"
+  },
+  {
+   "bas": 125,
+   "bit": 158,
+   "islev": "sonuç",
+   "ne_olur": "Ömer kardeşi Zeyd ile konuşur ve İslam için çalışıp geçmişi telafi edeceğine ant içer.",
+   "duygu": "Kararlılık ve pişmanlık karışımı bağlılık"
+  }
+ ],
+ "merak_zinciri": [
+  "Ömer kapıdan girince saldıracak mı? (02. sn -> 55. sn'de iman ettiğini söyleyerek sonlanır)",
+  "Ömer'in gelişine Müslümanlar nasıl tepki verecek? (20. sn -> 64. sn tekbir ve sarılmalarla yanıtlanır)",
+  "Kardeşi Zeyd ile yüzleşmesi nasıl geçecek? (125. sn -> 158. sn af ve adanmışlık yeminiyle tamamlanır)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 0,
+  "diyalog_payi_yuzde": 85,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 15,
+  "konusan_ses_sayisi": 5,
+  "cumle_uzunlugu": "Kısa ve dramatik emir cümleleri ile niyet bildiren ifadeler",
+  "zaman_kipi": "Görülen geçmiş zaman ve şimdiki/geniş zaman",
+  "dil_ozellikleri": [
+   "Tehditkâr ve meydan okuyan karşılıklı diyaloglar (08-34 sn)",
+   "Dini teyit ve biat bildiren açık ifadeler (55-61 sn)",
+   "Duygusal kardeşlik ve telafi temalı yemin sözleri (139-158 sn)"
+  ],
+  "didaktik_mi": "Ders doğrudan verilmez; düşmanca yaklaşan birinin hidayete ermesi ve geçmişteki zulmü telafi etme sözü üzerinden karakterin eylemleriyle aktarılır."
+ },
+ "ses": {
+  "anlatici_tonu": null,
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gerilim ve dramatik yaylılar",
+    "islev": "Beklenen tehdidi ve gerilimi yükseltmek"
+   },
+   {
+    "sn": 64,
+    "tur": "Koro tekbirleri ve duygusal ney/yaylı melodisi",
+    "islev": "İslam'ın güçlenişini ve ruhani sevinci yansıtmak"
+   }
+  ],
+  "sessizlik_anlari": [
+   "Ömer'in imanını açıklamadan hemen önceki an (50-52 sn)"
+  ],
+  "efektler": [
+   "Kapı gıcırtısı ve adım sesi (21 sn)",
+   "Kumaş hışırtısı ve yakalama sesi (24 sn)",
+   "Duvardan gelen hafif sürtünme sesi (26 sn)",
+   "Kılıç kını/kabza sürtünmesi (48 sn)",
+   "Sarılma ve sırt sıvazlama sesleri (111 sn)"
+  ],
+  "kuran_tilaveti": null
+ },
+ "gorsel": {
+  "cizim_tarzi": "Canlı çekim (dizi/film prodüksiyonu), sinematik gerçekçilik",
+  "renk_paleti": "Toprak tonları, kahverengi, soluk sarı ve koyu yeşil gölgeler",
+  "isik": "İç mekan loş ortam ışığı, pencerelerden süzülen yönlü dramatik ışık",
+  "arka_plan_ayrintisi": "Taş duvarlar, ahşap kirişler, otantik Arap coğrafyası erken İslam dönemi evi",
+  "karakter_tasarimi": "Dönem kıyafetleri, sarıklar, cübbeler, sakallı ve kılıçlı figürler",
+  "karakter_tutarliligi": "Canlı oyuncular olduğu için sahneler arası karakter tutarlılığı tamdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber görsel olarak yer almaz, hitaplar doğrudan kamera açısı dışındaki bir varlığa yönelir.",
+  "yazi_kullanimi": "Üstte başlık ve logo, altta beyaz Türkçe altyazı desteği"
+ },
+ "teknik": {
+  "hareket_turu": "Tamamen canlı aksiyon kamera hareketleri, yakın plan ve omuz üstü çekimler",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Türkçe seslendirme dublajı oyuncu dudak hareketlerine büyük oranda uyumludur.",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Tarihi dizi (Ömer dizisi) çekimlerinden montajlanarak hazırlanmış dikey video kesiti."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 24,
+   "ne": "Hamza'nın kapıdan giren Ömer'i aniden yakasından tutup sarsması",
+   "neden_etkili": "Fiziksel gerilim aniden patlama noktasına ulaşır."
+  },
+  {
+   "sn": 55,
+   "ne": "Ömer'in başını eğerek iman etmeye geldiğini söylemesi",
+   "neden_etkili": "Sahnedeki tüm beklentiyi tersyüz eden büyük dönüm noktasıdır."
+  },
+  {
+   "sn": 64,
+   "ne": "İçeridekilerin coşkuyla tekbir getirmesi",
+   "neden_etkili": "Gerilimin boşalması ve ortak bir manevi zafere dönüşmesi."
+  },
+  {
+   "sn": 113,
+   "ne": "Hamza'nın tebessüm ederek Ömer'e sarılması",
+   "neden_etkili": "Az önceki düşmanlığın yerini sarsılmaz bir dostluğa bırakması."
+  },
+  {
+   "sn": 140,
+   "ne": "Ömer'in İslam davasına hizmet edeceğine yemin etmesi",
+   "neden_etkili": "Karakterin yeni amacını ve adanmışlığını güçlü bir kararlılıkla vurgular."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 85,
+   "ne": "Sarılma sahnelerinin arka arkaya uzaması ritmi bir miktar yavaşlatır."
+  },
+  {
+   "sn": 133,
+   "ne": "Diyaloglardaki kısa duraklama sahnenin akış hızını düşürür."
+  }
+ ],
+ "kapanis": "Ömer, daha önce Müslüman olanlara yetişmek için İslam davasını var gücüyle savunacağına ve geçmişteki hatalarını telafi edeceğine söz verir.",
+ "izleten_3_neden": [
+  "Tarihi ve dini açıdan ikonik bir dönüm anını işlemesi",
+  "Yüksek düzeyde başlayan fiziksel ve psikolojik gerilim",
+  "Düşmanlıktan kardeşliğe geçişin yarattığı duygusal tatmin"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Gerilimi kapı veya eşik gibi dar geçiş noktalarında başlat",
+  "Diyaloglarda beklentiyi en sert çatışma yönünde kurup ters köşe yap",
+  "Dönüm noktasından hemen önce kısa bir sessizlik ve yakın plan bakış kullan",
+  "Rahatlama anını toplu ses ve coşku patlamasıyla destekle",
+  "Fiziksel sertlik ile dostane kucaklaşmayı zıtlık oluşturacak şekilde art arda kurgula",
+  "Ana kahramanın motivasyonunu sahne sonunda net bir yemine bağla",
+  "Dramatik müziği karakterin iç dünyasındaki değişimle senkronize değiştir",
+  "Tarihi atmosferi güçlendirmek için otantik kostüm ve loş aydınlatma tercih et",
+  "Kamera dışı odağı (kutsal şahsiyet) karakterlerin bakış yönleriyle hissettir",
+  "Karakterler arası geçmiş bağları (kardeşlik, eski düşmanlık) kısa diyaloglarla hatırlat"
+ ]
+}

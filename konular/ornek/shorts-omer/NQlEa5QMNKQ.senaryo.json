@@ -1,0 +1,132 @@
+{
+ "tek_cumle": "Hz. Ömer'in Hz. Peygamber'i öldürmek üzere yola çıkıp kız kardeşinin evinde Tâhâ sûresiyle karşılaşması ve İslâm'a yönelmesi anlatılır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; İslâm tebliğini durdurmak amacıyla Hz. Peygamber'i öldürmek istemektedir.",
+ "engel": "Nuaym'ın onu kendi ailesine yönlendirmesi, kız kardeşinin kararlı tavrı ve Tâhâ sûresinin etkileyici mesajı.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Ömer'in kılıcını kuşanarak yola çıkışı ve Nuaym ile karşılaşarak ailesinin Müslüman olduğunu öğrenmesi.",
+  "zaman": "baştan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 4,
+   "yer": "Mekke sokakları",
+   "kisiler": "Hz. Ömer",
+   "ne_olur": "Ömer kılıcını kuşanıp Hz. Peygamber'i öldürmek üzere yola koyulur.",
+   "ne_degisti": "Ömer'in tehlikeli ve kararlı eylemi başlar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Yolda biriyle karşılaşmasıyla yönü değişir."
+  },
+  {
+   "bas": 4,
+   "bit": 17,
+   "yer": "Mekke sokakları",
+   "kisiler": "Hz. Ömer, Nuaym bin Abdullah",
+   "ne_olur": "Nuaym, Ömer'in niyetini öğrenince onu oyalamak için kız kardeşi Fâtıma ve eniştesi Saîd'in Müslüman olduğunu söyler.",
+   "ne_degisti": "Ömer hedefini Hz. Peygamber'den kendi ailesine çevirir.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Ömer öfkeyle kız kardeşinin kapısına dayanır."
+  },
+  {
+   "bas": 17,
+   "bit": 23,
+   "yer": "Fâtıma ve Saîd'in evi / kapı önü",
+   "kisiler": "Hz. Ömer, Fâtıma, Saîd, Habbâb bin Eret",
+   "ne_olur": "Ömer kapıya geldiğinde içeriden Kur'an okuyan Habbâb'ın sesini işitir.",
+   "ne_degisti": "Ömer duyduğu Kur'an tilavetiyle şüphelerinde haklı çıktığını anlar.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Ömer kapıyı şiddetle çalar."
+  },
+  {
+   "bas": 23,
+   "bit": 35,
+   "yer": "Ev içi",
+   "kisiler": "Hz. Ömer, Fâtıma, Saîd, Habbâb",
+   "ne_olur": "Habbâb saklanır; Ömer içeri dalarak eniştesine saldırır, araya giren Fâtıma'yı yaralar; Fâtıma geri adım atmayarak inancını haykırır.",
+   "ne_degisti": "Fâtıma'nın direnişi karşısında Ömer'in fiziksel şiddeti duraklar.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Kanı gören Ömer'in ruh hali değişir."
+  },
+  {
+   "bas": 35,
+   "bit": 41,
+   "yer": "Ev içi",
+   "kisiler": "Hz. Ömer, Fâtıma",
+   "ne_olur": "Kardeşinin kanayan yüzünü gören Ömer'in öfkesi söner; okudukları sahifeyi getirmelerini ister.",
+   "ne_degisti": "Ömer şiddetten anlama/merak aşamasına geçer.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Sahife önüne gelir ve okumaya başlar."
+  },
+  {
+   "bas": 41,
+   "bit": 52,
+   "yer": "Ev içi",
+   "kisiler": "Hz. Ömer",
+   "ne_olur": "Ömer sahifede yazılı Tâhâ sûresinin ilk ayetlerini dikkatle okur.",
+   "ne_degisti": "İlahi kelam Ömer'in kalbini yumuşatır ve dönüştürür.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Ayetlerin tesiriyle son kararını açıklar."
+  },
+  {
+   "bas": 52,
+   "bit": 59,
+   "yer": "Ev içi",
+   "kisiler": "Hz. Ömer, Fâtıma",
+   "ne_olur": "Ömer sözlerin güzelliğini ikrar eder ve kendisini Hz. Peygamber'e götürmelerini ister.",
+   "ne_degisti": "Ömer İslâm'ı kabul etme kararı alır; öldürmeye gittiği zata biat etmeye yönelir.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Uzun videoya çağrı kartıyla video biter."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 4,
+   "iddia": "Hz. Ömer'in yolda karşılaştığı Nuaym bin Abdullah'ın gizlice Müslüman olmuş biri olduğu ve onu oyalamak için ailesini haber verdiği aktarılır.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 14,
+   "iddia": "Kız kardeşi Fâtıma bint Hattâb ve eniştesi Saîd bin Zeyd'in Müslüman olduğu bilgisi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 21,
+   "iddia": "Habbâb bin Eret'in bu evde onlara Kur'an öğrettiği bilgisi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 42,
+   "iddia": "Okunan sahifede Tâhâ sûresinin yer aldığı (1-2 ve 14. ayetler).",
+   "kaynak_soyleniyor_mu": "ekranda sûre adı ve ayet numarası belirtilmiş"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 30,
+   "ne": "Ömer'in Fâtıma'ya tokat atma anı ve fiziksel şiddetin kendisi görsel olarak doğrudan çizilmek yerine sahne atlamasıyla geçiştirilmiş."
+  }
+ ],
+ "kaynak_gosterimi": "Sözlü kaynak belirtilmemiş; sadece okunan Kur'an sahifesi sırasında 'Tâhâ, 1-2' ve 'Tâhâ, 14' metin kartı olarak gösterilmiş.",
+ "onceki_sonraki_bolume_bag": "Sonunda 'Devamı uzun videoda: Hz. Ömer'in Hayatı' yazısı ile kanalın uzun içeriğine yönlendirme yapılmıştır.",
+ "ders_nasil_veriliyor": "Doğrudan didaktik bir vaaz dili yerine, Kur'an ayetlerinin hakikati karşısında en katı kalplerin dahi dönüşebileceği olayın akışı ve karakter eylemleriyle hissettirilmektedir.",
+ "son_30sn": "Ömer'in kız kardeşinin kanayan yüzünü görüp yumuşaması, Tâhâ sûresini okuyup hayran kalması ve Hz. Peygamber'e götürülmesini talep etmesi işlenir.",
+ "gereksiz_uzayan_yerler": [],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Nuaym ile sokaktaki karşılaşmanın hızla gerilimi tırmandırıp hedef saptırması.",
+  "Fâtıma'nın yüzündeki kan ayrıntısının Ömer'in öfkesini aniden dindiren kırılma noktası olarak kullanılması.",
+  "Tâhâ sûresinin 'Biz bu Kur'an'ı sana sıkıntıya düşesin diye indirmedik' mealindeki ayetiyle Ömer'in içsel çatışmasının çözülmesi."
+ ],
+ "zayif_3_nokta": [
+  "Ömer'in sahifeye dokunmadan önce abdest alması/yıkanması rivayetinin zaman kısıtı nedeniyle tamamen atlanması.",
+  "Habbâb bin Eret'in saklandığı yerden çıkarak Hz. Peygamber'in duasını zikretmesi gibi mühim bir rivayet unsurunun dışarıda bırakılması.",
+  "Şiddet ve darbe anlarının animasyonda çok soyut ve hızlı geçilmesinden kaynaklanan dramatik etki kaybı."
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "ozet": "Ömer öfkeyle kız kardeşinin evine baskın yaparak onların Müslüman olduğunu öğrenir ve şiddete başvurur. Ancak kardeşinin kararlılığı karşısında yumuşayıp okudukları Kur'an ayetlerini inceleyince derinden etkilenir.",
+ "sure_sn": 181,
+ "kanca": {
+  "ilk_kare": "Kapıyı açan başörtülü bir kadının arkadan görünüşü.",
+  "ilk_10sn": "Ömer içeri hışımla girerek duyduğu seslerin hesabını sorar, kardeşi ise inkâr etmeye çalışır.",
+  "soru": "Ömer içeridekilerin İslam'a geçtiğini öğrenince ne yapacak?",
+  "soru_kac_sn": 13,
+  "cevap_kac_sn": 25
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 20,
+   "islev": "kanca",
+   "ne_olur": "Ömer içeri girip duyduğu konuşmaları sorgular.",
+   "duygu": "öfke"
+  },
+  {
+   "bas": 20,
+   "bit": 48,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Eniştesine saldırır, araya giren kardeşini tokatlar ve kadın şehadet getirir.",
+   "duygu": "şiddet ve direnç"
+  },
+  {
+   "bas": 48,
+   "bit": 105,
+   "islev": "dönüm",
+   "ne_olur": "Ömer duraksar, pişmanlık belirtisi gösterip okunan metni ister.",
+   "duygu": "şaşkınlık ve mahcubiyet"
+  },
+  {
+   "bas": 105,
+   "bit": 150,
+   "islev": "doruk",
+   "ne_olur": "Kardeşi sayfayı verir, Ömer Taha suresinin ayetlerini okumaya başlar.",
+   "duygu": "huşu ve sarsılma"
+  },
+  {
+   "bas": 150,
+   "bit": 181,
+   "islev": "sonuç",
+   "ne_olur": "Ayetlerin etkisinde kalan Ömer hayretle Kureyş'in bundan neden kaçtığını sorgular.",
+   "duygu": "kabulleniş"
+  }
+ ],
+ "merak_zinciri": [
+  "Ömer gerçeği öğrenince ne yapacak? (0-20 sn -> 25 sn)",
+  "Kardeşinin direnişi karşısında Ömer metni okuyacak mı? (30-105 sn -> 128 sn)",
+  "Ayetleri okuyunca Ömer'in tepkisi ne olacak? (128-150 sn -> 172 sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 45,
+  "diyalog_payi_yuzde": 40,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 15,
+  "konusan_ses_sayisi": 4,
+  "cumle_uzunlugu": "orta",
+  "zaman_kipi": "geçmiş ve şimdiki zaman",
+  "dil_ozellikleri": [
+   "öfkeli bağırışlar (13)",
+   "meydan okuma (30)",
+   "Kur'an tilaveti ve çevirisi (110)"
+  ],
+  "didaktik_mi": "Ayetlerin okunması ve Ömer'in kalbinin yumuşaması üzerinden mesaj verilir (110-175 sn)."
+ },
+ "ses": {
+  "anlatici_tonu": "vakur ve etkileyici",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "gerilim yaylıları",
+    "islev": "baskın atmosferi yaratma"
+   },
+   {
+    "sn": 108,
+    "tur": "duygusal ney/yaylı",
+    "islev": "manevi dönüşümü hissettirme"
+   }
+  ],
+  "sessizlik_anlari": [
+   100,
+   117
+  ],
+  "efektler": [
+   "kapı vurulması (1)",
+   "tokat sesi (25)",
+   "yere düşme (26)",
+   "kağıt hışırtısı (128)"
+  ],
+  "kuran_tilaveti": "Var; Taha suresinin ilk ayetleri Arapça seslendirilirken Türkçe altyazı verilir (110-165 sn)."
+ },
+ "gorsel": {
+  "cizim_tarzi": "canlı çekim dizi/film sahnesi",
+  "renk_paleti": "toprak tonları, koyu yeşil ve loş iç mekan",
+  "isik": "pencerelerden sızan loş ışık",
+  "arka_plan_ayrintisi": "döneme uygun ahşap kafesler, sedir ve kilimler",
+  "karakter_tasarimi": "tarihi kostümlü ve sarıklı karakterler",
+  "karakter_tutarliligi": "canlı çekim olduğu için tutarlılık tam",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Ömer yüzü açık olarak canlandırılmıştır",
+  "yazi_kullanimi": "Diyalog ve ayet mealleri için altyazı, üstte sabit başlık ve kanal logosu."
+ },
+ "teknik": {
+  "hareket_turu": "canlı aksiyon sinematografisi",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Türkçe dublaj senkronu başarılı",
+  "ortalama_klip_sn": 4.5,
+  "yontem_tahmini": "Profesyonel prodüksiyonlu televizyon dizisi çekimi (Ömer dizisi)."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 25,
+   "ne": "Kadının darbe alıp yere düşmesi",
+   "neden_etkili": "çatışmanın tepe noktası"
+  },
+  {
+   "sn": 39,
+   "ne": "Yaralı kadının kelime-i şehadet getirmesi",
+   "neden_etkili": "inanç kararlılığı"
+  },
+  {
+   "sn": 113,
+   "ne": "Ömer'in yumuşayan bakışı",
+   "neden_etkili": "karakter dönüşümünün başlangıcı"
+  },
+  {
+   "sn": 147,
+   "ne": "Ömer'in ayetleri okurkenki ifadesi",
+   "neden_etkili": "derin etkilenme"
+  },
+  {
+   "sn": 172,
+   "ne": "Kureyş bundan mı kaçıyordu sözü",
+   "neden_etkili": "kabulleniş anı"
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 1,
+   "ne": "Sosyal medya filigranlarının yoğunluğu"
+  },
+  {
+   "sn": 56,
+   "ne": "Dikey formata kırpma nedeniyle çerçeve darlığı"
+  }
+ ],
+ "kapanis": "Ayetlerin okunması biter; Ömer etkilenmiş halde düşünürken kardeşi onu izler.",
+ "izleten_3_neden": [
+  "Güçlü dramatik yüzleşme",
+  "İkna edici oyuncu performansları",
+  "Ayet tilavetinin yarattığı atmosfer"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Gerilimi net bir fiziksel temasla kır",
+  "Karakterin zayıflığını sessiz yakın planla göster",
+  "Dönüşüm anında müzik temposunu düşür",
+  "Metin okuma sahnelerinde ses tasarımını sadeleştir",
+  "Duygusal tepkileri karşı bakış açılarıyla destekle"
+ ]
+}

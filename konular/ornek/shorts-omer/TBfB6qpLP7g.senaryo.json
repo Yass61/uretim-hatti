@@ -1,0 +1,78 @@
+{
+ "tek_cumle": "Hz. Ömer'in kız kardeşinin evinde Kur'an ayetleriyle yüzleşip Hz. Peygamber'in kendisi hakkındaki duasını öğrenerek İslam'a yönelmesi anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; ailesinin yeni dine girdiğini öğrenip hesap sormak ve engellemek ister.",
+ "engel": "Kız kardeşinin sarsılmaz imanı ve okuduğu ilahi ayetlerin kalbine tesir etmesi.",
+ "acilis": {
+  "ilk_soz_kimin": "Hz. Ömer",
+  "ilk_15sn": "Ömer eve öfkeyle girer, eniştesine ve kız kardeşine saldırır; kız kardeşinin yüzü kanlar içindeyken kararlılıkla şehadet getirmesiyle sarsılır.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 15,
+   "yer": "Kız kardeşinin evi (iç mekân)",
+   "kisiler": "Hz. Ömer, kız kardeşi Fatıma, eniştesi Said",
+   "ne_olur": "Ömer yeni dine girdikleri için eniştesini darp eder, araya giren kız kardeşine vurur; kız kardeşi kanlar içinde şehadet getirir.",
+   "ne_degisti": "Ömer'in fiziksel şiddeti ve öfkesi kız kardeşinin dik duruşu karşısında durulur.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Ömer'in dikkatini yerdeki Kur'an sahifesine yöneltmesiyle geçiş yapılır."
+  },
+  {
+   "bas": 15,
+   "bit": 34,
+   "yer": "Kız kardeşinin evi (iç mekân)",
+   "kisiler": "Hz. Ömer, Fatıma, Said",
+   "ne_olur": "Ömer sahifeyi ister, Tâhâ suresinin ayetlerini okur ve sözlerin ihtişamından derinden etkilenir.",
+   "ne_degisti": "Ömer'in düşmanlığı yerini hayranlık ve derin bir tefekküre bırakır.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Gizlenen sahabinin ortaya çıkıp konuşmasıyla diyalog derinleşir."
+  },
+  {
+   "bas": 35,
+   "bit": 50,
+   "yer": "Kız kardeşinin evi (iç mekân)",
+   "kisiler": "Hz. Ömer, Habbab bin Eret, Fatıma",
+   "ne_olur": "Habbab saklandığı yerden çıkarak Peygamber'in 'İki Ömer'den biriyle İslam'ı güçlendir' duasını haber verir; Ömer hayretle teyit ister.",
+   "ne_degisti": "Ömer'in zihnindeki şüpheler yerini peygamberi arama arzusuna ve dönüşüme bırakır.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Sahne sona erer."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 23,
+   "iddia": "Hz. Ömer'in Tâhâ suresinin ilk ayetlerini (özellikle 'Şüphesiz ben Allah'ım, benden başka ilah yoktur') okuyarak etkilenmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 41,
+   "iddia": "Hz. Peygamber'in 'Allah'ım, İslam'ı Ebu Cehil (Ebü'l-Hakem) veya Ömer bin Hattab ile güçlendir' şeklinde dua etmiş olması ve bu duayı Habbab'ın Ömer'e iletmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 20,
+   "ne": "Ömer'in sayfayı isterken 'Söylediklerinden etkilendim' cümlesini doğrudan ve açıkça hemen itiraf etmesi dramatizasyon gereği hızlandırılmıştır."
+  }
+ ],
+ "kaynak_gosterimi": "yok",
+ "onceki_sonraki_bolume_bag": null,
+ "ders_nasil_veriliyor": "Fiziksel gücün ve şiddetin, hakiki imanın kararlılığı ve vahyin edebi-manevi gücü karşısında teslim oluşu üzerinden dramatik ders verilmektedir.",
+ "son_30sn": "Ömer'in ayetleri okuyup etkilenmesi ve ardından Habbab'ın ortaya çıkarak Peygamber'in duasını aktarması, Ömer'in şaşkınlığı gösterilir.",
+ "gereksiz_uzayan_yerler": [],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Fiziksel şiddetin hemen ardından gelen şehadet nidasının Ömer üzerindeki şok etkisi iyi kurgulanmış.",
+  "Ayet metninin seslendirilmesiyle Ömer'in yüz ifadesindeki kırılmanın eşzamanlı verilmesi.",
+  "Habbab'ın gizlendiği yerden çıkışının dramatik gerilimi çözümleyici bir müjdeye dönüştürülmesi."
+ ],
+ "zayif_3_nokta": [
+  "Ömer'in öfkeden teslimiyete geçişi sahne akışı içinde çok hızlı gerçekleşiyor.",
+  "Tarihi rivayetlerde yer alan abdest alma / yıkanma şartı koşulması detayı atlanmış.",
+  "Arka plan müzik miksajı bazı diyalogların netliğini gölgeliyor."
+ ]
+}

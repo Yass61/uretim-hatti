@@ -1,0 +1,147 @@
+{
+ "tek_cumle": "Hz. Ömer'in Hz. Muhammed'i öldürmek niyetiyle yola çıkıp, kız kardeşinin evinde duyduğu Taha suresi ayetlerinden etkilenerek İslam'ı kabul etme süreci anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Ömer bin Hattab; başlangıçta Hz. Muhammed'i öldürerek Mekke'deki bölünmeyi bitirmek isterken, duyduğu ayetler sonucu gerçeği anlayıp Müslüman olmak ister.",
+ "engel": "Kendi şiddetli öfkesi, İslam'a olan köklü düşmanlığı ve ailesinin gizlice Müslüman olduğunu öğrenmesinin yarattığı sarsıntı.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "İzleyiciye yöneltilen kanca soruyla başlayıp, Ömer bin Hattab'ın kılıcıyla Hz. Muhammed'i öldürmek üzere öfkeli ve kararlı adımlarla Mekke sokaklarında yürüyüşü gösterilir.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 2,
+   "yer": "Çöl manzarası",
+   "kisiler": "Hz. Ömer",
+   "ne_olur": "Anlatıcı izleyiciye Hz. Ömer'in nasıl Müslüman olduğunu bilip bilmediklerini sorar.",
+   "ne_degisti": "İzleyicide merak uyandırılarak hikayeye giriş yapıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Karakterin niyetini ve eylemini göstermek üzere Mekke sokaklarına geçilir."
+  },
+  {
+   "bas": 2,
+   "bit": 11,
+   "yer": "Mekke sokakları",
+   "kisiler": "Hz. Ömer",
+   "ne_olur": "Ömer elinde kılıcıyla yürür; anlatıcı onun niyetinin Hz. Muhammed'i öldürmek olduğunu belirtir.",
+   "ne_degisti": "Ölümcül hedef ve ana çatışma ortaya kondu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Yolda karşısına çıkan bir adamın onu durdurmasıyla yönü değişir."
+  },
+  {
+   "bas": 11,
+   "bit": 21,
+   "yer": "Mekke sokağı",
+   "kisiler": "Hz. Ömer, yoldaki adam",
+   "ne_olur": "Bir adam Ömer'i durdurup kız kardeşi Fatıma ve eniştesinin de Müslüman olduğunu söyler.",
+   "ne_degisti": "Ömer'in öfkesi ve rotası doğrudan kendi ailesinin evine çevrildi.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Ömer hışımla kardeşinin evine yönelir."
+  },
+  {
+   "bas": 21,
+   "bit": 27,
+   "yer": "Kız kardeşinin evinin önü / odası",
+   "kisiler": "Hz. Ömer, Fatıma ve eşi",
+   "ne_olur": "Ömer kapıya yaklaşır ve içeriden okunan Kur'an sesini duyar.",
+   "ne_degisti": "Şüphe somut delile dönüştü ve yüzleşme kaçınılmaz hale geldi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Ömer öfkeyle kapıyı açıp içeri dalar."
+  },
+  {
+   "bas": 27,
+   "bit": 36,
+   "yer": "Kız kardeşinin evi",
+   "kisiler": "Hz. Ömer, Fatıma, eniştesi",
+   "ne_olur": "Ömer içeri girip ayet okuyanları darp eder, yerdeki Kur'an sayfasına uzanır ancak kız kardeşi temizlenmeden dokunamayacağını haykırır.",
+   "ne_degisti": "Fiziksel şiddet yerini şaşkınlık ve merak kaynaklı bir duraksamaya bıraktı.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Ömer yıkanıp sayfayı eline alır."
+  },
+  {
+   "bas": 36,
+   "bit": 52,
+   "yer": "Kız kardeşinin evi",
+   "kisiler": "Hz. Ömer, Fatıma, eniştesi",
+   "ne_olur": "Ömer Taha suresini okur, kalbi yumuşar, gözleri dolar ve sözlerin beşer sözü olamayacağını fısıldar.",
+   "ne_degisti": "Düşmanlık ve inkâr, teslimiyet ve hayranlığa dönüştü.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "İmanını bildirmek için Hz. Peygamber'in yanına hareket eder."
+  },
+  {
+   "bas": 52,
+   "bit": 59,
+   "yer": "Daru'l-Erkam kapısı ve sokağı",
+   "kisiler": "Hz. Ömer, Hz. Peygamber",
+   "ne_olur": "Ömer Daru'l-Erkam'a gider, kapıyı çalar; içeridekiler korksa da Hz. Peygamber kapıyı açar.",
+   "ne_degisti": "Tehdit unsuru olan kılıçlı adam, huzura kabul edilen bir arayıcıya dönüştü.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Huzurda diz çöküşe geçilir."
+  },
+  {
+   "bas": 59,
+   "bit": 70,
+   "yer": "Daru'l-Erkam içi",
+   "kisiler": "Hz. Ömer, Hz. Peygamber, sahabeler",
+   "ne_olur": "Ömer diz çökerek kelime-i şehadet getirir; Mekke onun Müslüman oluşuyla çalkalanır ve İslam güç kazanır.",
+   "ne_degisti": "Ömer resmen Müslüman oldu, Müslüman topluluğun güç dengesi değişti.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Video sona erer."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 7,
+   "iddia": "Hz. Ömer'in Hz. Muhammed'i öldürmek amacıyla kılıç kuşanarak yola çıkması.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 14,
+   "iddia": "Yolda karşılaştığı kişinin ona kız kardeşi Fatıma ve eniştesinin Müslüman olduğunu bildirmesi.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 41,
+   "iddia": "Hz. Ömer'in okuduğu ayetin Taha suresinin 'Biz bu Kur'an'ı sana sıkıntı çekesin diye indirmedik' mealli ayeti olması.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  },
+  {
+   "sn": 53,
+   "iddia": "Hz. Ömer'in Daru'l-Erkam'a giderek Hz. Peygamber'in huzurunda şehadet getirmesi.",
+   "kaynak_soyleniyor_mu": "Hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 35,
+   "ne": "Kız kardeşin arbededen hemen sonra tek bir emir kipiyle 'Temiz olmadan dokunma!' demesi ve Hz. Ömer'in anında itaat etmesi, rivayetteki uzun münakaşa ve ikna sürecinin aşırı basitleştirilmesidir."
+  },
+  {
+   "sn": 57,
+   "ne": "Daru'l-Erkam kapısını bizzat Hz. Peygamber'in açması; rivayetlerde sahabelerin ve Hz. Hamza'nın kapıyı kontrol ettiği ve Hz. Peygamber'in Ömer'i içeri buyur ettiği aktarılır."
+  }
+ ],
+ "kaynak_gosterimi": "Yok",
+ "onceki_sonraki_bolume_bag": null,
+ "ders_nasil_veriliyor": "Doğrudan vaaz vermek yerine, en azılı düşmanın dahi Kur'an ayetlerinin hakikati ve tesiri karşısında kalbinin yumuşayabileceği dramatik olay akışıyla hissettiriliyor.",
+ "son_30sn": "Hz. Ömer'in Taha suresini okuyup ağlaması, sözün beşeri olmadığını anlaması, Daru'l-Erkam'a giderek Hz. Peygamber'in huzurunda şehadet getirmesi ve Mekke'de İslam'ın güç kazanması anlatılıyor.",
+ "gereksiz_uzayan_yerler": [],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Açılışta doğrudan suikast niyeti ve kılıçla sokağa çıkma aksiyonunun verilerek yüksek tempo oluşturulması.",
+  "Evdeki şiddet sahnesinden sonra yerdeki yazılı metne odaklanılarak çatışmanın fiziksel boyuttan ruhsal boyuta taşınması.",
+  "Taha suresinin ilk ayetlerinin anlamının doğrudan seslendirilmesiyle dönüşümün mantığının izleyiciye aktarılması."
+ ],
+ "zayif_3_nokta": [
+  "Evde Kur'an öğreten sahabi Habbab bin Eret'in sahnede hiç yer almaması ve yok sayılması.",
+  "Daru'l-Erkam kapısındaki sahabilerin ve Hz. Hamza'nın gösterdiği güvenlik endişesi ve gerilimin çok sığ geçilmesi.",
+  "Görsel üretimde yapay zeka çıktılarında Hz. Ömer'in kıyafet ve yüz hatlarının sahneler arasında tutarsızlık göstermesi."
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "tek_cumle": "Hz. Ömer'in Hz. Muhammed'i öldürmek amacıyla kılıcını kuşanıp yola çıkışının, kız kardeşinin evinde Kur'an ayetleriyle sarsılması ve Dârülar-kam'da İslam'ı kabul etmesiyle sonuçlanan hidayet yolculuğu anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; Hz. Muhammed'i öldürerek Mekke müşriklerinin talebini yerine getirmek ve kabile ihtilafını bitirmek istemektedir.",
+ "engel": "Yolda karşılaştığı Nuaym bin Abdullah'ın uyarısıyla kız kardeşinin evindeki Kur'an tilavetine şahit olması, vicdani sarsıntı yaşaması ve Dârülar-kam'da Hz. Peygamber ve Hz. Hamza ile yüzleşmesi.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Hz. Ömer'in kılıcıyla sokakta hiddetle yürümesi, anlatıcının onun Peygamberi öldürmek için çıktığını ancak birkaç saat sonra İslam'ın kılıcı olduğunu belirtmesi ve Dârünnedve'deki toplantının gösterilmesi.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 20,
+   "yer": "Mekke sokakları ve Dârünnedve meclisi",
+   "kisiler": "Hz. Ömer, Mekke müşrikleri",
+   "ne_olur": "Müşrikler Muhammed'i kim öldürecek diyerek Ömer'i tahrik eder, Ömer öfkeyle kılıcını kuşanıp yola çıkar.",
+   "ne_degisti": "Ömer öldürme amacıyla eyleme geçer.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Sokakta ilerlerken karşısına bir engelin çıkmasıyla yön değiştirir."
+  },
+  {
+   "bas": 20,
+   "bit": 43,
+   "yer": "Mekke dar sokakları",
+   "kisiler": "Hz. Ömer, Nuaym bin Abdullah",
+   "ne_olur": "Nuaym bin Abdullah Ömer'i durdurur, korkunç niyetini öğrenince dikkatini dağıtmak için kız kardeşi ve eniştesinin Müslüman olduğunu açıklar.",
+   "ne_degisti": "Ömer hedefini Peygamberden önce kendi ailesine çevirir.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Öfkeyle kız kardeşinin evine doğru yönelir."
+  },
+  {
+   "bas": 43,
+   "bit": 110,
+   "yer": "Fatıma ve Said bin Zeyd'in evi",
+   "kisiler": "Hz. Ömer, Fatıma bint Hattab, Said bin Zeyd, Habbab bin Eret",
+   "ne_olur": "Ömer kapıyı kırarcasına içeri girer, eniştesine ve kardeşine vurur; kardeşinin yüzündeki kanı görünce pişman olup okudukları Taha suresi sahifesini ister ve ayetleri okuyunca kalbi yumuşar.",
+   "ne_degisti": "Ömer'in hiddeti kırılır, İslam'a teslim olmaya karar verir.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Doğrudan Peygamber'in bulunduğu Dârülar-kam'a yönelir."
+  },
+  {
+   "bas": 110,
+   "bit": 133,
+   "yer": "Dârülar-kam kapısı ve girişi",
+   "kisiler": "Hz. Ömer, Bilal-i Habeşi, Hz. Hamza, sahabeler",
+   "ne_olur": "Ömer kapıya dayanır; Bilal kapı aralığından kılıçlı Ömer'i görüp panikler. Hz. Hamza kükreyerek kapının açılmasını, şer için geldiyse kendi kılıcıyla boynunun vurulacağını söyler.",
+   "ne_degisti": "Kapı açılır ve Ömer Peygamber'in huzuruna çıkarılır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Ömer içeri girip Peygamber ile yüzleşir."
+  },
+  {
+   "bas": 133,
+   "bit": 156,
+   "yer": "Dârülar-kam içi ve Mekke tepeleri",
+   "kisiler": "Hz. Ömer, Hz. Peygamber, sahabeler",
+   "ne_olur": "Hz. Peygamber Ömer'in yakasından tutarak iman etme vaktinin gelip gelmediğini sorar; Ömer dizlerinin bağı çözülerek kelime-i şehadet getirir.",
+   "ne_degisti": "Hz. Ömer Müslüman olur, kriz çözülür.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Olay anlatımı bitip ders ve dua bölümüne geçilir."
+  },
+  {
+   "bas": 156,
+   "bit": 141,
+   "yer": "Geleneksel ev avlusu / Gece ortamı",
+   "kisiler": "Dua eden kişiler",
+   "ne_olur": "Anlatıcı Allah'ın en sert kalpleri dahi Kur'an ile yumuşatacağını vurgular, Hz. Ömer'in adaleti üzerine dua eder ve izleyiciden amin yazıp kanala abone olmasını ister.",
+   "ne_degisti": "Hikâye tamamlanır, kanal etkileşim çağrısıyla video sonlanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 1,
+   "sonraki_sahneye_bag": "Bölüm sonu."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 11,
+   "iddia": "Olayın nübüvvetin altıncı yılında gerçekleştiği.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 14,
+   "iddia": "Mekke müşriklerinin Dârünnedve'de toplanarak Hz. Peygamber'i kimin öldüreceğini tartıştıkları.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 28,
+   "iddia": "Ömer'in yolda akrabası Nuaym bin Abdullah ile karşılaştığı ve onun yönlendirmesiyle kız kardeşinin evine gittiği.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 50,
+   "iddia": "Evde Habbab bin Eret'in Fatıma ve Said'e Kur'an-ı Kerim öğrettiği.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 107,
+   "iddia": "Ömer'in Taha suresinin ayetlerini okuyarak yumuşadığı.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 122,
+   "iddia": "Hz. Hamza'nın bu olaydan henüz üç gün önce Müslüman olduğu.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 37,
+   "ne": "Nuaym bin Abdullah'ın konuşmasının modern ve melodramatik bir dublaj üslubuyla kurgulanması."
+  },
+  {
+   "sn": 127,
+   "ne": "Hz. Hamza'nın repliğinin ve kapı açılma anının aksiyon filmi klişeleriyle aşırı dramatize edilmesi."
+  },
+  {
+   "sn": 143,
+   "ne": "Hz. Peygamber'in yakasından tutma anının ve sahabelerin kutlama tepkilerinin yapay zekâ canlandırmasıyla teatralleştirilmesi."
+  }
+ ],
+ "kaynak_gosterimi": "Hiçbir yazılı veya sözlü kaynak (hadis, siyer veya tarih kaynağı) belirtilmemiştir.",
+ "onceki_sonraki_bolume_bag": "Önceki bölüme atıf yok; bağımsız bir dikey formatlı siyer anlatısı olup sonunda kanal aboneliği çağrısı yer almaktadır.",
+ "ders_nasil_veriliyor": "Dramatik anlatım doğrudan anlatıcının didaktik ses tonuyla, 'en sert kalbi bile çeviren ilahi irade' vurgusu ve ardından gelen dua metniyle doğrudan aktarılmaktadır.",
+ "son_30sn": "Dualar okunmakta, izleyicilerden yorumlara 'amin' yazmaları ve kanala abone olarak paylaşıma ortak olmaları istenmektedir.",
+ "gereksiz_uzayan_yerler": [
+  "01:56 sonrasındaki kapanış duası ve sosyal medya etkileşim çağrısı bölümün ana anlatı ritmini düşürmektedir."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Girişte 'Öldürmeye giden kılıç nasıl İslam'ın kılıcı oldu?' sorusuyla net bir kanca (hook) kurulması.",
+  "Nuaym bin Abdullah engeliyle ana karakterin rotasının ve motivasyonunun beklenmedik şekilde yön değiştirmesi.",
+  "Dârülar-kam kapısında Hz. Hamza restiyle nihai yüzleşme öncesi gerilimin en üst seviyeye tırmandırılması."
+ ],
+ "zayif_3_nokta": [
+  "Karakterin içsel dönüşümünün (Taha suresini okuyup hemen yumuşaması) çok hızlı ve derinliksiz geçilmesi.",
+  "Tarihsel ve rivayet temelli detaylar için hiçbir kaynak gösterilmemesi.",
+  "Görsellerin yapay zekâ tarafından üretilmiş donuk ve teatral sahnelerden ibaret olması nedeniyle duygu aktarımının sınırlı kalması."
+ ]
+}

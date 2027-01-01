@@ -1,0 +1,170 @@
+{
+ "ozet": "Video, Hz. Ömer'in İslamiyet'i kabul etmeden önce Hz. Muhammed'i öldürmek üzere yola çıkışını ve kız kardeşinin evinde Kur'an ayetlerini dinledikten sonra yaşadığı kalp değişimini anlatmaktadır. Darü'l-Erkam'a giderek Hz. Peygamber ile yüzleşen Hz. Ömer'in burada kelime-i şehadet getirerek Müslüman oluşu dramatize edilerek aktarılır.",
+ "sure_sn": 116,
+ "kanca": {
+  "ilk_kare": "Gözlüklü ve sakallı bir anlatıcının stüdyoda konuştuğu, alt kısımda ise pencereden güneş ışığı vuran açık bir Mushaf görselinin yer aldığı bölünmüş ekran.",
+  "ilk_10sn": "Anlatıcı, Dâru'n-Nedve'de Hz. Muhammed'in öldürülmesi kararının alındığını ve bu görevin Hz. Ömer'e verildiğini söyler.",
+  "soru": "Peygamberi öldürmek için yola çıkan Hz. Ömer'i bu kararından ne vazgeçirecektir?",
+  "soru_kac_sn": 12,
+  "cevap_kac_sn": 110
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 13,
+   "islev": "kanca/kuruluş",
+   "ne_olur": "Dâru'n-Nedve'de alınan suikast kararı ve Hz. Ömer'in kılıcını kuşanıp yola çıkışı anlatılır.",
+   "duygu": "Gerilim ve tehdit"
+  },
+  {
+   "bas": 13,
+   "bit": 32,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Yolda Nuaym bin Abdullah ile karşılaşması ve eniştesi ile kız kardeşinin Müslüman olduğunu öğrenip yönünü değiştirmesi aktarılır.",
+   "duygu": "Öfke ve şaşkınlık"
+  },
+  {
+   "bas": 33,
+   "bit": 59,
+   "islev": "dönüm",
+   "ne_olur": "Kız kardeşinin evinde Tâhâ Suresi tilavetini duyması, içeri girip şiddet uygulaması ve akan kanı görünce kalbinin yumuşaması anlatılır.",
+   "duygu": "Çatışma ve vicdani sarsıntı"
+  },
+  {
+   "bas": 60,
+   "bit": 110,
+   "islev": "doruk",
+   "ne_olur": "Sayfaları okuyup etkilenmesi, Habbâb'ın duayı hatırlatması ve Darü'l-Erkam'da Hz. Peygamber ile yüzleşerek şehadet getirmesi aktarılır.",
+   "duygu": "Teslimiyet ve huşu"
+  },
+  {
+   "bas": 110,
+   "bit": 116,
+   "islev": "sonuç/ders",
+   "ne_olur": "Hz. Ömer'in sarsıldıkça imanın kalbine yerleştiğini hissettiğini belirten sözleriyle anlatı tamamlanır.",
+   "duygu": "Huzur ve kesin inanç"
+  }
+ ],
+ "merak_zinciri": [
+  "Hz. Ömer'in suikast niyetini yoldaki akrabası nasıl durduracak? (Cevap: 28. sn)",
+  "Kız kardeşinin evindeki şiddet ve Kur'an tilaveti Hz. Ömer'i nasıl etkileyecek? (Cevap: 59. sn)",
+  "Kur'an sahifelerini okumasına izin verilecek mi? (Cevap: 109. sn)",
+  "Hz. Peygamber ile yüzleştiğinde ne tepki alacak ve nasıl iman edecek? (Cevap: 149. sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 85,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 0,
+  "konusan_ses_sayisi": 1,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta tempolu cümleler",
+  "zaman_kipi": "Geniş zaman ve şimdiki zaman hikayesi",
+  "dil_ozellikleri": [
+   "Diyalog canlandırmalarında ses tonunu değiştirme (17-29 sn arası)",
+   "Retorik sorular ve el jestleriyle vurgulama (34. sn, 100. sn)",
+   "Dramatik abartı ve benzetmeler (46-48 sn arası tek elle deveyi yatırma tasviri)",
+   "Doğrudan aktarılan canlandırma replikleri (138-145 sn arası)"
+  ],
+  "didaktik_mi": "Ders doğrudan nasihatle değil, tarihi dönüşüm anlatısı ve kalbin yumuşama süreci üzerinden dolaylı aktarılıyor."
+ },
+ "ses": {
+  "anlatici_tonu": "Heyecanlı, vurgulu, dramatik ve hikaye anlatıcılığına uygun dinamik ton",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Arka plan yaylı ve ney tonlu mistik enstrümantal fon müziği",
+    "islev": "Anlatılan olayın ciddiyetini ve manevi ağırlığını destekleme"
+   }
+  ],
+  "sessizlik_anlari": [],
+  "efektler": [
+   "Önemli replik geçişlerinde ve sahne kesmelerinde hafif ambiyans yükselmeleri"
+  ],
+  "kuran_tilaveti": "Metin içerisinde doğrudan sesli tilavet yer almamakta, Tâhâ suresinin okunduğu anlatıcı tarafından ifade edilmektedir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Üst panelde gerçek stüdyo kaydı, alt panelde ise gerçekçi 3D/dijital render ahşap rahle ve Mushaf görseli",
+  "renk_paleti": "Alt panelde altın sarısı, kehribar, ahşap kahvesi; üst panelde yeşil stüdyo tonları ve lacivert kıyafet",
+  "isik": "Alt panelde oymalı pencereden doğrudan kitaba vuran huzmeli güneş ışığı, üst panelde stüdyo spot aydınlatması",
+  "arka_plan_ayrintisi": "Alt panelde geleneksel geometrik desenli kafes pencereler; üst panelde bitkiler ve sıcak ışıklı duvar paneli",
+  "karakter_tasarimi": "Üst panelde modern giyimli, gözlüklü ve sakallı stüdyo anlatıcısı; alt panelde insan figürü bulunmamaktadır",
+  "karakter_tutarliligi": "Alt panel tüm video boyunca sabit bir görsel kompozisyona sahiptir; üst panelde tek anlatıcı sürekli konuşmaktadır",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hiçbir kutsal kişi görselleştirilmemiş, sadece sözlü olarak tasvir edilmiştir",
+  "yazi_kullanimi": "Görüntüde herhangi bir altyazı, başlık ya da kaynak yazısı bulunmamaktadır"
+ },
+ "teknik": {
+  "hareket_turu": "Üst panelde gerçek çekim anlatıcı jestleri; alt panelde hafif ışık parlaması olan durağan görsel kompozisyon",
+  "yapay_zeka_izleri": [
+   "Alt paneldeki Mushaf ve pencere ışığı kompozisyonu üretken yapay zeka render özelliklerine benzemektedir"
+  ],
+  "dudak_senkronu": "Anlatıcının konuşması ve jestleriyle tam uyumlu",
+  "ortalama_klip_sn": 8.5,
+  "yontem_tahmini": "Stüdyo kamera çekiminin alt panele eklenen atmosferik stok/render görsel ile ikiye bölünerek kurgulanması"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 6,
+   "ne": "Vazifenin Hz. Ömer'e verilişinin kılıç kuşanma vurgusuyla anlatılması",
+   "neden_etkili": "Olayın başlangıcındaki ölümcül tehdit algısını güçlü kurar."
+  },
+  {
+   "sn": 20,
+   "ne": "Yolda karşılaşılan kişinin yönlendirmesiyle öfkenin kız kardeşine dönmesi",
+   "neden_etkili": "Hikayedeki yön değişimini ve iç çatışmayı hızlandırır."
+  },
+  {
+   "sn": 54,
+   "ne": "Kız kardeşinin yüzündeki kanı görünce kalbinde başlayan yumuşama anı",
+   "neden_etkili": "Karakterin fiziksel şiddetten vicdani uyanışa geçtiği kritik kırılma noktasıdır."
+  },
+  {
+   "sn": 116,
+   "ne": "Habbâb'ın Resulullah'ın duasını hatırlatması",
+   "neden_etkili": "Olayın kaderi boyutunu ve peygamber duasının gücünü hissettirir."
+  },
+  {
+   "sn": 137,
+   "ne": "Hz. Peygamber'in yakasından tutup ikaz etmesi ve akabinde gelen şehadet",
+   "neden_etkili": "Anlatının zirve noktasını dramatik beden diliyle doruğa ulaştırır."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 15,
+   "ne": "Alt panelin 116 saniye boyunca tamamen sabit kalması ve görsel çeşitlilik sunmaması"
+  },
+  {
+   "sn": 45,
+   "ne": "Tarihi ve dramatik sahneleri canlandıran ara görseller veya illüstrasyonların bulunmayışı"
+  },
+  {
+   "sn": 70,
+   "ne": "Kur'an sahifesi okunurken fonda gerçek bir Tâhâ Suresi tilavetinin yer almaması"
+  },
+  {
+   "sn": 95,
+   "ne": "Metin desteği veya altyazı bulunmaması nedeniyle isimlerin takip edilmesinin zorlaşması"
+  },
+  {
+   "sn": 112,
+   "ne": "Videonun dikey formata bölünmüş ekran olarak sıkıştırılması nedeniyle görsel derinliğin sınırlı kalması"
+  }
+ ],
+ "kapanis": "Son bölümde Darü'l-Erkam'da Hz. Peygamber'in Hz. Ömer'e sert ikazı, Hz. Ömer'in şehadet getirişi ve daha sonra bu anı hatırlarken imanın kalbine nasıl yerleştiğini aktaran etkileyici kapanış cümlesi yer alır.",
+ "izleten_3_neden": [
+  "Anlatıcının yüksek tempolu, jest ve mimiklerle desteklenmiş tiyatral hitabet gücü",
+  "Tarihi bir dönüşüm hikayesinin merak uyandırıcı olay örgüsüyle aktarılması",
+  "Duygusal iniş çıkışların (öfke, pişmanlık, teslimiyet) net bir ritimle verilmesi"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Dramatik hikaye anlatımında anlatıcının ses perdesini karakterlere göre çeşitlendir",
+  "Olayın dönüm noktasındaki kırılma anını (akan kan ve vicdan uyanışı gibi) vurgula",
+  "Görsel ikiye bölünecekse alt veya üst paneldeki öğeyi anlatının temasına uygun seç",
+  "Karakterler arası diyalogları doğrudan anlatıcı canlandırmasıyla aktar",
+  "Arka plan fon müziğini duygu değişimlerine paralel ritimde tut",
+  "Giriş kancasında tehlikeyi ve hedefi ilk 10 saniye içinde açıkça tanımla",
+  "Tarihi karakter tasvirlerinde fiziksel gücü ve iradeyi belirten somut detaylar kullan",
+  "Zirve anında (Darü'l-Erkam sahnesi) beden dilini maksimum enerjiye çıkar",
+  "Hikayeyi tarihi olayın kahramanının kendi ağzından bir his cümlesiyle bağla",
+  "İzleyici dikkatini canlı tutmak için sahne geçişlerini ve retorik soruları sıklaştır"
+ ]
+}

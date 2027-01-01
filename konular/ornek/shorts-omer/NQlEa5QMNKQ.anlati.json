@@ -1,0 +1,202 @@
+{
+ "ozet": "Hz. Ömer'in İslam Peygamberi'ni öldürmek üzere yola çıkışını ve kız kardeşinin evinde Kur'an-ı Kerim ayetleriyle karşılaşarak Müslüman olma kararını konu alan dramatik bir anlatımdır. Hiddetle başlayan yolculuk, Tâhâ sûresi ayetlerinin kalbe tesir etmesiyle teslimiyet ve hidayetle sonuçlanır.",
+ "sure_sn": 60,
+ "kanca": {
+  "ilk_kare": "Güneşin kavurduğu tarihi bir çöl kenti sokağında yukarıda büyük harflerle 'PEYGAMBER'İ ÖLDÜRMEYE GİDİYORDU' başlığı.",
+  "ilk_10sn": "Hz. Ömer kılıcını kuşanıp yürürken Nuaym bin Abdullah ile karşılaşır ve nereye gittiği sorusuna peygamberi öldürmeye gittiğini söyler.",
+  "soru": "Öfkeyle cinayet işlemeye giden bir adamı yolundan ne döndürebilir ve ailesinin Müslüman olduğunu öğrenince ne yapacaktır?",
+  "soru_kac_sn": 7,
+  "cevap_kac_sn": 57
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 8,
+   "islev": "kanca",
+   "ne_olur": "Hz. Ömer'in niyetini ve hedefini öğreniriz.",
+   "duygu": "Gerilim ve tehdit"
+  },
+  {
+   "bas": 8,
+   "bit": 17,
+   "islev": "kuruluş",
+   "ne_olur": "Nuaym bin Abdullah onu oyalamak için kız kardeşi ve eniştesinin Müslüman olduğunu açıklar; Ömer yönünü değiştirir.",
+   "duygu": "Şaşkınlık ve yön değişimi"
+  },
+  {
+   "bas": 17,
+   "bit": 26,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Ömer kız kardeşinin evine gelir, içeriden Kur'an sesini duyar ve sertçe kapıya vurur.",
+   "duygu": "Tehlike ve panik"
+  },
+  {
+   "bas": 26,
+   "bit": 35,
+   "islev": "doruk",
+   "ne_olur": "Ömer içeri dalar, eniştesine saldırır, araya giren kız kardeşini yaralar; Fâtıma ise dik durup inancını haykırır.",
+   "duygu": "Şiddet ve şok"
+  },
+  {
+   "bas": 35,
+   "bit": 41,
+   "islev": "dönüm",
+   "ne_olur": "Kız kardeşinin kanayan yüzünü gören Ömer'in öfkesi söner, okudukları sayfayı ister.",
+   "duygu": "Pişmanlık ve yatışma"
+  },
+  {
+   "bas": 41,
+   "bit": 56,
+   "islev": "sonuç",
+   "ne_olur": "Tâhâ sûresinin ayetlerini bizzat okur ve ayetlerin güzelliği karşısında hayran kalır.",
+   "duygu": "Huzur ve hayranlık"
+  },
+  {
+   "bas": 56,
+   "bit": 60,
+   "islev": "ders",
+   "ne_olur": "'Beni Muhammed'e götürün' diyerek teslim olur; uzun videoya çağrı yapılır.",
+   "duygu": "Teslimiyet ve merak"
+  }
+ ],
+ "merak_zinciri": [
+  "00:03 - Hz. Ömer peygamberi öldürebilecek mi? (00:17'de yön değiştirerek ertelenir)",
+  "00:15 - Ailesinin Müslüman olduğunu öğrenince eve gidip onlara ne yapacak? (00:29'da saldırarak yanıtlanır)",
+  "00:32 - Kız kardeşini yaraladıktan sonra şiddet büyüyecek mi? (00:37'de öfkesi sönerek kapanır)",
+  "00:41 - Sayfadaki ayetleri okuyunca tepkisi ne olacak? (00:54'te sözün yüceliğini takdir etmesiyle kapanır)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 65,
+  "diyalog_payi_yuzde": 30,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "Kısa ve tempolu, vurucu cümleler",
+  "zaman_kipi": "Görülen geçmiş zaman (-di) ve geniş zaman",
+  "dil_ozellikleri": [
+   "Zıtlık: Öfke ile Kur'an'ın getirdiği sükûnetin karşıtlığı",
+   "Vurgulu kısa diyaloglar: 'Nereye böyle, Ömer?', 'Okuduğunuz şeyi bana verin'",
+   "Doğrudan alıntı: Ayet metinlerinin meali doğrudan aktarılmıştır"
+  ],
+  "didaktik_mi": "Kur'an ayetlerinin kalpleri yumuşatma gücü doğrudan ders vermeden olay akışıyla hissettirilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Ciddi, epik ve hikaye anlatıcısı tonunda tok erkek sesi",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gerilim ve çöl atmosferi yaratan oryantal yaylılar ve perküsyon",
+    "islev": "Tehdit ve kararlılık hissi yaratma"
+   },
+   {
+    "sn": 21,
+    "tur": "Ney ve yumuşak koro melodisi",
+    "islev": "Kur'an tilavetinin manevi huzurunu yansıtma"
+   },
+   {
+    "sn": 43,
+    "tur": "Derin ambient synthesizer ve lirik yaylılar",
+    "islev": "Dönüşüm ve hidayet anının yüceliğini vurgulama"
+   }
+  ],
+  "sessizlik_anlari": [
+   "00:36 - Ömer'in kanı fark edip duraksadığı an müziğin dip seviyeye inmesi"
+  ],
+  "efektler": [
+   "00:01 - Rüzgar esintisi ve ayak sesleri",
+   "00:06 - Soru işareti belirme 'pop' efekti",
+   "00:13 - Ünlem işareti uyarı sesi",
+   "00:24 - Kapıya sertçe vurulma sesi",
+   "00:29 - Ayak patırtısı ve hışımla odaya giriş",
+   "00:42 - Kağıdın süzülme ve ışıltı (chime) efekti",
+   "00:53 - Parlayan yıldız ışıltı sesi"
+  ],
+  "kuran_tilaveti": "Habbab'ın okuduğu an arka planda mırıltı/tilavet efektiyle ima edilmiş, Ömer'in okuduğu Tâhâ sûresi 1-2 ve 14. ayetler Türkçe seslendirilmiştir."
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D dijital illüstrasyon, yarı-gerçekçi stilize çizgi roman / mobil oyun estetiği",
+  "renk_paleti": "Kavruk sarı, kum bejleri, kiremit rengi, akşam kızıllığı ve iç mekanda sıcak mum ışığı tonları",
+  "isik": "Dış sahnelerde sert tepe güneşi ve gün batımı; iç sahnede pencereden süzülen altın saat ışığı ve kandil parıltısı",
+  "arka_plan_ayrintisi": "Geleneksel kerpiç Arap mimarisi, hurma ağaçları, kilimler, küpler ve ahşap tavan kirişleri",
+  "karakter_tasarimi": "Hz. Ömer heybetli, koyu cübbeli, pelerinli ve kılıçlı; diğer sahabiler döneme uygun sade cübbeli ve sarıklı",
+  "karakter_tutarliligi": "Hz. Ömer'in pelerini, kemeri ve sarığı sahneden sahneye tutarlı; yüzü doğrudan detaylı çizilmeyip genellikle arkadan veya profilden gösterilmiştir.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber görselde yer almamaktadır; sahabiler yüz hatları sade tutularak veya arkadan/yandan gösterilmiştir.",
+  "yazi_kullanimi": "Üstte sahne başlıkları ('ÖNCE KENDİ EVİNE BAK', 'TÂHÂ SÛRESİ'), altta sarı-beyaz altyazı ve ayet referans kutucukları"
+ },
+ "teknik": {
+  "hareket_turu": "Katmanlı 2D kukla animasyonu (cut-out) ve durağan görsellere kamera kaydırma (paralaks) karışımı",
+  "yapay_zeka_izleri": [
+   "00:42 - Parşömenin süzülüşündeki doku bozulmaları ve perspektif düzlüğü",
+   "00:30 - Karakterlerin oda içinde yürüyüşündeki eklem kaymaları ve sertlik"
+  ],
+  "dudak_senkronu": "null",
+  "ortalama_klip_sn": 3.5,
+  "yontem_tahmini": "Yapay zeka veya 2D dijital çizim katmanlarının After Effects/Spine gibi yazılımlarda birleştirilip canlandırılması"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 2,
+   "ne": "Hz. Ömer'in kılıcıyla kararlı bir şekilde çöl sokağında yürümesi",
+   "neden_etkili": "Karakterin cüssesi ve pelerininin dalgalanması yaklaşan tehlikeyi hissettirir."
+  },
+  {
+   "sn": 21,
+   "ne": "İçeride üç sahâbînin kandil ışığında Kur'an okuması",
+   "neden_etkili": "Dışarıdaki tehditle içerideki manevi dinginliğin görsel tezatlığı."
+  },
+  {
+   "sn": 33,
+   "ne": "Fâtıma'nın yüzü kanamışken dimdik durup teslim olmayacağını söylemesi",
+   "neden_etkili": "Fiziksel güç karşısında inancın manevi üstünlüğünün net ifadesi."
+  },
+  {
+   "sn": 37,
+   "ne": "Ömer'in başını öne eğip öfkesinin aniden sönmesi",
+   "neden_etkili": "Şiddetin yerini derin bir vicdani sorgulamaya bıraktığı kırılma noktası."
+  },
+  {
+   "sn": 45,
+   "ne": "Ömer'in diz çöküp Tâhâ sûresi sahifesini okuması",
+   "neden_etkili": "Heybetli bir savaşçının hakikat karşısında diz çöküşünü simgeleyen sembolik duruş."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 6,
+   "ne": "Nuaym'ın başının üstünde beliren çizgi film tarzı kırmızı soru işareti temanın ciddiyetini azaltıyor."
+  },
+  {
+   "sn": 13,
+   "ne": "Ünlem işareti grafik ikonunun epik tarihi anlatımla uyuşmaması."
+  },
+  {
+   "sn": 28,
+   "ne": "Ömer'in odaya girip yürüme animasyonunun mekanik ve kayar gibi durması."
+  },
+  {
+   "sn": 41,
+   "ne": "Kur'an sayfasının havada süzülürken büyü efekti gibi parıldaması tarihsel sahiciliği zedeliyor."
+  },
+  {
+   "sn": 54,
+   "ne": "Ömer'in başının üzerinde beliren sarı yıldız parıltısı abartılı bir animasyon klişesi oluşturuyor."
+  }
+ ],
+ "kapanis": "Son saniyelerde Hz. Ömer Kur'an sözlerinin güzelliğini kabul edip 'Beni Muhammed'e götürün' der, ardından uzun videonun tanıtımıyla sahne kararır.",
+ "izleten_3_neden": [
+  "İslam tarihinin en bilinen ve duygusal dönüşüm anlarından birini hızlı ve akıcı özetlemesi",
+  "Görsel atmosferin sıcak renklerle masalsı ve merak uyandırıcı bir ton yakalaması",
+  "Gerilimin adım adım tırmanıp yerini manevi bir sükûnete bırakmasındaki güçlü ritim"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "İlk 3 saniyede izleyiciyi sarsacak bir niyet veya tehdit cümlesini büyük başlıkla ekrana bas.",
+  "Hikayenin ana çatışmasını ilk 10 saniye içinde karşıt karakterler üzerinden kur.",
+  "Dış mekanın tekinsizliği ile iç mekanın huzurunu ışık ve renk tezatlığıyla ayrıştır.",
+  "Karakterin yüz ifadeleri yerine duruş, baş eğme ve beden diliyle duygu değişimini aktar.",
+  "Kutsal metinleri okuma anında fon müziğini sadeleştirip metne odak çek.",
+  "Şiddet anını doğrudan göstermek yerine sonuçları (kanayan yüz, duraksama) üzerinden hissettir.",
+  "Dönüm noktasında tempoyu aniden düşürerek izleyiciye duygunun ağırlığını hissettir.",
+  "Görsel metin kutularını kaynak ayet veya kritik cümleleri sabitlemek için stratejik kullan.",
+  "Merakı canlı tutmak için sahne geçişlerini kapı çalınması gibi işitsel darbelerle hızlandır.",
+  "Videonun doruk noktasındaki teslimiyet anını hemen ardından ana içeriğe (uzun video) yönlendiren bir çağrıyla bağla."
+ ]
+}

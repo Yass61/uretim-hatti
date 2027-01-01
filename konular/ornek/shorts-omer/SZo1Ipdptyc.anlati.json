@@ -1,0 +1,208 @@
+{
+ "ozet": "Çocuklarını uyutmak için tencerede sadece su kaynatan çaresiz bir annenin durumunu gören Halife Hz. Ömer, kimliğini gizleyerek sırtında un taşır ve aileye yemek pişirir. Çocuklar karınları doyup neşeyle uyuduktan sonra oradan ayrılan halife üzerinden ihtiyaç sahiplerini gözetmenin önemi vurgulanır.",
+ "sure_sn": 142,
+ "kanca": {
+  "ilk_kare": "Gece çöl ortamında çadırın önünde ateşin başında tencere karıştıran peçeli bir anne ve yanında bekleyen iki çocuk.",
+  "ilk_10sn": "Annenin aç çocukları için tencerede yemek yerine sadece su kaynattığı gösterilir ve 'Su mu, neden?' sorusuyla çocuk bir dinleyici araya girer.",
+  "soru": "Anne tencerede neden sadece su kaynatıyor ve bu durumdan kimi sorumlu tutuyor?",
+  "soru_kac_sn": 5,
+  "cevap_kac_sn": 8
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 12,
+   "islev": "kanca",
+   "ne_olur": "Aç çocuklarını kandırmak için boş tencere kaynatan anne ve durumu sorgulayan dinleyici çocuk sahnesi.",
+   "duygu": "Merak ve hüzün"
+  },
+  {
+   "bas": 12,
+   "bit": 37,
+   "islev": "kuruluş",
+   "ne_olur": "Gece teftişine çıkan iki yabancının ateşi fark edip ailenin yanına yaklaşması ve annenin sitemi.",
+   "duygu": "Gerilim ve çaresizlik"
+  },
+  {
+   "bas": 37,
+   "bit": 56,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Annenin Halife Ömer'i adaletsizlikle suçlaması üzerine yabancının sessizce ayrılması.",
+   "duygu": "Merak ve suçluluk"
+  },
+  {
+   "bas": 56,
+   "bit": 115,
+   "islev": "dönüm",
+   "ne_olur": "Yabancının un çuvalını yardımcısına vermeyip bizzat kendi sırtında taşıması ve onun Hz. Ömer olduğunun açıklanması.",
+   "duygu": "Şaşkınlık ve hayranlık"
+  },
+  {
+   "bas": 115,
+   "bit": 137,
+   "islev": "doruk",
+   "ne_olur": "Hz. Ömer'in ateşi üfleyerek yemeği bizzat pişirmesi, çocukların doyması ve annenin dua etmesi.",
+   "duygu": "Rahatlama ve şefkat"
+  },
+  {
+   "bas": 137,
+   "bit": 208,
+   "islev": "sonuç",
+   "ne_olur": "Hz. Ömer'in çocukların güldüğünü ve uyuduğunu görene kadar uzaktan beklemesi ve Allah'a şükretmesi.",
+   "duygu": "Huzur ve takdir"
+  },
+  {
+   "bas": 208,
+   "bit": 222,
+   "islev": "ders",
+   "ne_olur": "Gece penceresinde boş tencere duran ev metaforuyla izleyiciye çevresindeki muhtaçları arayıp bulma çağrısı yapılması.",
+   "duygu": "Sorumluluk ve farkındalık"
+  }
+ ],
+ "merak_zinciri": [
+  "Tencerede neden sadece su var? (03. sn -> 08. sn)",
+  "Anne kimi suçluyor? (10. sn -> 35. sn)",
+  "Gelen yabancı kim ve ne yapacak? (16. sn -> 113. sn)",
+  "Yabancı kızdı mı, nereye koşuyor? (53. sn -> 59. sn)",
+  "Un çuvalını neden kendi taşıyor? (103. sn -> 106. sn)",
+  "Kadın gerçeği öğrenecek mi? (135. sn -> 138. sn)",
+  "Adam uzakta oturup neyi bekliyor? (155. sn -> 198. sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 60,
+  "diyalog_payi_yuzde": 35,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 5,
+  "konusan_ses_sayisi": 5,
+  "cumle_uzunlugu": "Kısa ve orta uzunlukta, doğrudan eyleme odaklı cümleler",
+  "zaman_kipi": "Geniş zaman ve şimdiki zaman ağırlıklı masalsı anlatım kipi",
+  "dil_ozellikleri": [
+   "Vurgulu tek kelimelik altyazı kelimeleri (CHILDREN, WATER, BLAME vb.)",
+   "Çocuk karakterin meraklı sorularıyla hikayeyi bölen çerçeve anlatı",
+   "Kısa ve net diyaloglar"
+  ],
+  "didaktik_mi": "Ders doğrudan son sahnede (128-142. sn arası) gece penceredeki boş tencere görseliyle ve izleyiciye doğrudan hitap eden nasihatle veriliyor."
+ },
+ "ses": {
+  "anlatici_tonu": "Sıcak, hikaye anlatıcı, sakin ve etkileyici bir ton",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Hafif yaylı ve atmosferik çöl tınıları",
+    "islev": "Hüzün ve gizem ortamı oluşturma"
+   },
+   {
+    "sn": 57,
+    "tur": "Temposu hafif yükselen ritmik ezgi",
+    "islev": "Koşuşturma ve aciliyet hissi verme"
+   },
+   {
+    "sn": 120,
+    "tur": "Duygusal, yumuşak ney ve yaylı ezgisi",
+    "islev": "Şefkat, doyum ve huzur hissini pekiştirme"
+   },
+   {
+    "sn": 198,
+    "tur": "Umut verici, sakinleştirici kapanış müziği",
+    "islev": "Ahlaki mesajı derinleştirme"
+   }
+  ],
+  "sessizlik_anlari": [
+   "0:48 - Annenin suçlamasından sonra yabancının durakladığı an"
+  ],
+  "efektler": [
+   "Ateş çıtırtısı (0:02)",
+   "Kaynayan su sesi (0:04)",
+   "Çöl rüzgarı uğultusu (0:12)",
+   "Adım sesleri (0:18)",
+   "Ateşe üfleme sesi (1:21)",
+   "Duman tütsü efekti (1:23)",
+   "Yemek karıştırma ve kaseye koyma sesi (1:25)",
+   "Çocuk kıkırdaması ve gülüşü (2:00)"
+  ],
+  "kuran_tilaveti": "Yok"
+ },
+ "gorsel": {
+  "cizim_tarzi": "2D dijital vektörel çizim ve kesme (cut-out) animasyon harmanı, stilize çocuk masalı estetiği",
+  "renk_paleti": "Gece çölünde koyu lacivert, kobalt mavi gökyüzü; ateş başında sıcak turuncu, altın sarısı ve toprak tonları",
+  "isik": "Ateş kaynağından ve kandilden yayılan sıcak lokal ışıklar ile ay ışığının soğuk kontrastı",
+  "arka_plan_ayrintisi": "Çöl kum tepeleri, yıldızlı gökyüzü, Medine şehir silüeti ve geleneksel kerpiç ev içi ayrıntıları",
+  "karakter_tasarimi": "Büyük gözlü stilize figürler, yamalı pelerinli sade tarihsel kostümler, çerçeve anlatıdaki sevimli çocuk ve kedi",
+  "karakter_tutarliligi": "Karakterlerin modellemeleri ve giysileri tüm sahnelerde tutarlı, deformasyon görülmüyor",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Ömer'in yüzü doğrudan çizilmemiş; kapüşon ve peçe/gölge ile karartılarak yüz hatları gizlenmiş",
+  "yazi_kullanimi": "Dinamik, renkli vurgulu İngilizce altyazılar ekranın üst-orta kısmında kelime kelime akıyor"
+ },
+ "teknik": {
+  "hareket_turu": "Ağırlıklı olarak 2D dijital kukla/cut-out canlandırma ve parallax kamera kaydırmaları (%70 cut-out/paralaks, %30 tam canlandırma)",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Temel düzeyde stilize ağız açıp kapama (özellikle çerçeve anlatıdaki çocuk ve kedi sahnelerinde)",
+  "ortalama_klip_sn": 3.5,
+  "yontem_tahmini": "Adobe After Effects veya Moho tarzı 2D vektörel animasyon ve rigging yazılımlarıyla profesyonel dijital illüstrasyonların birleşimi"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 3,
+   "ne": "Kaynayan tencerenin içine yukarıdan bakış ve sadece suyun girdap yapması",
+   "neden_etkili": "Çaresizliği ve aldatmacayı söze gerek kalmadan doğrudan görselleştiriyor."
+  },
+  {
+   "sn": 105,
+   "ne": "Hz. Ömer'in 'Kıyamet günü günahımı sen mi taşıyacaksın?' diyerek çuvalı sırtlaması",
+   "neden_etkili": "Karakterin adalet ve sorumluluk bilincini doruğa çıkaran ahlaki an."
+  },
+  {
+   "sn": 122,
+   "ne": "Halifenin ateşe doğru eğilip duman sakalından çıkana kadar üflemesi",
+   "neden_etkili": "Bir liderin halkı için gösterdiği fedakarlığı somut ve dokunaklı kılıyor."
+  },
+  {
+   "sn": 133,
+   "ne": "Annenin 'Ömer değil sen halife olmalıydın' dediği ironik an",
+   "neden_etkili": "Dramatik ironinin en güçlü işlendiği tebessüm ve hüzün yaratan sahne."
+  },
+  {
+   "sn": 201,
+   "ne": "Ağlayan çocukların karınları doyduktan sonra gülüşüp oynaması",
+   "neden_etkili": "Duygusal dönüşümün tamamlandığı ve izleyiciyi rahatlatan katarsis anı."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 54,
+   "ne": "Araya giren çerçeve anlatıdaki kedi ve çocuğun sahnesi ritmi anlık olarak kesiyor."
+  },
+  {
+   "sn": 58,
+   "ne": "Koşma animasyonundaki döngüsel cut-out hareket hafif mekanik kalıyor."
+  },
+  {
+   "sn": 90,
+   "ne": "Un deposundaki çuval alma sahnesinde fizik etkileşimleri biraz yüzeysel."
+  },
+  {
+   "sn": 143,
+   "ne": "Uzak plana geçişte karakterlerin kaya arkasında bekleme pozu durağan."
+  },
+  {
+   "sn": 218,
+   "ne": "Penceredeki tencereye yapılan dijital yakınlaştırma biraz yapay bir zum hissi veriyor."
+  }
+ ],
+ "kapanis": "Son 30 saniyede çocukların gülüp uyuduğunu gören Hz. Ömer Allah'a şükreder, yardımcısına amacını açıklar ve ardından günümüz/tarihsel ev pencerelerindeki boş kap metaforu üzerinden seyirciye komşusunu gözetme çağrısı yapılır.",
+ "izleten_3_neden": [
+  "İyi bilinen tarihi bir İslam kıssasını dramatik ironi ve yüksek duygusal bağ kurarak anlatması.",
+  "Çocuk dinleyici ve kedi ile anlatıyı bölerek genç izleyicinin dikkatini sürekli diri tutması.",
+  "Renk, ışık ve müzik kullanımının atmosferi ve gece hüznünü çok başarılı yansıtması."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Kıssanın ana çatışmasını ilk 5 saniyede tenceredeki su gibi güçlü bir sembolle başlat.",
+  "Dramatik ironiyi kullan: İzleyicinin bildiği ama karakterin bilmediği gerçeği hikayenin motoru yap.",
+  "Tarihi şahsiyetlerin yüzünü doğrudan göstermeden pelerin, gölge ve açı oyunlarıyla saygın şekilde canlandır.",
+  "Duygusal geçişleri ses efektleriyle (çocuk ağlamasından kıkırdamaya geçiş) somutlaştır.",
+  "Araya giren meraklı bir çocuk figürüyle seyircinin aklındaki soruları dile getir.",
+  "Soğuk çöl mavisi ile sıcak ateş turuncusu gibi zıt renk paletleriyle sahneye derinlik kat.",
+  "Metin altyazılarını önemli anahtar kelimeleri renkli ve büyük vurgulayarak dinamik tut.",
+  "Ders kısmını hikayenin içine göm, en sonda ise tek bir güçlü metaforla (penceredeki boş kap) doğrudan bağla.",
+  "Karakterin büyüklüğünü lafla değil, un çuvalını taşıma ve ateşi üfleme gibi bedensel çabayla göster.",
+  "Ortalama plan sürelerini 3-4 saniye bandında tutarak dikey video formatında dikkatin dağılmasını engelle."
+ ]
+}

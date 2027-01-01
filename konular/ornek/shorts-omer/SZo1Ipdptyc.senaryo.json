@@ -1,0 +1,154 @@
+{
+ "tek_cumle": "Halife Hz. Ömer'in, gece Medine çevresini teftiş ederken açlıktan ağlayan çocuklarını su kaynatarak uyutmaya çalışan bir anneyi fark edip bizzat sırtında un taşıyarak onları doyurmasının hikâyesi.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; tebaasının durumundan haberdar olmak, kimsesiz ve aç kimse kalmadığından emin olup sorumluluğunu yerine getirmek istiyor.",
+ "engel": "Ailenin Medine dışında çaresizce aç kalması ve annenin idareciden habersiz olup doğrudan Ömer'i sorumlu tutarak şikâyetçi olması.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Çölde gece vakti ateş başında oturan bir annenin aç çocuklarını oyalamak için tencerede sadece su kaynattığı gösterilir ve hikâyeyi dinleyen çocuk karakter tanıtılır.",
+  "zaman": "ortadan (annenin çocukları suyla kandırdığı çaresizlik anından)"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 11,
+   "yer": "Medine dışı çöl ve dinleyici çocuğun odası",
+   "kisiler": "Anne, iki çocuk, dinleyici çocuk, kedi",
+   "ne_olur": "Anne çocuklarına yemek pişiriyormuş gibi su kaynatır, dinleyici çocuk nedenini sorar.",
+   "ne_degisti": "Çocukların açlık krizi ve annenin çaresizliği kurulur.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Medine dışındaki gece yürüyüşüne geçilir."
+  },
+  {
+   "bas": 12,
+   "bit": 25,
+   "yer": "Medine dışındaki tepe ve çöl",
+   "kisiler": "Hz. Ömer, Eslem, anne, çocuklar",
+   "ne_olur": "Hz. Ömer uzaktaki ateşi fark edip yanına yaklaşır, selam verip yaklaşmak için izin ister.",
+   "ne_degisti": "Halife ile ihtiyaç sahibi aile ilk kez karşılaşır.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Ateşin yanına varıp konuşmaya başlarlar."
+  },
+  {
+   "bas": 26,
+   "bit": 52,
+   "yer": "Çadır önü / ateş başı",
+   "kisiler": "Hz. Ömer, anne, çocuklar, Eslem",
+   "ne_olur": "Hz. Ömer çocukların neden ağladığını sorar; anne su kaynattığını söyleyip Ömer'i Allah'a şikâyet eder.",
+   "ne_degisti": "Ömer kendi gıyabında yapılan ağır ithamı bizzat duyar ve kimliğini açıklamadan ayrılır.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Hz. Ömer'in erzak getirmek için harekete geçmesi."
+  },
+  {
+   "bas": 53,
+   "bit": 115,
+   "yer": "Dinleyici odası, Medine sokakları, un ambarı",
+   "kisiler": "Hz. Ömer, Eslem, dinleyici çocuk, kedi",
+   "ne_olur": "Ömer ambarı açıp un çuvalını yüklenir; Eslem taşımayı teklif edince kıyamet gününü hatırlatır.",
+   "ne_degisti": "Yükü bizzat üstlenir ve anlatıcı yabancının Hz. Ömer olduğunu açıklar.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Erzakla birlikte çadıra geri dönüş."
+  },
+  {
+   "bas": 116,
+   "bit": 134,
+   "yer": "Çadır önü / ateş başı",
+   "kisiler": "Hz. Ömer, anne, çocuklar, Eslem",
+   "ne_olur": "Ömer ateşi körükler, yemeği pişirir, soğutup çocuklara yedirir ve kalan unu bırakır. Anne ona hayır dua eder.",
+   "ne_degisti": "Çocukların karnı doyar, annenin öfkesi minnete dönüşür.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Ayrılış ve uzaktan gözlem anı."
+  },
+  {
+   "bas": 135,
+   "bit": 156,
+   "yer": "Çadır önü ve tepe",
+   "kisiler": "Hz. Ömer, anne, Eslem, dinleyici çocuk, kedi",
+   "ne_olur": "Ömer kimliğini söylemez, 'Halifeye gidersen beni orada bulursun' der; kenara çekilip bekler.",
+   "ne_degisti": "Ömer hemen gitmeyip bir şeyi beklemeye başlar.",
+   "anlatici_mi_diyalog_mu": "diyalog ve anlatıcı",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Bekleyişin sebebinin ortaya çıkması."
+  },
+  {
+   "bas": 157,
+   "bit": 214,
+   "yer": "Çadır önü ve tepe",
+   "kisiler": "Çocuklar, anne, Hz. Ömer, Eslem",
+   "ne_olur": "Çocuklar gülüp oynar ve huzurla uyurlar; Ömer Allah'a şükreder ve ağladıkları gibi güldüklerini görmeden gidemeyeceğini açıklar.",
+   "ne_degisti": "Hikâyenin duygusal ve ahlaki doruk noktası tamamlanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı ve diyalog",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Günümüze yönelik mesaj ve kapanış."
+  },
+  {
+   "bas": 215,
+   "bit": 142,
+   "yer": "Medine evleri ve pencere",
+   "kisiler": "Yok (anlatıcı sesi)",
+   "ne_olur": "Yakınınızda tenceresi boş olanların bulunabileceği söylenerek izleyiciye gidip bakma çağrısı yapılır.",
+   "ne_degisti": "Tarihi anlatı doğrudan izleyicinin sorumluluğuna bağlanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 1,
+   "sonraki_sahneye_bag": "Bölüm sonu."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 12,
+   "iddia": "Hz. Ömer'in Medine dışında gece devriyesine çıkması ve ateşi fark etmesi.",
+   "kaynak_soyleniyor_mu": "Metin içi kaynak adı yok, rivayet aktarılıyor."
+  },
+  {
+   "sn": 35,
+   "iddia": "Çocuklarını uyutmak için tencerede taş/su kaynatan kadının 'Allah bizimle Ömer arasında hüküm verecek' demesi.",
+   "kaynak_soyleniyor_mu": "Hayır."
+  },
+  {
+   "sn": 104,
+   "iddia": "Yardımcısı çuvalı taşımak isteyince Ömer'in 'Kıyamet gününde günahımı/yükümü sen mi taşıyacaksın?' demesi.",
+   "kaynak_soyleniyor_mu": "Hayır."
+  },
+  {
+   "sn": 121,
+   "iddia": "Hz. Ömer'in ateşi üflerken dumanın sakallarının arasından çıkması detayı.",
+   "kaynak_soyleniyor_mu": "Hayır (klasik rivayetteki 'sakallarından duman çıkıyordu' tasviri korunmuş)."
+  },
+  {
+   "sn": 147,
+   "iddia": "Olayı bizzat gören ve aktaran râvinin Hz. Ömer'in azatlısı Eslem (Aslam) olması.",
+   "kaynak_soyleniyor_mu": "Evet, anlatıcı Eslem'in adını ve olayı nakledenin o olduğunu belirtiyor."
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 5,
+   "ne": "Hikâyeyi evinde dinleyen modern/çizgi film çocuğu ile konuşan kedi ara planları."
+  },
+  {
+   "sn": 96,
+   "ne": "Un ambarındaki un küpünün üzerinde modern Latin harfleriyle 'MUSLMAAN' yazısı bulunması."
+  }
+ ],
+ "kaynak_gosterimi": "Yalnızca olayın râvisi olan kölesi/azatlısı Eslem'in (Aslam) ismi sözlü olarak zikredilmiştir; yazılı veya kurumsal bir hadis/tarih kaynağı belirtilmemiştir.",
+ "onceki_sonraki_bolume_bag": "Bağımsız bir kısa video formatında hazırlanmış, önceki veya sonraki bölüme dair doğrudan bir bağlantı verilmemiştir.",
+ "ders_nasil_veriliyor": "Doğrudan didaktik anlatım ile dramatik temsil dengelenmiş; liderlik sorumluluğu, gösterişsiz yardım ve empati kavramları önce Hz. Ömer'in davranışı üzerinden gösterilmiş, sonda ise 'yakınında tenceresi boş olanı ara' şeklinde açık bir ahlaki öğütle verilmiştir.",
+ "son_30sn": "Hz. Ömer çocukların oynayıp uyuduğunu gördükten sonra Eslem'e neden beklediğini açıklar, Allah'a şükreder; ardından kamera Medine pencerelerindeki boş tencerelere odaklanarak izleyiciyi çevresindeki muhtaçları gözetmeye çağırır.",
+ "gereksiz_uzayan_yerler": [
+  "Dinleyici çocuk ve kedinin yer aldığı araya girişler hikâyenin ritmini ve tarihsel atmosferini yer yer kesintiye uğratmaktadır."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Hz. Ömer'in kimliğini hemen açıklamayıp yardımcısıyla birlikte ambar sahnesinde 'kıyamet günü yükümü sen mi taşıyacaksın' diyaloğuna kadar gizlemesi ve dramatik ifşayı bu ana saklaması.",
+  "Klasik rivayetteki 'ateşi üflerken sakalından duman çıkması' görsel detayının animasyona aynen aktarılması.",
+  "Yemek yedikten sonra hemen ayrılmayıp çocukların ağladığı gibi güldüğünü de görene kadar uzaktan izlemesi detayının duygusal bir doruk noktası olarak kullanılması."
+ ],
+ "zayif_3_nokta": [
+  "Hikâye arasına giren çocuk ve kedi sahnelerinin hedef kitleyi belirsizleştirmesi ve dramatik ciddiyeti düşürmesi.",
+  "Klasik rivayette tencereye taş atılarak çocukların oyalanması unsuru varken animasyonda sadece 'su kaynatma' olarak yumuşatılması / basitleştirilmesi.",
+  "Tarihsel ambar sahnesinde küp üzerinde İngilizce/Latin harfli 'MUSLMAAN' logosunun kullanılması gibi anakronik görsel tercihler."
+ ]
+}

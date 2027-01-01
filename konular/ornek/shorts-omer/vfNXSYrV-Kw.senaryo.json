@@ -1,0 +1,85 @@
+{
+ "tek_cumle": "Hz. Ömer'in kılıcıyla Müslümanların toplandığı eve gelişi, Hz. Hamza'nın şüphe dolu karşılaması ve Ömer'in iman ettiğini ilan ederek Müslümanlarla kucaklaşması anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; Hz. Peygamber'in huzurunda iman etmek ve Müslüman olduğunu açıklamak istemektedir.",
+ "engel": "İçerideki Müslümanların ve Hz. Hamza'nın, Ömer'in elinde kılıçla gelmesinden dolayı düşmanca bir niyet taşıdığından şüphelenmeleri.",
+ "acilis": {
+  "ilk_soz_kimin": "Gözcülük yapan sahabi",
+  "ilk_15sn": "İçerideki nöbetçi kapıda Ömer bin Hattab'ın kılıçla beklediğini telaşla haber verir; Hz. Hamza ise korkulmamasını ve kapının açılmasını emreder.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 21,
+   "yer": "Dârülerkam (toplanılan evin içi ve kapı önü)",
+   "kisiler": "Gözcü sahabi, Hz. Hamza, diğer sahabiler",
+   "ne_olur": "Gözcü Ömer'in gelişini duyurur, Hz. Hamza kapının açılmasını ve niyetine göre karşılık verileceğini söyler.",
+   "ne_degisti": "Kapı açılma kararı verilir, içerideki korku yerini hazırlıklı bir bekleyişe bırakır.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Kapının açılmasıyla Ömer içeri adım atar."
+  },
+  {
+   "bas": 21,
+   "bit": 50,
+   "yer": "Evin girişi / salon",
+   "kisiler": "Hz. Ömer, Hz. Hamza",
+   "ne_olur": "Hz. Ömer içeri girer girmez Hz. Hamza onu yakasından tutarak duvara doğru savurur ve geliş sebebini sertçe sorgular.",
+   "ne_degisti": "Fiziksel gerilim en üst noktaya tırmanır.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Ömer direnmez ve konuşmak için izin ister gibi niyetini açıklar."
+  },
+  {
+   "bas": 50,
+   "bit": 118,
+   "yer": "Evin içi",
+   "kisiler": "Hz. Ömer, Hz. Hamza, Zeyd b. Hattab, diğer sahabiler",
+   "ne_olur": "Ömer Allah'a ve Resulüne inanmaya geldiğini bildirir; ortam tekbirlerle inler, sahabiler sevinçle Ömer'e sarılır, Ömer kardeşi Zeyd ile yüzleşip İslam'ı savunacağına yemin eder.",
+   "ne_degisti": "Ömer resmen Müslüman olur; tehdit unsuru büyük bir hamiyete dönüşür.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Ömer'in kararlı yeminiyle sahne noktalanır."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 2,
+   "iddia": "Ömer bin Hattab'ın kılıcını kuşanmış halde Dârülerkam'a gelmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 24,
+   "iddia": "Hz. Hamza'nın Ömer'i içeri girerken yakasından tutup sert bir şekilde hesaba çekmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 131,
+   "iddia": "Zeyd bin Hattab'ın kardeşi Ömer'den önce Müslüman olmuş olması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 133,
+   "ne": "Ömer ve Zeyd arasındaki 'Senden izin alamazdım, çok acımasızdın' replikleri dramatik etkiyi artırmak amacıyla uyarlanmış diyaloglardır."
+  }
+ ],
+ "kaynak_gosterimi": "null",
+ "onceki_sonraki_bolume_bag": "Öncesinde Ömer'in kız kardeşinin evinde Kur'an ayetlerinden etkilenmesi; sonrasında Müslümanların topluca Kabe'ye açık tebliğe çıkması yer alır.",
+ "ders_nasil_veriliyor": "Korku ve tehdit oluşturan en sert düşmanın bile hidayetle en büyük savunucuya dönüşebileceği fikri, gerilim ve ardından gelen coşkuyla hissettiriliyor.",
+ "son_30sn": "Hz. Ömer, kendisinden önce İslam'a giren kardeşi Zeyd ile kucaklaşır, geçmişteki sertliği için pişmanlık belirterek bundan böyle İslam'ın savunucusu olacağını ilan eder.",
+ "gereksiz_uzayan_yerler": [
+  "Tekbir getirilmesi ve tek tek sarılma sekansındaki müzikli yavaş çekim geçişleri."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Hz. Hamza'nın tavizsiz ve cesur duruşuyla içerideki korkuyu dengelemesi.",
+  "Hz. Ömer'in güçlü fiziğine rağmen Hamza'ya karşılık vermeyip teslimiyetçi ve vakur bir tonda konuşması.",
+  "Büyük bir toplumsal dönüşümü kardeşler (Ömer ve Zeyd) arasındaki duygusal bağ üzerinden kişiselleştirmesi."
+ ],
+ "zayif_3_nokta": [
+  "Dönüşüm anının arka planındaki içsel muhasebenin diyalogda çok kısa geçilmesi.",
+  "Evin içerisindeki diğer sahabilerin tepkilerinin oldukça pasif ve figüran düzeyinde kalması.",
+  "Sahnenin hızlı bir duygu patlamasıyla sonuca bağlanıp tarihsel arka plan bilgisi sunmaması."
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "tek_cumle": "Hz. Ömer'in, kız kardeşi ve eniştesinin Müslüman olduğunu öğrenip evlerini basması, kardeşine tokat attıktan sonra onun kararlılığından etkilenerek okudukları Tâhâ Suresi'ni inceleyip kalbinin hakikate ısınması anlatılır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; ailesinde gizlice yeni dine girenleri cezalandırıp durdurmak isterken, şahit olduğu sarsılmaz inanç ve ilahi sözler karşısında gerçeği anlama arayışına girer.",
+ "engel": "Kız kardeşi Fatıma'nın canı pahasına sergilediği korkusuz direnç, kanayan yüzü ve Kur'an ayetlerinin Ömer'in kalbinde uyandırdığı sarsıcı vicdan muhasebesi.",
+ "acilis": {
+  "ilk_soz_kimin": "Fatıma",
+  "ilk_15sn": "Ömer hışımla kapıyı açıp içeri dalar, az önce gizlice okunan şeylerin hesabını sorarak aile bireylerini dinlerinden dönmekle suçlar.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 26,
+   "yer": "Fatıma ve Said'in evi (iç mekan)",
+   "kisiler": "Hz. Ömer, Fatıma bint el-Hattab, Said bin Zeyd",
+   "ne_olur": "Ömer odaya dalar, yeni dine girdiklerini duyduğunu söyler; Said'in meydan okuyan cevabı üzerine öfkelenip onu yere devirerek darp eder.",
+   "ne_degisti": "Sözlü sorgulama ve inkar fiziksel şiddete dönüştü, gerilim zirveye tırmandı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Kocasını kurtarmak isteyen Fatıma'nın kavgaya müdahale etmesiyle çatışma boyut değiştirir."
+  },
+  {
+   "bas": 26,
+   "bit": 58,
+   "yer": "Fatıma ve Said'in evi (iç mekan)",
+   "kisiler": "Hz. Ömer, Fatıma, Said",
+   "ne_olur": "Fatıma kocasını korumak için Ömer'e hamle yapar; Ömer ona vurarak yüzünü kanatır. Fatıma kanlar içinde ayağa kalkıp haykırarak kelime-i şehadet getirir ve inancından dönmeyeceğini ilan eder. Ömer şaşkınlık ve suçlulukla donakalır.",
+   "ne_degisti": "Ömer'in kontrolsüz öfkesi, kardeşinin kararlılığı ve akıttığı kan karşısında yerini utanç ve vicdan azabına bıraktı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 10,
+   "sonraki_sahneye_bag": "Ömer'in şiddeti bırakıp merak ve pişmanlıkla okudukları sayfaya yönelmesine zemin hazırlar."
+  },
+  {
+   "bas": 58,
+   "bit": 105,
+   "yer": "Fatıma ve Said'in evi (iç mekan)",
+   "kisiler": "Hz. Ömer, Fatıma, Said",
+   "ne_olur": "Ömer yerdeki Said'in yanından kalkar, Fatıma'nın elinde sakladığı sayfayı fark eder; kardeşinin sözlerinin yüreğine işlediğini söyleyerek okumak için o sayfayı rica eder. Fatıma tereddütten sonra metni Ömer'e uzatır.",
+   "ne_degisti": "Düşmanca ve saldırgan tutum, hakikati anlamaya yönelik sakin bir diyaloğa ve teslimiyete dönüştü.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Ömer'in sayfayı açıp ayetleri kendi gözleriyle okumaya başlaması sahnesine bağlanır."
+  },
+  {
+   "bas": 105,
+   "bit": 180,
+   "yer": "Fatıma ve Said'in evi (iç mekan)",
+   "kisiler": "Hz. Ömer, Fatıma, Said",
+   "ne_olur": "Ömer sayfayı açar; dış ses Tâhâ Suresi'nin ilk sekiz ayetini tilavet ederken Ömer huşu ve hayret içinde metni okur, gözleri dolar ve 'Kureyş bundan mı kaçıyordu?' diyerek sarsılır.",
+   "ne_degisti": "Ömer'in İslam'a olan köklü düşmanlığı tamamen çöktü; kalbi İslam'ın hakikatine ve hidayete açıldı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 3,
+   "sonraki_sahneye_bag": "Bu sahnenin akabinde Hz. Ömer'in Peygamber'in yanına gidip İslam'ı kabul etmesi beklenir."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 10,
+   "iddia": "Hz. Ömer'in kız kardeşi Fatıma ile eniştesi Said bin Zeyd'in İslam'ı kabul ettiklerini gizlemeleri ve evde Kur'an okurken yakalanmaları.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 25,
+   "iddia": "Hz. Ömer'in araya giren kız kardeşi Fatıma'ya vurarak yüzünü kanatması ve onun sarsılmaz iman ikrarıyla sarsılması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 110,
+   "iddia": "Hz. Ömer'in Tâhâ Suresi'nin yazılı olduğu sayfaları okuyup derinden etkilenerek Müslüman olmaya karar vermesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 72,
+   "ne": "Hz. Ömer'in 'Yapma böyle, söylediklerin yüreğime işledi' şeklindeki yumuşatılmış melodramatik Türkçe dublaj repliği, klasik siyer metinlerindeki daha temkinli ve resmi diyaloglara göre modern bir ton taşımaktadır."
+  }
+ ],
+ "kaynak_gosterimi": "Görsel veya işitsel hiçbir tarihi/akademik kaynak referansı verilmemiştir; klasik İbn İshak/İbn Hişam siyer rivayetlerine dayalı kurgusal dizi uyarlamasıdır.",
+ "onceki_sonraki_bolume_bag": "Önceki kısımda Ömer'in Hz. Muhammed'i öldürmek üzere yola çıkıp yolda eniştesi ve kardeşinin Müslüman olduğunu öğrenmesi; sonraki kısımda ise bu dönüşümün ardından Dâru'l-Erkam'a giderek Resulullah'ın huzurunda şehadet getirmesi kastedilmektedir.",
+ "ders_nasil_veriliyor": "Kaba kuvvet ve öfkenin hakiki inanç ve metanet karşısında mağlup olması, Kur'an-ı Kerim'in kalpleri fetheden edebi ve manevi gücünün en katı insanı dahi dönüştürebileceği duygusal bir kırılma üzerinden aktarılmaktadır.",
+ "son_30sn": "Hz. Ömer Tâhâ Suresi'nin ayetlerini tamamlar; yüzündeki sert ifade yerini derin bir hayranlık, hüzün ve gözyaşına bırakır. 'Kureyş bundan mı kaçıyordu?' sözleriyle hayretini dile getirirken kız kardeşi ve eniştesi onu umutla izler.",
+ "gereksiz_uzayan_yerler": [],
+ "en_iyi_3_senaryo_hamlesi": [
+  {
+   "hamle": "Fiziksel şiddetin hemen ardından gelen şehadet feryadında kanayan dudak ile imanın tavizsizliğinin güçlü bir tezatla buluşturulması."
+  },
+  {
+   "hamle": "Ömer'in öfke patlamasının ardından gelen sessizlikte, Tâhâ Suresi tilavetinin onun iç dünyasındaki fırtınayı dinginliğe çeviren bir karşıt güç olarak kullanılması."
+  },
+  {
+   "hamle": "'Kureyş bundan mı kaçıyordu?' sorusuyla Kureyş kibrinin ve putperestliğin Kur'an hakikati karşısındaki anlamsızlığının tek bir cümleyle özetlenmesi."
+  }
+ ],
+ "zayif_3_nokta": [
+  {
+   "nokta": "Klasik siyer rivayetlerinde sahabelere Kur'an öğreten Habbab bin Eret'in odada saklanması ve Ömer yumuşayınca ortaya çıkması hadisesine bu klipte yer verilmemiştir."
+  },
+  {
+   "nokta": "Fatıma'nın Kur'an sayfasına dokunmadan önce Ömer'e temizlenmesini (yıkanmasını/abdest almasını) şart koştuğu meşhur tarihi ayrıntı atlanarak sayfa doğrudan teslim edilmiştir."
+  },
+  {
+   "nokta": "Karakterin cinnet derecesindeki öfkesinden derin bir teslimiyete geçişi dramatizasyon temposunda çok ani gerçekleşmektedir."
+  }
+ ]
+}

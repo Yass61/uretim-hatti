@@ -1,0 +1,215 @@
+{
+ "ozet": "Video, Hz. Ömer'in Peygamber Efendimizi öldürmek kastıyla yola çıkıp Kur'an ayetleriyle kalbinin yumuşaması ve Dârülerkam'da Müslüman oluş sürecini dramatik bir akışla anlatmaktadır. Olay, kız kardeşinin evindeki yüzleşmeden Dârülerkam'daki kelime-i şehadete ve ardından gelen toplu dua ve intisap çağrısına kadar yapay zekâ destekli sinematik görsellerle aktarılır.",
+ "sure_sn": 140,
+ "kanca": {
+  "ilk_kare": "Sarı arka planlı büyük metin kutusu üzerinde 'HZ. ÖMER NE İÇİN EVDEN ÇIKTI NE BİLE EVE DÖNDÜ !' başlığı ve kumlu sokakta yürüyen savaşçı silüeti.",
+  "ilk_10sn": "Kılıcını kuşanıp Peygamberi öldürmek üzere yola çıkan Ömer'in birkaç saat sonra İslam'ın kılıcı olarak nasıl çıktığı sorulur; öfkeli adımlarla yürüyen Ömer tasviri gösterilir.",
+  "soru": "Peygamberi öldürmeye giden azılı bir düşman birkaç saat içinde nasıl İslam'ın en büyük savunucusuna dönüştü?",
+  "soru_kac_sn": 8,
+  "cevap_kac_sn": 108
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 12,
+   "islev": "kanca",
+   "ne_olur": "Zıtlık temelli dramatik soru sorulur, Ömer'in öfkeli yürüyüşü gösterilir.",
+   "duygu": "Gerilim ve merak"
+  },
+  {
+   "bas": 12,
+   "bit": 20,
+   "islev": "kuruluş",
+   "ne_olur": "Dârünnedve'de müşriklerin kışkırtması ve Ömer'in galeyana gelmesi anlatılır.",
+   "duygu": "Öfke ve kışkırtma"
+  },
+  {
+   "bas": 20,
+   "bit": 43,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Ömer yola koyulur, Nuaym bin Abdullah ile karşılaşır ve kız kardeşinin Müslüman olduğunu öğrenir.",
+   "duygu": "Şaşkınlık ve şok"
+  },
+  {
+   "bas": 43,
+   "bit": 60,
+   "islev": "doruk",
+   "ne_olur": "Kız kardeşinin evini basar, eniştesine ve kardeşine şiddet uygular, kan aktığını görür.",
+   "duygu": "Şiddet ve vicdan azabı"
+  },
+  {
+   "bas": 60,
+   "bit": 110,
+   "islev": "dönüm",
+   "ne_olur": "Tâhâ suresini okur, kalbi yumuşar ve Dârülerkam'a yönelir.",
+   "duygu": "Huşu ve pişmanlık"
+  },
+  {
+   "bas": 110,
+   "bit": 150,
+   "islev": "doruk",
+   "ne_olur": "Dârülerkam kapısında gerginlik yaşanır, Hz. Hamza'nın çıkışı sonrası içeri girer ve iman eder.",
+   "duygu": "Teslimiyet ve heybet"
+  },
+  {
+   "bas": 150,
+   "bit": 196,
+   "islev": "sonuç",
+   "ne_olur": "Mekke'ye tepeden bakan Ömer ve Allah'ın kalpleri dönüştürme kudreti vurgulanır.",
+   "duygu": "Zafer ve sükûnet"
+  },
+  {
+   "bas": 196,
+   "bit": 140,
+   "islev": "ders",
+   "ne_olur": "Kandil başında dua eden müminler, abone olma ve 'amin' yazma çağrısı yapılır.",
+   "duygu": "Maneviyat ve bağlılık"
+  }
+ ],
+ "merak_zinciri": [
+  "Ömer Peygamberi öldürmek için çıktığı yoldan nasıl iman ederek döndü? (00:08 açılış -> 01:47 kapanış)",
+  "Nuaym'ın uyarısı sonrası evde neyle karşılaşacak ve ne tepki verecek? (00:36 açılış -> 00:54 kapanış)",
+  "Kız kardeşinin kanını görünce ne yapacak, Kur'an sayfasına tepkisi ne olacak? (00:59 açılış -> 01:08 kapanış)",
+  "Kılıçla Dârülerkam kapısına dayandığında Sahabeler ve Hz. Hamza ne yapacak? (01:14 açılış -> 01:33 kapanış)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 85,
+  "diyalog_payi_yuzde": 15,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 0,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "Orta ve vurucu kısa cümleler dengeli harmanlanmış.",
+  "zaman_kipi": "Görülen geçmiş zaman (-di) ve rivayet (-miş)",
+  "dil_ozellikleri": [
+   "Antitez (öldürmeye çıkan / kılıcı olarak dönen)",
+   "Dramatik hitap (Ey Hattab'ın oğlu)",
+   "Secili ve lirik dini üslup"
+  ],
+  "didaktik_mi": "Ders doğrudan 01:52'den itibaren 'İşte yüce Allah dilediğinde...' ve 02:00'deki ortak dua metniyle doğrudan veriliyor."
+ },
+ "ses": {
+  "anlatici_tonu": "Epik, vakur, dramatik ve davetkâr dış ses.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Gerilimli yaylı ve etnik yaylılar",
+    "islev": "Tehditkâr atmosfer yaratma"
+   },
+   {
+    "sn": 65,
+    "tur": "Duygusal ney ve yaylı tınıları",
+    "islev": "Hüzün ve kalp yumuşaması hissi"
+   },
+   {
+    "sn": 115,
+    "tur": "Kudümlü ritmik epik marş altyapısı",
+    "islev": "Dârülerkam kapısındaki çatışma beklentisi"
+   },
+   {
+    "sn": 150,
+    "tur": "Görkemli ve umut dolu orkestral ezgi",
+    "islev": "Zafer ve hidayet duygusu"
+   }
+  ],
+  "sessizlik_anlari": [],
+  "efektler": [
+   "00:20 Hızlı rüzgar ve adım basma foley sesi",
+   "00:50 Kapının sertçe açılma gıcırtısı ve çarpma sesi",
+   "00:54 İtişme ve tokat/darbe sesi",
+   "01:00 Su dökülme ve tas çalkalanma sesi",
+   "01:05 Parşömen hışırtısı",
+   "01:12 Ahşap kapı yumruklama efekti",
+   "01:27 Ağır kale/avlu kapısı sürgü ve açılma sesi",
+   "01:46 Dize çökme ve kuma basma darbesi"
+  ],
+  "kuran_tilaveti": "Metin içinde Taha suresinin okunduğu belirtilmekte ancak fonda doğrudan tilavet verilmemekte, duygusal ney melodisi kullanılmaktadır."
+ },
+ "gorsel": {
+  "cizim_tarzi": "Fotogerçekçi sinematik yapay zekâ video üretimi (Midjourney estetiğinde 3D render benzeri doku).",
+  "renk_paleti": "Ağırlıklı sıcak sarı, çöl beji, kerpiç kahvesi, altın ışık huzmeleri ve gece sahnelerinde lacivert-amber dengesi.",
+  "isik": "Pencerelerden süzülen hacimsel hüzme ışıkları (god rays), gün batımı ters ışığı ve gece kandil aydınlatması.",
+  "arka_plan_ayrintisi": "Mekke sokakları, taş ve kerpiç duvarlar, ahşap kirişli tavanlar, saman serili zemin, çöl tepeleri.",
+  "karakter_tasarimi": "Arap yarımadası tarihsel giyim kuşamı, cübbeler, sarıklar, kılıç kınları ve sakallı tipolojiler.",
+  "karakter_tutarliligi": "Hz. Ömer karakterinin yüz hatları genel olarak benzer tutulmuş olsa da 00:03, 00:32 ve 01:06 arasında saç-sakal uzunluğu ve kemik yapısında hafif yapay zeka morfları görülmektedir.",
+  "kutsal_kisiler_nasil_gosteriliyor": "Hz. Peygamber doğrudan yüzüyle resmedilmemiştir; içeri giriş sahnesinde arkadan veya nur/ışık kaynağı olarak temsil edilmiştir.",
+  "yazi_kullanimi": "Üstte büyük sarı zeminli kanca başlığı, altta beyaz-sarı eşzamanlı kelime vurgulu altyazı ve sağ üstte sabit kanal logosu."
+ },
+ "teknik": {
+  "hareket_turu": "Yapay zekâ video üretimi (text-to-video / image-to-video) ile üretilmiş, yavaş kamera hareketleri ve hafif karakter mimikleri; %100 yapay zekâ animasyonu.",
+  "yapay_zeka_izleri": [
+   "00:04 Kılıç kabzasındaki parmakların erimesi ve kıyafet dokusunun dalgalanması",
+   "00:54 Karakterlerin itişme anında el ve omuz anatomisinin bükülmesi",
+   "01:05 Parşömen tutan parmak uçlarında ekstra eklem/erime",
+   "01:28 Kapıyı açan ellerin ahşapla kaynaşması"
+  ],
+  "dudak_senkronu": "Doğrudan dudak senkronizasyonu yoktur; karakter ağızları minimal hareket eder veya dublaj bağımsız konuşur.",
+  "ortalama_klip_sn": 3.8,
+  "yontem_tahmini": "Midjourney/Flux ile üretilen konsept karelerin Runway Gen-2 / Pika / Kling gibi video motorlarında canlandırılması ve CapCut ile ses-kurgu yapılması."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 3,
+   "ne": "Hz. Ömer'in öfke dolu bakışıyla kılıcına davranması",
+   "neden_etkili": "Tehdidi ve kararlılığı dramatik bir yakın planla seyirciye doğrudan hissettiriyor."
+  },
+  {
+   "sn": 58,
+   "ne": "Kız kardeşinin yüzündeki kanı fark edip elini indirdiği an",
+   "neden_etkili": "Karakterin içsel kırılma noktasını ve öfkenin yerini utanca bırakmasını somutlaştırıyor."
+  },
+  {
+   "sn": 107,
+   "ne": "Gözyaşları içinde parşömendeki ayetleri okuduğu yakın plan",
+   "neden_etkili": "Sert bir savaşçının manevi teslimiyetini güçlü bir duygu zıtlığıyla yansıtıyor."
+  },
+  {
+   "sn": 124,
+   "ne": "Hz. Hamza'nın kılıcına yaslanıp meydan okurcasına duruşu",
+   "neden_etkili": "İslam safındaki cesaret ve caydırıcılık dengesini görselleştiriyor."
+  },
+  {
+   "sn": 149,
+   "ne": "Ömer'in dağ zirvesinden Kabe ve Mekke'ye baktığı geniş plan",
+   "neden_etkili": "Dönüşümün büyüklüğünü ve gelecekteki fetihleri haber veren epik bir sinematografi sunuyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 54,
+   "ne": "Kavga sahnesinde yapay zekanın fizik motoru yetersizliği nedeniyle darbelerin temassız ve yapışkan görünmesi"
+  },
+  {
+   "sn": 82,
+   "ne": "Karakterlerin konuştuğu anlarda dudak hareketlerinin sesle tamamen alakasız olması"
+  },
+  {
+   "sn": 114,
+   "ne": "Kapıyı açan Bilal tasvirinin mimiklerindeki yapay donukluk"
+  },
+  {
+   "sn": 139,
+   "ne": "Yere diz çöküş hareketinin ağırlık merkezinden yoksun, süzülür gibi gerçekleşmesi"
+  },
+  {
+   "sn": 214,
+   "ne": "Videonun sonundaki abone ol/beğen bölümünde standart jenerik kandil ve dua planlarına dönülüp dramatik ivmenin düşmesi"
+  }
+ ],
+ "kapanis": "Son 30 saniyede anlatı tamamlanarak Hz. Ömer'in adaleti ve imanı üzerine dua edilir, izleyicilerden 'amin' yazmaları ve kanala abone olmaları istenirken kandil ışığında oturan yaşlı bir sahabi ve gece çöl manzarası gösterilir.",
+ "izleten_3_neden": [
+  "İslam tarihinin en bilinen ve en radikal dönüşüm hikayelerinden birini yüksek gerilimli bir kurguyla aktarması.",
+  "Görsellerin sinematik, ışık kullanımının büyüleyici ve atmosferin tarih filmi kalitesine yakın tasarlanması.",
+  "Seslendirme sanatçısının epik tonlaması ile altyazı ve ses efektlerinin ritmik uyumu."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Açılışta güçlü bir tezat içeren kanca sorusu kullan (Öldürmeye çıktı, kılıcı olarak döndü).",
+  "Hikayedeki kırılma anını (kız kardeşinin yüzündeki kan) görselleştirerek vicdani çatışmayı tetikle.",
+  "Hacimsel ışık (god rays) ve sıcak renk paletiyle manevi aydınlanma hissini pekiştir.",
+  "Diyalogları dış ses içinde kısa alıntılar halinde dramatize et.",
+  "Her sahne değişiminde net bir foley ses efekti (kapı gıcırtısı, kılıç çekme, kuma basma) kullan.",
+  "Kutsal şahsiyetleri doğrudan çizmek yerine ışık, arkadan çekim ve çevredekilerin tepkileriyle hissettir.",
+  "Tansiyonun en yüksek olduğu yere Hz. Hamza gibi güçlü bir karşı-figür yerleştir.",
+  "Dönüşüm anını geniş açılı epik bir zirve sahnesiyle taçlandır.",
+  "Kliplerin süresini 3-4 saniyede tutarak yapay zekâ morflarının göze batmasını engelle.",
+  "Bitişte hikayeden doğrudan çıkarılan bir dua ile izleyiciyi etkileşime (yorum, beğeni) davet et."
+ ]
+}

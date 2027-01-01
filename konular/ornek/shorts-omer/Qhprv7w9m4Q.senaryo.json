@@ -1,0 +1,126 @@
+{
+ "tek_cumle": "Hz. Ömer'in İslam Peygamberi'ni öldürmek üzere yola çıkışından, kız kardeşinin evindeki olaylar ve Resulullah ile yüzleşmesi sonucu Müslüman oluşuna kadar uzanan hidayet süreci anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; kabilesi adına Hz. Muhammed'i öldürerek Mekke'deki bölünmeye son vermek istemektedir.",
+ "engel": "Yolda öğrendiği eniştesi ve kız kardeşinin Müslüman olduğu haberi, dinlediği Taha suresi ayetleri ve Hz. Peygamber'in manevi otoritesi.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Dârünnedve'de Hz. Muhammed'in öldürülmesi kararının alınması ve bu vazifeyi üstlenen Hz. Ömer'in kılıcını kuşanıp yola çıkması anlatılır.",
+  "zaman": "baştan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 13,
+   "yer": "Mekke / Dârünnedve ve sokak",
+   "kisiler": "Hz. Ömer, Kureyş ileri gelenleri",
+   "ne_olur": "Dârünnedve'de suikast kararı alınır ve Hz. Ömer kılıcını kuşanarak harekete geçer.",
+   "ne_degisti": "Ömer niyetini eyleme dökerek cinayet amacıyla yola çıktı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Yolda karşısına çıkan akrabası hedefini saptırır."
+  },
+  {
+   "bas": 13,
+   "bit": 32,
+   "yer": "Mekke sokakları",
+   "kisiler": "Hz. Ömer, Nuaym bin Abdullah",
+   "ne_olur": "Nuaym, Ömer'i durdurmak için kız kardeşi Fatıma ve eniştesi Said'in Müslüman olduğunu ifşa eder.",
+   "ne_degisti": "Ömer rotasını Hz. Peygamber'den çıkarıp kız kardeşinin evine çevirdi.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Ömer öfkeyle kız kardeşinin kapısına dayanır."
+  },
+  {
+   "bas": 33,
+   "bit": 70,
+   "yer": "Fatıma binti Hattab'ın evi",
+   "kisiler": "Hz. Ömer, Fatıma binti Hattab, Said bin Zeyd, Habbab bin Eret",
+   "ne_olur": "İçeride Taha suresi okunurken Ömer kapıyı kırarcasına girer; kız kardeşini ve eniştesini darbeder, kan görünce kalbi yumuşar.",
+   "ne_degisti": "Ömer'in kör öfkesi kırıldı, Kur'an sayfalarını merak etmeye başladı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Kur'an metnini okumak istemesiyle saklanan sahabi ortaya çıkar."
+  },
+  {
+   "bas": 71,
+   "bit": 90,
+   "yer": "Fatıma binti Hattab'ın evi",
+   "kisiler": "Hz. Ömer, Fatıma binti Hattab, Habbab bin Eret",
+   "ne_olur": "Ömer Kur'an'a zarar vermeyeceğine söz verir; Habbab saklandığı yerden çıkarak Resulullah'ın onun için ettiği duayı haber verir.",
+   "ne_degisti": "Ömer direnci tamamen terk ederek Hz. Peygamber ile buluşmayı talep etti.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Habbab onu Dârü'l-Erkam'a götürür."
+  },
+  {
+   "bas": 91,
+   "bit": 117,
+   "yer": "Dârü'l-Erkam",
+   "kisiler": "Hz. Ömer, Hz. Muhammed",
+   "ne_olur": "Hz. Peygamber Ömer'in yakasından tutarak onu silker ve iman etmeye çağırır; Ömer şehadet getirir.",
+   "ne_degisti": "İslam'ın en büyük düşmanlarından biri Müslüman oldu.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Hikaye nihayete erer."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 0,
+   "iddia": "Dârünnedve'de Hz. Peygamber'in öldürülmesi vazifesinin Hz. Ömer'e verilmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 14,
+   "iddia": "Yolda Nuaym bin Abdullah ile karşılaşması ve onun yönlendirmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 21,
+   "iddia": "Kız kardeşi Fatıma binti Hattab ve eniştesi Said bin Zeyd'in evde bulunması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 33,
+   "iddia": "Habbab bin Eret'in o sırada evde Taha suresini okuyor olması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 75,
+   "iddia": "Hz. Peygamber'in Hz. Ömer'in İslam'a girmesi için hususi dua etmiş olması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 89,
+   "iddia": "Görüşmenin Dârü'l-Erkam'da gerçekleşmesi ve Resulullah'ın Ömer'in yakasına yapışması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 46,
+   "ne": "Ömer'in tek eliyle deve deviren bir adam olduğu tasviri ve yumruk atma anının aşırı dramatize edilmesi."
+  },
+  {
+   "sn": 98,
+   "ne": "Resulullah'ın Hz. Ömer'in yakasından tutup salladıkça imanın kalbine girdiğini hissettiği şeklindeki aktarımın teatral sunumu."
+  }
+ ],
+ "kaynak_gosterimi": "Siyer ve hadis kaynaklarına dair herhangi bir yazılı veya sözlü referans sunulmamaktadır.",
+ "onceki_sonraki_bolume_bag": "Doğrudan bir devamlılık bağı kurulmamış, bağımsız bir vaka anlatımı olarak kurgulanmıştır.",
+ "ders_nasil_veriliyor": "Karakterin içsel dönüşümü ve fiziksel şiddetten manevi teslimiyete geçişi dramatize edilerek, peygamber duasının ve Kur'an'ın dönüştürücü gücü vurgulanmaktadır.",
+ "son_30sn": "Hz. Peygamber'in Hz. Ömer'i yakasından tutup sarsarak yaptığı ikaz, Hz. Ömer'in kelime-i şehadet getirmesi ve bu sarsılma anında imanın kalbine yerleştiğini ifade etmesi aktarılmaktadır.",
+ "gereksiz_uzayan_yerler": [
+  "Ev içindeki arbede ve fiziksel şiddetin ayrıntılı canlandırması gereğinden fazla uzatılmıştır."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Dârünnedve'deki suikast planı ile doğrudan yüksek tempolu ve yüksek riskli bir açılış yapılması.",
+  "Nuaym bin Abdullah karşılaşmasıyla hedefin aniden çatışma eksenine (kendi ailesine) kaydırılması.",
+  "Fiziksel güç gösterisinden manevi kırılmaya (kan görünce yumuşama ve Kur'an dinleme) geçiş tezatı."
+ ],
+ "zayif_3_nokta": [
+  "Rivayetlerin sıhhatine veya kaynaklarına hiç değinilmeden doğrudan mutlak doğru gibi sunulması.",
+  "Anlatıcının teatral jest ve mimiklerinin zaman zaman anlatının ciddiyetini gölgelemesi.",
+  "Görsel katmanda sadece sabit bir Kur'an görselinin dönmesi, anlatılan hareketli aksiyonu desteklememesi."
+ ]
+}
