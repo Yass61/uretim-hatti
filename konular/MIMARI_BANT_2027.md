@@ -42,3 +42,7 @@ KALAN: yatay biçim, araştırma-metin-sahne planı ajanlarının bant girişi, 
 - Haftada 1 film (TAHMİN): ~89 klip × 5 sn × 4,33 = ~1.927 sn → 77 $; kare ~22 $; ses birkaç $. Eldeki vidIQ Boost'un ayda 2.000 kredisi ~333 sn karşılar → toplam ~85-100 $/ay.
 ## Anlatıcı sesi araştırması (konular/ornek/anlatici-sesi; Gemini dinlemesi, kulakla doğrulanmadı)
 Ummaz ×2, Bir Kıssa Bir Işık ×2: tek erkek ses, 40-55 yaş, tok; dakikada 99-124 kelime (Türkçeler 102-107); cümle arası 1-2 sn; sözleri rol yapmadan okuyor. Yoran yan: hep aynı ağır, epik ton. Deen Stories ve The Hijazi açılışta anlatıcı kullanmıyor, kişiler konuşuyor. Bizim 2. ses (Umbriel): sıcaklık 8, dramatiklik 5. Yasin'in seçimi: 2.
+
+## Kararlar (01.01.2027 akşam)
+- Yasin: Replicate'e GEÇİLMİYOR («gerek yok o zaman geçmeye»); klipler vidIQ'dan, sohbetten başlatılır. Bant'ın klip adımı anahtar olmadığı için atlar.
+- Yasin sesi beğenmedi, «patlama var». Sebep: gemini-3.8 WAV veriyor, ses_provasi.gemini ham ses sanıyordu (başta/sonda patlama; 1-4 numaralı ilk örneklerde de vardı); ayrıca tanh ezmesi. İkisi düzeltildi, test var. Yeni örnekler ses-arama-2: 1 Charon, 2 Sadaltager, 3 Rasalgethi, 4 Iapetus, 5 Algenib, 6 Umbriel (eski 2, temiz).
