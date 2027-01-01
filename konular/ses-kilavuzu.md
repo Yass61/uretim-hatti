@@ -163,3 +163,11 @@ Doğru bulduklarım ve sonuçları
 • Tilavetin kesilmemesi doğru, ama bedeli var: tilavetli bölümün süresi “tilavet + 4 sn” düşülerek planlanmalı. 55 saniyelik bölüme uzun âyet sığmaz.
 • Allah Resûlü’nün (s.a.v.) sözünün sakin aktarılması “Hücum!” için de geçerli. Söz zayıf kalmaz; güç sözün ardından gelen sesten gelir.
 • Melekler için ses üretilmemesi doğru. O anların sesi, ortamın çekilmesidir.
+## Karakter sesleri: Çağrı ve Ömer dizisinden ölçüler (02.01.2027)
+Kaynak: `konular/ornek/dublaj-uslubu/` (Çağrı TR/EN 90 dk'şar, Ömer dizisi TR dublaj ve Arapça aslı; model tahmini, aletle ölçüm değil). Gerçek sanatçının sesi kopyalanmaz (Yasin'e 02.01'de söylendi); yalnız okuma üslubu alınır. Ek ücret ve insan okuması yok (Yasin, 02.01 01:06).
+- Ebû Cehil: keskin, genizden, metalik; saniyede 2-3 sözcük; cümle sonu sert kesilir. Kalın ve ağır DEĞİL.
+- Ümeyye: kalın, hırıltılı, gırtlaktan; saniyede 2,5 sözcük; ilk heceye vurgu.
+- Ebû Süfyan: temiz, kontrollü, saniyede 2. Hind: temiz, iğneleyici, bağırmadan.
+- İki replik arası 0,3-0,8 sn. İç mekânda hafif taş oda yankısı, dışarıda rüzgâr. Ekler eksiksiz söylenir.
+- Yapma: «korkuyor, gizliyor» gibi yığma duygu tarifi, metinde üç nokta. Okumayı yavaşlatıp kasıyor.
+- `video_coz.py kiyas` puanı KULLANILMAZ: gerçek dublaj da 3,7-4,3 aldı (ayar ölçüsü `kiyas-ayar`), yani ayırt etmiyor.
