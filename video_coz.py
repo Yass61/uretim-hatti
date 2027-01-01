@@ -64,7 +64,7 @@ def dublaj(k, isler):
         try: json.dump(sor(v, DUBLAJ, ilk=int(e), bas=int(b), fps=.5, dusuk=True), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         except (SystemExit, Exception) as h: print("ALINAMADI", i, str(h)[:200])
     with ThreadPoolExecutor(4) as h: list(h.map(bir, isler))
-KIYAS = {"u": ("oAz-X0sQsQQ:1740:1860", "Ümeyye bin Halef (Bilâl'e eziyet ettiren reis)"), "c": ("oAz-X0sQsQQ:1685:1735", "Ebû Cehil"), "k": ("oAz-X0sQsQQ:1500:1566", "Sümeyye; yalnız doğallık ölçüsü olarak")}
+KIYAS = {"d": ("oAz-X0sQsQQ:1640:1735", "Kureyş ileri gelenlerinin karşılıklı konuşması"), "u": ("oAz-X0sQsQQ:1740:1860", "Ümeyye bin Halef (Bilâl'e eziyet ettiren reis)"), "c": ("oAz-X0sQsQQ:1685:1735", "Ebû Cehil"), "k": ("oAz-X0sQsQQ:1500:1566", "Sümeyye; yalnız doğallık ölçüsü olarak")}
 def kiyas(k, sesler):
     """Aday okuma, filmdeki dublajla yan yana dinletilir; ölçülen SES BENZERLİĞİ değil okuma ustalığı. Her aday iki kez sorulur."""
     from concurrent.futures import ThreadPoolExecutor

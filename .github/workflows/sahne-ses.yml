@@ -15,7 +15,7 @@ jobs:
       - run: |
           echo "$LISTE" | grep -Eq '^[a-z0-9-]{1,40}$'; pip install -q requests; bash ffmpeg-kur.sh
           mkdir -p /tmp/dal; git fetch -q origin anime-kare; git archive origin/anime-kare | tar x -C /tmp/dal
-          if grep -q '"paragraf"' "anime/$LISTE-ses.json"; then pip install -q numpy faster-whisper; python3 -u anime/ses_bol.py "anime/$LISTE-ses.json" "/tmp/dal/ses/$LISTE"; else python3 -u anime/muzik_uret.py "anime/$LISTE-ses.json" "/tmp/dal/ses/$LISTE"; fi
+          if grep -q '"konusma"' "anime/$LISTE-ses.json"; then python3 -u anime/konusma.py "anime/$LISTE-ses.json" "/tmp/dal/ses/$LISTE"; elif grep -q '"paragraf"' "anime/$LISTE-ses.json"; then pip install -q numpy faster-whisper; python3 -u anime/ses_bol.py "anime/$LISTE-ses.json" "/tmp/dal/ses/$LISTE"; else python3 -u anime/muzik_uret.py "anime/$LISTE-ses.json" "/tmp/dal/ses/$LISTE"; fi
       - name: Ayrı dala koy
         if: always()
         run: |

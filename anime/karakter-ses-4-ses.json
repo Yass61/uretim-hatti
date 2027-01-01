@@ -1,0 +1,228 @@
+{
+ "_not": "4. tur: karşılıklı konuşma, sade yönerge",
+ "konusma": {
+  "d4-orus-algenib": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Orus"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-orus-algenib2": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Orus"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-zuben-algenib": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Zubenelgenubi"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-duz": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Orus"
+   },
+   "sahne": "",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-zuben-charon": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Charon",
+    "Amr": "Zubenelgenubi"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-orus-charon": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Charon",
+    "Amr": "Orus"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-iapetus-algenib": {
+   "model": "gemini-3.1-flash-tts-preview",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Iapetus"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-yeni-orus-algenib": {
+   "model": "gemini-3.8-flash-tts",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Orus"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-yeni-zuben-algenib": {
+   "model": "gemini-3.8-flash-tts",
+   "sesler": {
+    "Ümeyye": "Algenib",
+    "Amr": "Zubenelgenubi"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  },
+  "d4-yeni-orus-charon": {
+   "model": "gemini-3.8-flash-tts",
+   "sesler": {
+    "Ümeyye": "Charon",
+    "Amr": "Orus"
+   },
+   "sahne": "Aşağıdaki, iki yaşlı adam arasında geçen gerçek bir konuşma. Birbirlerini yıllardır tanıyorlar. Kendi doğal sesleriyle, günlük konuşma hızında konuşuyorlar; seslerini kalınlaştırmıyor, rol yapmıyorlar. Amr onu rahat ve kurnazca kışkırtıyor, Ümeyye sonunda sinirlenip kabul ediyor.",
+   "replik": [
+    [
+     "Ümeyye",
+     "Vallahi, Mekke'den çıkmam."
+    ],
+    [
+     "Amr",
+     "Ebû Safvân! Sen bu vadinin efendisisin. Geride kaldığını görürlerse, herkes geride kalır."
+    ],
+    [
+     "Ümeyye",
+     "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!"
+    ]
+   ]
+  }
+ },
+ "uzak": {
+  "d4-eleven": "https://assets.vidiq.com/voiceovers/904abd9f-f647-4f40-af2c-49ff272e37b3/871e192f-e6ca-456b-81da-32fb2cee522a.mp3"
+ }
+}
