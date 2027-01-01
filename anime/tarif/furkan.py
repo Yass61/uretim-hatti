@@ -8,8 +8,10 @@ TIP = dict(acilis=(1.10, .6), duz=(1.17, .4), dusman=(1.17, .6), sahabe=(1.12, .
 def sh(c, i=None): return subprocess.run(c, shell=True, input=i, capture_output=True)
 def oku(y, af="anull"): return np.frombuffer(sh(f'ffmpeg -v error -i "{y}" -af "{af},aresample=48000" -ac 1 -ar 48000 -f f32le -').stdout, np.float32).copy()
 def lufs(a): return float(sh("ffmpeg -hide_banner -f f32le -ar 48000 -ac 1 -i - -af loudnorm=print_format=summary -f null -", a.astype(np.float32).tobytes()).stderr.decode().split("Input Integrated:")[1].split()[0])
+def sinirla(a, t=.84):                                            # önden bakan sınırlayıcı; tanh tepeleri ezip çıtırtı yapıyordu (01.01.2027)
+    return np.frombuffer(sh(f"ffmpeg -v error -f f32le -ar 48000 -ac 1 -i - -af alimiter=limit={t}:attack=4:release=60:level=0:latency=1 -f f32le -", a.astype(np.float32).tobytes()).stdout, np.float32).copy()
 def soz(y, tempo, h=-16):
-    a = oku(y, f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={tempo},highpass=f=80"); a = a * 10 ** ((h - lufs(a)) / 20); return np.tanh(a * 1.05) / 1.05
+    a = oku(y, f"silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,atempo={tempo},highpass=f=80"); a = a if h is None else a * 10 ** ((h - lufs(a)) / 20); return sinirla(a)
 def bendir(kum=True):
     n = int(2.1 * SR); t = np.arange(n) / SR; r = np.random.default_rng(7); ph = 2 * np.pi * np.cumsum(112 * (1 + .10 * np.exp(-t * 28))) / SR; f = np.fft.rfftfreq(n, 1 / SR)
     b = sum(g * np.sin(ph * k + p) * np.exp(-t * d) for k, g, d, p in ((1, .8, 4.2, 0), (1.59, .75, 6, .6), (2.14, .6, 8, 1.1), (2.3, .4, 9, 2), (2.65, .3, 12, .3), (3.16, .18, 16, .9)))

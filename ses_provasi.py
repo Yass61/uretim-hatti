@@ -83,7 +83,8 @@ def gemini(metin: str, aday: dict) -> bytes:
         raise RuntimeError(f"Gemini ses vermedi ({neden}); metin {len(metin)} harf")
     with tempfile.TemporaryDirectory() as d:
         open(os.path.join(d, "a.pcm"), "wb").write(pcm)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1",
+        ham = [] if pcm[:4] == b"RIFF" else ["-f", "s16le", "-ar", "24000", "-ac", "1"]   # 01.01.2027: 3.8 modeli WAV verir; başlık ve kuyruk ses sanılınca patlama oluyordu
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ham,
                         "-i", os.path.join(d, "a.pcm"), "-b:a", "128k", os.path.join(d, "a.mp3")], check=True)
         return open(os.path.join(d, "a.mp3"), "rb").read()
 

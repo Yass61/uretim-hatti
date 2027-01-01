@@ -23,7 +23,7 @@ if getattr(M, "OTO", False):                                      # süreler ses
         L = [q for q in M.SOZ if q[2][0] == p["ad"]]; u = 0
         for j, (y, tip, (sah, once), m) in enumerate(L):
             g = BOS[y]; g = None if g is None else max(.34, g)
-            b = once if g is None else u + g if j else max(.14, g / 2) + p.get("on", 0); YS.append((y, tip, (sah, b), m)); u = b + len(soz(f"{S}/{y}.mp3", TE or TIP[tip][0])) / SR
+            b = once if g is None else u + g if j else max(.14, g / 2) + p.get("on", 0); YS.append((y, tip, (sah, b), m)); u = b + len(soz(f"{S}/{y}.mp3", TE or TIP[tip][0], None if TE else -16)) / SR
         if L:
             i = SIRA.index(L[-1][0]); g = BOS[SIRA[i + 1]] if i + 1 < len(M.SOZ) else None
             p["s"] = round(max(u + (.7 if g is None else max(.16, g / 2)) + p.get("ek", 0), p.get("enaz", 0)) * F) / F
@@ -35,7 +35,7 @@ EK or print(f"hareketli %{100 * hr / hp:.0f} (ölçü %80; duran: {[p['ad'] for 
 for p in P: B[p["ad"]] = t; t += p["s"]
 T = t; N = round(T * F); K = []; KON = []
 for y, tip, (sah, once), m in M.SOZ:
-    b = B[sah] + once; a = soz(f"{S}/{y}.mp3", TE or TIP[tip][0]); K.append((b, a, 1)); KON.append(dict(ad="", metin=m.replace("|", " "), bol=m.split("|"), bas=b, bit=b + len(a) / SR)); EK or print(y, round(b, 2), round(b + len(a) / SR, 2))
+    b = B[sah] + once; a = soz(f"{S}/{y}.mp3", TE or TIP[tip][0], None if TE else -16); K.append((b, a, 1)); KON.append(dict(ad="", metin=m.replace("|", " "), bol=m.split("|"), bas=b, bit=b + len(a) / SR)); EK or print(y, round(b, 2), round(b + len(a) / SR, 2))
 for a, b in zip(KON, KON[1:]): assert b["bas"] > a["bit"] + .15, (a["metin"], b["metin"])
 AY = None; TL = getattr(M, "TILAVET", None)
 if TL:                                                            # (sahne, once, ses, sure, ayet, meal, yer): bir kez, bütün, altında hiçbir ses yok
@@ -124,7 +124,7 @@ x = x[:m_]; tt = np.arange(m_) / SR
 def ugultu(): f_ = np.random.default_rng(9).standard_normal(24 * SR); q = np.fft.rfftfreq(len(f_), 1 / SR); f_ = np.fft.irfft(np.fft.rfft(f_) * np.exp(-((np.log(q + 1) - np.log(95)) / .32) ** 2), len(f_)); return f_ / np.sqrt(np.mean(f_ ** 2)) * 10 ** (-16 / 20)   # sessizliğin altında çok hafif, alçak uğultu
 for ad, db, z in M.ORTAM: z = [(B[q] + s if q != "SON" else T, g) for q, s, g in z]; assert all(b[0] >= a[0] for a, b in zip(z, z[1:])), ad; x += np.resize(ugultu() if ad == "ugultu" else ortam_oku(ad), m_) * 10 ** (db / 20) * np.interp(tt, [a for a, _ in z], [b for _, b in z])
 x[-SR // 2:] *= np.linspace(1, 0, SR // 2); x *= 10 ** ((-15 - lufs(x)) / 20)
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "alimiter=limit=0.89:level=0", "-ac", "2", f"{G}/ses.wav"], input=x.astype(np.float32).tobytes(), check=True)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", "48000", "-ac", "1", "-i", "-", "-af", "alimiter=limit=0.8:attack=4:release=60:level=0:latency=1", "-ac", "2", f"{G}/ses.wav"], input=x.astype(np.float32).tobytes(), check=True)
 n_ = int(os.environ.get("PARCA_HAZIR", 0)) or min(8, os.cpu_count() or 2)   # PARCA_HAZIR=n: parçalar önceden çizildi (yavaş makinede adım adım)
 if not os.environ.get("PARCA_HAZIR"): q = [subprocess.Popen([sys.executable, *sys.argv, "parca", str(i), str(n_)], stdout=subprocess.DEVNULL) for i in range(n_)]; assert not any([z.wait() for z in q])
 open(f"{G}/parca.txt", "w").write("".join(f"file '{os.path.abspath(G)}/p{i}.mp4'\n" for i in range(n_)))

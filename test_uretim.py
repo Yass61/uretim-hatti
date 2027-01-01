@@ -387,6 +387,12 @@ def test_tarz():
     sys.path.insert(0, "anime"); import bant, types   # bant: var olan kare yeniden çizilmez, eksik olan bulunur
     _m = types.SimpleNamespace(P=[dict(ad="a", y="x1.jpg", s=1), dict(ad="b", y="k1", s=1), dict(ad="c", y="k2", s=1)], KLIP={"k1": ("x2.jpg", "", 4), "k2": ("x1.jpg", "", 4)}, SES_LISTE="furkan-3-masal")
     _p = bant.plan(_m, {bant.R + "x1.jpg", bant.V + "k2.mp4"}); assert _p == dict(kare=["x2"], klip=["k1"], ses=True), _p
+    from unittest import mock; import ses_provasi, struct, base64 as _b, tempfile as _t, subprocess as _s, numpy as _n   # WAV gelirse kuyruktaki bilgi ses sanılmaz
+    _q = (_n.sin(_n.arange(24000) / 20) * 3000).astype("<i2").tobytes(); _k = b"\xff\x7f" * 2000
+    _w = b"RIFF" + struct.pack("<I", 36 + len(_q) + 8 + len(_k)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(_q)) + _q + b"junk" + struct.pack("<I", len(_k)) + _k
+    _r = mock.Mock(status_code=200); _r.json.return_value = {"candidates": [{"content": {"parts": [{"inlineData": {"data": _b.b64encode(_w).decode()}}]}}]}
+    with mock.patch("requests.post", return_value=_r), mock.patch.dict(os.environ, {"GEMINI_API_KEY": "x"}), _t.NamedTemporaryFile(suffix=".mp3") as _f:
+        _f.write(ses_provasi.gemini("a", {"ses": "x"})); _f.flush(); _a = _n.frombuffer(_s.run(["ffmpeg", "-v", "error", "-i", _f.name, "-f", "s16le", "-"], capture_output=True).stdout, "<i2"); assert abs(_a.astype(int)).max() < 6000, abs(_a.astype(int)).max()
     from ses_bol import hizala
     _h = hizala([["bin", "ordu"], ["kervan", "kurtuldu"]], [(w, i, i + .5) for i, w in enumerate("türkçe oku bin ordu kervan kurtuldu".split())]); assert _h[0][0] == 2 and _h[1][1] == 5.5, _h   # okunan üslup tarifi atılır
     sys.path.insert(0, "anime"); import tarz

@@ -26,7 +26,9 @@ def hizala(cumleler, kelimeler):
         S.append((kelimeler[min(v)][1], kelimeler[max(v)][2], len(v) / len(n)) if v else None)
     return S
 def bol(y, cumleler, adlar, K, model):
-    a = oku(y); b16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", y, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)   # dosya yerine dizi: kitaplığın kendi okuyucusu yeni sürümle açılmıyor
+    o = subprocess.run(["ffmpeg", "-hide_banner", "-i", y, "-af", "loudnorm=print_format=summary", "-f", "null", "-"], capture_output=True, text=True).stderr; g = -16 - float(o.split("Input Integrated:")[1].split()[0])
+    a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", y, "-af", f"volume={g}dB,alimiter=limit=0.84:attack=4:release=60:level=0:latency=1", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)   # düzey paragrafın bütününe verilir; cümle cümle yükseltmek okumayı dalgalandırıyordu
+    b16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", y, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)   # dosya yerine dizi: kitaplığın kendi okuyucusu yeni sürümle açılmıyor
     parca, _ = model.transcribe(b16, language="tr", word_timestamps=True, beam_size=5, condition_on_previous_text=False)
     kel = [(d[0], w.start, w.end) for s in parca for w in s.words or [] for d in [duz(w.word)] if d]; S = hizala([duz(c) for c in cumleler], kel); Z = {}
     if any(s is None or s[2] < .5 for s in S): raise ValueError(f"{os.path.basename(y)}: eşleşmedi {[(k, s and round(s[2], 2)) for k, s in zip(adlar, S)]}")
