@@ -30,7 +30,7 @@ def ust(i):
         if ad=='ordu':g*=yer_var(x,YOL[ad]['ad'],38,True)
         if g<=.02:continue
         b=disk(b,x,y,17,YOL[ad]['renk'],g);b=disk(b,x,y,6,(250,243,226),g,1);z=(255,248,236)
-        e=etiket(None,(x,y),YOL[ad]['ad'],38,z,YOL[ad]['renk'],-1 if ad=="kervan" else 1,ust=ad=="muslim")
+        e=etiket(None,(x,y),YOL[ad]['ad'],38,z,YOL[ad]['renk'],-1 if ad in("kervan","muslim") else 1)
         b=ciz_etiket(b,e,g)
     return np.clip(b,0,255).astype('u1')
 if len(sys.argv)>2:

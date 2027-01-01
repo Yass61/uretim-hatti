@@ -16,14 +16,17 @@ for p in P:                                                       # klip gelmedi
     if p.get("y") in KL and not os.path.exists(f"{V}/{p['y']}.mp4"): p["y"] = KL[p["y"]][0]; p.pop("e", None); p.pop("b", None); p.setdefault("z", (1, 1.14))
 if getattr(M, "OTO", False):                                      # süreler sesten: cümleler arası boşluk tek nefeste okumanın kendi boşluğu (ses_bol.py zaman.json)
     import json; Z = json.load(open(f"{S}/zaman.json")); YS = []; son_ = None
+    def kenar(y, ters):                                           # dosyanın başındaki/sonundaki sessizlik (sn)
+        a = oku(f"{S}/{y}.mp3"); n = SR // 100; e = np.sqrt((a[:len(a) // n * n].reshape(-1, n) ** 2).mean(1)); v = np.flatnonzero(e > e.max() * 10 ** (-34 / 20)); return (len(e) - 1 - v[-1] if ters else v[0]) / 100
+    SIRA = [q[0] for q in M.SOZ]; BOS = {y: None if Z[y]["once"] is None else min(1.1, kenar(SIRA[i - 1], True) + kenar(y, False)) for i, y in enumerate(SIRA)}   # kelime zamanı değil, sesin kendi boşluğu
     for p in P:
         L = [q for q in M.SOZ if q[2][0] == p["ad"]]; u = 0
         for j, (y, tip, (sah, once), m) in enumerate(L):
-            g = Z[y]["once"]; g = None if g is None else max(.3, g)
-            b = once if g is None else u + g if j else max(.14, g / 2); YS.append((y, tip, (sah, b), m)); u = b + len(soz(f"{S}/{y}.mp3", TE or TIP[tip][0])) / SR
+            g = BOS[y]; g = None if g is None else max(.34, g)
+            b = once if g is None else u + g if j else max(.14, g / 2) + p.get("on", 0); YS.append((y, tip, (sah, b), m)); u = b + len(soz(f"{S}/{y}.mp3", TE or TIP[tip][0])) / SR
         if L:
-            i = [q[0] for q in M.SOZ].index(L[-1][0]); g = Z[M.SOZ[i + 1][0]]["once"] if i + 1 < len(M.SOZ) else None
-            p["s"] = round(max(u + (.55 if g is None else max(.16, g / 2)) + p.get("ek", 0), p.get("enaz", 0)) * F) / F
+            i = SIRA.index(L[-1][0]); g = BOS[SIRA[i + 1]] if i + 1 < len(M.SOZ) else None
+            p["s"] = round(max(u + (.7 if g is None else max(.16, g / 2)) + p.get("ek", 0), p.get("enaz", 0)) * F) / F
         if "e" in p and not p.get("enaz"): p["e"] = min(p["e"], p.get("b", 0) + p["s"])
     M.SOZ = YS; SU = {p["ad"]: p["s"] for p in P}; M.EFEKT = [(q[0], min(q[1], SU[q[0]] - .05), *q[2:]) for q in M.EFEKT]
     M.ORTAM = [(a_, d_, [(q, min(x_, SU[q] - .1) if q != "SON" else x_, g_) for q, x_, g_ in z_]) for a_, d_, z_ in M.ORTAM]

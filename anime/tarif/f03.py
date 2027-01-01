@@ -20,8 +20,8 @@ P = [dict(ad="acilis", y="kk01h", e=4.4, s=4, ek=.3, kapat=.2), dict(ad="kart", 
      dict(ad="ordu", y="kk12h", e=4.4, s=4, z=(1.14, 1.14), cy=1.0, kapat=.2),
      dict(ad="kurtuldu", y="kk13h", e=4.4, s=4, ac=.4), dict(ad="cehil", y="kk14h", e=4.4, s=4),
      dict(ad="yolda", y="kk15h", s=6.6, z=(1.16, 1.0), cy=.40, ac=.4, pus=(.16, .08, KUM)),
-     dict(ad="iki", y="harita-iki", e=7.2, s=7.2, enaz=7.2, toz=.06, isik=0), dict(ad="ayet", y="kk16.jpg", s=26.4, z=(1.24, 1.24), cy=(.62, .32), toz=.12),
-     dict(ad="bos", y="kk17h", s=5.9, z=(1.0, 1.12), cy=.55, ac=.6, kapat=.3), dict(ad="ordugah", y="kk18h", e=4.4, s=4, ek=1.6, ac=.6), dict(ad="son", s=6.4)]
+     dict(ad="iki", y="harita-iki", e=7.2, s=7.2, enaz=7.2, on=1.1, toz=.06, isik=0), dict(ad="ayet", y="kk16.jpg", s=26.4, z=(1.24, 1.24), cy=(.62, .32), toz=.12),
+     dict(ad="bos", y="kk17h", s=5.9, z=(1.0, 1.12), cy=.55, ac=.6, kapat=.3), dict(ad="ordugah", y="kk18h", e=4.4, s=4, ek=3.2, ac=.6), dict(ad="son", s=6.4)]
 SOZ = [("v1", "acilis", ("acilis", .3), "Deve gübresini|avucunda ufaladı."), ("v2", "acilis", ("acilis", 3.9), "İçinden hurma|çekirdeği çıktı."),
        ("v3", "duz", ("iz", .6), "“Vallahi bu,|Yesrib’in yemi” dedi."), ("v4", "duz", ("iz", 4.0), "Yesrib, Medine’nin|eski adıydı."), ("v5", "duz", ("adam", .5), "Bu, Ebû Süfyân’dı.|O gün henüz|Müslüman değildi."),
        ("v6", "duz", ("develer", .3), "Kureyş’in kervanını|Şam’dan getiriyordu."), ("v7", "merak", ("yakin", .5), "Demek ki Müslümanlar|yakındaydı."), ("v8", "duz", ("kiyi", .6), "Kervanı yoldan çevirdi,|deniz kıyısından kaçırdı."),
