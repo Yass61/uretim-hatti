@@ -1,0 +1,19 @@
+{
+ "dil": null,
+ "cinsiyet": null,
+ "algilanan_yas": null,
+ "kalinlik": null,
+ "sicaklik_10": null,
+ "dramatiklik_10": null,
+ "yakinlik_10": null,
+ "benzetme": null,
+ "hiz": null,
+ "ilk_60sn_kelime_sayisi": 0,
+ "duraklama": null,
+ "yapay_zeka_mi": "hayır, videoda dış ses/anlatıcı bulunmamaktadır; içerik tamamen profesyonel Türkçe dublajlı film diyaloglarından oluşmaktadır",
+ "ayri_karakter_sesi": "evet, anlatıcı yerine her karakteri seslendiren farklı dublaj sanatçıları mevcuttur",
+ "konusma_nasil_okunuyor": "Videoda anlatıcı yer almamaktadır; tüm konuşmalar sahnedeki karakterlerin karşılıklı dramatik diyalogları şeklindedir",
+ "muzik_sese_gore": "Konuşmalar bittiğinde ve kırbaç emriyle gerilim tırmandığında dramatik yaylılar devreye girmektedir",
+ "izleyiciyi_tutan": "Karakterler arasındaki inanç tartışması, kölelik ve eşitlik teması ile Bilal'in kırbaçlama emrine karşı gösterdiği içsel tereddüt ve sessiz direniş",
+ "yoran": "Anlatıcı bulunmaması sebebiyle bağlamın doğrudan tiyatral diyaloglardan çözülmesinin gerekmesi ve sahnenin durağan temposu"
+}

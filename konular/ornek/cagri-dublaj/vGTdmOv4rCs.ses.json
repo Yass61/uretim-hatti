@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": null,
+ "algilanan_yas": null,
+ "kalinlik": null,
+ "sicaklik_10": null,
+ "dramatiklik_10": null,
+ "yakinlik_10": null,
+ "benzetme": null,
+ "hiz": null,
+ "ilk_60sn_kelime_sayisi": 0,
+ "duraklama": null,
+ "yapay_zeka_mi": "hayır, videoda harici bir anlatıcı bulunmamaktadır; klasik film dublajı sanatçıları yer almaktadır",
+ "ayri_karakter_sesi": "evet, her karakter farklı bir seslendirme sanatçısı tarafından seslendirilmektedir",
+ "konusma_nasil_okunuyor": "anlatıcı yoktur; diyaloglar oyuncuların dudak hareketlerine uygun dramatik film dublajı şeklinde icra edilmektedir",
+ "muzik_sese_gore": "diyalogların arkasında gerilimi ve sahnenin heybetini artıran dramatik film müziği yer almaktadır",
+ "izleyiciyi_tutan": "sahnedeki yüksek tansiyon, yüzleşme anı ve Hamza karakterinin tok, kararlı ses tonu",
+ "yoran": "harici bir dış ses/anlatıcı olmaması ve arşiv kaydından kaynaklanan düşük ses kalitesi"
+}
