@@ -1,0 +1,25 @@
+{
+  "tur": "soz",
+  "kanca": "Sabır nedir",
+  "giris": "Cüneyd-i Bağdâdî'ye sabır soruldu:",
+  "soyleyen": "Cüneyd-i Bağdâdî",
+  "soz": "Acıyı, yüzünü ekşitmeden yudumlamaktır.",
+  "tefekkur": "",
+  "aciklama_etiketi": "Ne demek?",
+  "aciklama": "Sabır, acıyı hissetmemek değildir. Acı yine acıdır, ama insan onu isyan etmeden karşılar.\nCüneyd'in benzetmesi bunu anlatır: içilen şey acıdır, yüz ise ekşimez.",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 322 (OpenITI/Şâmile metni). Tercüme ve açıklama bizimdir.",
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 322",
+  "arapca": "تجرع المرارة من غير تعبيس",
+  "arkaplan": "varliklar/arkaplan/09.jpg",
+  "ezgi": "varliklar/ezgi/07.mp3",
+  "baslik": "Sabır nedir",
+  "etiketler": [
+    "cüneydibağdadi",
+    "tasavvuf",
+    "hikmet",
+    "sabır",
+    "zaviye"
+  ],
+  "paylasim_metni": "Cüneyd-i Bağdâdî\nKuşeyrî, er-Risâle, c. 1, s. 322",
+  "yayin_zamani": "2027-01-16T08:30:00+03:00"
+}
