@@ -26,3 +26,10 @@
 Aynı ses (Enceladus) yeni model gemini-3.8-flash-tts; prova anime/ses-provasi-3138-ses.json (eski 23 sn, yeni 33 sn). Karar Yasin'de.
 ## Ölçü
 Film: ilk 30 sn tutma, ortalama izleme, tıklama oranı. Shorts: izlemeyi seçen oranı, ilgili videoya tıklama. Yedi gün dolmadan karar yok; tek seferde tek değişiklik.
+
+## Uzun film kapağı kuralı (Yasin, 01.01.2027)
+- Yazı ve asıl nesne kapağın ÜST yarısında. Televizyonda video durunca alttaki önerilerde kapağın yalnız üstü görünüyor (Yasin'in aktardığı gözlem; resmî kaynakta bulunmadı, kurala engel değil).
+- Sağ alt köşe boş: süre etiketi oraya gelir. Alt yarıda yalnız zemin/görüntü.
+- En çok 3-4 sözcük, iri, yüksek karşıtlık. Kapak yayından önce üç boyda bakılır: telefon (küçük), televizyon (uzaktan), yalnız üst yarısı kırpılmış.
+- Denemede 1. sıraya uzaktan en rahat okunan kapak konur: dinamik kapakta televizyon, arama ve kanal sayfası hep varsayılanı gösterir (online-tech-tips, YouTube Yardım'a dayanarak); A/B denemede kazanan çıkmazsa da ilk yüklenen kalır (support.google.com/youtube/answer/16391400).
+- Her film için üç kapak hazırlanır. Deneme gelişmiş özellik ve bilgisayarda Studio ister.
