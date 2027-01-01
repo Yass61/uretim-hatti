@@ -26,7 +26,8 @@ def hizala(cumleler, kelimeler):
         S.append((kelimeler[min(v)][1], kelimeler[max(v)][2], len(v) / len(n)) if v else None)
     return S
 def bol(y, cumleler, adlar, K, model):
-    a = oku(y); parca, _ = model.transcribe(y, language="tr", word_timestamps=True, beam_size=5, condition_on_previous_text=False)
+    a = oku(y); b16 = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", y, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)   # dosya yerine dizi: kitaplığın kendi okuyucusu yeni sürümle açılmıyor
+    parca, _ = model.transcribe(b16, language="tr", word_timestamps=True, beam_size=5, condition_on_previous_text=False)
     kel = [(d[0], w.start, w.end) for s in parca for w in s.words or [] for d in [duz(w.word)] if d]; S = hizala([duz(c) for c in cumleler], kel); Z = {}
     if any(s is None or s[2] < .5 for s in S): raise ValueError(f"{os.path.basename(y)}: eşleşmedi {[(k, s and round(s[2], 2)) for k, s in zip(adlar, S)]}")
     kes = [sessiz(a, S[0][0] - .5, S[0][0] + .03)] + [sessiz(a, p[1] - .08, n[0] + .08) for p, n in zip(S, S[1:])] + [min(len(a) / SR, S[-1][1] + .5)]

@@ -65,8 +65,8 @@ jobs:
           git diff --cached --quiet && exit 0
           T=$(git write-tree); for i in 1 2 3 4 5 6; do C=$(git commit-tree "$T" -p HEAD -m "bant $FILM"); git push -q origin "$C:anime-kare" && exit 0; sleep $((i*4)); git fetch -q --depth 1 --filter=blob:none origin anime-kare; git update-ref HEAD FETCH_HEAD; git read-tree HEAD; (cd ../n && find . -type f | sed 's#^\./##') | while read -r f; do git update-index --add --cacheinfo "100644,$(git hash-object -w "../n/$f"),$f"; done; T=$(git write-tree); done; exit 1
   klip:
-    needs: [plan, koy1]
-    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.koy1.result != 'failure' && needs.plan.outputs.klip != '[]' }}
+    needs: [plan, ses, koy1]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.ses.result != 'failure' && needs.koy1.result != 'failure' && needs.plan.outputs.klip != '[]' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     continue-on-error: true
