@@ -1,0 +1,26 @@
+{
+ "_not": "En İyi Deve, 40 sn deneme sahnesi: anlatıcı (kanal sesi)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "model": "gemini-3.1-flash-tts-preview",
+  "stil": "Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "paragraf": {
+  "p1": [
+   "v1",
+   "v2"
+  ],
+  "p2": [
+   "v3",
+   "v4",
+   "v5"
+  ]
+ },
+ "soz": {
+  "v1": "Ümeyye, Bedir'e gitmeyecekti. Yemin etmişti.",
+  "v2": "Ordu toplanınca Ebû Cehil kapısına geldi.",
+  "v3": "Deveyi savaşmak için değil, kaçmak için almıştı.",
+  "v4": "Her konakta devesini yanı başına bağladı.",
+  "v5": "Bedir'e kadar dönemedi."
+ }
+}
