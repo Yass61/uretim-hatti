@@ -13,18 +13,18 @@ def ust(i):
     p=lambda n:(IZ[i][n][0]*G,(1-IZ[i][n][1])*Y)
     a,c=p('deniz'),p('deniz2');aci=-np.degrees(np.arctan2(c[1]-a[1],c[0]-a[0]))
     im=Image.new('L',(G,Y),0);ty=Image.new('L',(520,90),0);ImageDraw.Draw(ty).text((260,45),"Kızıldeniz",font=F(54,500,True),fill=255,anchor='mm');ty=ty.rotate(aci,expand=True,resample=3)
-    im.paste(ty,(int((a[0]+c[0])/2-ty.width/2-90),int((a[1]+c[1])/2-ty.height/2+40)));q=(np.asarray(im,'f4')/255*.7*yum((t-.9)/.8))[...,None];b=b*(1-q)+np.array((214,236,236),'f4')*q
+    im.paste(ty,(int((a[0]+c[0])/2-ty.width/2-90),int((a[1]+c[1])/2-ty.height/2+40)));q=(np.asarray(im,'f4')/255*.7*yum((t-ET+.1)/.8))[...,None];b=b*(1-q)+np.array((214,236,236),'f4')*q
     for k_,n in enumerate(YER):
-        al_=yum((t-1.0-k_*.15)/.4);x,y=p(n)
+        al_=yum((t-ET-k_*.15)/.4);x,y=p(n)
         if al_<=0 or not(20<x<G-20 and 20<y<Y-20):continue
         al_*=yer_var(x,n,44,n!='Mekke')
         if al_<=0:continue
-        v=1+.35*max(0,np.sin((t-8.9)*6)) if n=="Bedir" and t>8.9 else 1
+        v=1+.35*max(0,np.sin((t-NAB)*6)) if n=="Bedir" and t>NAB else 1
         b=disk(b,x,y,15*v,(250,243,226),al_);b=disk(b,x,y,8*v,(70,50,36),al_,1)
         b=ciz_etiket(b,etiket(None,(x,y),n,44) if n!="Mekke" else etiket(None,(x,y+112),n,44,ust=True),al_)
-    for ad in("ordu","muslim","kervan"):
+    for ad in [a for a in("ordu","muslim","kervan") if a in GOSTER]:
         z0=YOL[ad]['z'][0][0];g=yum((t-z0+.2)/.35)
-        if ad=="kervan":g*=1-yum((t-8.7)/.5)
+        if ad=="kervan":g*=1-yum((t-KAY)/.5)
         x,y=p(ad)
         if g<=.02 or not(-10<x<G+10 and 30<y<Y+10):continue
         if ad=='ordu':g*=yer_var(x,YOL[ad]['ad'],38,True)
@@ -37,5 +37,5 @@ if len(sys.argv)>2:
     for i in map(int,sys.argv[2:]):Image.fromarray(ust(i)).save(f'{C_}/u_{i:04d}.png')
 else:
     f=subprocess.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s {G}x{Y} -r {KARE} -i - -c:v libx264 -crf 16 -preset medium -pix_fmt yuv420p {C_}/arazi.mp4'.split(),stdin=subprocess.PIPE)
-    for i in range(int(SURE*KARE)):f.stdin.write(ust(i).tobytes())
+    for i in range(round(SURE*KARE)):f.stdin.write(ust(i).tobytes())
     f.stdin.close();f.wait();print('TAMAM')

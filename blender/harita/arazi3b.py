@@ -64,9 +64,9 @@ S.render.use_persistent_data=True
 OL=float(os.environ.get('OLCEK','1'));S.render.resolution_x,S.render.resolution_y=int(1080*OL),int(1920*OL);S.view_settings.view_transform='AgX';S.view_settings.look='AgX - Medium High Contrast';S.view_settings.exposure=.35
 S.render.image_settings.file_format='PNG'
 def kur(t):
-    kam(t);iz={}
+    kam(kam_t(t));iz={}
     for ad,(ob,p) in YR.items():
-        u=oran(ad,t);ob.data.bevel_factor_end=max(.0001,u);ob.hide_render=u<.003
+        u=oran(ad,t);ob.data.bevel_factor_end=max(.0001,u);ob.hide_render=u<.003 or ad not in GOSTER
     bpy.context.view_layer.update()
     V=lambda q:[round(x,5) for x in wc(S,co,Vector(q))[:2]]
     for ad,(ob,p) in YR.items():iz[ad]=V(p[int(oran(ad,t)*499)])
@@ -75,8 +75,8 @@ def kur(t):
     return iz
 if __name__=='__main__':
     C_=os.environ.get('CIKTI','cikti');os.makedirs(C_+'/b',exist_ok=True)
-    K_=[int(float(x)*KARE) for x in sys.argv[sys.argv.index('-t')+1].split(',')] if '-t' in sys.argv else range(*map(int,sys.argv[sys.argv.index('-a')+1].split(':'))) if '-a' in sys.argv else range(int(SURE*KARE))
-    json.dump([kur(i/KARE) for i in range(int(SURE*KARE))],open(C_+'/iz.json','w'))
+    K_=[int(float(x)*KARE) for x in sys.argv[sys.argv.index('-t')+1].split(',')] if '-t' in sys.argv else range(*map(int,sys.argv[sys.argv.index('-a')+1].split(':'))) if '-a' in sys.argv else range(round(SURE*KARE))
+    json.dump([kur(i/KARE) for i in range(round(SURE*KARE))],open(C_+'/iz.json','w'))
     for i in K_:
         y=f'{C_}/b/{i:04d}.png'
         if os.path.exists(y) and '-t' not in sys.argv:continue

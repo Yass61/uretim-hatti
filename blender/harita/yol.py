@@ -16,3 +16,13 @@ def egri(ad,n=600):
 def oran(ad,t):
     z=np.array(YOL[ad]["z"]);u=np.interp(t,z[:,0],z[:,1])
     d=np.linspace(-.25,.25,11);return float(np.mean(np.interp(t+d,z[:,0],z[:,1])))
+
+# Sahneye göre sürüm (HARITA=kiyi | iki): yollar, kamera ve etiket anları. kam(t) = kamera zamanı; ET: yer etiketi, NAB: Bedir nabzı, KAY: kervan etiketinin sönmesi
+import os
+SUR=os.environ.get("HARITA","");kam_t=lambda t:t;ET,NAB,KAY,GOSTER=1.0,8.9,8.7,("kervan","muslim","ordu")
+if SUR=="kiyi":                                  # kervan yoldan çevrilir, kıyıdan iner
+    SURE=5.0;ET=-1;NAB=KAY=99;GOSTER=("kervan",);kam_t=lambda t:2.9+t*.75
+    YOL["kervan"]["z"]=[(0,.27),(1.3,.395),(1.8,.405),(2.7,.50),(5.0,.61)]
+if SUR=="iki":                                   # kervan kurtulur; iki topluluk Bedir'e yaklaşır
+    SURE=7.2;ET=-1;NAB=5.6;KAY=2.6;kam_t=lambda t:5.9+t*.55
+    YOL["kervan"]["z"]=[(-1,.72),(2.6,.985)];YOL["muslim"]["z"]=[(-.5,.05),(5.8,1)];YOL["ordu"]["z"]=[(-.5,.28),(5.6,1)]   # alt yazı 1230-1570 arasında: orduyu oradan çabuk geçir
