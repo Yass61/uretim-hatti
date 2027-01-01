@@ -1,0 +1,19 @@
+{
+ "dil": null,
+ "cinsiyet": null,
+ "algilanan_yas": null,
+ "kalinlik": null,
+ "sicaklik_10": null,
+ "dramatiklik_10": null,
+ "yakinlik_10": null,
+ "benzetme": null,
+ "hiz": null,
+ "ilk_60sn_kelime_sayisi": 0,
+ "duraklama": null,
+ "yapay_zeka_mi": "hayır, videoda dış ses/anlatıcı bulunmamaktadır",
+ "ayri_karakter_sesi": "videoda anlatıcı yoktur; yalnızca 54-120 saniyeleri arasında meydana çıkan atlı savaşçının İngilizce dublajlı replikleri yer almaktadır",
+ "konusma_nasil_okunuyor": "anlatıcı bulunmamaktadır, sözler doğrudan sahnede yer alan savaşçı karakterin dramatik meydan okuma replikleri olarak seslendirilmektedir",
+ "muzik_sese_gore": "epik ve gerilimli orkestral savaş müziği, tekil karakter repliklerinin ve teke tek dövüş sahnesinin gerilimini desteklemektedir",
+ "izleyiciyi_tutan": "atın hendekten atlama anı, sinematik kamera açıları ve iki savaşçının yüzleştiği koreografinin yarattığı yüksek gerilim",
+ "yoran": "bağımsız bir anlatıcı veya bağlam sunulmadan doğrudan sinematik sahneye geçilmesi"
+}

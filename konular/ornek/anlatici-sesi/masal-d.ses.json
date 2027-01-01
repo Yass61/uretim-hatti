@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "25-35",
+ "kalinlik": "orta",
+ "sicaklik_10": 8,
+ "dramatiklik_10": 5,
+ "yakinlik_10": 8,
+ "benzetme": "sesli kitap seslendirmeni / samimi hikaye anlatıcısı",
+ "hiz": "orta",
+ "ilk_60sn_kelime_sayisi": 105,
+ "duraklama": "Cümle geçişlerinde ve replik öncesinde (özellikle 30-32. saniyeler arasında) doğal ve merak uyandırıcı kısa nefes duraklamaları",
+ "yapay_zeka_mi": "hayır, organik nefes alışverişleri, mikro tonlamalar ve ağız içi sesler tamamen gerçek bir insana ait",
+ "ayri_karakter_sesi": "kısmen var",
+ "konusma_nasil_okunuyor": "Karakterin repliğini ('Vallahi bu Yesrib'in yemi') abartılı bir tiyatrallik yapmadan, hafifçe şaşkınlık ve ton farkı vererek canlandırıyor",
+ "muzik_sese_gore": "arka planda müzik bulunmuyor, sadece yalın vokal kaydı var",
+ "izleyiciyi_tutan": "Sıcak, sakin, net diksiyonu ve yapmacıklıktan uzak samimi tonlaması",
+ "yoran": "İlk 25 saniye boyunca hikaye yerine seslendirme talimat/prompt metnini okuması dinleyiciyi asıl konudan koparıyor"
+}

@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "Orta yaş (40-50)",
+ "kalinlik": "kalın",
+ "sicaklik_10": 8,
+ "dramatiklik_10": 6,
+ "yakinlik_10": 8,
+ "benzetme": "dede masalı / soba başı hikaye anlatıcısı",
+ "hiz": "yavaş",
+ "ilk_60sn_kelime_sayisi": 97,
+ "duraklama": "Cümle aralarında 0.5 - 1 saniyelik doğal duraklamalar var; özellikle 28. saniyede talimattan hikayeye geçerken ve 33. saniyede diyalog öncesinde belirgin es veriliyor.",
+ "yapay_zeka_mi": "evet, son derece doğal ve sıcak tınlamasına rağmen nefes dağılımı, kelime sonlarındaki pürüzsüzlük ve mikro tonlama istikrarı gelişmiş bir yapay zeka ses modeline (ElevenLabs vb.) işaret ediyor.",
+ "ayri_karakter_sesi": "yok",
+ "konusma_nasil_okunuyor": "Ebu Süfyan'ın sözünü abartılı bir role girmeden, hafif bir vurgu ve hayret nüansıyla kendi anlatıcı tonunun içinde eriterek aktarıyor.",
+ "muzik_sese_gore": "arka planda müzik yok",
+ "izleyiciyi_tutan": "Sıcak, güven veren, tane tane ve samimi bir üslupla merak uyandırarak anlatması.",
+ "yoran": "Videonun ilk yarısında doğrudan seslendirme talimat metninin (prompt) okunması ve fon müziği olmaması."
+}

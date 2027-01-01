@@ -1,0 +1,19 @@
+{
+ "dil": "İngilizce",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "40-50",
+ "kalinlik": "kalın",
+ "sicaklik_10": 8,
+ "dramatiklik_10": 7,
+ "yakinlik_10": 8,
+ "benzetme": "belgesel",
+ "hiz": "yavaş",
+ "ilk_60sn_kelime_sayisi": 99,
+ "duraklama": "Cümleler arasında 1-2 saniye; karakterin şehadet getirdiği ve görsel aksiyonun sürdüğü 13-26 saniyeler arasında 13 saniyelik uzun dramatik duraklama",
+ "yapay_zeka_mi": "evet, ElevenLabs benzeri yüksek kaliteli bir ses sentezleyiciye ait ton tutarlılığı ve fazlasıyla pürüzsüz nefes/vurgu dengesi duyuluyor",
+ "ayri_karakter_sesi": "kısmen var, şehadet getiren karakter ayrı seslendirilmiş ancak video boyunca geçen konuşmalar anlatıcı üzerinden aktarılıyor",
+ "konusma_nasil_okunuyor": "Karakterleri taklit etmeden, anlatıcı tonunu koruyarak ve hafif bir duraklama vererek diyalogları aktarıyor",
+ "muzik_sese_gore": "Müzik ve ortam sesleri anlatıcının arkasında dengeli tutulmuş, ses daima önde ve berrak",
+ "izleyiciyi_tutan": "Merak uyandıran soru kalıpları, tane tane telaffuz ve epik hikaye anlatımına uygun derin ton",
+ "yoran": "Tonlamanın kimi anlarda yapay zekadan kaynaklı hafif tekdüze ve duygusal olarak fazla kontrollü kalması"
+}

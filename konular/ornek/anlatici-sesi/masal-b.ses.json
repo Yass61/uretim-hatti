@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "30-45",
+ "kalinlik": "orta",
+ "sicaklik_10": 8,
+ "dramatiklik_10": 5,
+ "yakinlik_10": 8,
+ "benzetme": "sesli kitap anlatıcısı, dede masalı, samimi arkadaş sohbeti",
+ "hiz": "orta",
+ "ilk_60sn_kelime_sayisi": 81,
+ "duraklama": "Cümle aralarında 0.5-1 saniyelik doğal nefes payları, 26-28. saniyeler arasında yönergeden hikaye metnine geçerken yaklaşık 1.5 saniyelik belirgin duraklama.",
+ "yapay_zeka_mi": "hayır, mikrofona yansıyan doğal nefes alışverişleri, organik duraklamalar ve insana özgü ses teli titreşimleri duyuluyor.",
+ "ayri_karakter_sesi": "yok",
+ "konusma_nasil_okunuyor": "Ebu Süfyan'ın sözünü okurken ses tonunu tamamen değiştirmek yerine hafif bir nida ve canlı bir tonlama katarak kendi anlatıcı kimliği içinde canlandırıyor.",
+ "muzik_sese_gore": "Müzik bulunmuyor, sadece yalın ses kaydı var.",
+ "izleyiciyi_tutan": "Sesin sıcak, sakin, samimi ve dinlendirici tonu ile tane tane yapılan akıcı artikülasyon.",
+ "yoran": "Kaydın ilk yarısında hikaye yerine seslendirme yönergesi metninin okunması ve arkada destekleyici bir ortam sesi ya da fon müziğinin olmaması."
+}

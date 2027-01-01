@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "35-50",
+ "kalinlik": "orta / kalın",
+ "sicaklik_10": 7,
+ "dramatiklik_10": 6,
+ "yakinlik_10": 6,
+ "benzetme": "belgesel ve kıssa anlatıcısı",
+ "hiz": "orta",
+ "ilk_60sn_kelime_sayisi": 102,
+ "duraklama": "Cümle sonlarında ve görsel geçişlerinde yaklaşık 1-2 saniyelik belirgin duraklamalar bulunuyor.",
+ "yapay_zeka_mi": "evet, cümleler arasında farklı tınılara sahip yapay zeka ses modelleri (TTS) dönüşümlü kullanılmış, sentetik tonlamalar ve dijital rezonans hissediliyor.",
+ "ayri_karakter_sesi": "yok",
+ "konusma_nasil_okunuyor": "Karakterlerin replikleri (Hz. Âişe ve Peygamber Efendimiz'in sözleri) tiyatral bir rol yapma olmadan, üçüncü şahıs anlatıcı tonuyla düz ve sakin okunuyor.",
+ "muzik_sese_gore": "Müzik arka planda dengeli ve düşük seviyede tutulmuş, anlatıcı sesini örtmüyor ve tarihi atmosfere fon oluşturuyor.",
+ "izleyiciyi_tutan": "Hürmetkâr, sakin ve tane tane ilerleyen hikâyeleştirme üslubu.",
+ "yoran": "Cümleden cümleye ses renginin ve anlatıcı kimliğinin tutarsız şekilde değişmesi, akıcılığı ve inandırıcılığı zedeliyor."
+}

@@ -1,0 +1,19 @@
+{
+ "dil": null,
+ "cinsiyet": null,
+ "algilanan_yas": null,
+ "kalinlik": null,
+ "sicaklik_10": null,
+ "dramatiklik_10": null,
+ "yakinlik_10": null,
+ "benzetme": null,
+ "hiz": null,
+ "ilk_60sn_kelime_sayisi": 0,
+ "duraklama": null,
+ "yapay_zeka_mi": null,
+ "ayri_karakter_sesi": "Videoda anlatıcı veya dış ses bulunmamaktadır; sahnede yalnızca karakterlerin kendi diyalogları yer almaktadır.",
+ "konusma_nasil_okunuyor": "Anlatıcı yoktur; replikler karakterler tarafından doğrudan ve dramatik biçimde canlandırılmaktadır.",
+ "muzik_sese_gore": null,
+ "izleyiciyi_tutan": null,
+ "yoran": null
+}
