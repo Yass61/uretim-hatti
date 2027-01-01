@@ -80,3 +80,8 @@ Kapaklar 1-3'e eklendi, etiketler yenilendi (26.12.2026).
 
 - 27.12 20.32: Yasin 14 bölümü onayladı, hepsi takvimde (4 Ocak - 12 Şubat). YouTube için tek uzun video sordu; önerim: bölümler Shorts, sonda yatay tek film.
 - 31.12: Yasin'in kararıyla 8-23 Şubat 2027'ye (Ramazan) taşındı.
+
+## YouTube filmi (01.01.2027)
+- Açılış önerisi (Yasin'e gösterildi, onay bekliyor; sorusuz, bilgi farkıyla): «Bu kılıç, Allah Resûlü'nü (s.a.v.) öldürmek için evden çıktı. Onu taşıyan adam, bugün O'nun yanında yatıyor. / Yıllar sonra, soğuk bir gecede, bir kadın ona halifeyi şikâyet etti. Halifenin, karşısında duran adam olduğunu bilmiyordu. O gece un çuvalını kendi sırtında taşıdı. / Bir gün ona bir kapının kırılacağını söylediler. O kapı kendisiydi. Bunu biliyordu. / Üç kapıdan geçti. Birine kılıçla geldi. Birinde cennetle müjdelendi. Sonuncusunda yalnız izin istedi. / Bu, Hz. Ömer'in (r.a.) hayatı.»
+- 14 bölümün toplamı ~1.490 sn (~25 dk).
+- **Tencere kaynatan kadın kıssası BULUNDU:** Taberî, Târîh 4/205-206 (Eslem'den, senedli: Ahmed b. Harb, Mus'ab ez-Zübeyrî, babası, Rebîa b. Osman, Zeyd b. Eslem, babası). OpenITI 0325AH/0310Tabari.Tarikh.Shamela0009783BK1. Yukarıdaki «bulunamadı» notu geçersiz. Yeni sahne olarak filme ve Shorts'a önerilecek. 11. bölüm bu kıssa DEĞİL (Ramâde yılı, Ebû Hüreyre).
