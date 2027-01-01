@@ -48,3 +48,13 @@ Film: ilk 30 sn tutma, ortalama izleme, tıklama oranı. Shorts: izlemeyi seçen
 2. 7 Şubat: 25 dk+ film. Kısa yatay film yapılmaz.
 3. Her Short filme bağlanır. 7 gün sonra ölçülür; tutan olay ve kişiden ikinci iş çıkar, tutmayan kalıp tekrarlanmaz.
 4. Ayda 1-2 büyük film, haftada 5 Short (2 Ocak'ta 2-3'ten çıkarıldı; bkz. YONETIM.md).
+
+## Shorts kuralları, ilk ölçüm (02.01.2027; 9 Hz. Ömer r.a. Short'u, yardımcı model özetledi, sayılar çözümleme dosyalarından denetlendi)
+Çok izlenen 5, az izlenen 4 video. Küçük örnek; çok izlenenlerin 3'ü televizyon dizisi kesiti, yani fark diziden de geliyor olabilir. Dene ve kendi videomuzda ölç.
+1. Karakterler konuşsun: diyalog payı en az %35, anlatıcı en çok %60 (çok izlenen 4/5, az izlenen 0/4). En az 4 ayrı ses (4/5'e 0/4).
+2. İlk söz anlatıcının değil bir karakterin olsun (3/5'e 0/4).
+3. Ana sorunun cevabı 55. saniyeye kadar verilsin, sonra yeni merak açılsın (4/5'e 0/4).
+4. Ortalama plan en çok 4,5 saniye (5/5'e 2/4).
+5. Kapanış hikâyenin içinde bitsin; abone ya da «amin» çağrısı yok.
+Modelin «150 saniyeden uzun olsun» önerisi ALINMADI: süreyi yanlış alandan okumuş, gerçek süreler 51-181 saniye.
+Başlık adayları ve ilk okuyucunun takıldığı yerler: `konular/ornek/yardimci/2027-01-02_02yz.md`. Kısa metne işlenecek ikisi: Hz. Hamza'nın (r.a.) kim olduğu bir cümleyle söylensin; iki safın nereye yürüdüğü kaynaktan bakılıp yazılsın.
