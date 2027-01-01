@@ -46,6 +46,13 @@ def ses(k, v):
     """Rakiplerin anlatıcı sesi (01.01.2027, Yasin: «kullananlar ne yapıyor»)."""
     os.makedirs(k, exist_ok=True); y = f"{k}/{os.path.splitext(os.path.basename(v))[0]}.ses.json"
     if not os.path.exists(y): json.dump(sor(v, SES, ilk=None if os.path.exists(v) else 180), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+ROL = {"u": "Ümeyye: yaşlı, iri, ağır başlı Mekkeli kabile reisi; korkuyor ama gururu ağır basıyor", "c": "Ebû Cehil: zayıf, keskin dilli, iğneleyerek kışkırtan Mekkeli lider", "k": "Ümeyye'nin karısı: olgun kadın, kocası için endişeli, uyarıyor"}
+def karakter(k, v):
+    """Dizi karakter sesi seçmesi: kayıt role ne kadar uyuyor (01.01.2027)."""
+    os.makedirs(k, exist_ok=True); ad = os.path.splitext(os.path.basename(v))[0]; y = f"{k}/{ad}.karakter.json"
+    if os.path.exists(y): return
+    soru = GENEL + "Bu bir Türkçe animasyon dizisi için karakter sesi adayı. Rol — " + ROL[ad[0]] + """. Sert ve dürüst değerlendir: {"algilanan_yas": "", "cinsiyet": "", "rol_uyumu_10": 0, "oyunculuk_10": 0, "dogallik_10": "gerçek dublaj sanatçısı gibi 10, yapay makine sesi 1", "turkce_telaffuz_10": 0, "yanlis_okunan": ["yanlış ya da tuhaf okunan kelimeler"], "kusur": "patlama, cızırtı, yutma, abartı var mı", "tek_cumle": ""}"""
+    json.dump(sor(v, soru), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 def kanal(kid, k):
     """Kanalın herkese açık Videolar ve Shorts sayfalarındaki liste. RSS beslemesi robots ile kapalı olduğundan kullanılmaz."""
     o = {}
@@ -70,5 +77,6 @@ def kanal(kid, k):
     for i, v in o.items(): print(i, "|", v["baslik"], "|", v["izlenme"], "|", v["sure"])
 if __name__ == "__main__":
     if sys.argv[1] == "kanal": kanal(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "karakter": [karakter(sys.argv[2], v) for v in sys.argv[3:]]
     elif sys.argv[1] == "ses": [ses(sys.argv[2], v) for v in sys.argv[3:]]
     else: [coz(sys.argv[2], v) for v in sys.argv[3:]]
