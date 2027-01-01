@@ -1,0 +1,162 @@
+{
+ "_not": "Karakter sesi seçmesi, 4. bölüm En İyi Deve (Buhârî 3950). Tip kaynaktan: Ümeyye «şeyh celîl cesîm sakîl» (İbn İshak), Ebû Cehil «hafîf, hadîdü'l-vech, hadîdü'l-lisân, hadîdü'n-nazar» (İbn Hişâm).",
+ "anlatici": {
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "paragraf": {
+  "u-algenib": [
+   "u-algenib-1",
+   "u-algenib-2",
+   "u-algenib-3"
+  ],
+  "u-charon": [
+   "u-charon-1",
+   "u-charon-2",
+   "u-charon-3"
+  ],
+  "u-alnilam": [
+   "u-alnilam-1",
+   "u-alnilam-2",
+   "u-alnilam-3"
+  ],
+  "u-rasalgethi": [
+   "u-rasalgethi-1",
+   "u-rasalgethi-2",
+   "u-rasalgethi-3"
+  ],
+  "u-algieba": [
+   "u-algieba-1",
+   "u-algieba-2",
+   "u-algieba-3"
+  ],
+  "c-fenrir": [
+   "c-fenrir-1",
+   "c-fenrir-2"
+  ],
+  "c-orus": [
+   "c-orus-1",
+   "c-orus-2"
+  ],
+  "c-sadachbia": [
+   "c-sadachbia-1",
+   "c-sadachbia-2"
+  ],
+  "c-iapetus": [
+   "c-iapetus-1",
+   "c-iapetus-2"
+  ],
+  "c-zubenelgenubi": [
+   "c-zubenelgenubi-1",
+   "c-zubenelgenubi-2"
+  ],
+  "k-gacrux": [
+   "k-gacrux-1",
+   "k-gacrux-2"
+  ],
+  "k-sulafat": [
+   "k-sulafat-1",
+   "k-sulafat-2"
+  ],
+  "k-vindemiatrix": [
+   "k-vindemiatrix-1",
+   "k-vindemiatrix-2"
+  ],
+  "k-despina": [
+   "k-despina-1",
+   "k-despina-2"
+  ]
+ },
+ "ozel": {
+  "u-algenib": {
+   "ses": "Algenib",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: altmış yaşlarında, iri, ağır, varlıklı bir kabile reisi. İçinde ölüm korkusu var, belli etmemeye çalışıyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. İlk cümle kendi kendine, kararlı. İkincisi öfkeyle pes ederek. Üçüncüsü karısına, kaçamak:"
+  },
+  "u-charon": {
+   "ses": "Charon",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: altmış yaşlarında, iri, ağır, varlıklı bir kabile reisi. İçinde ölüm korkusu var, belli etmemeye çalışıyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. İlk cümle kendi kendine, kararlı. İkincisi öfkeyle pes ederek. Üçüncüsü karısına, kaçamak:"
+  },
+  "u-alnilam": {
+   "ses": "Alnilam",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: altmış yaşlarında, iri, ağır, varlıklı bir kabile reisi. İçinde ölüm korkusu var, belli etmemeye çalışıyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. İlk cümle kendi kendine, kararlı. İkincisi öfkeyle pes ederek. Üçüncüsü karısına, kaçamak:"
+  },
+  "u-rasalgethi": {
+   "ses": "Rasalgethi",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: altmış yaşlarında, iri, ağır, varlıklı bir kabile reisi. İçinde ölüm korkusu var, belli etmemeye çalışıyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. İlk cümle kendi kendine, kararlı. İkincisi öfkeyle pes ederek. Üçüncüsü karısına, kaçamak:"
+  },
+  "u-algieba": {
+   "ses": "Algieba",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: altmış yaşlarında, iri, ağır, varlıklı bir kabile reisi. İçinde ölüm korkusu var, belli etmemeye çalışıyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. İlk cümle kendi kendine, kararlı. İkincisi öfkeyle pes ederek. Üçüncüsü karısına, kaçamak:"
+  },
+  "c-fenrir": {
+   "ses": "Fenrir",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, zayıf, keskin bakışlı, dili sivri, kibirli bir önder. Karşısındakini hem överek hem sıkıştırarak konuşuyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. Alçak ve kesin:"
+  },
+  "c-orus": {
+   "ses": "Orus",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, zayıf, keskin bakışlı, dili sivri, kibirli bir önder. Karşısındakini hem överek hem sıkıştırarak konuşuyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. Alçak ve kesin:"
+  },
+  "c-sadachbia": {
+   "ses": "Sadachbia",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, zayıf, keskin bakışlı, dili sivri, kibirli bir önder. Karşısındakini hem överek hem sıkıştırarak konuşuyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. Alçak ve kesin:"
+  },
+  "c-iapetus": {
+   "ses": "Iapetus",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, zayıf, keskin bakışlı, dili sivri, kibirli bir önder. Karşısındakini hem överek hem sıkıştırarak konuşuyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. Alçak ve kesin:"
+  },
+  "c-zubenelgenubi": {
+   "ses": "Zubenelgenubi",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, zayıf, keskin bakışlı, dili sivri, kibirli bir önder. Karşısındakini hem överek hem sıkıştırarak konuşuyor. Gerçek bir insan gibi doğal konuş, bağırma, abartma. Alçak ve kesin:"
+  },
+  "k-gacrux": {
+   "ses": "Gacrux",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, ağırbaşlı bir kadın. Kocası için endişeli ama sesini yükseltmiyor. Gerçek bir insan gibi doğal konuş, ağlamaklı olma, abartma:"
+  },
+  "k-sulafat": {
+   "ses": "Sulafat",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, ağırbaşlı bir kadın. Kocası için endişeli ama sesini yükseltmiyor. Gerçek bir insan gibi doğal konuş, ağlamaklı olma, abartma:"
+  },
+  "k-vindemiatrix": {
+   "ses": "Vindemiatrix",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, ağırbaşlı bir kadın. Kocası için endişeli ama sesini yükseltmiyor. Gerçek bir insan gibi doğal konuş, ağlamaklı olma, abartma:"
+  },
+  "k-despina": {
+   "ses": "Despina",
+   "stil": "Bir sinema filminin Türkçe dublajında konuşan usta bir oyuncusun. Karakter: elli yaşlarında, ağırbaşlı bir kadın. Kocası için endişeli ama sesini yükseltmiyor. Gerçek bir insan gibi doğal konuş, ağlamaklı olma, abartma:"
+  }
+ },
+ "soz": {
+  "u-algenib-1": "Vallahi, Mekke'den çıkmam.",
+  "u-algenib-2": "Madem beni zorladın... Vallahi, Mekke'nin en iyi devesini alacağım!",
+  "u-algenib-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u-charon-1": "Vallahi, Mekke'den çıkmam.",
+  "u-charon-2": "Madem beni zorladın... Vallahi, Mekke'nin en iyi devesini alacağım!",
+  "u-charon-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u-alnilam-1": "Vallahi, Mekke'den çıkmam.",
+  "u-alnilam-2": "Madem beni zorladın... Vallahi, Mekke'nin en iyi devesini alacağım!",
+  "u-alnilam-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u-rasalgethi-1": "Vallahi, Mekke'den çıkmam.",
+  "u-rasalgethi-2": "Madem beni zorladın... Vallahi, Mekke'nin en iyi devesini alacağım!",
+  "u-rasalgethi-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u-algieba-1": "Vallahi, Mekke'den çıkmam.",
+  "u-algieba-2": "Madem beni zorladın... Vallahi, Mekke'nin en iyi devesini alacağım!",
+  "u-algieba-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "c-fenrir-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-fenrir-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c-orus-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-orus-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c-sadachbia-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-sadachbia-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c-iapetus-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-iapetus-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c-zubenelgenubi-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-zubenelgenubi-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "k-gacrux-1": "Ebû Safvân...",
+  "k-gacrux-2": "Medineli kardeşinin sözünü unuttun mu?",
+  "k-sulafat-1": "Ebû Safvân...",
+  "k-sulafat-2": "Medineli kardeşinin sözünü unuttun mu?",
+  "k-vindemiatrix-1": "Ebû Safvân...",
+  "k-vindemiatrix-2": "Medineli kardeşinin sözünü unuttun mu?",
+  "k-despina-1": "Ebû Safvân...",
+  "k-despina-2": "Medineli kardeşinin sözünü unuttun mu?"
+ }
+}
