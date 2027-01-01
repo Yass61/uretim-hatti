@@ -1,0 +1,27 @@
+{
+ "v1": {
+  "once": null,
+  "sure": 4.0,
+  "eslesme": 1.0
+ },
+ "v2": {
+  "once": 0.42,
+  "sure": 2.56,
+  "eslesme": 1.0
+ },
+ "v3": {
+  "once": null,
+  "sure": 4.66,
+  "eslesme": 1.0
+ },
+ "v4": {
+  "once": 0.48,
+  "sure": 2.74,
+  "eslesme": 1.0
+ },
+ "v5": {
+  "once": 0.86,
+  "sure": 1.38,
+  "eslesme": 1.0
+ }
+}
