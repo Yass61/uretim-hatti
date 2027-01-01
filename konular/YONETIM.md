@@ -64,3 +64,7 @@ Sunucudaki ortak panel Zâviye'nin durumunu 2 dakikada bir depodan okur (`sunucu
 - **Denemeler, sırayla ve teker teker:** (1) 1-11 Ocak öne çıkan 11 kart TikTok'ta 21.00; (2) 12 Ocak'tan sonra tek sayfalık 8-10 sn kısa kart, 6 adet, aynı saatte iki sayfalıyla karşılaştırma; (3) haftada bir kaydırmalı kart.
 - **Alınmadı:** kaynaksız söz, «3 kez oku, gönder», «kesin olur» vaatleri (rakipte çok izleniyor); takip-bırak, etkileşim grubu.
 - **Her Pazartesi:** gönderme oranı %0,8 üstü kartlar Facebook ve TikTok'a, aynı kişiden ya da konudan iki kart sıranın başına.
+
+- **Akşam hikâyesi (Yasin, 01.01.2027: «Hikayeye koymaya başla»):** `hikaye.py`, ölçüm koşusunun sonunda; son 7 günün en çok gönderilen/kaydedilen kartı 20:45'te hikâyeye girer, günde bir, aynı kart bir kez. Kayıt `konular/hikaye.jsonl`. 59 sn üstü kart konmaz (bölünür).
+- **Cüneyd-i Bağdâdî denemesi (Yasin, 01.01.2027: «daha çok beğeniliyor sanki»):** 3 kartı 446 / 41.385 / 5.335 kişiye ulaştı; ilk kart sayfa yayılmadan önceydi. 28.12'den sonra yayılan yedi söz kartının konusu riya, ihlâs, kibir, öfke: kişi değil konu da olabilir. 57 ve 191 numaralı sözleri öne alındı (2 ve 4 Ocak 08:30); aynı saatteki öteki sözlerle karşılaştırılacak.
+- Ortak gönderi: Yasin'in tanıdığı sayfa yok. 1.000 takipçide uygun sayfa listesi çıkarılır; davet metnini Claude yazar, Yasin gönderir.
