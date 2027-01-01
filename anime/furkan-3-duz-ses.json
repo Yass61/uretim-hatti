@@ -1,0 +1,76 @@
+{
+ "_not": "Kervan, SEÇİLEN SES: düz okuma (Yasin 01.01.2027 22:28 «Evet bu güzel»).",
+ "anlatici": {
+  "ses": "Enceladus",
+  "model": "gemini-3.1-flash-tts-preview",
+  "stil": "Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "paragraf": {
+  "p1": [
+   "v1",
+   "v2"
+  ],
+  "p2": [
+   "v3",
+   "v4",
+   "v5",
+   "v6",
+   "v7",
+   "v8"
+  ],
+  "p3": [
+   "v9",
+   "v10",
+   "v11b",
+   "v12",
+   "v13",
+   "v14",
+   "v15"
+  ],
+  "p4": [
+   "v16",
+   "v17",
+   "v18",
+   "v19",
+   "v20",
+   "v21",
+   "v22"
+  ],
+  "p5": [
+   "v23",
+   "v24"
+  ]
+ },
+ "soz": {
+  "v1": "Deve gübresini avucunda ufaladı.",
+  "v2": "İçinden hurma çekirdeği çıktı.",
+  "v3": "“Vallahi bu, Yesrib'in yemi” dedi.",
+  "v4": "Yesrib, Medine'nin eski adıydı.",
+  "v5": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "v6": "Kureyş'in kervanını Şam'dan getiriyordu.",
+  "v7": "Demek ki Müslümanlar yakındaydı.",
+  "v8": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "v9": "Ama daha önce Mekke'ye bir haberci göndermişti.",
+  "v10": "Adam devesinin semerini ters çevirdi, gömleğini yırttı.",
+  "v11b": "“Ey Kureyş! Mallarınız gidiyor! Yetişin, yetişin!”",
+  "v12": "Mekke ayağa kalktı.",
+  "v13": "Müşriklerin önde gelenleri hemen silahlandı.",
+  "v14": "Gelemeyen, yerine adam gönderdi.",
+  "v15": "Bin kişilik ordu, defler ve şarkıcılarla yola çıktı.",
+  "v16": "Kervan kurtulunca Ebû Süfyân orduya haber gönderdi:",
+  "v17": "“Malınız kurtuldu, geri dönün.”",
+  "v18": "Ebû Cehil dönmedi: “Bedir'e varmadan dönmeyiz.”",
+  "v19": "Müslümanlar üç yüz kişiden biraz fazlaydı.",
+  "v20": "İki atları vardı.",
+  "v21": "Onlar kervanı istiyordu.",
+  "v22": "Allah ise başka bir şey dilemişti:",
+  "v23": "Kervan gitmişti. Geriye ordu kaldı.",
+  "v24": "O orduda biri, öldürüleceği haberini almıştı."
+ },
+ "tilavet": {
+  "t87": [
+   8,
+   7
+  ]
+ }
+}

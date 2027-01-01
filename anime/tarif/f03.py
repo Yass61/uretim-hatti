@@ -1,7 +1,7 @@
 """Furkan 3 · Kervan (onaylı metin 31.12.2026). Ana nesne: hurma çekirdeği ve kumdaki izler. Plan: konular/denetim/furkan-3.md.
 Ses: anime-kare dalı ses/furkan-3 (t87 = Enfâl 7, Gâmidî). y değeri .jpg ise kare kodla canlanır; klip gelince değişir."""
 AD = "FURKAN"; BOLUM = "3. Bölüm · Kervan"; SIRADAKI = "4. Bölüm · En İyi Deve"; KAYNAK = "Kaynak: İbn Hişâm · İbn Sa’d · Buhârî 3951"; KUNYE = "Tilavet: Sa’d el-Gâmidî · Quran Foundation"
-OTO = True; TEMPO = 1.0; SES_LISTE = "furkan-3-masal"; KARE_LISTE = "omer-kare"; CIKTI = "furkan-3-masal"; DENETIM = "konular/denetim/furkan-3.md"   # süreler sesten (ses_bol.py)
+OTO = True; TEMPO = 1.0; SES_LISTE = "furkan-3-duz"; KARE_LISTE = "omer-kare"; CIKTI = "furkan-3-duz"; DENETIM = "konular/denetim/furkan-3.md"   # süreler sesten (ses_bol.py)
 _K = "Anime film look kept exactly as in the picture. Slow, natural motion, steady camera. No face is shown. No new person, object or text appears. No blood. "
 KLIP = {"kk02h": ("kk02b.jpg", _K + "Fine sand drifts over the camel resting marks, the crouching man seen from behind slowly moves his hand over the track, his cloak stirs in the wind.", 5),
         "kk04h": ("kk04.jpg", _K + "Wind slowly moves loose sand across the camel tracks toward the distant hills, low dust drifts, camera glides forward very slowly.", 4),

@@ -1,6 +1,7 @@
 # Furkan ses kılavuzu (Fable 5.2, 28.12.2026; Yasin B okumasını seçti: 28.12.2026 22:08)
 
 ## Uygulama notları (önce bunlar geçerli)
+- **KANAL SESİ (Yasin, 01.01.2027 22:28: «Evet bu güzel»):** Enceladus, gemini-3.1-flash-tts-preview, BÜTÜN cümlelerde tek tarif: «Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:». Paragraf tek nefeste okunur (ses_bol.py). «Yavaşla, sesi alçalt, ilk kez söyler gibi» türü cümle tarifleri ARTIK KULLANILMAZ; aşağıdaki tür başına tarifler geçersiz. Dede masalı ve sohbet hocası tarzları denendi, beğenilmedi.
 - **KARAR (Yasin):** B okuması. «B daha dinlenebilir; A efekt yapmak için kasıyor gibi, videoda yorabilir.» Düz anlatım düz okunur; «gerilim kuran» talimatı kullanılmaz.
 - Kabul: tür başına okuma talimatı; tek bendir vuruşu dizinin imzası (kart, son kare, yerine gelen söz); sürekli vurmalı fon yalnız 16. bölümde; cümle başına en çok bir efekt; kalabalık için tek tek ses değil yatak; ney yok.
 - Tilavetten önce 1,8 sn, sonra 2,3 sn boşluk; altında ses yok.
