@@ -104,3 +104,6 @@ Kullanılmaz: Tirmizî 1952 (güzel terbiye; zayıf), Ebû Dâvûd 5142 (vefatta
 ## Hz. Ebû Bekir'in (r.a.) güzellikleri: on kart onaylandı (01.01.2027): bolumler/siddik-1…10, 6 Ocak-13 Şubat
 (1) Babası Müslüman olurken ağladı: İbn Hacer, İsâbe 7/238 (Enes; «senedi sahih»; Hâkim: Şeyhayn şartınca sahih). «Yaşlıyı evinde bıraksaydın» İbn Hişâm 2/406 · (2) Süt: «içti, ben hoşnut oldum» Buhârî 3652 · (3) «Ailene ne bıraktın?» Tirmizî 3675 hasen sahih · (4) Zayıf köleler ve babasının sorusu: İbn Hişâm 1/319 · (5) Herkes anlamadı, o ağladı: Buhârî 466, 3654 · (6) Hz. Ömer'le kırgınlık: Buhârî 3661 · (7) Bugün kim oruçlu? Müslim 1028 · (8) Halife oldu, koyun sağmaya devam etti: İbn Sa'd 3/138-139 · (9) Övülünce duası: Üsdü'l-gâbe 3/221 (Asmaî, senedi kopuk) · (10) «En hayırlınız olmadığım hâlde» İbn Hişâm 2/661
 Zaten var, tekrar edilmez: mirac-8 (o söylediyse), nur-22 (Mistah), tevekkül-2 (mağara), güzel giyinmek kibir mi.
+
+## reel-skills incelemesi (01.01.2027; github.com/satyaxbt/reel-skills, MIT, 66 tarz, kod ile çizim, maliyeti yok)
+Çalıştırılmadı, kurulmadı; yalnız okundu. Dizi ve kart görünümümüz değişmez. Zâviye için tek uygun iş: «paper-relief-map» (kâğıt kabartma harita) ile sefer ve hicret yolu sahneleri. Oyun, çizgi film, çöp adam, neon tarzları kullanılmaz (saygı). Örnek için Yasin'in cevabı bekleniyor.
