@@ -16,7 +16,7 @@ jobs:
           git clone -q --depth 1 -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d
           for K in $KLIPLER; do
             A="${K%%=*}"; U="${K#*=}"
-            echo "$A" | grep -Eq '^[a-z0-9-]{1,40}$'; echo "$U" | grep -Eq '^https://videogen\.vidiq\.com/[A-Za-z0-9_.:/%-]+\.mp4$'
+            echo "$A" | grep -Eq '^[a-z0-9-]{1,40}$'; echo "$U" | grep -Eq '^https://(videogen|assets)\.vidiq\.com/[A-Za-z0-9_.:/%-]+\.mp4$'
             curl -fsS --max-time 120 -o "video/omer-video/$A.mp4" "$U"; ls -l "video/omer-video/$A.mp4"; [ "$(head -c 12 "video/omer-video/$A.mp4" | tail -c 8 | head -c 4)" = ftyp ]
           done
           git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
