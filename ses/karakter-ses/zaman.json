@@ -1,0 +1,167 @@
+{
+ "u-algenib-1": {
+  "once": null,
+  "sure": 3.0,
+  "eslesme": 1.0
+ },
+ "u-algenib-2": {
+  "once": 1.36,
+  "sure": 5.64,
+  "eslesme": 1.0
+ },
+ "u-algenib-3": {
+  "once": 1.46,
+  "sure": 3.12,
+  "eslesme": 1.0
+ },
+ "u-charon-1": {
+  "once": null,
+  "sure": 3.2,
+  "eslesme": 1.0
+ },
+ "u-charon-2": {
+  "once": 0.0,
+  "sure": 5.5,
+  "eslesme": 1.0
+ },
+ "u-charon-3": {
+  "once": 1.24,
+  "sure": 2.48,
+  "eslesme": 1.0
+ },
+ "u-alnilam-1": {
+  "once": null,
+  "sure": 3.54,
+  "eslesme": 1.0
+ },
+ "u-alnilam-2": {
+  "once": 0.4,
+  "sure": 5.36,
+  "eslesme": 1.0
+ },
+ "u-alnilam-3": {
+  "once": 0.62,
+  "sure": 3.16,
+  "eslesme": 1.0
+ },
+ "u-rasalgethi-1": {
+  "once": null,
+  "sure": 3.14,
+  "eslesme": 1.0
+ },
+ "u-rasalgethi-2": {
+  "once": 1.3,
+  "sure": 5.58,
+  "eslesme": 1.0
+ },
+ "u-rasalgethi-3": {
+  "once": 2.18,
+  "sure": 3.42,
+  "eslesme": 1.0
+ },
+ "u-algieba-1": {
+  "once": null,
+  "sure": 3.34,
+  "eslesme": 1.0
+ },
+ "u-algieba-2": {
+  "once": 0.52,
+  "sure": 5.38,
+  "eslesme": 1.0
+ },
+ "u-algieba-3": {
+  "once": 0.6,
+  "sure": 3.08,
+  "eslesme": 1.0
+ },
+ "c-fenrir-1": {
+  "once": null,
+  "sure": 5.56,
+  "eslesme": 1.0
+ },
+ "c-fenrir-2": {
+  "once": 0.0,
+  "sure": 3.48,
+  "eslesme": 1.0
+ },
+ "c-orus-1": {
+  "once": null,
+  "sure": 5.38,
+  "eslesme": 1.0
+ },
+ "c-orus-2": {
+  "once": 0.5,
+  "sure": 3.88,
+  "eslesme": 1.0
+ },
+ "c-sadachbia-1": {
+  "once": null,
+  "sure": 5.04,
+  "eslesme": 1.0
+ },
+ "c-sadachbia-2": {
+  "once": 0.48,
+  "sure": 3.86,
+  "eslesme": 1.0
+ },
+ "c-iapetus-1": {
+  "once": null,
+  "sure": 5.48,
+  "eslesme": 1.0
+ },
+ "c-iapetus-2": {
+  "once": 0.46,
+  "sure": 3.86,
+  "eslesme": 1.0
+ },
+ "c-zubenelgenubi-1": {
+  "once": null,
+  "sure": 6.44,
+  "eslesme": 1.0
+ },
+ "c-zubenelgenubi-2": {
+  "once": 0.34,
+  "sure": 3.98,
+  "eslesme": 1.0
+ },
+ "k-gacrux-1": {
+  "once": null,
+  "sure": 2.06,
+  "eslesme": 1.0
+ },
+ "k-gacrux-2": {
+  "once": 0.92,
+  "sure": 2.04,
+  "eslesme": 1.0
+ },
+ "k-sulafat-1": {
+  "once": null,
+  "sure": 1.94,
+  "eslesme": 1.0
+ },
+ "k-sulafat-2": {
+  "once": 0.5,
+  "sure": 2.02,
+  "eslesme": 1.0
+ },
+ "k-vindemiatrix-1": {
+  "once": null,
+  "sure": 1.7,
+  "eslesme": 1.0
+ },
+ "k-vindemiatrix-2": {
+  "once": 0.56,
+  "sure": 2.12,
+  "eslesme": 1.0
+ },
+ "k-despina-1": {
+  "once": null,
+  "sure": 1.92,
+  "eslesme": 1.0
+ },
+ "k-despina-2": {
+  "once": 0.4,
+  "sure": 2.16,
+  "eslesme": 1.0
+ }
+}
