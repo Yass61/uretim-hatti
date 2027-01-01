@@ -1,0 +1,32 @@
+{
+ "w1": {
+  "once": null,
+  "sure": 8.28,
+  "eslesme": 1.0
+ },
+ "w2": {
+  "once": 1.02,
+  "sure": 5.56,
+  "eslesme": 1.0
+ },
+ "w3": {
+  "once": 0.64,
+  "sure": 5.7,
+  "eslesme": 1.0
+ },
+ "w4": {
+  "once": 0.76,
+  "sure": 7.46,
+  "eslesme": 1.0
+ },
+ "w5": {
+  "once": null,
+  "sure": 5.06,
+  "eslesme": 0.86
+ },
+ "w6": {
+  "once": 1.12,
+  "sure": 2.7,
+  "eslesme": 0.8
+ }
+}
