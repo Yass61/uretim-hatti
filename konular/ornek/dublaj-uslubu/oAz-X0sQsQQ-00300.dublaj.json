@@ -1,0 +1,97 @@
+{
+ "dil": "tr",
+ "kisiler": [
+  {
+   "kim": "Dış Ses (Anlatıcı)",
+   "en_iyi_anlar": [
+    {
+     "bas": 300,
+     "bit": 350,
+     "durum": "epik anlatı, otoriter, sakin ve saygın belgesel tonu"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "kalın",
+   "ses_dokusu": "derin, temiz, göğüsten, tok",
+   "hiz": "orta-yavaş (saniyede 1.5-2 sözcük)",
+   "sozcuk_arasi_durak": "cümle öbekleri arasında belirgin ve dengeli duraklar var",
+   "cumle_sonu": "düşüyor",
+   "vurgu": "tarihi ve dini isimlerde, sıfatlarda vurgulu ve tane tane",
+   "nefes": "kontrollü, duyulmayan gizli nefesler",
+   "ses_yuksekligi": "orta, mikrofona yakın ve dengeli",
+   "duygu_nasil_veriliyor": "ağırbaşlı, tarafsız ama derin bir saygı ve ciddiyet barındıran tonlama",
+   "yapay_sesle_taklit_talimati": "Derin ve tok bir ses tonuyla, cümle öbeklerinin sonlarında hafifçe alçalarak oku. Saygın, ağırbaşlı ve epik bir belgesel havasını hiç bozmadan tane tane artiküle et."
+  },
+  {
+   "kim": "Ebu Talib",
+   "en_iyi_anlar": [
+    {
+     "bas": 710,
+     "bit": 740,
+     "durum": "yorgun, yaşlı, öğüt veren, hüzünlü ve korumacı"
+    }
+   ],
+   "yas": "65-75",
+   "perde": "orta-kalın",
+   "ses_dokusu": "pürüzlü, titrek, göğüsten gelen yaşlılık tınısı",
+   "hiz": "yavaş (saniyede 1-1.5 sözcük)",
+   "sozcuk_arasi_durak": "kelimeler arasında yaşlılığın getirdiği doğal duraksamalar var",
+   "cumle_sonu": "zayıflayarak düşüyor",
+   "vurgu": "yalvarış ve ikaz içeren kelimelerde hafif yükselip içe çekilme",
+   "nefes": "yaşlılığa bağlı yorgun iç çekişler ve duyulur soluklar",
+   "ses_yuksekligi": "odadaki muhatabına yönelik, samimi ve yakın",
+   "duygu_nasil_veriliyor": "yeğenini koruma içgüdüsü ile kabilenin baskısı arasında ezilen çaresiz ve yorgun bir tonlama",
+   "yapay_sesle_taklit_talimati": "Nefesini hafif tüketmiş, titrek ve yorgun bir yaşlı tonuyla oku. Cümle bitimlerinde sesini zayıflatarak derin bir çaresizlik ve şefkat hissettir."
+  },
+  {
+   "kim": "Zeyd",
+   "en_iyi_anlar": [
+    {
+     "bas": 730,
+     "bit": 770,
+     "durum": "heyecanlı, nefes nefese, şaşkınlık ve huşu dolu anlatım"
+    }
+   ],
+   "yas": "20-30",
+   "perde": "orta",
+   "ses_dokusu": "temiz, pürüzsüz, hafif telaşlı",
+   "hiz": "orta-hızlı (saniyede 2-2.5 sözcük)",
+   "sozcuk_arasi_durak": "kısa, kesik kesik nefes alışlarla bölünmüş",
+   "cumle_sonu": "askıda veya şaşkınlıkla açık kalıyor",
+   "vurgu": "olayın vahametini ve kutsallığını belirten kelimelerde (melek, oku)",
+   "nefes": "koşmuş gibi hafif soluk soluğa, kesik",
+   "ses_yuksekligi": "orta-yüksek, telaşlı bir yakınlık",
+   "duygu_nasil_veriliyor": "olağanüstü bir olaya tanıklık etmenin getirdiği korku, hayret ve teslimiyet karışımı tonlama",
+   "yapay_sesle_taklit_talimati": "Heyecandan soluğu hafif daralmış, kelimeleri ardı ardına telaşla döken genç bir erkek tonu kullan. Cümleleri kesik bitirerek aktardığın mucizevi olayın şaşkınlığını yansıt."
+  },
+  {
+   "kim": "Ebu Süfyan",
+   "en_iyi_anlar": [
+    {
+     "bas": 630,
+     "bit": 650,
+     "durum": "kibirli, otoriter, kurnazca tehditkar"
+    }
+   ],
+   "yas": "45-55",
+   "perde": "kalın",
+   "ses_dokusu": "tok, kendinden emin, hafif gırtlaktan",
+   "hiz": "orta (saniyede 1.8-2.2 sözcük)",
+   "sozcuk_arasi_durak": "hesaplı, tehdidini tarttıran soğukkanlı duraklar",
+   "cumle_sonu": "keskin ve net kesiyor",
+   "vurgu": "statü, kabile çıkarları ve teklif edilen dünyalıkları vurgularken sertleşiyor",
+   "nefes": "sağlam, kontrollü, göğüsten",
+   "ses_yuksekligi": "liderlik taslayan, mekanda yankılanan yüksek ve baskın ses",
+   "duygu_nasil_veriliyor": "zenginliğin ve gücün verdiği kibir, tehdidini diplomatik bir rüşvet kisvesi altında sunan soğuk bir kararlılık",
+   "yapay_sesle_taklit_talimati": "Küstah ve buyurgan bir lider edasıyla, her sözcüğü ağır ve net telaffuz et. Cümle sonlarını otoriter bir biçimde sertçe kapatarak tavizsizliğini vurgula."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem filmi ağırlığına uygun olarak modern konuşma ağzından (örneğin 'yapıyo', 'geliyo') kaçınılmalı, tüm ekler İstanbul Türkçesi ile eksiksiz seslendirilmelidir.",
+  "Repliklerin tiyatral ve yapay durmaması için mikrofon yakınlığına göre dinamik ses şiddeti kontrolü yapılmalı, bağırışlar fısıltı gibi bastırılmamalıdır.",
+  "Karakterlerin duygu geçişlerinde iç çekiş ve nefes patlamaları dublaja organik olarak yedirilmelidir."
+ ],
+ "konusma_gecisleri": "Replikler arasında yaklaşık 0.4 ile 0.8 saniye doğal duraklama payı vardır, üst üste binme bulunmamaktadır.",
+ "mekan_sesi": "Taş/kerpiç iç mekanlarda hafif doğal oda çınlaması, dış sahnelerde ise geniş çöl rüzgarı ve kalabalık pazar ortamı gürültüsü mevcuttur.",
+ "muzik": "Arka planda gerilim ve mistisizmi pekiştiren hafif yaylılar ve etnik orkestral tınılar konuşma altında alçak seviyede sürekli yer alır."
+}

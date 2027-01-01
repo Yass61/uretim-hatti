@@ -1,0 +1,90 @@
+{
+ "dil": "Türkçe",
+ "kisiler": [
+  {
+   "kim": "Hattab (Yaşlı Baba)",
+   "en_iyi_anlar": [
+    {
+     "bas": 962,
+     "bit": 990,
+     "durum": "otoriter, azarlayıcı, buyurgan"
+    },
+    {
+     "bas": 1026,
+     "bit": 1045,
+     "durum": "küçümseyici, sert"
+    }
+   ],
+   "yas": "yaşlı (55-65)",
+   "perde": "kalın",
+   "ses_dokusu": "pürüzlü, çatallı, gırtlaktan ve göğüsten",
+   "hiz": "orta-yavaş (saniyede 1.8-2.2 sözcük)",
+   "sozcuk_arasi_durak": "kısa ve sert duraklar var, emir kipleri öncesinde belirginleşir",
+   "cumle_sonu": "sert ve keskin kesiyor, otorite vurgusuyla ton düşüyor",
+   "vurgu": "fiillere ve aşağılayıcı/uyarıcı nitelemelere sert baskı",
+   "nefes": "cümle başlarında hissedilen sert iç çekişler ve öfke solukları",
+   "ses_yuksekligi": "orta-yüksek, karşısındakini bastırmaya yönelik",
+   "duygu_nasil_veriliyor": "ses tellerinde hafif gıcırdama, tonlamada tahakküm ve tahammülsüzlük",
+   "yapay_sesle_taklit_talimati": "Yaşlı bir reisin sert ve tavizsiz otoritesini hissettirmek için gırtlaktan gelen çatallı bir rezonans kullanın. Emir ve azarlama cümlelerinin sonlarını uzatmadan kesin, kelimelerin üzerine baskılı ve tok bir tonla basın."
+  },
+  {
+   "kim": "Hz. Ömer (Genç)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1066,
+     "bit": 1080,
+     "durum": "içsel tefekkür, bilgece, sakin anlatım"
+    },
+    {
+     "bas": 1493,
+     "bit": 1520,
+     "durum": "ilkeli, tavizsiz, ahlaki öfke ve adalet"
+    }
+   ],
+   "yas": "genç-yetişkin (25-35)",
+   "perde": "orta-kalın",
+   "ses_dokusu": "tok, temiz, göğüs tınlamalı ve vakur",
+   "hiz": "ölçülü ve sakin (saniyede 2.0-2.3 sözcük)",
+   "sozcuk_arasi_durak": "düşünerek konuşur gibi belirgin ve ritmik duraklar",
+   "cumle_sonu": "vakur bir şekilde hafifçe sönümlenerek düşüyor",
+   "vurgu": "ahlak, adalet ve mantık içeren kavramsal sözcükler üzerinde yoğunlaşır",
+   "nefes": "kontrollü, derin ve sakin diyafram nefesi",
+   "ses_yuksekligi": "yakın-orta plan, doğrudan muhatabın bilincine seslenir gibi",
+   "duygu_nasil_veriliyor": "bağırmadan ağırlık koyarak, kelimeleri tane tane ve kararlı dökerek",
+   "yapay_sesle_taklit_talimati": "Derin bir göğüs tınlamasıyla, adalet duygusunu öne çıkaran vakur ve ağırbaşlı bir tonlama kurun. Öfkelendiğinde dahi sesini yükseltmek yerine artikülasyonun sertliğini ve netliğini artırın."
+  },
+  {
+   "kim": "Gassani Tüccar",
+   "en_iyi_anlar": [
+    {
+     "bas": 1364,
+     "bit": 1395,
+     "durum": "yapmacık samimiyet, kurnazca ikna"
+    },
+    {
+     "bas": 1480,
+     "bit": 1502,
+     "durum": "gururlu, kibirli, üstten bakan"
+    }
+   ],
+   "yas": "orta yaş (40-50)",
+   "perde": "orta",
+   "ses_dokusu": "hafif genizcil, kaygan, kıvrak",
+   "hiz": "akıcı ve değişken (saniyede 2.5-3.0 sözcük)",
+   "sozcuk_arasi_durak": "duraklar seyrek, sözcükler birbirine bağlanarak akar",
+   "cumle_sonu": "havada asılı kalır veya cilveli bir yükselmeyle biter",
+   "vurgu": "övgü, iltifat ve kazanç vaat eden kelimelere cilveli tırmanışlar",
+   "nefes": "konuşma aralarında hafif gülüşlerle karışık hızlı soluma",
+   "ses_yuksekligi": "orta, samimiyet kurmaya çalışan esnaf tonu",
+   "duygu_nasil_veriliyor": "kıkırdamalar, ses kıvrımları ve abartılı ton iniş çıkışları",
+   "yapay_sesle_taklit_talimati": "Kurnaz ve dünyevi bir tüccarı canlandırmak için ses perdelerini dalgalı ve hareketli kullanın. Yapmacık kahkahalar ve yumuşak geçişlerle muhatabını kandırmaya çalışan bir samimiyet tonu yakalayın."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem draması ağırlığını yansıtmak adına Türkçe artikülasyon son derece temiz, tane tane ve ağız tembelliğinden uzak tutulmalıdır.",
+  "Diyaloglar modern sokak dili serbestliğiyle değil, ölçülü ve biçimsel bir tonlama disipliniyle seslendirilmelidir."
+ ],
+ "konusma_gecisleri": "Replik aralarında 0.3-0.8 saniyelik doğal duraklar var; üst üste binme yok, söz kesmelerde dahi net kesintiler uygulanmış.",
+ "mekan_sesi": "Dış mekan sahnelerinde hafif açık alan ambiyansı (çöl rüzgarı, pazar kalabalığı), stüdyo dublajında kuru ve yansımasız bir akustik hakim.",
+ "muzik": "Duygusal geçişlerde ve derin monologlarda arkada yaylı/etnik motifli arka plan müziği mevcut, diyalogları örtmeyecek seviyede tutulmuş."
+}

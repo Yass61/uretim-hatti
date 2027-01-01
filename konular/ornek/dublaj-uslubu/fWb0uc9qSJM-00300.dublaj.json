@@ -1,0 +1,97 @@
+{
+ "dil": "İngilizce",
+ "kisiler": [
+  {
+   "kim": "Anlatıcı (Dış Ses)",
+   "en_iyi_anlar": [
+    {
+     "bas": 300,
+     "bit": 361,
+     "durum": "epik, vakur, belgesel anlatımı"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "kalın",
+   "ses_dokusu": "derin, rezonanslı, tok ve pürüzsüz",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "belirgin, dramatik esler mevcut",
+   "cumle_sonu": "kontrollü düşüyor",
+   "vurgu": "tarihi ve dini kavramlar üzerinde ağırbaşlı",
+   "nefes": "duyulmaz, diyafram kontrollü",
+   "ses_yuksekligi": "orta, mikrofona yakın",
+   "duygu_nasil_veriliyor": "tarafsız ama destansı bir ciddiyet ve ağırlıkla",
+   "yapay_sesle_taklit_talimati": "Geniş göğüs rezonansıyla, kelimelerin sonunu yuvarlamadan vakur bir ritimde oku. Her cümlenin ağırlığını hissettirecek şekilde ölçülü duraklamalar bırak."
+  },
+  {
+   "kim": "Mekke Şairi / Tellal",
+   "en_iyi_anlar": [
+    {
+     "bas": 451,
+     "bit": 501,
+     "durum": "coşkulu, teatral, yergici ve övücü"
+    }
+   ],
+   "yas": "35-45",
+   "perde": "orta-ince",
+   "ses_dokusu": "parlak, açık, hafif genizsi",
+   "hiz": "3-3.5 sözcük/sn",
+   "sozcuk_arasi_durak": "ritmik, kafiye sonlarında kısa esler",
+   "cumle_sonu": "yükseliyor ya da asılı kalıyor",
+   "vurgu": "kafiye ve alay bildiren kelimelerde sert",
+   "nefes": "hızlı ve coşkulu göğüs nefesleri",
+   "ses_yuksekligi": "yüksek, kalabalığa hitap ediyor",
+   "duygu_nasil_veriliyor": "ses tonundaki dalgalanmalar ve abartılı tonlamalarla",
+   "yapay_sesle_taklit_talimati": "Meydan kalabalığına tiyatro sahnesindeymiş gibi seslen, ritmik ve şarkımsı bir kadans yakala. Nüktedan ve coşkulu bir vurguyla tiz perdeleri parlat."
+  },
+  {
+   "kim": "Zeyd",
+   "en_iyi_anlar": [
+    {
+     "bas": 812,
+     "bit": 887,
+     "durum": "huşu içinde, fısıltılı, sarsılmış ve inançlı"
+    }
+   ],
+   "yas": "25-30",
+   "perde": "orta",
+   "ses_dokusu": "temiz, yumuşak, hafif titrek",
+   "hiz": "1.5-2 sözcük/sn",
+   "sozcuk_arasi_durak": "uzun, hayret ve saygı dolu esler",
+   "cumle_sonu": "hafifçe sönümleniyor",
+   "vurgu": "vahiy kelimelerinde kutsal bir ürpertiyle",
+   "nefes": "hafif kesik, heyecanlı",
+   "ses_yuksekligi": "alçak, samimi ve gizli ortama uygun",
+   "duygu_nasil_veriliyor": "derin bir manevi şok ve hayranlık hissiyle",
+   "yapay_sesle_taklit_talimati": "Büyük bir mucizeye tanıklık etmiş gibi sesine hafif bir ürperti ve huşu kat. Cümleleri acele etmeden, nefesli ve kısık bir tonda fısıldaşır gibi aktar."
+  },
+  {
+   "kim": "Ebu Talib",
+   "en_iyi_anlar": [
+    {
+     "bas": 1022,
+     "bit": 1073,
+     "durum": "hüzünlü, şefkatli, yaşlı ve çaresiz"
+    }
+   ],
+   "yas": "65-75",
+   "perde": "kalın",
+   "ses_dokusu": "kaba, pürüzlü, boğazdan ve yorgun",
+   "hiz": "1.5 sözcük/sn",
+   "sozcuk_arasi_durak": "yaşlılığa bağlı yavaş ve belirgin aralar",
+   "cumle_sonu": "aşağı düşüyor, iç çeker gibi bitiyor",
+   "vurgu": "akrabalık ve koruma belirten kelimelerde yumuşak",
+   "nefes": "duyulur seviyede, yorgun ve hırıltılı",
+   "ses_yuksekligi": "orta-düşük, yakın mesafeye konuşuyor",
+   "duygu_nasil_veriliyor": "baba şefkati ve yaklaşan tehlikenin verdiği buruk kaygıyla",
+   "yapay_sesle_taklit_talimati": "Yaşlı, yorgun ve boğazdan gelen hafif çatallı bir ton benimse. Cümle sonlarında hafifçe nefes vererek çaresiz ve korumacı bir sevgi hissettir."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem atmosferine uygun klasik, ölçülü ve saygılı diksiyon korunmalıdır.",
+  "İç mekân konuşmalarında fısıltı ve mahremiyet hissi mikrofon kazancı artırılarak verilmelidir.",
+  "Dış mekân kalabalık sahnelerinde ses projeksiyonu yapay bağırma yerine diyafram gücüyle açılmalıdır."
+ ],
+ "konusma_gecisleri": "Karşılıklı konuşmalarda 0.4 ile 0.8 saniye arası organik duraksamalar var; örtüşme neredeyse hiç yok.",
+ "mekan_sesi": "Dış sahnelerde hafif rüzgar ve pazar uğultusu, mağara ve taş odalarda kısa yansımalı kuru akustik.",
+ "muzik": "Dramatik ve dini anlarda yaylılar ile koro eşliğinde yükselen mistik altyapı müziği mevcut."
+}

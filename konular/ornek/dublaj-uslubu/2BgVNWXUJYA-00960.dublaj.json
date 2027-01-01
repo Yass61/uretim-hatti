@@ -1,0 +1,64 @@
+{
+ "dil": "tr",
+ "kisiler": [
+  {
+   "kim": "Hz. Ömer",
+   "en_iyi_anlar": [
+    {
+     "bas": 1351,
+     "bit": 1367,
+     "durum": "vakur hitabet ve kararlılık"
+    },
+    {
+     "bas": 1738,
+     "bit": 1765,
+     "durum": "askerlere otoriter ve sakin emir"
+    }
+   ],
+   "yas": "45-55",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten, tok, rezonanslı ve temiz",
+   "hiz": "yaklaşık 1.5 - 2 sözcük/sn",
+   "sozcuk_arasi_durak": "cümlecikler arasında belirgin ve ritmik esler var",
+   "cumle_sonu": "düşüyor ve net kesiyor",
+   "vurgu": "hitap ve dini kavramlara vurgulu, kararlı tonlama",
+   "nefes": "kontrollü diyafram nefesi, duyulmaz",
+   "ses_yuksekligi": "hitabet anlarında uzağa, ikili konuşmalarda yakına",
+   "duygu_nasil_veriliyor": "ağırbaşlılık, mutlak adalet duygusu ve otoriter vakar ile",
+   "yapay_sesle_taklit_talimati": "Göğüs rezonansını öne çıkararak tok, otoriter ve vakur bir tonda konuş. Acele etmeden, hitabet ağırlığını hissettirerek cümle sonlarını kararlı ve net tamamla."
+  },
+  {
+   "kim": "Hz. Ebubekir",
+   "en_iyi_anlar": [
+    {
+     "bas": 1084,
+     "bit": 1118,
+     "durum": "halsiz vasiyet ve teslimiyet"
+    },
+    {
+     "bas": 1142,
+     "bit": 1158,
+     "durum": "halka güçlükle sesleniş"
+    }
+   ],
+   "yas": "60+",
+   "perde": "orta-kalın",
+   "ses_dokusu": "pürüzlü, soluklu ve yorgun",
+   "hiz": "yaklaşık 1 sözcük/sn",
+   "sozcuk_arasi_durak": "sık, zayıf nefes alma aralıkları",
+   "cumle_sonu": "sönümlenerek asılı kalıyor veya yavaşça düşüyor",
+   "vurgu": "veda ve vasiyet kelimelerinde hafif titrek vurgu",
+   "nefes": "fiziksel yorgunluğu hissettiren duyulur, kesik nefesler",
+   "ses_yuksekligi": "yatağında yakına, pencereden halka seslenirken hafif eforlu",
+   "duygu_nasil_veriliyor": "bedensel tükenmişliğe eşlik eden manevi huzur ve içtenlikle",
+   "yapay_sesle_taklit_talimati": "Nefesi ses tonuna karıştırarak bitkin, yaşlı ve eforla konuşan bir karakter canlandır. Kelimeleri yavaş çıkarıp cümle sonlarını halsizce düşür."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem atmosferine uygun klasik, yapaylıktan uzak ve net Türkçe telaffuz uygulanmalı.",
+  "Hitabetlerde göğüs tınısı ve yavaş ritim, duygusal anlarda ise hafif fısıltılı ton korunmalı."
+ ],
+ "konusma_gecisleri": "Replikler arası 0.5 - 1.2 saniyelik oturaklı duraklar var, çakışma yok.",
+ "mekan_sesi": "Hafif stüdyo akustik yankısı (reverb) içeren temiz dublaj kaydı.",
+ "muzik": "Duygusal ve tarihi temalı yaylılar ile ney tınıları konuşmaların altında dengeli seviyede sürüyor."
+}

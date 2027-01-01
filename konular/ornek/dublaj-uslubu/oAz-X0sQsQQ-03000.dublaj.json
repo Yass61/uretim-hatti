@@ -1,0 +1,112 @@
+{
+ "dil": "Türkçe",
+ "kisiler": [
+  {
+   "kim": "Cafer bin Ebi Talib",
+   "en_iyi_anlar": [
+    {
+     "bas": 170,
+     "bit": 207,
+     "durum": "ikna edici, vakur ve duygusal savunma"
+    },
+    {
+     "bas": 401,
+     "bit": 448,
+     "durum": "huşu içinde, kutsal metin anlatımı"
+    }
+   ],
+   "yas": "30-35",
+   "perde": "orta",
+   "ses_dokusu": "temiz, berrak, hafif göğüsten tınlayan lirik doku",
+   "hiz": "saniyede 1.8 - 2.2 sözcük",
+   "sozcuk_arasi_durak": "önemli ahlaki kavramlar ve bağlaçlardan önce belirgin nefes payı",
+   "cumle_sonu": "ağırbaşlı ve kontrollü biçimde hafifçe düşüyor",
+   "vurgu": "adalet, merhamet ve Allah sözcüklerinde hece uzatılarak yapılan yumuşak vurgu",
+   "nefes": "cümle başlarında derin ama sessiz, tirat ortasında göğüsten kontrollü",
+   "ses_yuksekligi": "büyük salonda yankılanacak ama bağırmayan, orta-uzak mesafe hitabı",
+   "duygu_nasil_veriliyor": "ses titreşimiyle kontrol edilen içten bir inanç, öfkelenmeden vakarla vakar hissettirme",
+   "yapay_sesle_taklit_talimati": "Sözcükleri aceleye getirmeden, her ahlaki değeri kutsal bir emanet gibi tartarak telaffuz et. Asla öfkeye kapılma; vakur, inançlı ve ikna edici bir dinginliği sesin merkezine yerleştir."
+  },
+  {
+   "kim": "Kral Necaşi",
+   "en_iyi_anlar": [
+    {
+     "bas": 64,
+     "bit": 85,
+     "durum": "otoriter, sorgulayıcı ve hükümdar vakarı"
+    },
+    {
+     "bas": 474,
+     "bit": 509,
+     "durum": "etkilenmiş, adil ve hüküm bildiren dinginlik"
+    }
+   ],
+   "yas": "55-60",
+   "perde": "kalın",
+   "ses_dokusu": "pürüzlü, derin, göğüsten ve hafif çatallı yaşlı tını",
+   "hiz": "saniyede 1.3 - 1.6 sözcük",
+   "sozcuk_arasi_durak": "düşünerek konuşur gibi uzun ve ağırlığı olan duraklar",
+   "cumle_sonu": "ağır bir tonla asılı kalmadan tam kararla dibe oturuyor",
+   "vurgu": "hüküm ve soru kelimelerinde bas tınıların derinleşmesi",
+   "nefes": "yaşlılığın ve cüssenin getirdiği hafif hırıltılı göğüs nefesi",
+   "ses_yuksekligi": "tahttan tüm salona yayılan gür ve kendinden emin hacim",
+   "duygu_nasil_veriliyor": "kelimeleri yavaşlatıp bas frekansları öne çıkararak tarafsız adalet ve bilgelik hissi veriliyor",
+   "yapay_sesle_taklit_talimati": "Ses tonunu göğsün en alt perdesinden rezonansla ver ve cümle aralarında uzun suskunluklar bırak. Karar anında sözü tartarak söyle, bağırmadan sadece sesin cüssesiyle hükümranlık kur."
+  },
+  {
+   "kim": "Amr bin As",
+   "en_iyi_anlar": [
+    {
+     "bas": 283,
+     "bit": 294,
+     "durum": "alaycı, kibirli ve kışkırtıcı"
+    },
+    {
+     "bas": 346,
+     "bit": 361,
+     "durum": "fesat çıkarıcı, kurnaz ve saldırgan iddia"
+    }
+   ],
+   "yas": "40-45",
+   "perde": "orta-kalın",
+   "ses_dokusu": "metalik, keskin, geniz tınısı barındıran kurnaz doku",
+   "hiz": "saniyede 2.4 - 2.8 sözcük",
+   "sozcuk_arasi_durak": "hızlı, kışkırtıcı, duraksamaları alaycı nefeslerle kesiyor",
+   "cumle_sonu": "alay ederken yukarı fırlıyor, suçlarken keskin biçimde sert kesiliyor",
+   "vurgu": "karşı tarafın savlarına saldırırken iğneleyici ve heceleri çarparak",
+   "nefes": "alaycı kahkahalar ve hiddetli çıkışlarda patlamalı",
+   "ses_yuksekligi": "doğrudan krala ve meclise oynayan gösterişli, yakın-orta mesafe",
+   "duygu_nasil_veriliyor": "tonlamadaki alaycı iniş çıkışlar ve cümlenin ortasına sokulan küçümseyici kahkaha kırıntılarıyla",
+   "yapay_sesle_taklit_talimati": "Cümlelere üstten bakan, aristokrat bir kibir ve alaycılık yükle. Karşı fikri çürütürken ses tonunu sinsi bir kışkırtıcılıkla keskinleştirip sert vurgular yap."
+  },
+  {
+   "kim": "Anlatıcı (Dış Ses)",
+   "en_iyi_anlar": [
+    {
+     "bas": 606,
+     "bit": 637,
+     "durum": "hüzünlü, destansı ve belgesel ciddiyeti"
+    }
+   ],
+   "yas": "50-55",
+   "perde": "kalın",
+   "ses_dokusu": "tok, kadifemsi, radyo tiyatrosu temizliğinde göğüs sesi",
+   "hiz": "saniyede 1.8 - 2.0 sözcük",
+   "sozcuk_arasi_durak": "anlatının dramatik ağırlığına göre ölçülü ve ritmik",
+   "cumle_sonu": "aşağı doğru zarifçe sönümlenerek bitiyor",
+   "vurgu": "zaman zarfları ve trajik olay isimleri üzerinde yumuşak ağırlık",
+   "nefes": "tamamen gizlenmiş, mikrofona duyurulmayan profesyonel stüdyo nefesi",
+   "ses_yuksekligi": "mikrofona yakın, dinleyicinin kulağına fısıldar gibi ama dolgun",
+   "duygu_nasil_veriliyor": "tarihi olayların hüznünü ve ağırlığını sesin kadife tonunda hissettirerek",
+   "yapay_sesle_taklit_talimati": "Klasik dönem radyo anlatıcısı gibi konuş; her kelimeye destansı bir hüzün ve ağırbaşlılık ver. Asla acele etme, cümlenin son hecelerini yumuşak bir inişle tamamla."
+  }
+ ],
+ "ortak_kurallar": [
+  "İstanbul Türkçesi fonetiğine ve klasik TRT dönemi tiyatro disiplinine sadık kalmak",
+  "Gereksiz bağırmalardan kaçınarak gücü ve duyguyu diyafram desteği ve rezonanstan almak",
+  "Tarihi atmosferi korumak için sözcük sonlarındaki harfleri (özellikle r ve k) net artiküle etmek"
+ ],
+ "konusma_gecisleri": "Kral ve elçiler arasında 0.6 - 1.2 saniye saygılı bekleme payı var; Amr'ın müdahalelerinde bu süre 0.2 saniyeye iniyor fakat replikler birbirinin üzerine binmiyor.",
+ "mekan_sesi": "Saray sahnelerinde taş duvarların oluşturduğu doğal ve hafif bir salon yankısı (reverb); çöl ve dış mekanlarda ise kuru, rüzgarsız ve yankısız ses alanı.",
+ "muzik": "Diyalogların altında düşük seviyede yaylılar ve etnik orkestral tema müziği alttan dramatik gerilimi destekliyor, Cafer'in ayet okuduğu kısımda müzik kısılarak ses öne çıkıyor."
+}

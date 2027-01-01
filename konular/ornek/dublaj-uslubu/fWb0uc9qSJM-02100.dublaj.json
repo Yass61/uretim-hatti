@@ -1,0 +1,102 @@
+{
+ "dil": "İngilizce",
+ "kisiler": [
+  {
+   "kim": "Hamza",
+   "en_iyi_anlar": [
+    {
+     "bas": 2200,
+     "bit": 2240,
+     "durum": "meydan okuyan, öfkeli ve otoriter"
+    },
+    {
+     "bas": 2270,
+     "bit": 2280,
+     "durum": "derin, felsefi ve vakur"
+    }
+   ],
+   "yas": "orta yaş üstü (50'ler)",
+   "perde": "kalın",
+   "ses_dokusu": "pürüzlü, göğüsten, tok",
+   "hiz": "yavaş (saniyede 1.5 - 2 sözcük)",
+   "sozcuk_arasi_durak": "cümle öbekleri arasında belirgin duraklar",
+   "cumle_sonu": "ağır ve net düşüyor",
+   "vurgu": "kilit fiil ve meydan okuyan kelimelere sert baskı",
+   "nefes": "derin göğüs nefesi, cümle başlarında hissedilir",
+   "ses_yuksekligi": "geniş alana seslenen yüksek ve gür hacim",
+   "duygu_nasil_veriliyor": "sert gırtlak rezonansı ve tane tane diksiyonla",
+   "yapay_sesle_taklit_talimati": "Göğüsten gelen tok ve pürüzlü bir tonda, acele etmeden konuşun. Cümleleri keskin duraklarla bölerek tavizsiz bir otorite hissettirin."
+  },
+  {
+   "kim": "Hind bint Utbe",
+   "en_iyi_anlar": [
+    {
+     "bas": 2286,
+     "bit": 2338,
+     "durum": "alaycı, hırslı ve sorgulayıcı"
+    }
+   ],
+   "yas": "yetişkin (30'lar)",
+   "perde": "orta-ince",
+   "ses_dokusu": "temiz, hafif nefesli ve keskin",
+   "hiz": "orta (saniyede 2 - 2.5 sözcük)",
+   "sozcuk_arasi_durak": "soru cümleleri öncesinde kısa duraklamalar",
+   "cumle_sonu": "alaycı tonlamayla asılı kalıyor",
+   "vurgu": "alay ettiği sıfatlara ve tezat kelimelere",
+   "nefes": "kontrollü, alttan alta öfke hissettiren nefes verişler",
+   "ses_yuksekligi": "odaiçi samimi ama tehditkâr yakın ses",
+   "duygu_nasil_veriliyor": "baskılanmış kibir ve kinaye dolu iniş çıkışlarla",
+   "yapay_sesle_taklit_talimati": "Kelimeleri iğneleyici ve hafif alaycı bir netlikle seslendirin. Öfkeyi bağırmadan, tonlamalardaki soğuk ve keskin iniş çıkışlarla verin."
+  },
+  {
+   "kim": "Necaşi (Habeş Kralı)",
+   "en_iyi_anlar": [
+    {
+     "bas": 2880,
+     "bit": 2950,
+     "durum": "vakur, adil ve sorgulayıcı hükümdar"
+    }
+   ],
+   "yas": "orta yaş üstü (55-60)",
+   "perde": "kalın",
+   "ses_dokusu": "sıcak, rezonanslı, kadife-derin",
+   "hiz": "ağır ve dengeli (saniyede 1.5 sözcük)",
+   "sozcuk_arasi_durak": "sözler arasında düşünceli uzun esler",
+   "cumle_sonu": "dingin ve yumuşak iniş",
+   "vurgu": "hüküm ve inanç bildiren anahtar sözcüklerde",
+   "nefes": "sakin, düzenli ve görünmez",
+   "ses_yuksekligi": "taht odasını dolduran yankılı ve kendinden emin hacim",
+   "duygu_nasil_veriliyor": "bilgece bir sükunet ve adaletli bir ciddiyetle",
+   "yapay_sesle_taklit_talimati": "Ağırbaşlı, bilge ve derin bir krallık tonu benimseyin. Tizleşmeden, her sözcüğü tartarak ve mutlak bir iç huzurla telaffuz edin."
+  },
+  {
+   "kim": "Amr bin el-As",
+   "en_iyi_anlar": [
+    {
+     "bas": 2890,
+     "bit": 2955,
+     "durum": "diplomatik, kurnaz ve saygılı"
+    }
+   ],
+   "yas": "yetişkin (35-40)",
+   "perde": "orta",
+   "ses_dokusu": "akıcı, pürüzsüz ve net",
+   "hiz": "orta-hızlı (saniyede 2.5 - 3 sözcük)",
+   "sozcuk_arasi_durak": "asgari duraklama, akıcı bağlamlar",
+   "cumle_sonu": "ikna edici şekilde dengede kalıyor",
+   "vurgu": "mantık yürüten ve kışkırtan kelimelerde",
+   "nefes": "hızlı ve pratik konuşma aralarında",
+   "ses_yuksekligi": "karşıdaki kişiye odaklı, doğrudan hitap",
+   "duygu_nasil_veriliyor": "ölçülü nezaket arkasına gizlenmiş politik kurnazlıkla",
+   "yapay_sesle_taklit_talimati": "Saygılı bir elçi ciddiyetiyle başlayıp kurnazca yönlendirme yapan akıcı bir ton kullanın. Cümleleri pürüzsüzce birbirine bağlayarak konuşun."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem dramasına uygun olarak teatral ama yapaylıktan uzak, dolgun diksiyon tercih edilmeli.",
+  "Tiz çığlıklar veya bağırmalar yerine göğüs rezonansı ve içsel gerilim öne çıkarılmalı.",
+  "Diyalog aralarındaki dramatik esler kısaltılmamalı, nefes payları korunmalı."
+ ],
+ "konusma_gecisleri": "Replik aralarında 0.5 - 1.2 saniye düşünme/tepki payı var, konuşmalar nadiren üst üste biniyor.",
+ "mekan_sesi": "Çöl sahnelerinde kuru rüzgar ve açık hava; sarayda hafif taş duvar yankısı; odalarda boğuk akustik.",
+ "muzik": "Dramatik dönüm noktalarında ve çöl geçişlerinde yükselen yaylı ve nefesli temalar; diyalog altında kısık veya tamamen yok."
+}

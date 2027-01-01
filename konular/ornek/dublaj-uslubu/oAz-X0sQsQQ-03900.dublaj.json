@@ -1,0 +1,117 @@
+{
+ "dil": "Türkçe",
+ "kisiler": [
+  {
+   "kim": "Dış Ses / Anlatıcı",
+   "en_iyi_anlar": [
+    {
+     "bas": 3900,
+     "bit": 3935,
+     "durum": "epik, vakur, bilge ve tarihsel anlatı tonu"
+    },
+    {
+     "bas": 4336,
+     "bit": 4359,
+     "durum": "sakin, mucizevi ve kader anını vurgulayan anlatım"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten rezonanslı, tok, pürüzsüz ve kadife",
+   "hiz": "1.5 sözcük/sn",
+   "sozcuk_arasi_durak": "belirgin ve ölçülü, anlam öbeklerinde ritmik esler var",
+   "cumle_sonu": "aşağı doğru oturaklı düşüyor, asılı kalmıyor",
+   "vurgu": "tarihsel kavramlara (Hicret, Medine, İslamiyet) ağırlık vererek",
+   "nefes": "diyaframdan, mikrofonun duymayacağı kadar kontrollü ve sessiz",
+   "ses_yuksekligi": "yakın mikrofonlama, orta şiddet, doğrudan dinleyiciye",
+   "duygu_nasil_veriliyor": "abartılı duygu patlaması yerine derin bir ciddiyet ve saygı tonlamasıyla",
+   "yapay_sesle_taklit_talimati": "Tarihi bir belgeseli seslendirir gibi göğüs rezonansını öne çıkararak konuş. Cümle sonlarında perdeyi tok biçimde aşağı indir ve kelimeler arasına ölçülü, saygılı esler koy."
+  },
+  {
+   "kim": "İbn Selül (Siyah sarıklı, sakallı Medineli)",
+   "en_iyi_anlar": [
+    {
+     "bas": 3974,
+     "bit": 4010,
+     "durum": "sinsi, alaycı, hesapçı ve soğukkanlı"
+    },
+    {
+     "bas": 4026,
+     "bit": 4048,
+     "durum": "politik kurnazlık ve gizli kibir"
+    }
+   ],
+   "yas": "45-55",
+   "perde": "orta-kalın",
+   "ses_dokusu": "hafif pürüzlü, genizsi ve kurnaz tonlu",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "düşünerek konuşur gibi stratejik mini esler",
+   "cumle_sonu": "hafif asılı veya iğneleyici bir düşüşle",
+   "vurgu": "karşısındakinin zayıf noktalarını ima eden fiil ve zamirlerde",
+   "nefes": "konuşma aralarında hafif sinsi nefes çekişleri duyulur",
+   "ses_yuksekligi": "oda içi konuşma mesafesi, fısıltı ile normal arası",
+   "duygu_nasil_veriliyor": "ses tonundaki yapay tebessüm ve alaycı sükunetle",
+   "yapay_sesle_taklit_talimati": "Kendini güvende hisseden politik bir komplocu gibi alaycı ve sakin konuş. Kelimeleri acele etmeden, dudağının kenarıyla gülümsüyormuş hissi vererek çıkar."
+  },
+  {
+   "kim": "Ebu Cehil (Beyaz sarıklı Kureyş reisi)",
+   "en_iyi_anlar": [
+    {
+     "bas": 4032,
+     "bit": 4065,
+     "durum": "suikast planını açıklarken hararetli, otoriter ve kışkırtıcı"
+    },
+    {
+     "bas": 4174,
+     "bit": 4200,
+     "durum": "öfkeli, ödül koyarken emredici ve gür"
+    }
+   ],
+   "yas": "55-65",
+   "perde": "kalın",
+   "ses_dokusu": "yırtıcı, çatallı, boğazdan ve baskın",
+   "hiz": "2.2 sözcük/sn",
+   "sozcuk_arasi_durak": "öfkeyle kesik kesik, düşünce patlamalarıyla",
+   "cumle_sonu": "sert ve keskin vurarak biter",
+   "vurgu": "eylem bildiren sert hecelere ve emir kiplerine",
+   "nefes": "öfkeli ve sık, ciğerden gelen baskılı hava sesi eşlik eder",
+   "ses_yuksekligi": "yüksek ve kitleye hitap eden projeksiyonlu ses",
+   "duygu_nasil_veriliyor": "boğazı sıkıştırarak üretilen sert tizler ve hırçın artikülasyonla",
+   "yapay_sesle_taklit_talimati": "Öfkesini güç gösterisine dönüştüren bir kabile lideri gibi boğazdan yırtıcı bir tınıyla bağır. Cümle bitişlerini adeta kılıç saplar gibi sert ve tavizsiz kes."
+  },
+  {
+   "kim": "Ammar'ın Babası / İnşaattaki Yaşlı Sahabe",
+   "en_iyi_anlar": [
+    {
+     "bas": 4746,
+     "bit": 4770,
+     "durum": "merhametli, hürmet dolu, yorgun ve içten"
+    },
+    {
+     "bas": 4774,
+     "bit": 4790,
+     "durum": "hayranlık ve teslimiyet barındıran öğüt tonu"
+    }
+   ],
+   "yas": "60-70",
+   "perde": "orta-kalın",
+   "ses_dokusu": "yaşlılığa bağlı titrek, çatallı, sıcak ve samimi",
+   "hiz": "1.3 sözcük/sn",
+   "sozcuk_arasi_durak": "fiziksel yorgunluk kaynaklı doğal duraksamalar",
+   "cumle_sonu": "yumuşak ve rica eder gibi alçalarak söner",
+   "vurgu": "hürmet belirten hitap sözcüklerinde",
+   "nefes": "ağır taş taşırken zorlanan ciğerin sesli nefes alışları",
+   "ses_yuksekligi": "yakın mesafe, fısıltıdan hallice samimi konuşma",
+   "duygu_nasil_veriliyor": "sevgi dolu bir şefkat ve yaşlılığın getirdiği kırılgan tonla",
+   "yapay_sesle_taklit_talimati": "Yorulmuş ama ruhu coşkulu yaşlı bir bilge gibi hafif nefes nefese ve titrek bir sıcaklıkla konuş. Kelimeleri şefkatle ve ricacı bir tonda yuvarla."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem filmine uygun olarak Türkçe 'k', 't', 'p' konsonantları temiz ve net patlatılmalı, sokak ağzı kısalmaları yapılmamalıdır.",
+  "İbadet ve dini mekan sahnelerinde reverans ve saygı dozu konuşma temposunu yavaşlatarak hissettirilmelidir.",
+  "Dış ses anlatımında tarafsızlık ile epik anlatı dengesi korunmalı, aşırı melodramatik ağdalardan kaçınılmalıdır."
+ ],
+ "konusma_gecisleri": "Diyaloglarda konuşmacılar birbirinin sözünü kesmez; replik aralarında ortalama 0.3 - 0.6 saniyelik klasik tiyatro disiplinine uygun net boşluklar vardır.",
+ "mekan_sesi": "İç mekan sahnelerinde hafif taş oda yankısı, çöl sahnelerinde kuru rüzgar zemin gürültüsü, şehir girişinde ise kalabalık uğultusu ve zilli tef sesleri konuşmaların arka planını doldurur.",
+ "muzik": "Hicret ve Medine'ye giriş anlarında görkemli koro ve orkestral müzik ('Talaal Bedru'), diyaloglu mekanlarda ise gerilimi yükselten hafif yaylılar konuşma altına mikslenmiştir."
+}

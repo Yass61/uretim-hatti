@@ -1,0 +1,117 @@
+{
+ "dil": "tr",
+ "kisiler": [
+  {
+   "kim": "Hz. Ömer",
+   "en_iyi_anlar": [
+    {
+     "bas": 189,
+     "bit": 208,
+     "durum": "öfkeli ve tehditkâr"
+    },
+    {
+     "bas": 516,
+     "bit": 537,
+     "durum": "kararlı ve sert"
+    },
+    {
+     "bas": 662,
+     "bit": 716,
+     "durum": "ağlamaklı, pişman ve teslimiyetçi"
+    }
+   ],
+   "yas": "40-50",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten, tok ve pürüzlü",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "kelimeler arası belirgin ve teatral duraklar var",
+   "cumle_sonu": "keskin kesiyor, dua anında asılı kalıp titriyor",
+   "vurgu": "tehdit ve yemin sözcüklerinde sert göğüs baskısı",
+   "nefes": "öfkeliyken burundan sert, tövbe anında kesik ve hıçkırıklı",
+   "ses_yuksekligi": "yakın mesafeden otoriter ve gür",
+   "duygu_nasil_veriliyor": "ses tellerinde gerilim ve son sahnede gözyaşı düğümlenmesiyle",
+   "yapay_sesle_taklit_talimati": "Tok, otoriter bir göğüs rezonansıyla tane tane ve sert başlayın. Hidayet ve dua sahnesinde sesi kırarak hıçkırık ve nefes titremesi ekleyin."
+  },
+  {
+   "kim": "Lebine (Cariye)",
+   "en_iyi_anlar": [
+    {
+     "bas": 140,
+     "bit": 170,
+     "durum": "acılı ama inançlı ve dik"
+    },
+    {
+     "bas": 211,
+     "bit": 260,
+     "durum": "teslimiyetçi ve telkin edici"
+    }
+   ],
+   "yas": "20-30",
+   "perde": "orta-ince",
+   "ses_dokusu": "temiz, hafif nefesli ve berrak",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "kelimeler birbirine yumuşak bağlanıyor",
+   "cumle_sonu": "hafif asılı ve yumuşak inişli",
+   "vurgu": "manevi kavramlarda (Allah, iman, nur) hece uzatmaları",
+   "nefes": "darbe ve acı anlarında kesik, konuşurken sakin ve derin",
+   "ses_yuksekligi": "yakın ve fısıltılıya yakın samimi",
+   "duygu_nasil_veriliyor": "fiziksel zayıflığa tezat oluşturan sakin bir içsel güç ve şefkatle",
+   "yapay_sesle_taklit_talimati": "Hafif nefesli, naif ve dingin bir tonlama koruyun. Ağır bedensel eziyete rağmen seste teslimiyet ve sarsılmaz bir huşu hissettirin."
+  },
+  {
+   "kim": "Ebu Cehil",
+   "en_iyi_anlar": [
+    {
+     "bas": 303,
+     "bit": 317,
+     "durum": "kışkırtıcı ve kibirli emir"
+    },
+    {
+     "bas": 374,
+     "bit": 390,
+     "durum": "pazarlıkçı ve kendinden emin"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "kalın",
+   "ses_dokusu": "genizsi, pürüzlü ve boğuk",
+   "hiz": "2.2 sözcük/sn",
+   "sozcuk_arasi_durak": "kısa ve buyurgan",
+   "cumle_sonu": "düşüyor ve emredici",
+   "vurgu": "vaat ve tehdit bildiren yüklemlerde",
+   "nefes": "düzenli, diyafram destekli",
+   "ses_yuksekligi": "topluluğa hitap ederken uzağa projeksiyonlu",
+   "duygu_nasil_veriliyor": "alttan alta kin ve sinsi bir ikna tonuyla",
+   "yapay_sesle_taklit_talimati": "Hafif genizsi ve çatallı bir tonda, kibirli bir lider edasıyla konuşun. Cümle sonlarını buyurgan ve sert bir düşüşle tamamlayın."
+  },
+  {
+   "kim": "Hz. Ebu Bekir",
+   "en_iyi_anlar": [
+    {
+     "bas": 916,
+     "bit": 955,
+     "durum": "vakur, teskin edici ve kederli hutbe"
+    }
+   ],
+   "yas": "60+",
+   "perde": "orta-kalın",
+   "ses_dokusu": "hafif pürüzlü, olgun ve sıcak",
+   "hiz": "1.8 sözcük/sn",
+   "sozcuk_arasi_durak": "uzun ve cemaati yatıştırıcı",
+   "cumle_sonu": "asılı ve derin yankılanan",
+   "vurgu": "tevhidi vurgulayan 'Allah' ve 'insan' kelimelerinde",
+   "nefes": "derin, hüzünlü ve kontrollü",
+   "ses_yuksekligi": "açık alanda kalabalığa duyuracak hacimde",
+   "duygu_nasil_veriliyor": "büyük bir yası metanet ve bilgelikle örterek",
+   "yapay_sesle_taklit_talimati": "Yaşlı, olgun ve şefkatli bir tonla kitleyi teskin eder gibi konuşun. Kederi bastıran sarsılmaz bir teslimiyet duygusu verin."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem filmi gereği modern günlük konuşma ezgisi yerine klasik Yeşilçam tiyatro diksiyonu uygulanmalıdır.",
+  "Manevi terimlerde heceler belirgin, tane tane ve vakur tınlamalıdır.",
+  "Öfke patlamalarında dahi Türkçe sesli harflerin berraklığı bozulmamalıdır."
+ ],
+ "konusma_gecisleri": "Replikler arası ortalama 0.5 - 1.0 saniye durak var, üst üste binme yok; teatral sıra gözetiliyor.",
+ "mekan_sesi": "Stüdyo dublajı kuru; iç mekan sahnelerinde hafif yapay oda yankısı, dış mekanlarda rüzgar/kum efekti mevcut.",
+ "muzik": "Diyalog altlarında dramatik yaylılar, ney ve dini korolar alçak tonda sürekli eşlik ediyor."
+}

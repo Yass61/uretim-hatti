@@ -1,0 +1,97 @@
+{
+ "dil": "İngilizce",
+ "kisiler": [
+  {
+   "kim": "Ammar (Genç Müslüman)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1621,
+     "bit": 1645,
+     "durum": "Mecliste inançlarını kararlılıkla ve sakin bir meydan okumayla savunma"
+    }
+   ],
+   "yas": "25-30",
+   "perde": "orta",
+   "ses_dokusu": "berrak, pürüzsüz, göğüs tınlamalı",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "düşünceli ve vurgulu kelimelerden önce kısa duraklar var",
+   "cumle_sonu": "düşüyor",
+   "vurgu": "adalet ve eşitlik bildiren anahtar sözcüklerde",
+   "nefes": "kontrollü, sakin",
+   "ses_yuksekligi": "orta, salondaki topluluğa hitap eden netlikte",
+   "duygu_nasil_veriliyor": "titreşimsiz, net artikülasyon ve dingin bir manevi özgüvenle",
+   "yapay_sesle_taklit_talimati": "Sakin ama geri adım atmayan vakur bir genç tonu benimseyin. Tizleşmeden, göğüs sesinin netliğini koruyarak tane tane konuşun."
+  },
+  {
+   "kim": "Sümeyye (Ammar'ın Annesi)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1445,
+     "bit": 1515,
+     "durum": "Kız çocuklarının gömülüşünü hatırlarken yaşanan derin keder ve sarsıntı"
+    }
+   ],
+   "yas": "55-60",
+   "perde": "orta-ince",
+   "ses_dokusu": "hafif pürüzlü, buğulu ve kırılgan",
+   "hiz": "1.5 sözcük/sn",
+   "sozcuk_arasi_durak": "sık ve travmatik anılarda duraksamalı",
+   "cumle_sonu": "asılı kalıyor ve fısıltıya yaklaşıyor",
+   "vurgu": "acı ve kayıp anlatan fiillerde hafifçe yükselip sönümleniyor",
+   "nefes": "kesik, göğüsten gelen iç çekişlerle karışık",
+   "ses_yuksekligi": "yakın, kısık ve mahrem",
+   "duygu_nasil_veriliyor": "çene ve dudak titremesini hissettiren nefesli konuşma ve hüzünlü tınıyla",
+   "yapay_sesle_taklit_talimati": "Geçmişin travmasını anlatan yaşlı bir annenin iç sızısını yansıtın. Sesinizi fısıltının bir tık üstünde, boğazda düğümlenen nefeslerle tutun."
+  },
+  {
+   "kim": "Ümeyye bin Halef (Mekkeli Müşrik Lider)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1798,
+     "bit": 1826,
+     "durum": "Bilal'e işkence ederken duyulan kibirli öfke ve sadist alay"
+    }
+   ],
+   "yas": "50-55",
+   "perde": "kalın",
+   "ses_dokusu": "hırıltılı, çatallı, gırtlaktan ve sert",
+   "hiz": "2.5 sözcük/sn",
+   "sozcuk_arasi_durak": "emir kiplerinde sert ve kesik",
+   "cumle_sonu": "keskin kesiyor veya öfkeyle patlıyor",
+   "vurgu": "aşağılama ve emir bildiren kelimelerin ilk hecelerinde sert darbe",
+   "nefes": "ağır, bedensel eforla birlikte dışa vurulan kaba soluklar",
+   "ses_yuksekligi": "yüksek, açık alanda bağırma düzeyinde",
+   "duygu_nasil_veriliyor": "gırtlaktan gelen yırtıcı kahkahalar ve tavizsiz otoriter tonlamalarla",
+   "yapay_sesle_taklit_talimati": "Kibirli, gücünün sarhoşu bir tiran edasıyla haykırın. Ses tellerini hafifçe zorlayarak gırtlak baskılı, tehditkâr bir doku üretin."
+  },
+  {
+   "kim": "Bilal-i Habeşi",
+   "en_iyi_anlar": [
+    {
+     "bas": 1790,
+     "bit": 1815,
+     "durum": "Ağır taş altında can çekişirken inancını fısıldama"
+    }
+   ],
+   "yas": "30-35",
+   "perde": "kalın ama baskı altında zayıflamış",
+   "ses_dokusu": "kuru, çatlamış, nefes darlığı çeken doku",
+   "hiz": "0.5 sözcük/sn",
+   "sozcuk_arasi_durak": "çok uzun, her kelime tek bir soluğa sığıyor",
+   "cumle_sonu": "tükenerek iniltiye dönüşüyor",
+   "vurgu": "'One' (Ahad) kelimesinde son gücüyle yapılan yoğunlaşma",
+   "nefes": "tıkanık, göğüs kafesi ezildiği için yetersiz ve hırıltılı",
+   "ses_yuksekligi": "çok yakın, can havliyle fısıltı-inilti arası",
+   "duygu_nasil_veriliyor": "fiziksel tükenmişliğe tezat oluşturan tavizsiz bir ruhsal dirençle",
+   "yapay_sesle_taklit_talimati": "Ciğerlerinizde hiç hava kalmamış gibi konuşun. Tekrarlanan kelimeleri iniltiyle başlayıp teslim olmayan bir fısıltıyla sonlandırın."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem filminin teatralliğini korurken abartılı melodramdan kaçının.",
+  "İç mekân sahnelerinde fısıltı ve mahremiyet dengesini göğüs rezonansıyla kurun.",
+  "Açık alan kalabalık sahnelerinde bağırışların dinamik aralığını patlama yapmadan geniş tutun."
+ ],
+ "konusma_gecisleri": "Diyalog araları 0.4 - 0.8 saniye; tartışma anlarında söz kesmeler ve hafif örtüşmeler mevcut.",
+ "mekan_sesi": "Taş oda sahnelerinde hafif ve kuru oda yankısı; çöl sahnelerinde tamamen kuru ve geniş rüzgâr/kum fonu.",
+ "muzik": "Dramatik ve tefekkür içeren anlarda derinden yükselen yaylılar; işkence anında susup yalnızca ortam sesine bırakıyor."
+}

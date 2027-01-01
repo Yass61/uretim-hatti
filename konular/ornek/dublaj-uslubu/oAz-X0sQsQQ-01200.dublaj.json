@@ -1,0 +1,139 @@
+{
+ "dil": "tr",
+ "kisiler": [
+  {
+   "kim": "Cafer",
+   "en_iyi_anlar": [
+    {
+     "bas": 1261,
+     "bit": 1301,
+     "durum": "huşu ve tebliğ tonu"
+    }
+   ],
+   "yas": "30-35",
+   "perde": "orta",
+   "ses_dokusu": "tok, pürüzsüz, göğüsten",
+   "hiz": "1-1.5",
+   "sozcuk_arasi_durak": "ayet ve cümle aralarında belirgin duraklar var",
+   "cumle_sonu": "aşağı doğru inişli ve oturaklı",
+   "vurgu": "zaman zarfları ve fiiller üzerinde",
+   "nefes": "kontrollü ve sakin",
+   "ses_yuksekligi": "yakın çevreye, odaya konuşuyor",
+   "duygu_nasil_veriliyor": "derin bir vakar ve huşu içinde, tane tane seslendirerek",
+   "yapay_sesle_taklit_talimati": "Ağırbaşlı, sakin ve tefekkür dolu bir tonla oku. Cümle sonlarını derin ve yavaş bir düşüşle sonlandırarak manevi bir hava kat."
+  },
+  {
+   "kim": "Ammar",
+   "en_iyi_anlar": [
+    {
+     "bas": 1464,
+     "bit": 1489,
+     "durum": "kararlı ve inançlı savunma"
+    }
+   ],
+   "yas": "25-30",
+   "perde": "orta",
+   "ses_dokusu": "hafif pürüzlü, genç, net",
+   "hiz": "2-2.5",
+   "sozcuk_arasi_durak": "doğal ve akıcı",
+   "cumle_sonu": "kararlı, asılı kalmayan net bitişler",
+   "vurgu": "eşitlik ve adalet belirten kelimelerde",
+   "nefes": "doğal, zaman zaman heyecanlı",
+   "ses_yuksekligi": "odadaki muhatabına yönelik",
+   "duygu_nasil_veriliyor": "inandığı doğruları tavizsiz ama saygıyla aktaran bir içtenlikle",
+   "yapay_sesle_taklit_talimati": "Genç, samimi ve ilkeli bir duruş sergile. Argümanlarını savunurken ne ezik ne de saldırgan ol, kendinden emin bir tonda konuş."
+  },
+  {
+   "kim": "Sümeyye",
+   "en_iyi_anlar": [
+    {
+     "bas": 1505,
+     "bit": 1564,
+     "durum": "hüzünlü, travmatik geçmiş anlatımı"
+    }
+   ],
+   "yas": "55-60",
+   "perde": "ince-orta",
+   "ses_dokusu": "kırılgan, boğuk, nefesli",
+   "hiz": "1-1.5",
+   "sozcuk_arasi_durak": "sık sık duraksamalı, anıyı hatırlama anları",
+   "cumle_sonu": "titrek ve zayıflayarak bitiyor",
+   "vurgu": "acı ve kayıp içeren kelimelerde",
+   "nefes": "iç çekişli ve yorgun nefes alışlar",
+   "ses_yuksekligi": "çok yakın, fısıltı ile normal arası",
+   "duygu_nasil_veriliyor": "geçmişin acısını boğazında düğümlenen ses tonu ve hıçkırık sınırındaki titremelerle veriyor",
+   "yapay_sesle_taklit_talimati": "Sesine hafif bir kırıklık ve iç sızısı kat, kelimeleri neredeyse nefesinin üstünde taşıyarak söyle. Hatırlamak istemediği ama unutamadığı bir acıyı fısıldar gibi konuş."
+  },
+  {
+   "kim": "Yasir",
+   "en_iyi_anlar": [
+    {
+     "bas": 1454,
+     "bit": 1464,
+     "durum": "uyarıcı ve endişeli baba"
+    }
+   ],
+   "yas": "60-65",
+   "perde": "kalın",
+   "ses_dokusu": "derin, pürüzlü, göğüsten",
+   "hiz": "1.5-2",
+   "sozcuk_arasi_durak": "ölçülü ve düşünceli",
+   "cumle_sonu": "ağır, hafif düşen",
+   "vurgu": "tehlike ve akıl belirten sözcüklerde",
+   "nefes": "yaşlılığın getirdiği hafif ağırlık",
+   "ses_yuksekligi": "yakın mesafeye",
+   "duygu_nasil_veriliyor": "oğlunu koruma arzusu ve geleneklerin baskısı arasında kalan tecrübeli bir sesle",
+   "yapay_sesle_taklit_talimati": "Derin ve yorgun bir göğüs sesi kullan. Bir yandan oğlunu korumak isteyen bir yandan da korkusunu gizlemeye çalışan bir baba edası takın."
+  },
+  {
+   "kim": "Ebu Cehil",
+   "en_iyi_anlar": [
+    {
+     "bas": 1690,
+     "bit": 1729,
+     "durum": "kibirli, otoriter, tehditkar"
+    }
+   ],
+   "yas": "45-50",
+   "perde": "orta-kalın",
+   "ses_dokusu": "keskin, sert, metalik ve vurgulu",
+   "hiz": "2-2.5",
+   "sozcuk_arasi_durak": "kısa ve buyurgan",
+   "cumle_sonu": "keskin ve emredici",
+   "vurgu": "iktidar, kölelik ve ceza kelimelerinde sert vurgular",
+   "nefes": "öfkeli ve baskın",
+   "ses_yuksekligi": "yüksek, odaya ve meydandakilere hakim",
+   "duygu_nasil_veriliyor": "altsınıflara duyduğu küçümsemeyi sesinin tınısına ve ani çıkışlarına katarak",
+   "yapay_sesle_taklit_talimati": "Kibirli, taviz vermeyen ve buyurgan bir üslup benimse. Kelimeleri ağzından birer kırbaç darbesi gibi sert ve küçümseyerek çıkar."
+  },
+  {
+   "kim": "Bilal",
+   "en_iyi_anlar": [
+    {
+     "bas": 1841,
+     "bit": 1872,
+     "durum": "işkence altında inanç haykırışı"
+    }
+   ],
+   "yas": "25-30",
+   "perde": "orta",
+   "ses_dokusu": "boğuk, acı dolu, çatallı",
+   "hiz": "0.5-1",
+   "sozcuk_arasi_durak": "büyük fiziksel zorlanma nedeniyle uzun duraklar",
+   "cumle_sonu": "nefessiz kalarak biten",
+   "vurgu": "tevhid ifadelerinde ('Allah', 'Ehad')",
+   "nefes": "derin, hırıltılı, soluk soluğa",
+   "ses_yuksekligi": "can havliyle inleme ve haykırış",
+   "duygu_nasil_veriliyor": "fiziksel acının zirvesindeyken ruhsal teslimiyetin verdiği kararlılığı çatallanan sesle harmanlayarak",
+   "yapay_sesle_taklit_talimati": "Ağır bir yük altındaymışçasına kesik nefeslerle, boğazından güçlükle çıkan ama sarsılmaz bir inancı yansıtan tok ve çatallı bir tonda konuş."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem atmosferine uygun teatral ve edebi Türkçe diksiyon korunmalıdır.",
+  "İnanç ve ibadet sahnelerinde içe dönük huşu, çatışma ve pagan meclisi sahnelerinde dışa dönük kibirli tonlamalar ayrıştırılmalıdır.",
+  "Nefes ve yorgunluk sesleri fiziksel durumla senkronize verilmelidir."
+ ],
+ "konusma_gecisleri": "Diyaloglar arasında 0.3 - 0.7 saniyelik doğal duraklar var; hararetli tartışmalarda hafif üst üste binmeler mevcut.",
+ "mekan_sesi": "İç mekan sahnelerinde hafif taş oda akustiği; çöl ve meydan sahnelerinde rüzgar ve kuru açık hava rezonansı.",
+ "muzik": "Dramatik yaylılar ve etnik orkestral ezgiler konuşma altını sürekli destekliyor, sahneye göre şiddeti artıp azalıyor."
+}

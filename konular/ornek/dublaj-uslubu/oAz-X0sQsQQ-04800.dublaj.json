@@ -1,0 +1,86 @@
+{
+ "dil": "tr",
+ "kisiler": [
+  {
+   "kim": "Hamza",
+   "en_iyi_anlar": [
+    {
+     "bas": 5288,
+     "bit": 5320,
+     "durum": "içten yakarış ve sabırsız öfke"
+    },
+    {
+     "bas": 5364,
+     "bit": 5378,
+     "durum": "kararlı ve saygılı kabulleniş"
+    }
+   ],
+   "yas": "orta-yaşlı",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten, tok, pürüzsüz ve olgun",
+   "hiz": "1.8 - 2.2 sözcük/sn",
+   "sozcuk_arasi_durak": "cümlecikler arasında belirgin soluklanma ve düşünme payları var",
+   "cumle_sonu": "ağırbaşlı şekilde yumuşayarak düşüyor",
+   "vurgu": "eylem ve isyan bildiren fiillerde göğüs rezonansıyla sertleşiyor",
+   "nefes": "yakın mikrofonda duyulur, hırslı iç çekişler eşlik ediyor",
+   "ses_yuksekligi": "yakın ve samimi ancak içsel gücü yüksek",
+   "duygu_nasil_veriliyor": "ses tellerini zorlamadan alt rezonansı kullanarak vakar ve bastırılmış savaşçı öfkesini hissettirerek",
+   "yapay_sesle_taklit_talimati": "Göğsün altından gelen tok ve ağırbaşlı bir bariton tonuyla, acele etmeden konuş. Haklılığın getirdiği sabırsızlığı bağırarak değil, kelimelerin sonunu tane tane ve vakur bir ağırlıkla bitirerek ver."
+  },
+  {
+   "kim": "Mekke İleri Geleni (Kırmızı Kaftanlı / Ebu Cehil benzeri)",
+   "en_iyi_anlar": [
+    {
+     "bas": 5065,
+     "bit": 5080,
+     "durum": "kibirli, iğneleyici ve tahammülsüz"
+    },
+    {
+     "bas": 5132,
+     "bit": 5142,
+     "durum": "alaycı öfke"
+    }
+   ],
+   "yas": "orta-yaşlı",
+   "perde": "orta-kalın",
+   "ses_dokusu": "hafif genizsi, gergin, keskin",
+   "hiz": "2.5 - 3.0 sözcük/sn",
+   "sozcuk_arasi_durak": "kısa ve sabırsız",
+   "cumle_sonu": "yukarıda asılı veya hırçınca keskin bitiyor",
+   "vurgu": "küçümseme içeren sıfatlarda ton aniden dikleşiyor",
+   "nefes": "hızlı burun/ağız solukları, öfkeyle fırlatılan nefesler",
+   "ses_yuksekligi": "odanın tamamına hakim, dayatıcı yükseklik",
+   "duygu_nasil_veriliyor": "kelimeleri dudak ucundan tükürürcesine ve üstten bakan bir alayla seslendirerek",
+   "yapay_sesle_taklit_talimati": "Hızlı, buyurgan ve tahammülsüz bir ritimle, üst dudağı kasmış gibi alaycı bir tonda konuş. Karşındakini sürekli aşağılayan, nefesini cümle başında sertçe tüketip cümle sonlarını keskin fırlatan bir artikülasyon uygula."
+  },
+  {
+   "kim": "Bilal (Orduya Kuralları Tebliğ Eden)",
+   "en_iyi_anlar": [
+    {
+     "bas": 5546,
+     "bit": 5568,
+     "durum": "otoriter, kural koyucu, açık hava hitabeti"
+    }
+   ],
+   "yas": "genç-yetişkin",
+   "perde": "orta-kalın",
+   "ses_dokusu": "parlak, açık, boğazdan projeksiyonlu",
+   "hiz": "1.5 sözcük/sn",
+   "sozcuk_arasi_durak": "her emir kuralı arasında uzun ve net beklemeler",
+   "cumle_sonu": "kesin ve tartışmasız biçimde düz kesiliyor",
+   "vurgu": "yasak fiillerinin (-meyeceksin) kök ve eklerine net vurgu",
+   "nefes": "cümle başlarında derin diyafram soluğu",
+   "ses_yuksekligi": "uzak kitleye bağırarak hitap eden açık alan projeksiyonu",
+   "duygu_nasil_veriliyor": "kişisel hırstan arınmış, doğrudan ilahi/komuta emrini aktaran tarafsız bir ciddiyetle",
+   "yapay_sesle_taklit_talimati": "Çölün ortasında yüzlerce kişiye duyurur gibi diyaframdan gür ve açık bir projeksiyonla seslen. Her bir yasağı tek tek, kelimeleri uzatıp net vurgulayarak kanun metni okur ciddiyetinde bildir."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem draması ağırlığına uygun olarak modern günlük konuşma yumuşamalarından (örneğin 'yapıyo', 'geliyo') kaçınılmalı, tüm ekler eksiksiz artiküle edilmelidir.",
+  "Açık hava sahnelerinde stüdyo yakınlık hissi olmamalı, diyafram desteğiyle ses ileriye fırlatılarak okunmalıdır.",
+  "İç mekan entrika sahnelerinde rezonans göğüsten alınmalı ve fısıltılı gerilim tonu korunmalıdır."
+ ],
+ "konusma_gecisleri": "Replike girişler 0.3 - 0.6 saniye aralıkla temiz; tartışma sahnelerinde üst üste binme minimum seviyede, söz sırası disiplinli.",
+ "mekan_sesi": "İç mekanlarda hafif taş oda çınlaması; dış mekanlarda açık alan kuru yankısızlığı ve rüzgar hışırtısı.",
+ "muzik": "Diyalog altlarında yer yer dramatik yaylılar ve vurmalılar düşük seviyede mevcut, ezan ve bildiri sahnelerinde müzik susup ses öne çıkıyor."
+}

@@ -1,0 +1,117 @@
+{
+ "dil": "Arapça",
+ "kisiler": [
+  {
+   "kim": "Ebû Bekir (tepedeki topluluğa hitap eden olgun sahabi)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1015,
+     "bit": 1040,
+     "durum": "sakin vaaz, telkin, inançlı teselli"
+    },
+    {
+     "bas": 1075,
+     "bit": 1098,
+     "durum": "hikmetli, bilgece yatıştırma"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "orta",
+   "ses_dokusu": "hafif pürüzlü, olgun, derin ve tok",
+   "hiz": "yaklaşık 1.8 sözcük",
+   "sozcuk_arasi_durak": "kısa ve anlam öbeklerinde ritmik duraklar",
+   "cumle_sonu": "düşüyor ve yumuşak sönümleniyor",
+   "vurgu": "yemin ifadelerinde ve umut aşılayan fiillerde hafifçe yükselerek",
+   "nefes": "cümle başlarında kontrollü ve sakin",
+   "ses_yuksekligi": "açık alanda küçük bir gruba hitap eder düzeyde",
+   "duygu_nasil_veriliyor": "telaşsız, tok ve vakur bir tınıyla, öğüt veren bilge baba edasıyla",
+   "yapay_sesle_taklit_talimati": "Kelime sonlarını uzatmadan tane tane dökün, her kelimeye ağırbaşlı bir güven yerleştirin. Heyecanlanmadan fakat inanç dolu, sakin ve şefkatli bir tonla hitap edin."
+  },
+  {
+   "kim": "Ömer (sokakta arkadaşlarıyla yürüyen kararlı lider)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1417,
+     "bit": 1445,
+     "durum": "öfkeli ilkeli duruş, tavizsiz eleştiri"
+    },
+    {
+     "bas": 1498,
+     "bit": 1523,
+     "durum": "kesin yargı, ahlaki netlik"
+    }
+   ],
+   "yas": "30-40",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten gelen, boğuk ve oldukça rezonanslı, sert",
+   "hiz": "yaklaşık 2.2 sözcük",
+   "sozcuk_arasi_durak": "belirgin nefes aralarıyla öbekli",
+   "cumle_sonu": "keskin kesiyor veya dik bitiyor",
+   "vurgu": "özellikle adalet, kabile ve karakter belirten anahtar kelimelere sert baskı",
+   "nefes": "öfke ve sabırsızlıkla harmanlanmış derin göğüs nefesi",
+   "ses_yuksekligi": "yanındakilere ama içindeki öfkeyi bastıramayan gür bir hacimle",
+   "duygu_nasil_veriliyor": "sözcükleri ağızdan fırlatır gibi sert patlamalarla ve içten gelen bir hiddetle",
+   "yapay_sesle_taklit_talimati": "Ses tonunu göğsün en altından çıkararak tok ve tehditkar tutun. Cümle bitimlerinde tavizsiz ve sert bir duruşla kelimeleri aniden kesin."
+  },
+  {
+   "kim": "Vahşi (demircideki köle)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1145,
+     "bit": 1180,
+     "durum": "küskün, kaderci ve alaycı savunma"
+    },
+    {
+     "bas": 1555,
+     "bit": 1572,
+     "durum": "sert sitem ve ardından acı bir kahkaha"
+    }
+   ],
+   "yas": "25-35",
+   "perde": "kalın-orta arası",
+   "ses_dokusu": "hafif kaba, kuru, boğazdan",
+   "hiz": "yaklaşık 2.0 sözcük",
+   "sozcuk_arasi_durak": "kısa ve umursamaz",
+   "cumle_sonu": "kayıtsızca asılı kalıyor veya hafif düşüyor",
+   "vurgu": "özgürlük ve kölelik karşıtlığı üzerine alaycı dokunuşlar",
+   "nefes": "fiziksel yorgunluğu hissettiren kesik nefesler",
+   "ses_yuksekligi": "yakın mesafeden, kapalı oda içi doğrudan konuşma",
+   "duygu_nasil_veriliyor": "kırgınlık ve aşağılanmışlığı gizlemeye çalışan alaycı ve sert tonlamalarla",
+   "yapay_sesle_taklit_talimati": "Kelimeleri duygusuz görünmeye çalışan yaralı bir gururla söyleyin. Ani ve acı bir tebessümle gelen sert kahkaha geçişlerini tonunuza yedirin."
+  },
+  {
+   "kim": "Utbe bin Rebîa (Ebu Huzeyfe'nin babası, soylu Kureyşli)",
+   "en_iyi_anlar": [
+    {
+     "bas": 1667,
+     "bit": 1698,
+     "durum": "büyük şaşkınlık, kibirli kınama, asil öfke"
+    },
+    {
+     "bas": 1720,
+     "bit": 1745,
+     "durum": "küçümseyici sorgulama, elitist tavır"
+    }
+   ],
+   "yas": "55-65",
+   "perde": "kalın",
+   "ses_dokusu": "hırıltılı, çatallı, yaşlı kibri taşıyan pürüzlü doku",
+   "hiz": "yaklaşık 1.6 sözcük",
+   "sozcuk_arasi_durak": "uzun ve vurgulamak için beklemeli",
+   "cumle_sonu": "tizleşerek asılı veya öfkeyle sert",
+   "vurgu": "kabile, köle ve onur kelimelerinde ses patlamasıyla",
+   "nefes": "yaşlılık ve hiddetten ötürü hırıltılı nefes alışlar",
+   "ses_yuksekligi": "yüksek perdeden hesap soran ve azarlayan ton",
+   "duygu_nasil_veriliyor": "burun kıvıran bir üstten bakış ve aşağılayan ton iniş-çıkışlarıyla",
+   "yapay_sesle_taklit_talimati": "Boğazınızdaki hırıltıyı belirginleştirerek gururlu bir soylunun azarlamasını canlandırın. Her soru cümlesinde sesi yukarı doğru bükerek küçümsemeyi pekiştirin."
+  }
+ ],
+ "ortak_kurallar": [
+  "Klasik Arapça mahreç ve harf uzatmaları ritmi bozmadan doğal konuşma akışına oturtulmalıdır.",
+  "Dönem draması olduğu için cümle sonlarındaki 'irab' durakları net duyulmalı ancak teatral yapaylığa kaçılmamalıdır.",
+  "Soylular ve köleler arasındaki statü farkı ses tonunun cüretkarlığı ve tını genişliği ile hissettirilmelidir."
+ ],
+ "konusma_gecisleri": "Diyaloglar arasında 0.3 ile 0.8 saniye arası organik duraklar var, tartışma anlarında söz kesmeler doğrudan birbiri ardına ekleniyor.",
+ "mekan_sesi": "Dış mekan sahnelerinde hafif rüzgar ve açık alan genişliği; iç mekanlarda ise taş/kerpiç duvarların yarattığı çok hafif kuru yankı ve arka plan sessizliği hakim.",
+ "muzik": "Yoğun diyalogların altında müzik tamamen kesiliyor ya da derinden gelen tekdüze yaylı/dron pedleri kullanılıyor."
+}

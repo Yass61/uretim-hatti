@@ -1,0 +1,91 @@
+{
+ "dil": "Arapça (Fasih)",
+ "kisiler": [
+  {
+   "kim": "Ebu Cehil (Ebu'l-Hakem)",
+   "en_iyi_anlar": [
+    {
+     "bas": 62,
+     "bit": 75,
+     "durum": "kışkırtıcı, sert uyarı"
+    },
+    {
+     "bas": 487,
+     "bit": 542,
+     "durum": "öfkeli, sitemkar"
+    }
+   ],
+   "yas": "orta yaş (40-50)",
+   "perde": "kalın",
+   "ses_dokusu": "pürüzlü, göğüsten, çatallı ve otoriter",
+   "hiz": "saniyede 1.5-2 sözcük",
+   "sozcuk_arasi_durak": "önemli kelimelerden önce dramatik ve uzun duraklar var",
+   "cumle_sonu": "sert ve vurgulu düşüyor",
+   "vurgu": "tehdit ve kabile gururu bildiren kelimelerde sert patlamalarla",
+   "nefes": "cümle başlarında belirgin öfke nefesleri",
+   "ses_yuksekligi": "topluluğa hitaben yüksek ve gür",
+   "duygu_nasil_veriliyor": "çene sıkılarak, boğazdan gelen gırtlaksı tonlama ve hiddetli ritimle",
+   "yapay_sesle_taklit_talimati": "Sert ve boğuk bir göğüs rezonansıyla, her kelimeyi tartarak ve hiddetle tükürürcesine telaffuz et. Otoriter ve tavizsiz bir kabile reisi edasıyla konuş."
+  },
+  {
+   "kim": "Hz. Ömer",
+   "en_iyi_anlar": [
+    {
+     "bas": 320,
+     "bit": 345,
+     "durum": "ağırbaşlı, mantıklı itiraz"
+    },
+    {
+     "bas": 810,
+     "bit": 850,
+     "durum": "sakin ama kararlı tahlil"
+    }
+   ],
+   "yas": "genç-orta yaş (30-35)",
+   "perde": "orta-kalın",
+   "ses_dokusu": "derin, rezonanslı, net ve tok",
+   "hiz": "saniyede 1.8 sözcük",
+   "sozcuk_arasi_durak": "düşünceli, tartılı kısa duraklar",
+   "cumle_sonu": "dengeli ve kararlı biçimde asılı veya hafif inişli",
+   "vurgu": "mantıksal çıkarım ve kilit argüman sözcüklerinde doğal ağırlıkla",
+   "nefes": "düzenli, sakin diyafram nefesi",
+   "ses_yuksekligi": "yakın-orta mesafe, kendinden emin hacim",
+   "duygu_nasil_veriliyor": "bağırmadan, içsel bir ağırlık ve net diksiyonla",
+   "yapay_sesle_taklit_talimati": "Derin ve tok bir ses rengiyle, acele etmeden, ağırbaşlı ve sarsılmaz bir mantıkla konuş. Duygusal taşkınlıklardan kaçınıp içsel bir vakar sergile."
+  },
+  {
+   "kim": "Ebu Leheb",
+   "en_iyi_anlar": [
+    {
+     "bas": 648,
+     "bit": 680,
+     "durum": "kin dolu, alaycı ve hezeyanlı"
+    },
+    {
+     "bas": 750,
+     "bit": 770,
+     "durum": "çaresiz hırs ve nefret"
+    }
+   ],
+   "yas": "yaşlı (50-60)",
+   "perde": "orta-kalın",
+   "ses_dokusu": "kuru, genizsi, gergin ve hırıltılı",
+   "hiz": "saniyede 2-2.5 sözcük, inişli çıkışlı",
+   "sozcuk_arasi_durak": "kesik kesik, öfke patlamalarıyla bölünen duraklar",
+   "cumle_sonu": "yükselerek keskin kesiyor",
+   "vurgu": "alay ve hakaret içeren ünlemlere aşırı abartılı baskı",
+   "nefes": "sık ve hırıltılı göğüs nefesleri",
+   "ses_yuksekligi": "iç mekanda kontrolsüzce yükselen hezeyan tonu",
+   "duygu_nasil_veriliyor": "alaycı kahkahalar, ani ton sıçramaları ve tükürür gibi sert artikülasyonla",
+   "yapay_sesle_taklit_talimati": "Kibir ve bastırılmış kıskançlığı dışa vuran hırıltılı, genizsi bir tonda konuş. Alaycı çıkışlar ve histerik iniş çıkışlarla öfkeni hissettir."
+  }
+ ],
+ "ortak_kurallar": [
+  "Klasik edebi Arapça diksiyonuna sadık kalarak harflerin mahreçlerini belirgin tut.",
+  "Tiyatro tonlamasından kaçınıp dönemin sert çöl atmosferine uygun doğal bir ağırlık kullan.",
+  "Karakterlerin sosyal statüsüne göre nefes ve vurgu kontrolünü disiplinli ayarla."
+ ],
+ "konusma_gecisleri": "Replikler arası geçişler ortalama 0.5-1.0 saniye; gergin diyaloglarda hafif üst üste binmeler ve ani kesmeler mevcut.",
+ "mekan_sesi": "Taş odalarda ve iç mekanlarda hafif doğal oda yankısı; açık alandaki sahnelerde kuru ve yankısız çöl ambiansı.",
+ "muzik": "Dramatik kırılma ve geçiş noktalarında konuşmanın altına giren düşük seviyeli yaylı ve ney ağırlıklı gerilim müziği."
+}

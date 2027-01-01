@@ -1,0 +1,85 @@
+{
+ "dil": "tr",
+ "kisiler": [
+  {
+   "kim": "Hz. Ömer (Yaşlı / Halife)",
+   "en_iyi_anlar": [
+    {
+     "bas": 262,
+     "bit": 293,
+     "durum": "içten yakarış ve dua"
+    },
+    {
+     "bas": 298,
+     "bit": 418,
+     "durum": "otoriter, bilge ve topluluğa hitap"
+    }
+   ],
+   "yas": "55-65",
+   "perde": "kalın",
+   "ses_dokusu": "derin, göğüsten gelen, vakur",
+   "hiz": "1.5 sözcük/sn",
+   "sozcuk_arasi_durak": "cümle öbekleri arasında belirgin duraklar var",
+   "cumle_sonu": "düşüyor",
+   "vurgu": "öğüt ve emir bildiren fiillere",
+   "nefes": "kontrollü, ağırbaşlı",
+   "ses_yuksekligi": "hitapta uzağa yansıtmalı, duada yakına",
+   "duygu_nasil_veriliyor": "ağırbaşlı ve derin tonlama ile bilge otorite hissettirilerek",
+   "yapay_sesle_taklit_talimati": "Göğüsten gelen tok bir rezonansla ağır ve tane tane konuş. Her cümlenin sonunda tonu düşürerek vakur ve bilge bir duruş sergile."
+  },
+  {
+   "kim": "Genç Ömer",
+   "en_iyi_anlar": [
+    {
+     "bas": 820,
+     "bit": 832,
+     "durum": "sakin, kendinden emin ve dik başlı"
+    },
+    {
+     "bas": 920,
+     "bit": 938,
+     "durum": "gururlu ve kararlı"
+    }
+   ],
+   "yas": "20-25",
+   "perde": "orta-kalın",
+   "ses_dokusu": "temiz, sert, tok",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "kısa ve net",
+   "cumle_sonu": "keskin kesiyor",
+   "vurgu": "kararlılık bildiren sözcüklere",
+   "nefes": "dinamik, genç ve enerjik",
+   "ses_yuksekligi": "orta mesafe",
+   "duygu_nasil_veriliyor": "keskin artikülasyon ve tavizsiz bir özgüven tonlamasıyla",
+   "yapay_sesle_taklit_talimati": "Genç ve dik bir duruşla, tereddütsüz ve net bir ton kullan. Kelimeleri yuvarlamadan sert ve doğrudan aktar."
+  },
+  {
+   "kim": "Hattab (Ömer'in Babası)",
+   "en_iyi_anlar": [
+    {
+     "bas": 896,
+     "bit": 959,
+     "durum": "öfkeli, azarlayıcı ve küçümseyici"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "orta-kalın",
+   "ses_dokusu": "pürüzlü, boğazdan, gergin",
+   "hiz": "2.2 sözcük/sn",
+   "sozcuk_arasi_durak": "hızlı çıkışlar sonrası kısa duraksamalar",
+   "cumle_sonu": "asılı veya sert bitiş",
+   "vurgu": "soru ve azarlama kelimelerinde patlamalı",
+   "nefes": "yer yer kesik ve sinirli",
+   "ses_yuksekligi": "yüksek ve doğrudan muhataba yönelik",
+   "duygu_nasil_veriliyor": "boğazı sıkarak agresif vurgularla",
+   "yapay_sesle_taklit_talimati": "Sert, sinirli ve pürüzlü bir gırtlak baskısıyla konuş. Azarlama tonunu hissettirmek için cümle sonlarına doğru baskıyı artır."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem draması ağırlığını korumak için konuşma temposunu kontrollü tut.",
+  "Açık hava ve çöl atmosferine uygun olarak artikülasyonu son derece net ver."
+ ],
+ "konusma_gecisleri": "Diyaloglar arasında 0.4 - 0.8 saniye doğal duraklama var; çakışma yok.",
+ "mekan_sesi": "Geniş çöl/vadi ortamında hafif açık alan yankısı ve doğal dip gürültü mevcut.",
+ "muzik": "Dramatik yaylılar ve etnik ezgiler konuşma altını hafifçe destekliyor."
+}

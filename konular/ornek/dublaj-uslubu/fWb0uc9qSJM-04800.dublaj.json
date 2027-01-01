@@ -1,0 +1,81 @@
+{
+ "dil": "İngilizce",
+ "kisiler": [
+  {
+   "kim": "Hamza",
+   "en_iyi_anlar": [
+    {
+     "bas": 5239,
+     "bit": 5267,
+     "durum": "öfkeli, sitemkar, içsel çatışmalı ve kararlı"
+    },
+    {
+     "bas": 5203,
+     "bit": 5208,
+     "durum": "otoriter, sakin emir"
+    }
+   ],
+   "yas": "orta-yaşlı",
+   "perde": "kalın",
+   "ses_dokusu": "derin, pürüzlü, hafif çatallı ve göğüsten",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "var, cümle parçaları ve düşünce aralarında belirgin",
+   "cumle_sonu": "düşüyor ve tok bitiyor",
+   "vurgu": "fiillere ve can alıcı isimlere ağırlık vererek",
+   "nefes": "konuşma aralarında belirgin ve iç çekişli",
+   "ses_yuksekligi": "yakına fakat içsel bir gürlükle",
+   "duygu_nasil_veriliyor": "içten gelen rezonans, boğazdan baskılı ve bastırılmış öfke tonlamasıyla",
+   "yapay_sesle_taklit_talimati": "Göğüsten gelen derin, hafif boğuk ve otoriter bir tonla ağır ağır konuş. Cümle aralarında nefes boşlukları bırakarak bastırılmış bir öfke hissi yarat."
+  },
+  {
+   "kim": "At üstündeki Mekkeli Lider / İsyankar",
+   "en_iyi_anlar": [
+    {
+     "bas": 5163,
+     "bit": 5195,
+     "durum": "kışkırtıcı, alaycı ve yüksek sesle kitleyi galeyana getiren"
+    }
+   ],
+   "yas": "orta-yaşlı",
+   "perde": "orta-kalın",
+   "ses_dokusu": "sert, keskin ve tırmalayıcı",
+   "hiz": "2.5 sözcük/sn",
+   "sozcuk_arasi_durak": "kısa ve ritmik",
+   "cumle_sonu": "yükselerek havada kalıyor",
+   "vurgu": "provokatif sözcüklerde patlamalı",
+   "nefes": "hızlı, eforlu ve kesik",
+   "ses_yuksekligi": "uzağa, açık alandaki kalabalığa bağırarak",
+   "duygu_nasil_veriliyor": "tizleşen tonlamalar ve teatral alaycılıkla",
+   "yapay_sesle_taklit_talimati": "Geniş bir kalabalığa hitap edercesine projeksiyonu yüksek, sert ve kışkırtıcı konuş. Cümle sonlarını tizleştirerek alaycı ve tahrik edici bir hava kat."
+  },
+  {
+   "kim": "Zeyd",
+   "en_iyi_anlar": [
+    {
+     "bas": 5405,
+     "bit": 5444,
+     "durum": "hitabet, ilahi bildiri ve ilham verici"
+    }
+   ],
+   "yas": "genç-yetişkin",
+   "perde": "orta",
+   "ses_dokusu": "parlak, temiz, diksiyonu net",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "ölçülü ve ritmik",
+   "cumle_sonu": "asılı veya kararlı bitiş",
+   "vurgu": "dini ve ahlaki anahtar kelimelere tane tane",
+   "nefes": "düzenli ve kontrollü",
+   "ses_yuksekligi": "orta-yüksek, kalabalığa duyurur biçimde",
+   "duygu_nasil_veriliyor": "ağırbaşlı ve inançlı bir kararlılıkla",
+   "yapay_sesle_taklit_talimati": "Net ve pürüzsüz bir tonla, her heceyi tane tane duyurarak kutsal bir metin okur gibi hitap et. Acele etmeden, ölçülü ve ikna edici bir ciddiyet koru."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem draması ağırlığına uygun olarak modern ve hızlı konuşma kalıplarından kaçınılmalıdır.",
+  "Açık hava sahnelerinde ses projeksiyonu doğal bir mesafeyle verilmelidir.",
+  "Cümlelerdeki duygusal ağırlık ve duraklar replik hızından ödün vermeden korunmalıdır."
+ ],
+ "konusma_gecisleri": "Replik aralarında 0.5 ila 1.2 saniyelik doğal duraklar var, örtüşme yok.",
+ "mekan_sesi": "Dış mekan çöl/avlu atmosferi; rüzgar ve hafif açık hava dağılımı mevcut, iç mekanlarda hafif oda yansıması duyuluyor.",
+ "muzik": "Diyalogların altında sahneye göre yükselen gerilimli yaylılar ve etnik orkestral fon müziği mevcut."
+}

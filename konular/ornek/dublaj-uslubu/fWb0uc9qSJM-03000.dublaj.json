@@ -1,0 +1,117 @@
+{
+ "dil": "İngilizce",
+ "kisiler": [
+  {
+   "kim": "Kral Necaşi",
+   "en_iyi_anlar": [
+    {
+     "bas": 3033,
+     "bit": 3040,
+     "durum": "sorgulayıcı ve bilge"
+    },
+    {
+     "bas": 3425,
+     "bit": 3442,
+     "durum": "kesin ve korumacı hüküm"
+    }
+   ],
+   "yas": "orta-yaşlı",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten rezonanslı, hafif pürüzlü ve tok",
+   "hiz": "1-2 sözcük/sn",
+   "sozcuk_arasi_durak": "önemli kavramlar ve soru sonlarında belirgin duraklar var",
+   "cumle_sonu": "düşüyor",
+   "vurgu": "kilit dini ve ahlaki terimlerde ağırlık kazanıyor",
+   "nefes": "derin, kontrollü ve sakin göğüs nefesi",
+   "ses_yuksekligi": "salona hitap eden orta-yüksek volüm",
+   "duygu_nasil_veriliyor": "ağırbaşlılık, dingin adalet ve sorgulayıcı merakla",
+   "yapay_sesle_taklit_talimati": "Geniş ve otoriter bir tonda, her cümleyi tartarak ve yavaşça söyleyin. Acele etmeden, kelimeleri göğüs rezonansıyla derinleştirerek teslim edin."
+  },
+  {
+   "kim": "Cafer bin Ebi Talib",
+   "en_iyi_anlar": [
+    {
+     "bas": 3120,
+     "bit": 3160,
+     "durum": "ikna edici ve vakur hitabet"
+    },
+    {
+     "bas": 3350,
+     "bit": 3380,
+     "durum": "saygılı ve huşu dolu anlatım"
+    }
+   ],
+   "yas": "genç-orta yaş",
+   "perde": "orta",
+   "ses_dokusu": "temiz, berrak, hafif nefesli ve akustik",
+   "hiz": "2-3 sözcük/sn",
+   "sozcuk_arasi_durak": "cümle öbekleri arasında dengeli ve anlamlı esler",
+   "cumle_sonu": "sakin düşüşler veya havada kalan tefekkür tonu",
+   "vurgu": "erdem, birlik ve ilahi kavramlar üzerine yumuşak vurgu",
+   "nefes": "hitabet sırasında düzenli ve yumuşak",
+   "ses_yuksekligi": "hükümdara saygılı, net ve taşınabilir orta volüm",
+   "duygu_nasil_veriliyor": "samimiyet, içsel inanç ve sükunet ile",
+   "yapay_sesle_taklit_talimati": "Temiz ve samimi bir hatip edasıyla, kelimeleri net telaffuz edin. Tonda savunmacı bir hırs yerine dingin bir inanç ve saygı hissettirin."
+  },
+  {
+   "kim": "Amr bin As",
+   "en_iyi_anlar": [
+    {
+     "bas": 3041,
+     "bit": 3050,
+     "durum": "alaycı ve kışkırtıcı"
+    },
+    {
+     "bas": 3155,
+     "bit": 3175,
+     "durum": "öfkeli itiraz"
+    }
+   ],
+   "yas": "orta yaş",
+   "perde": "orta-kalın",
+   "ses_dokusu": "genizsi, keskin ve enerjik",
+   "hiz": "3-4 sözcük/sn",
+   "sozcuk_arasi_durak": "kısa ve sabırsız aralar",
+   "cumle_sonu": "keskin kesiyor veya alayla yükseliyor",
+   "vurgu": "alaya alma ve tahrik içeren sözcüklerde patlamalı",
+   "nefes": "hızlı, yer yer teatral gülüşlerle kesilen soluklar",
+   "ses_yuksekligi": "yüksek ve dikkat çekmeye çalışan tonda",
+   "duygu_nasil_veriliyor": "küçümseme, acelecilik ve politik kurnazlıkla",
+   "yapay_sesle_taklit_talimati": "Sözleri keskin ve enerjik bir alayla fırlatır gibi söyleyin. Muhatabı kışkırtmak için tonu aniden yükseltip alaycı vurgular yapın."
+  },
+  {
+   "kim": "Anlatıcı (Dış Ses)",
+   "en_iyi_anlar": [
+    {
+     "bas": 3555,
+     "bit": 3585,
+     "durum": "ciddi, epik ve tarihi anlatı"
+    },
+    {
+     "bas": 3845,
+     "bit": 3875,
+     "durum": "vurgulu ve dramatik belgesel tonu"
+    }
+   ],
+   "yas": "orta-yaşlı",
+   "perde": "kalın",
+   "ses_dokusu": "çok pürüzsüz, bas karakterli ve mikrofonik",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "düzenli metronomik duraklar",
+   "cumle_sonu": "ağırbaşlı düşüyor",
+   "vurgu": "tarihi olaylar ve zaman zarfları üzerinde dengeli",
+   "nefes": "duyulmayan, kusursuz stüdyo nefesi",
+   "ses_yuksekligi": "yakın mikrofon, homojen orta seviye",
+   "duygu_nasil_veriliyor": "tarafsız ama olayın ağırlığını hissettiren epik bir vakarla",
+   "yapay_sesle_taklit_talimati": "Klasik tarihi belgesel ciddiyetiyle, tok ve tane tane konuşun. Cümle sonlarını aceleye getirmeden tok bir bas tınıyla tamamlayın."
+  }
+ ],
+ "ortak_kurallar": [
+  "Diyaloglarda teatral yapaylıktan kaçınıp tarihi ve ahlaki ağırlığı koruyun.",
+  "Öfke ve itiraz anlarında dahi diksiyon netliğinden ödün vermeyin.",
+  "Saray sahnesindeki saygılı atmosfer ile çöldeki sert gerçeklik arasındaki kontrastı ses rengiyle hissettirin."
+ ],
+ "konusma_gecisleri": "Saray içi münazarada replikler arası 0.5 - 1.2 saniye saygılı esler var; Amr'ın araya girdiği yerlerde hafif üst üste binmeler görülüyor.",
+ "mekan_sesi": "Saray sahnelerinde taş salon yankısı (hafif reverb), açık çöl sahnelerinde kuru rüzgar ve sessizlik.",
+ "muzik": "Saraydaki tartışmada müzik tamamen susuyor veya çok derinde; anlatıcı girdiğinde ve çöl geçişlerinde yaylı ağırlıklı dramatik orkestrasyon yükseliyor."
+}

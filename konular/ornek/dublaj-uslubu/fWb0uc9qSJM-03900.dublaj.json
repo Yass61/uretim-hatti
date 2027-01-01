@@ -1,0 +1,91 @@
+{
+ "dil": "İngilizce",
+ "kisiler": [
+  {
+   "kim": "Salul (İbn Übeyy)",
+   "en_iyi_anlar": [
+    {
+     "bas": 24,
+     "bit": 37,
+     "durum": "alaycı, sinsi ve hesapçı uyarı"
+    },
+    {
+     "bas": 611,
+     "bit": 620,
+     "durum": "yapmacık coşku, dalkavukça ikna çabası"
+    }
+   ],
+   "yas": "50-55",
+   "perde": "orta-kalın",
+   "ses_dokusu": "hafif genizsi, kaygan, tekinsiz ve pürüzsüz",
+   "hiz": "2.1",
+   "sozcuk_arasi_durak": "var; laf sokmadan ve imalardan önce dramatik duraklamalar",
+   "cumle_sonu": "alaylı şekilde hafif asılı kalıyor veya sinsi bir tonda sönümleniyor",
+   "vurgu": "aşağılayıcı ve kışkırtıcı kelimelerde uzatılarak yapılıyor",
+   "nefes": "kontrollü, alaycı gülüşle karışık burun nefesleri",
+   "ses_yuksekligi": "odada muhatabına yakın ve iğneleyici",
+   "duygu_nasil_veriliyor": "ağız kenarıyla konuşur gibi gevşek ama zehirli bir diksiyon ve yapmacık nezaketle",
+   "yapay_sesle_taklit_talimati": "Kelimeleri dudak kenarında hafifçe çiğneyerek, her cümleye gizli bir küçümseme ve kibir yerleştir. Açık öfkeden kaçın; sakin, kaygan ve zehirli bir zekanın ses tonunu koru."
+  },
+  {
+   "kim": "Ebu Süfyan",
+   "en_iyi_anlar": [
+    {
+     "bas": 12,
+     "bit": 23,
+     "durum": "kibirli, suçlayıcı ve otoriter meydan okuma"
+    },
+    {
+     "bas": 124,
+     "bit": 134,
+     "durum": "kuşkucu, mesafeli ve derin düşünceli"
+    }
+   ],
+   "yas": "45-50",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten, tok, rezonanslı ve temiz",
+   "hiz": "2.3",
+   "sozcuk_arasi_durak": "net ve kararlı; tereddütsüz diksiyon durakları",
+   "cumle_sonu": "keskin ve otoriter bir şekilde aşağı düşüyor",
+   "vurgu": "hükmedici fiiller ve hedef gösterilen isimler üzerinde sert",
+   "nefes": "derin, diyaframdan gelen güçlü hava desteği",
+   "ses_yuksekligi": "odadakilerin tümüne duyuracak yükseklikte, kendinden emin",
+   "duygu_nasil_veriliyor": "aristokratik bir gurur, bastırılmış hırs ve sorgulanamaz liderlik tonuyla",
+   "yapay_sesle_taklit_talimati": "Sesi doğrudan göğüsten çıkararak her kelimenin sonunu tartıyla ve otoriter biçimde kapat. Tonundaki ağırlık ve asalet hiç bozulmadan, açık bir hesap sorma hissi ver."
+  },
+  {
+   "kim": "Hz. Hamza",
+   "en_iyi_anlar": [
+    {
+     "bas": 797,
+     "bit": 810,
+     "durum": "şefkatli, korumacı ve mert sitem"
+    },
+    {
+     "bas": 843,
+     "bit": 851,
+     "durum": "samimi, sıcak ve nüktedan merak"
+    }
+   ],
+   "yas": "50-55",
+   "perde": "kalın",
+   "ses_dokusu": "kumlu, göğüsten gelen pürüzlü, gürbüz ve sıcak",
+   "hiz": "2.4",
+   "sozcuk_arasi_durak": "fiziksel eforla gelen doğal, kısa soluklanmalar",
+   "cumle_sonu": "samimi ve doğal bir inişle tamamlanıyor",
+   "vurgu": "eylem ve emek bildiren sözcüklerde doğrudan ve içten",
+   "nefes": "ağır iş yapmaktan kaynaklı hafif eforlu ama dinç göğüs nefesi",
+   "ses_yuksekligi": "açık alanda hemen yanındakine hitap eden sıcak samimiyet",
+   "duygu_nasil_veriliyor": "derin bir hürmet, abartısız mertlik ve yoldaşça bir sıcaklıkla",
+   "yapay_sesle_taklit_talimati": "Sese hafif bir çöl tozu ve bedensel yorgunluk pürüzü kat ama enerjisini asla düşürme. Samimi, mert ve koruyucu bir büyüğün doğrudan yüreğe hitap eden tokluğunu yansıt."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem atmosferine uygun teatral ağırlığı korurken günümüz dublajının doğallığından kopulmamalı.",
+  "Açık hava sahnelerinde rüzgar ve efor hissi repliklerin nefes yapısına organik olarak yedirilmeli.",
+  "Topluluk karşısındaki hitaplarda ses boğazdan sıkılarak değil, göğüs rezonansıyla açılmalı."
+ ],
+ "konusma_gecisleri": "İç mekan tartışmalarında replikler arası 0.4 - 0.7 saniye civarında, karşılıklı laf kesmeler olmadan net eslerle ilerliyor.",
+ "mekan_sesi": "İç mekanda taş duvarların hafif kuru yansıması; dış mekan sahnelerinde çöl rüzgarı, ayak sesleri ve kalabalık fısıltıları.",
+ "muzik": "Diyaloglar altında hafif dramatik yaylılar ve etnik ezgiler konuşmayı ezmeyecek düzeyde alttan akıyor."
+}

@@ -1,0 +1,90 @@
+{
+ "dil": "Türkçe",
+ "kisiler": [
+  {
+   "kim": "Hamza",
+   "en_iyi_anlar": [
+    {
+     "bas": 2248,
+     "bit": 2290,
+     "durum": "Meydan okuma, kararlı ve vakur öfke"
+    },
+    {
+     "bas": 2320,
+     "bit": 2330,
+     "durum": "Felsefi, derin ve sakin aydınlanma"
+    }
+   ],
+   "yas": "50-55",
+   "perde": "kalın",
+   "ses_dokusu": "göğüsten, tok ve hafif pürüzlü",
+   "hiz": "1.5 - 2 sözcük/sn",
+   "sozcuk_arasi_durak": "kısa ve anlam vurgulu duraklar",
+   "cumle_sonu": "düşüyor ve oturaklı bitiyor",
+   "vurgu": "eylem ve inanç bildiren kelimelere sert baskı",
+   "nefes": "derin, kontrollü ve göğüsten",
+   "ses_yuksekligi": "orta-uzak mesafe hitabeti",
+   "duygu_nasil_veriliyor": "bağırmadan rezonansla otorite kurarak",
+   "yapay_sesle_taklit_talimati": "Cümleleri acele etmeden, göğüs tınısını koruyarak ve her heceyi tartarak oku. Öfkeyi ses yükselterek değil, tonu ağırlaştırıp kelime sonlarına kesin nokta koyarak hissettir."
+  },
+  {
+   "kim": "Ebu Cehil",
+   "en_iyi_anlar": [
+    {
+     "bas": 2131,
+     "bit": 2140,
+     "durum": "Kışkırtıcı ve kibirli emir"
+    },
+    {
+     "bas": 2480,
+     "bit": 2505,
+     "durum": "Histerik şiddet ve fanatik nefret"
+    }
+   ],
+   "yas": "50-60",
+   "perde": "orta-ince",
+   "ses_dokusu": "genizden, çatallı ve keskin",
+   "hiz": "2.5 - 3 sözcük/sn",
+   "sozcuk_arasi_durak": "kesik ve telaşlı",
+   "cumle_sonu": "asılı veya tizleşerek keskin bitiyor",
+   "vurgu": "tehdit ve inkar sözcüklerinde patlamalı",
+   "nefes": "hızlı, soluk soluğa",
+   "ses_yuksekligi": "yakından bağırışa ani geçişli",
+   "duygu_nasil_veriliyor": "ses tellerini zorlayarak ve tiz tonları öne çıkararak",
+   "yapay_sesle_taklit_talimati": "Tonlamayı gergin ve kavgacı tutarak temponu aniden hızlandır. Boğazdan gelen kuru bir tınıyla replikleri fırlatır gibi konuş."
+  },
+  {
+   "kim": "Ebu Süfyan",
+   "en_iyi_anlar": [
+    {
+     "bas": 2135,
+     "bit": 2141,
+     "durum": "Soğukkanlı ve stratejik müdahale"
+    },
+    {
+     "bas": 2348,
+     "bit": 2395,
+     "durum": "Hesapçı, endişeli iç hesaplaşma"
+    }
+   ],
+   "yas": "45-50",
+   "perde": "orta-kalın",
+   "ses_dokusu": "temiz, pürüzsüz ve kontrollü",
+   "hiz": "2 sözcük/sn",
+   "sozcuk_arasi_durak": "ölçülü ve düşünceli",
+   "cumle_sonu": "hafif düşüyor",
+   "vurgu": "durum tespitlerine ve unvanlara",
+   "nefes": "düzenli ve duyulmaz",
+   "ses_yuksekligi": "orta-yakın mesafe",
+   "duygu_nasil_veriliyor": "duyguları bastırıp mantığı öne çıkaran soğuklukla",
+   "yapay_sesle_taklit_talimati": "Asil ve politik bir mesafeyle konuş, öfkeni ses tonuna doğrudan yansıtma. Dinleyeni tartan, her kelimenin bedelini bilen ağırbaşlı bir tonlama seç."
+  }
+ ],
+ "ortak_kurallar": [
+  "Dönem filmi atmosferi için teatral artikülasyon ve net diksiyon korunmalıdır.",
+  "Açık hava sahnelerinde rezonans genişletilmeli, iç mekanlarda fısıltıya yakın tonlara dönülmelidir."
+ ],
+ "konusma_gecisleri": "Replik araları 0.4 - 0.8 saniye; tartışma anlarında seyrek üst üste binmeler mevcut.",
+ "mekan_sesi": "Dış mekan sahnelerinde hafif rüzgar ve açık alan kuruluğu, mağara ve oda sahnelerinde hafif akustik rezonans.",
+ "muzik": "Dramatik sahnelerde alttan yükselen yaylılar ve vurmalılar diyalogları gölgelemeden eşlik ediyor."
+}
