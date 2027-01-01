@@ -361,6 +361,12 @@ def uret(bolum_yolu: str, cikti: str) -> str:
     return video
 
 
+def takvimde_mi(ad: str) -> bool:
+    """Bölümün iptal edilmemiş bir gönderisi var mı (yeniden çizilen kart ikinci kez takvime girmesin)."""
+    yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bolumler", ad, "yayin.jsonl")
+    return os.path.exists(yol) and any(not json.loads(s).get("iptal") for s in open(yol, encoding="utf-8") if s.strip())
+
+
 def otomatik_mi() -> bool:
     """ayar.yayin.kart_onay = otomatik: Yasin kartların onaysız çıkmasına izin verdi (29.12.2026)."""
     ayar = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ayar.json"), encoding="utf-8"))

@@ -68,7 +68,9 @@ jobs:
           for AD in $(grep '^YENI ' hazir.txt | cut -d' ' -f2); do
             python3 soz.py "bolumler/$AD/bolum.json"          # çizer ve onaya Telegram'a yollar
             echo "$AD" >> kartlar.txt
-            if python3 -c "import soz,sys; sys.exit(0 if soz.otomatik_mi() else 1)"; then
+            if python3 -c "import soz,sys; sys.exit(0 if soz.takvimde_mi(sys.argv[1]) else 1)" "$AD"; then
+              echo "$AD zaten takvimde: yalnız çizildi (yerine koymak için degistir.yml)"      # çift gönderi olmasın
+            elif python3 -c "import soz,sys; sys.exit(0 if soz.otomatik_mi() else 1)"; then
               if python3 paylas.py "bolumler/$AD/bolum.json"; then
                 python3 onay.py otomatik "$AD"
                 python3 dagit.py "$AD" --platform facebook || python3 -c "import sys,telegram; telegram.mesaj('⚠️ Kart Facebook takvimine girmedi: ' + sys.argv[1])" "$AD"

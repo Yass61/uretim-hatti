@@ -5,9 +5,9 @@
   "soz": "Nice adamlar yakînle su üstünde yürüdü.\nYakînde onlardan üstün olanlar ise susuzluktan öldü.",
   "tefekkur": "",
   "aciklama_etiketi": "Ne demek?",
-  "aciklama": "Yakîn, içinde hiç şüphe kalmayan imandır. Su üstünde yürümek herkesi hayran bırakır. Ama üstünlük, olağanüstü hâllerle ölçülmez.\nSusuzluktan ölen ve kimsenin fark etmediği biri, imanda ondan ileride olabilir.",
-  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 320 (OpenITI/Şâmile metni). Tercüme ve açıklama bizimdir.",
-  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 320",
+  "aciklama": "Yakîn, içinde şüphe kalmayan imandır. Üstünlük, su üstünde yürümekle ölçülmez.\nPeygamberimiz (s.a.v.) buyurdu: “Nice saçı başı dağınık, toz toprak içinde, eski elbiseli, kimsenin önemsemediği kimse vardır ki, Allah'a yemin etse Allah onu yemininde doğru çıkarır.”\nYani “Vallahi bu iş olacak” dese, Allah onu mahcup etmez.",
+  "kaynak": "Kuşeyrî, er-Risâle, c. 1, s. 320 (OpenITI/Şâmile metni); Tirmizî, Menâkıb 3854 (hasen; Enes b. Mâlik r.a., devamında «Berâ b. Mâlik onlardandır»); benzeri Müslim 2622. Tercüme ve açıklama bizimdir.",
+  "kaynak_ekran": "Kuşeyrî, er-Risâle, c. 1, s. 320 · Tirmizî 3854",
   "arapca": "قد مشى رجال باليقين على الماء ومات بالعطش أفضل منهم يقينا",
   "arkaplan": "varliklar/arkaplan/10.jpg",
   "ezgi": "varliklar/ezgi/04.mp3",
@@ -19,6 +19,6 @@
     "iman",
     "zaviye"
   ],
-  "paylasim_metni": "Cüneyd-i Bağdâdî\nKuşeyrî, er-Risâle, c. 1, s. 320",
+  "paylasim_metni": "Cüneyd-i Bağdâdî\nKuşeyrî, er-Risâle, c. 1, s. 320 · Tirmizî 3854",
   "yayin_zamani": "2027-01-10T08:30:00+03:00"
 }
