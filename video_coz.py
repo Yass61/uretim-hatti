@@ -64,6 +64,18 @@ def dublaj(k, isler):
         try: json.dump(sor(v, DUBLAJ, ilk=int(e), bas=int(b), fps=.5, dusuk=True), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         except (SystemExit, Exception) as h: print("ALINAMADI", i, str(h)[:200])
     with ThreadPoolExecutor(4) as h: list(h.map(bir, isler))
+KIYAS = {"u": ("oAz-X0sQsQQ:1740:1860", "Ümeyye bin Halef (Bilâl'e eziyet ettiren reis)"), "c": ("oAz-X0sQsQQ:1685:1735", "Ebû Cehil"), "k": ("oAz-X0sQsQQ:1500:1566", "Sümeyye; yalnız doğallık ölçüsü olarak")}
+def kiyas(k, sesler):
+    """Aday okuma, filmdeki dublajla yan yana dinletilir; ölçülen SES BENZERLİĞİ değil okuma ustalığı. Her aday iki kez sorulur."""
+    from concurrent.futures import ThreadPoolExecutor
+    os.makedirs(k, exist_ok=True)
+    def bir(i):
+        f, n = i; ad = os.path.basename(f).replace("-butun.mp3", ""); y = f"{k}/{ad}.{n}.kiyas.json"; (ref, kim) = KIYAS[ad[0]]; v, b, e = ref.rsplit(":", 2)
+        if os.path.exists(y): return
+        soru = f"Usta ve acımasız bir dublaj yönetmenisin. Önce video parçasında {kim} okumasını dinle: bu, ustalık ölçün. Sonra ekteki ayrı ses kaydını dinle (aynı rol için yeni aday, başka replikler). Ses rengi benzerliğini DEĞİL okuma ustalığını kıyasla. Yalnız JSON, Türkçe: " + """{"ritim_10": 0, "vurgu_10": 0, "cumle_sonu_10": 0, "yansitma_10": "sesi karşısındakine atıyor mu", "dogallik_10": 0, "kasinti_10": "10 çok kasıntılı", "karakter_10": 0, "genel_10": 0, "yapay_duran_an": "", "en_buyuk_eksik": "", "duzeltme": "tek cümle"}"""
+        try: json.dump(sor(v, soru, ilk=int(e), bas=int(b), fps=.5, ek=f, dusuk=True), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        except (SystemExit, Exception) as h: print("ALINAMADI", ad, str(h)[:200])
+    with ThreadPoolExecutor(4) as h: list(h.map(bir, [(f, n) for f in sesler if f.endswith("-butun.mp3") for n in (1, 2, 3)]))
 def kanal(kid, k):
     """Kanalın herkese açık Videolar ve Shorts sayfalarındaki liste. RSS beslemesi robots ile kapalı olduğundan kullanılmaz."""
     o = {}
@@ -89,6 +101,7 @@ def kanal(kid, k):
 if __name__ == "__main__":
     if sys.argv[1] == "kanal": kanal(sys.argv[2], sys.argv[3])
     elif sys.argv[1] == "dublaj": dublaj(sys.argv[2], sys.argv[3:])
+    elif sys.argv[1] == "kiyas": kiyas(sys.argv[2], sys.argv[3:])
     elif sys.argv[1] == "karakter": [karakter(sys.argv[2], v) for v in sys.argv[3:]]
     elif sys.argv[1] == "ses": [ses(sys.argv[2], v) for v in sys.argv[3:]]
     else: [coz(sys.argv[2], v) for v in sys.argv[3:]]

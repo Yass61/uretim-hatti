@@ -1,0 +1,144 @@
+{
+ "_not": "3. tur: Çağrı (TR/EN) ve Ömer dizisinin dublaj çözümlemesinden çıkan okuma yönergeleri (konular/ornek/dublaj-uslubu).",
+ "anlatici": {
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "paragraf": {
+  "u3-algenib": [
+   "u3-algenib-1",
+   "u3-algenib-2",
+   "u3-algenib-3"
+  ],
+  "u3-charon": [
+   "u3-charon-1",
+   "u3-charon-2",
+   "u3-charon-3"
+  ],
+  "u3-rasalgethi": [
+   "u3-rasalgethi-1",
+   "u3-rasalgethi-2",
+   "u3-rasalgethi-3"
+  ],
+  "u3-algenibx": [
+   "u3-algenibx-1",
+   "u3-algenibx-2",
+   "u3-algenibx-3"
+  ],
+  "c3-zubenelgenubi": [
+   "c3-zubenelgenubi-1",
+   "c3-zubenelgenubi-2"
+  ],
+  "c3-orus": [
+   "c3-orus-1",
+   "c3-orus-2"
+  ],
+  "c3-fenrir": [
+   "c3-fenrir-1",
+   "c3-fenrir-2"
+  ],
+  "c3-puck": [
+   "c3-puck-1",
+   "c3-puck-2"
+  ],
+  "c3-algieba": [
+   "c3-algieba-1",
+   "c3-algieba-2"
+  ],
+  "c3-zubenelgenubix": [
+   "c3-zubenelgenubix-1",
+   "c3-zubenelgenubix-2"
+  ],
+  "k3-despina": [
+   "k3-despina-1"
+  ],
+  "k3-gacrux": [
+   "k3-gacrux-1"
+  ],
+  "k3-kore": [
+   "k3-kore-1"
+  ]
+ },
+ "ozel": {
+  "u3-algenib": {
+   "ses": "Algenib",
+   "stil": "Türkçe film dublajı oku. Yaşlı, iri yarı bir kabile reisi: hırıltılı, gırtlaktan, tok bir ses. Kelimelerin ilk hecesine sert vur, sözünü kesip at. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "u3-charon": {
+   "ses": "Charon",
+   "stil": "Türkçe film dublajı oku. Yaşlı, iri yarı bir kabile reisi: hırıltılı, gırtlaktan, tok bir ses. Kelimelerin ilk hecesine sert vur, sözünü kesip at. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "u3-rasalgethi": {
+   "ses": "Rasalgethi",
+   "stil": "Türkçe film dublajı oku. Yaşlı, iri yarı bir kabile reisi: hırıltılı, gırtlaktan, tok bir ses. Kelimelerin ilk hecesine sert vur, sözünü kesip at. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "u3-algenibx": {
+   "ses": "Algenib",
+   "stil": "Türkçe film dublajı oku. Yaşlı, iri yarı bir kabile reisi: hırıltılı, gırtlaktan, tok bir ses. Kelimelerin ilk hecesine sert vur, sözünü kesip at. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "c3-zubenelgenubi": {
+   "ses": "Zubenelgenubi",
+   "stil": "Türkçe film dublajı oku. Kibirli, buyurgan bir kabile önderi: keskin, genizden gelen, metalik bir ses. Sözleri kırbaç gibi, hızlı ve küçümseyerek fırlat, cümle sonunu sert kes. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "c3-orus": {
+   "ses": "Orus",
+   "stil": "Türkçe film dublajı oku. Kibirli, buyurgan bir kabile önderi: keskin, genizden gelen, metalik bir ses. Sözleri kırbaç gibi, hızlı ve küçümseyerek fırlat, cümle sonunu sert kes. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "c3-fenrir": {
+   "ses": "Fenrir",
+   "stil": "Türkçe film dublajı oku. Kibirli, buyurgan bir kabile önderi: keskin, genizden gelen, metalik bir ses. Sözleri kırbaç gibi, hızlı ve küçümseyerek fırlat, cümle sonunu sert kes. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "c3-puck": {
+   "ses": "Puck",
+   "stil": "Türkçe film dublajı oku. Kibirli, buyurgan bir kabile önderi: keskin, genizden gelen, metalik bir ses. Sözleri kırbaç gibi, hızlı ve küçümseyerek fırlat, cümle sonunu sert kes. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "c3-algieba": {
+   "ses": "Algieba",
+   "stil": "Türkçe film dublajı oku. Kibirli, buyurgan bir kabile önderi: keskin, genizden gelen, metalik bir ses. Sözleri kırbaç gibi, hızlı ve küçümseyerek fırlat, cümle sonunu sert kes. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "c3-zubenelgenubix": {
+   "ses": "Zubenelgenubi",
+   "stil": "Türkçe film dublajı oku. Kibirli, buyurgan bir kabile önderi: keskin, genizden gelen, metalik bir ses. Sözleri kırbaç gibi, hızlı ve küçümseyerek fırlat, cümle sonunu sert kes. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "k3-despina": {
+   "ses": "Despina",
+   "stil": "Türkçe film dublajı oku. Olgun bir kadın kocasını uyarıyor: endişeli ama açık ve kararlı, sesi göğsünden geliyor. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "k3-gacrux": {
+   "ses": "Gacrux",
+   "stil": "Türkçe film dublajı oku. Olgun bir kadın kocasını uyarıyor: endişeli ama açık ve kararlı, sesi göğsünden geliyor. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  },
+  "k3-kore": {
+   "ses": "Kore",
+   "stil": "Türkçe film dublajı oku. Olgun bir kadın kocasını uyarıyor: endişeli ama açık ve kararlı, sesi göğsünden geliyor. Bütün harfleri eksiksiz söyle, tiyatro diksiyonu. Kelime aralarında durma, fısıldama, iç çekme:"
+  }
+ },
+ "soz": {
+  "u3-algenib-1": "Vallahi, Mekke'den çıkmam.",
+  "u3-algenib-2": "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!",
+  "u3-algenib-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u3-charon-1": "Vallahi, Mekke'den çıkmam.",
+  "u3-charon-2": "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!",
+  "u3-charon-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u3-rasalgethi-1": "Vallahi, Mekke'den çıkmam.",
+  "u3-rasalgethi-2": "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!",
+  "u3-rasalgethi-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u3-algenibx-1": "Vallahi, Mekke'den çıkmam.",
+  "u3-algenibx-2": "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!",
+  "u3-algenibx-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "c3-zubenelgenubi-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c3-zubenelgenubi-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c3-orus-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c3-orus-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c3-fenrir-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c3-fenrir-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c3-puck-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c3-puck-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c3-algieba-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c3-algieba-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c3-zubenelgenubix-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c3-zubenelgenubix-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "k3-despina-1": "Ebû Safvân, Medineli kardeşinin sözünü unuttun mu?",
+  "k3-gacrux-1": "Ebû Safvân, Medineli kardeşinin sözünü unuttun mu?",
+  "k3-kore-1": "Ebû Safvân, Medineli kardeşinin sözünü unuttun mu?"
+ }
+}
