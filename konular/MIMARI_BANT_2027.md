@@ -52,3 +52,5 @@ Ummaz ×2, Bir Kıssa Bir Işık ×2: tek erkek ses, 40-55 yaş, tok; dakikada 9
 - Ortak yoran yan: aynı gerginliğin hiç düşmemesi. Sakin «dede masalı» tarzını kullanan çıkmadı.
 - Motor: Edebiyattan Sinemaya açıklamasında «Ses: Gemini TTS» yazıyor (bizimkiyle aynı). Gemini dinleyici o sesi «insan» sandı → «yapay mı» yargısı GÜVENİLMEZ. Dastaan Vibes insan seslendirmen (Jameel Aslam) kullanıyor.
 - ElevenLabs anahtarımız 401 (geçersiz/boş). vidIQ'da ElevenLabs sesleri var: 1.000 harf en çok 28 kredi.
+
+- 01.01.2027 22:17: Yasin sohbet tarzı dört örneği de beğenmedi. Körlemesine örnek üretimi durdu; beğendiği bir ses/video örneği istenecek. ElevenLabs denemesi vidIQ'da 14 kredi, bakiye 8.

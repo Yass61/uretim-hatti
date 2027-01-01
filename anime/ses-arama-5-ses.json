@@ -1,0 +1,24 @@
+{
+ "_not": "Ses araması 5: Yasin'in 28.12'de seçtiği düz okuma (B), Kervan metnine aynen.",
+ "anlatici": {
+  "ses": "Enceladus",
+  "model": "gemini-3.1-flash-tts-preview",
+  "stil": "Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "paragraf": {
+  "q": [
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "q4"
+  ]
+ },
+ "soz": {
+  "q0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "q1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "q2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "q3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "q4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı."
+ }
+}
