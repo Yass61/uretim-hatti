@@ -3502,6 +3502,7 @@
   "konu": "aile / eşler",
   "puan": 9,
   "no": 237,
+  "cikar": true,
   "yeni": true,
   "denetlendi": true,
   "kural_v2": true,

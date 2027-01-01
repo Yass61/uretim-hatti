@@ -94,7 +94,7 @@ Kullanılmış: ayaklar şişinceye kadar (nuru-5), tek âyet (nuru-6).
 Kaynak: OpenITI metinleri, Kuşeyrî er-Risâle (Shamela0009953) ve Ebû Nuaym Hilye (Shamela0010495). Tercümeler bizim.
 1. Kibrin en yükseği kendini görmen, en hafifi aklına gelmesi (Hilye 10/273) · 2. Yakînle su üstünde yürüyenler, susuz ölen daha üstünleri (Risâle 1/320) · 3. Yalnız yalanın kurtaracağı yerde doğru söylemek (2/365) · 4. Karşılık için sevgi (2/491) · 5. «Kendinden ümit kesme» (Hilye 10/267) · 6. Sabır: acıyı yüz ekşitmeden içmek (1/322) · 7. Ârif: toprak, bulut, yağmur (2/480) · 8. Dünya nedir (Hilye 10/274) · 9. Kıssa: cenaze bekleyen dilenci ve içinden geçen gıybet (1/292)
 
-## Aile kartları: öneriler (01.01.2027, Yasin'e gösterildi; seçim bekliyor)
+## Aile kartları (01.01.2027, on ikisi onaylandı: bolumler/aile-1…12, 5-27 Ocak tek günler 08:30)
 Kaynaklar kaynak-kutuphanesi/hadis metninden okundu. Takvimde zaten var: es-1…6.
 Anne baba: (1) Câhime, «cennet annenin ayakları altında» Nesâî 3104 hasen sahih · (2) İbn Ömer, baba dostunun oğluna merkep ve sarık, Müslim 2552 · (3) İsrâ 23 «öf» + Atâ: «elini onlara silkme», İbn Kesîr 5/64, tilavetli · (4) Esmâ'nın müşrik annesi, Buhârî 2620
 Evlat: (5) Akra' b. Hâbis, on çocuk, Buhârî 5997 · (6) Ümâme ile namaz, Buhârî 516 · (7) Hz. Fâtıma'ya ayağa kalkması, Ebû Dâvûd 5217 sahih · (8) Nu'mân b. Beşîr, evlatlar arasında adalet, Buhârî 2587
