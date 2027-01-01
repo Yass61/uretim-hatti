@@ -185,5 +185,5 @@ Video modeli her klipte sesi yeniden uydurur; aynı ses garanti değildir. Çöz
 2. Ses rengi: `vidiq_edit_media op=change_voice`, karakterin SABİT voiceId'siyle. Söz ve zamanlama korunur, dudak bozulmaz. 3 saniyeye 1 kredi (klip başına 2-3).
 Ölçüm (ortanca perde, Hz): Ümeyye 88/165/101 → 84/93/90 · Ebû Cehil 124/105 → 107/103.
 Ortam sesi bu adımda silinir: özgün klibin sessiz yerlerindeki ortam ve hafif oda yankısı karışımda geri eklenir (`anime/deneme/en_iyi_deve_sabit_ses.py`).
-Ses kadrosu (Yasin onayı BEKLENİYOR): Ümeyye bin Halef = J17lijyP1BHYcM7ld0Rg · Ebû Cehil = IuRRIAcbQK5AQk1XevPj · Ümeyye'nin eşi = tek cümle, henüz sabitlenmedi. Bir karaktere verilen ses başka karaktere verilmez; onaydan sonra değişmez.
+Ses kadrosu (Yasin onayladı, 02.01.2027 02:00: «Tamam şimdi ses ve karakterle oturdu»): Ümeyye bin Halef = J17lijyP1BHYcM7ld0Rg · Ebû Cehil = IuRRIAcbQK5AQk1XevPj · Ümeyye'nin eşi = tek cümle, henüz sabitlenmedi. Bir karaktere verilen ses başka karaktere verilmez; artık değişmez.
 Sınır: Türkçe hazır ses az (2 erkek, 2 kadın). Öteki roller yabancı seslerle denenir; Türkçe söyleyiş klipten geldiği için olabilir, her biri kulakla onaylanır.
