@@ -19,7 +19,7 @@ ANLATI = GENEL + """{"ozet": "2 cümle", "sure_sn": 0,
 SAHNE = GENEL + """Her çekimi (kesmeden kesmeye) sırayla yaz, hiçbirini atlama: {"cekimler": [{"n": 1, "bas": 0.0, "bit": 0.0, "olcek": "çok geniş/geniş/orta/yakın/çok yakın", "aci": "göz/alt/üst/kuş/omuz üstü/öznel", "kamera": "sabit/ileri/geri/kaydırma/dönme/titrek", "hareket": "karede gerçekten ne hareket ediyor; yalnız kamera mı", "icerik": "kısa", "isik": "", "ses": "anlatıcı/diyalog/efekt/müzik/sessiz", "soz_goruntu": "görüntü sözü aynen mi gösteriyor, tamamlıyor mu, karşıt mı", "gecis": "kesme/eritme/karartma/benzer şekil"}], "ritim": "nerede hızlanıyor, nerede duruyor", "tekrar_eden_gorsel_motifler": []}"""
 SENARYO = GENEL + """Bu bir siyer bölümü. Senaryoyu bir senarist gibi sök: {"tek_cumle": "bölüm ne hakkında", "bas_kisi_ve_istegi": "", "engel": "", "acilis": {"ilk_soz_kimin": "anlatıcı/kişi", "ilk_15sn": "", "zaman": "olayın neresinden başlıyor (baştan/ortadan)"}, "sahneler": [{"bas": 0, "bit": 0, "yer": "", "kisiler": "", "ne_olur": "", "ne_degisti": "sahne sonunda ne değişti", "anlatici_mi_diyalog_mu": "", "gerilim_1_10": 0, "sonraki_sahneye_bag": ""}], "tarihi_iddialar": [{"sn": 0, "iddia": "tarih, sayı, isim, olay, rüya, diyalogdaki bilgi", "kaynak_soyleniyor_mu": ""}], "uydurma_gorunen_diyalog_ve_ayrinti": [{"sn": 0, "ne": ""}], "kaynak_gosterimi": "", "onceki_sonraki_bolume_bag": "", "ders_nasil_veriliyor": "", "son_30sn": "", "gereksiz_uzayan_yerler": [], "en_iyi_3_senaryo_hamlesi": [], "zayif_3_nokta": []}"""
 def sor(video, soru, ilk=None, fps=None, model="gemini-flash-latest"):
-    p = {"inlineData": {"mimeType": "video/mp4", "data": base64.b64encode(open(video, "rb").read()).decode()}} if os.path.exists(video) else {"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + video, "mimeType": "video/mp4"}}
+    p = {"inlineData": {"mimeType": "audio/mp3" if video.endswith(".mp3") else "video/mp4", "data": base64.b64encode(open(video, "rb").read()).decode()}} if os.path.exists(video) else {"fileData": {"fileUri": "https://www.youtube.com/watch?v=" + video, "mimeType": "video/mp4"}}
     m = {**({"startOffset": "0s", "endOffset": f"{ilk}s"} if ilk else {}), **({"fps": fps} if fps else {})}
     if m: p["videoMetadata"] = m
     for d in range(4):
@@ -41,6 +41,11 @@ def coz(k, v, ilk=240):
         try: s = sor(v, **a)
         except (SystemExit, ValueError, KeyError) as h: print("ALINAMADI", ad, tur, str(h)[:300]); continue
         json.dump(s, open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+SES = GENEL + """Yalnız ANLATICI SESİNE odaklan, dikkatle dinle: {"dil": "", "cinsiyet": "", "algilanan_yas": "", "kalinlik": "çok kalın/kalın/orta/ince", "sicaklik_10": 0, "dramatiklik_10": 0, "yakinlik_10": "kulağa fısıldar gibi 10, salona seslenir gibi 1", "benzetme": "dede masalı, belgesel, fragman, haber, vaiz, arkadaş sohbeti vb.", "hiz": "yavaş/orta/hızlı", "ilk_60sn_kelime_sayisi": 0, "duraklama": "nerede, ne kadar", "yapay_zeka_mi": "evet/hayır/emin değilim, neden", "ayri_karakter_sesi": "var mı", "konusma_nasil_okunuyor": "kişilerin sözlerini anlatıcı nasıl okuyor", "muzik_sese_gore": "", "izleyiciyi_tutan": "", "yoran": ""}"""
+def ses(k, v):
+    """Rakiplerin anlatıcı sesi (01.01.2027, Yasin: «kullananlar ne yapıyor»)."""
+    os.makedirs(k, exist_ok=True); y = f"{k}/{os.path.splitext(os.path.basename(v))[0]}.ses.json"
+    if not os.path.exists(y): json.dump(sor(v, SES, ilk=None if os.path.exists(v) else 180), open(y, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 def kanal(kid, k):
     """Kanalın herkese açık Videolar ve Shorts sayfalarındaki liste. RSS beslemesi robots ile kapalı olduğundan kullanılmaz."""
     o = {}
@@ -65,4 +70,5 @@ def kanal(kid, k):
     for i, v in o.items(): print(i, "|", v["baslik"], "|", v["izlenme"], "|", v["sure"])
 if __name__ == "__main__":
     if sys.argv[1] == "kanal": kanal(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "ses": [ses(sys.argv[2], v) for v in sys.argv[3:]]
     else: [coz(sys.argv[2], v) for v in sys.argv[3:]]
