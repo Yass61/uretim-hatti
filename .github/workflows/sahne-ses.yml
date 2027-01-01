@@ -9,7 +9,7 @@ jobs:
   ses:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env: { LISTE: "${{ inputs.liste }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    env: { LISTE: "${{ inputs.liste }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |

@@ -1,0 +1,97 @@
+{
+ "_not": "Ses araması 3: ElevenLabs Türkçe anlatıcılar (rakiplerin kullandığı motor).",
+ "anlatici": {
+  "motor": "elevenlabs"
+ },
+ "paragraf": {
+  "h": [
+   "h0",
+   "h1",
+   "h2",
+   "h3",
+   "h4"
+  ],
+  "i": [
+   "i0",
+   "i1",
+   "i2",
+   "i3",
+   "i4"
+  ],
+  "j": [
+   "j0",
+   "j1",
+   "j2",
+   "j3",
+   "j4"
+  ],
+  "k": [
+   "k0",
+   "k1",
+   "k2",
+   "k3",
+   "k4"
+  ],
+  "l": [
+   "l0",
+   "l1",
+   "l2",
+   "l3",
+   "l4"
+  ]
+ },
+ "ozel": {
+  "h": {
+   "ses": "ofQMjNtcynuAhnmRj6gB",
+   "ad": "Anıl",
+   "hiz": 1.0
+  },
+  "i": {
+   "ses": "t82OdVgBjweIJ9oCSeAI",
+   "ad": "Ekin",
+   "hiz": 1.0
+  },
+  "j": {
+   "ses": "84vR5lT8vWD68RuPLWmO",
+   "ad": "John",
+   "hiz": 1.0
+  },
+  "k": {
+   "ses": "j7muYRsIHo28KxuIfZjf",
+   "ad": "Erdem Polat",
+   "hiz": 1.0
+  },
+  "l": {
+   "ses": "IuRRIAcbQK5AQk1XevPj",
+   "ad": "Doga",
+   "hiz": 1.0
+  }
+ },
+ "soz": {
+  "h0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "h1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "h2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "h3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "h4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "i0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "i1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "i2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "i3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "i4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "j0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "j1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "j2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "j3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "j4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "k0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "k1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "k2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "k3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "k4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı.",
+  "l0": "Deve gübresini avucunda ufaladı. İçinden hurma çekirdeği çıktı.",
+  "l1": "“Vallahi bu, Yesrib'in yemi” dedi. Yesrib, Medine'nin eski adıydı.",
+  "l2": "Bu, Ebû Süfyân'dı. O gün henüz Müslüman değildi.",
+  "l3": "Kureyş'in kervanını Şam'dan getiriyordu. Demek ki Müslümanlar yakındaydı.",
+  "l4": "Kervanı yoldan çevirdi, deniz kıyısından kaçırdı."
+ }
+}

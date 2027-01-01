@@ -42,13 +42,13 @@ def bol(y, cumleler, adlar, K, model):
 if __name__ == "__main__":
     from faster_whisper import WhisperModel
     from okunus import okunus
-    from ses_provasi import gemini
+    from ses_provasi import MOTORLAR
     L = json.load(open(sys.argv[1], encoding="utf-8")); K = sys.argv[2]; os.makedirs(K, exist_ok=True); z = f"{K}/zaman.json"; Z = json.load(open(z)) if os.path.exists(z) else {}; W = WhisperModel("medium", device="cpu", compute_type="int8")
     for p, adlar in L["paragraf"].items():
         if all(a in Z and os.path.exists(f"{K}/{a}.mp3") for a in adlar): continue
         c = [okunus(L["soz"][a]) for a in adlar]
         for d in range(3):                                         # okuma metne uymuyorsa yeniden okutulur
-            open(f"{K}/{p}-ham.mp3", "wb").write(gemini(" ".join(c), {**L["anlatici"], **L.get("ozel", {}).get(p, {})}))
+            open(f"{K}/{p}-ham.mp3", "wb").write((lambda q: MOTORLAR[q.get("motor", "gemini")][0](" ".join(c), q))({**L["anlatici"], **L.get("ozel", {}).get(p, {})}))
             try: Z.update(bol(f"{K}/{p}-ham.mp3", c, adlar, K, W)); break
             except ValueError as h: print("yeniden:", h, flush=True)
         else: sys.exit(f"DUR: {p} üç kez metne uymadı")
