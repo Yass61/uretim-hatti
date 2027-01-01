@@ -171,3 +171,10 @@ Kaynak: `konular/ornek/dublaj-uslubu/` (Çağrı TR/EN 90 dk'şar, Ömer dizisi 
 - İki replik arası 0,3-0,8 sn. İç mekânda hafif taş oda yankısı, dışarıda rüzgâr. Ekler eksiksiz söylenir.
 - Yapma: «korkuyor, gizliyor» gibi yığma duygu tarifi, metinde üç nokta. Okumayı yavaşlatıp kasıyor.
 - `video_coz.py kiyas` puanı KULLANILMAZ: gerçek dublaj da 3,7-4,3 aldı (ayar ölçüsü `kiyas-ayar`), yani ayırt etmiyor.
+
+## KARAKTER SESİ KARARI (Yasin, 02.01.2027 01:22: «Gayet iyi olmuş, ses seninkilere göre çok daha iyi»)
+- Karakter replikleri okuma aracıyla (Gemini TTS) DEĞİL, video aracıyla konuşturulur: vidIQ `minimax-h3`, 768p, `draft:false`, `startFrameUrl` = bizim çizim, `spokenLine` + `spokenLanguage: tr`, `voiceover: off_not_suited`. 5 sn 30 kredi. Beğenilen örnek: `video/omer-video/kcehil1.mp4` (anime-kare dalı).
+- İstemde ses tarifi: «proud, sharp, quick, natural conversational Turkish, firm mature male voice»; müzik, yazı yok; taş oda yankısı.
+- Anlatıcı değişmez: Enceladus, düz okuma.
+- Sınanacak: aynı kişinin sesi kliplerde aynı kalıyor mu. İngilizce sürüm için konuşan klipler ayrıca üretilir (ağız hareketi dile bağlı).
+- Sahâbîler ve Allah Resûlü (s.a.v.) bu yolla KONUŞTURULMAZ; sözlerini anlatıcı aktarır.
