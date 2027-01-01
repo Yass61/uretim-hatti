@@ -1,0 +1,28 @@
+{
+ "_not": "En İyi Deve tam bölüm, ek anlatıcı cümleleri (Yasin onayı 02.01.2027 02:04)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "model": "gemini-3.1-flash-tts-preview",
+  "stil": "Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "paragraf": {
+  "p1": [
+   "w1",
+   "w2",
+   "w3",
+   "w4"
+  ],
+  "p2": [
+   "w5",
+   "w6"
+  ]
+ },
+ "soz": {
+  "w1": "Bu adam, Ümeyye bin Halef. Bilâl'in, radıyallahu anh, göğsüne kaya koyduran adam.",
+  "w2": "Medineli dostu Sa'd bin Muâz, radıyallahu anh, ona bir haber vermişti.",
+  "w3": "Allah Resûlü, sallallahu aleyhi ve sellem, Ümeyye'nin öldürüleceğini söylemişti.",
+  "w4": "Ümeyye iman etmiyordu. Ama korktu. Vallahi, dedi, Muhammed konuştu mu yalan söylemez.",
+  "w5": "Medine yolunda ise iki Müslüman, Mekkelilere yakalanmıştı.",
+  "w6": "Devamı beşinci bölümde. Takip edin."
+ }
+}
