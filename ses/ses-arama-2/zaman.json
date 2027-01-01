@@ -1,0 +1,177 @@
+{
+ "a0": {
+  "once": null,
+  "sure": 4.38,
+  "eslesme": 1.0
+ },
+ "a1": {
+  "once": 0.7,
+  "sure": 5.78,
+  "eslesme": 1.0
+ },
+ "a2": {
+  "once": 0.16,
+  "sure": 3.92,
+  "eslesme": 1.0
+ },
+ "a3": {
+  "once": 0.5,
+  "sure": 4.38,
+  "eslesme": 1.0
+ },
+ "a4": {
+  "once": 0.42,
+  "sure": 3.06,
+  "eslesme": 1.0
+ },
+ "b0": {
+  "once": null,
+  "sure": 4.14,
+  "eslesme": 1.0
+ },
+ "b1": {
+  "once": 0.76,
+  "sure": 6.18,
+  "eslesme": 1.0
+ },
+ "b2": {
+  "once": 0.32,
+  "sure": 3.6,
+  "eslesme": 1.0
+ },
+ "b3": {
+  "once": 0.66,
+  "sure": 4.68,
+  "eslesme": 1.0
+ },
+ "b4": {
+  "once": 0.0,
+  "sure": 3.5,
+  "eslesme": 1.0
+ },
+ "c0": {
+  "once": null,
+  "sure": 4.06,
+  "eslesme": 1.0
+ },
+ "c1": {
+  "once": 0.76,
+  "sure": 5.58,
+  "eslesme": 1.0
+ },
+ "c2": {
+  "once": 0.38,
+  "sure": 3.52,
+  "eslesme": 1.0
+ },
+ "c3": {
+  "once": 0.46,
+  "sure": 4.32,
+  "eslesme": 1.0
+ },
+ "c4": {
+  "once": 0.34,
+  "sure": 2.72,
+  "eslesme": 1.0
+ },
+ "d0": {
+  "once": null,
+  "sure": 4.44,
+  "eslesme": 1.0
+ },
+ "d1": {
+  "once": 0.9,
+  "sure": 5.11,
+  "eslesme": 1.0
+ },
+ "d2": {
+  "once": 0.79,
+  "sure": 3.6,
+  "eslesme": 1.0
+ },
+ "d3": {
+  "once": 0.74,
+  "sure": 4.78,
+  "eslesme": 1.0
+ },
+ "d4": {
+  "once": 0.8,
+  "sure": 2.98,
+  "eslesme": 1.0
+ },
+ "e0": {
+  "once": null,
+  "sure": 4.32,
+  "eslesme": 1.0
+ },
+ "e1": {
+  "once": 0.66,
+  "sure": 5.18,
+  "eslesme": 1.0
+ },
+ "e2": {
+  "once": 0.4,
+  "sure": 3.32,
+  "eslesme": 1.0
+ },
+ "e3": {
+  "once": 0.28,
+  "sure": 4.58,
+  "eslesme": 1.0
+ },
+ "e4": {
+  "once": 0.58,
+  "sure": 3.02,
+  "eslesme": 1.0
+ },
+ "f0": {
+  "once": null,
+  "sure": 5.14,
+  "eslesme": 1.0
+ },
+ "f1": {
+  "once": 1.06,
+  "sure": 6.38,
+  "eslesme": 1.0
+ },
+ "f2": {
+  "once": 0.44,
+  "sure": 4.2,
+  "eslesme": 1.0
+ },
+ "f3": {
+  "once": 0.3,
+  "sure": 5.2,
+  "eslesme": 1.0
+ },
+ "f4": {
+  "once": 0.8,
+  "sure": 3.38,
+  "eslesme": 1.0
+ },
+ "g0": {
+  "once": null,
+  "sure": 4.9,
+  "eslesme": 1.0
+ },
+ "g1": {
+  "once": 0.92,
+  "sure": 5.22,
+  "eslesme": 1.0
+ },
+ "g2": {
+  "once": 0.46,
+  "sure": 3.82,
+  "eslesme": 1.0
+ },
+ "g3": {
+  "once": 0.34,
+  "sure": 4.72,
+  "eslesme": 1.0
+ },
+ "g4": {
+  "once": 0.78,
+  "sure": 2.94,
+  "eslesme": 1.0
+ }
+}
