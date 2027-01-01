@@ -33,3 +33,12 @@ Film: ilk 30 sn tutma, ortalama izleme, tıklama oranı. Shorts: izlemeyi seçen
 - En çok 3-4 sözcük, iri, yüksek karşıtlık. Kapak yayından önce üç boyda bakılır: telefon (küçük), televizyon (uzaktan), yalnız üst yarısı kırpılmış.
 - Denemede 1. sıraya uzaktan en rahat okunan kapak konur: dinamik kapakta televizyon, arama ve kanal sayfası hep varsayılanı gösterir (online-tech-tips, YouTube Yardım'a dayanarak); A/B denemede kazanan çıkmazsa da ilk yüklenen kalır (support.google.com/youtube/answer/16391400).
 - Her film için üç kapak hazırlanır. Deneme gelişmiş özellik ve bilgisayarda Studio ister.
+
+## Rakip incelemesi 2 (vidIQ, 01.01.2027)
+- Deen Stories TV (294 bin): son 15 ayda 19 uzun video, ~38,5 mn izlenme; %65'i tek filmden («ALI – The Movie», 1:31:06, 24,9 mn). Ayda 1-2 film. Aynı kahramanla ikinci ve üçüncü film: 2,9 mn, 1,4 mn. Bedir/Ebû Cehil filmi 34 dk, 522 bin.
+- Ummaz Studio (7,6 bin abone): Selmân 31:35 625 bin (1 hafta), Ebû Zer 31:27 238 bin (3 gün), Hamza 33:48 155 bin (5 gün). Musaaid, Selmân 19:57: 106 bin (4 gün).
+- Türkçe: ASR Originals (1,4 bin abone) Hendek Düellosu 10 dk 97 bin; Manevi Dersler Hz. Yahyâ 21 dk 177 bin; «eksiksiz hayat» 10,5 saat 149 bin.
+- Shorts: Muslmaan «She Blamed Umar…» 2:21, 2 günde 286 bin (Hz. Ömer'in un taşıması; izleyen gerçeği kadından önce bilir).
+- Açılış (Ummaz Selmân): ilk 50 sn'de sonuç anı + üç soru, sonra ad. Kapak: tek çatışma, iki taraf, 1-4 sözcük, yazı üstte; en çok izlenen kapakta kahramanın yüzü örtülü.
+- Karşı örnek: LampLit (kaynak ekranda, peygamber yüzü yok, her gün Shorts) 76 video, video başına 2,6 bin, abone azalıyor. Kaynak ve saygı tek başına izletmiyor.
+- Sınır: yalnız öne çıkanlara bakıldı (hayatta kalan yanlılığı); tıklama ve tutma oranları rakiplerde görünmez.
