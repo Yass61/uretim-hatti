@@ -1,4 +1,4 @@
-# Bant mimarisi: haftada 2 uzun film (öneri, 01.01.2027; Yasin'le konuşulacak, kurulmadı)
+# Bant mimarisi: haftada 2 uzun film (01.01.2027 onaylandı: «Mimariyi kur… Haftada 1 ile başlayalım»)
 
 ## Ölçüm: zaman nereye gidiyor
 | İş | Duvar saati | Makine gerçekten çalıştı |
@@ -31,3 +31,14 @@ vidIQ: 5 sn = 30 kredi → Max ≈ 200 klip (~2,2 film). Kalan ~574 klip doğrud
 - Kiralık ekran kartı + açık model: klip ucuz ama 5 sn 720p ~9 dk (Wan 2.2 5B, RTX 4090), kurulum ve bakım bizde; kalite düşebilir. Şimdilik hayır.
 - Kendi sunucusu: Kara Sicil ve MarketMind ile aynı makine, üçüncü iş sıra yaratır. Hayır.
 - Büyük orkestrasyon yazılımı: gerek yok; defter dosyası + Actions yeter.
+
+## Kuruldu (01.01.2027)
+`.github/workflows/bant.yml` (tarif adı verilir), `anime/bant.py` (durum = dalda dosya var mı), `anime/ses_bol.py` (tek nefes paragraf → cümle), `anime/klip_uret.py` (Replicate H3-Lite; anahtar REPLICATE_API_TOKEN). Kervan: sesten bitmiş videoya 12 dk 26 sn (ses 4, koyma 1,5, çizim 12 parça ~2, birleştirme ~3); yeniden kurgu 6 dk. Eski yöntem ilk sürüm 82 dk.
+KALAN: yatay biçim, araştırma-metin-sahne planı ajanlarının bant girişi, kare/klip görüntü denetimi, klip kütüphanesi etiketi, üç filmin aynı anda denenmesi.
+## Maliyet araştırması (01.01.2027) — Max ÖNERİSİ GERİ ALINDI
+- H3-Lite 768p resmî 0,04 $/sn (MiniMax, Replicate); H3 0,08. Kie.ai H3 0,04 (aracı; güven denenmedi). vidIQ Max kredisi H3'te ~0,049 $/sn'ye gelir ve yalnız sohbetten çalışır.
+- H3 açık ağırlık, kiralık 4090'da klip 0,014-0,026 $ ama lisans çıktının ABD, AB, İngiltere, G. Kore'de gösterilmesine izin vermiyor → KULLANILMAZ (YouTube İngilizce).
+- LTX-2.5 açık ağırlık: lisans uygun (<10 mn $), hızlı; kalite H3'ün altında. Yedek seçenek, denenmedi.
+- Haftada 1 film (TAHMİN): ~89 klip × 5 sn × 4,33 = ~1.927 sn → 77 $; kare ~22 $; ses birkaç $. Eldeki vidIQ Boost'un ayda 2.000 kredisi ~333 sn karşılar → toplam ~85-100 $/ay.
+## Anlatıcı sesi araştırması (konular/ornek/anlatici-sesi; Gemini dinlemesi, kulakla doğrulanmadı)
+Ummaz ×2, Bir Kıssa Bir Işık ×2: tek erkek ses, 40-55 yaş, tok; dakikada 99-124 kelime (Türkçeler 102-107); cümle arası 1-2 sn; sözleri rol yapmadan okuyor. Yoran yan: hep aynı ağır, epik ton. Deen Stories ve The Hijazi açılışta anlatıcı kullanmıyor, kişiler konuşuyor. Bizim 2. ses (Umbriel): sıcaklık 8, dramatiklik 5. Yasin'in seçimi: 2.
