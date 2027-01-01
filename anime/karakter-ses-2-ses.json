@@ -1,0 +1,64 @@
+{
+ "_not": "2. tur, Yasin 02.01.2027: ton doğru, okuma yavaş ve kasıntılı; Çağrı'nın dublajına yakın olsun (taklit değil, üslup).",
+ "anlatici": {
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "paragraf": {
+  "u-algenib-a": [
+   "u-algenib-a-1",
+   "u-algenib-a-2",
+   "u-algenib-a-3"
+  ],
+  "u-algenib-b": [
+   "u-algenib-b-1",
+   "u-algenib-b-2",
+   "u-algenib-b-3"
+  ],
+  "c-zubenelgenubi-a": [
+   "c-zubenelgenubi-a-1",
+   "c-zubenelgenubi-a-2"
+  ],
+  "c-zubenelgenubi-b": [
+   "c-zubenelgenubi-b-1",
+   "c-zubenelgenubi-b-2"
+  ],
+  "k-despina-a": [
+   "k-despina-a-1"
+  ]
+ },
+ "ozel": {
+  "u-algenib-a": {
+   "ses": "Algenib",
+   "stil": "1970'lerin Türkçe film dublajı gibi oku: devlet tiyatrosu oyuncusu, tok ve dik bir ses, temiz diksiyon. Cümleyi tek solukta, akıcı ve hızlı söyle; kelime aralarında durma, fısıldama, iç çekme, uzatma. Karşısındakiyle gerçekten konuşuyor. Karakter altmış yaşlarında, heybetli bir kabile reisi, sözü keskin:"
+  },
+  "u-algenib-b": {
+   "ses": "Algenib",
+   "stil": "Türkçe oku. Yaşlı bir adam günlük konuşma hızında, duraksamadan konuşuyor:"
+  },
+  "c-zubenelgenubi-a": {
+   "ses": "Zubenelgenubi",
+   "stil": "1970'lerin Türkçe film dublajı gibi oku: devlet tiyatrosu oyuncusu, tok ve dik bir ses, temiz diksiyon. Cümleyi tek solukta, akıcı ve hızlı söyle; kelime aralarında durma, fısıldama, iç çekme, uzatma. Karşısındakiyle gerçekten konuşuyor. Karakter elli yaşlarında, kibirli, buyurgan, meydan okuyan bir önder:"
+  },
+  "c-zubenelgenubi-b": {
+   "ses": "Zubenelgenubi",
+   "stil": "Türkçe oku. Kendinden emin, sert bir adam günlük konuşma hızında, duraksamadan, meydan okur gibi konuşuyor:"
+  },
+  "k-despina-a": {
+   "ses": "Despina",
+   "stil": "1970'lerin Türkçe film dublajı gibi oku: devlet tiyatrosu oyuncusu, tok ve dik bir ses, temiz diksiyon. Cümleyi tek solukta, akıcı ve hızlı söyle; kelime aralarında durma, fısıldama, iç çekme, uzatma. Karşısındakiyle gerçekten konuşuyor. Karakter olgun bir kadın, kocasını uyarıyor:"
+  }
+ },
+ "soz": {
+  "u-algenib-a-1": "Vallahi, Mekke'den çıkmam.",
+  "u-algenib-a-2": "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!",
+  "u-algenib-a-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "u-algenib-b-1": "Vallahi, Mekke'den çıkmam.",
+  "u-algenib-b-2": "Madem beni zorladın, vallahi Mekke'nin en iyi devesini alacağım!",
+  "u-algenib-b-3": "Unutmadım. Onlarla biraz gidip döneceğim.",
+  "c-zubenelgenubi-a-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-zubenelgenubi-a-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "c-zubenelgenubi-b-1": "Ebû Safvân! Sen bu vadinin efendisisin.",
+  "c-zubenelgenubi-b-2": "Geride kaldığını görürlerse, herkes geride kalır.",
+  "k-despina-a-1": "Ebû Safvân, Medineli kardeşinin sözünü unuttun mu?"
+ }
+}
