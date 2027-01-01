@@ -1,0 +1,57 @@
+{
+ "u-algenib-a-1": {
+  "once": null,
+  "sure": 1.7,
+  "eslesme": 1.0
+ },
+ "u-algenib-a-2": {
+  "once": 0.26,
+  "sure": 3.2,
+  "eslesme": 1.0
+ },
+ "u-algenib-a-3": {
+  "once": 0.42,
+  "sure": 1.82,
+  "eslesme": 1.0
+ },
+ "u-algenib-b-1": {
+  "once": null,
+  "sure": 2.16,
+  "eslesme": 1.0
+ },
+ "u-algenib-b-2": {
+  "once": 0.3,
+  "sure": 3.6,
+  "eslesme": 1.0
+ },
+ "u-algenib-b-3": {
+  "once": 0.72,
+  "sure": 2.34,
+  "eslesme": 1.0
+ },
+ "c-zubenelgenubi-a-1": {
+  "once": null,
+  "sure": 3.76,
+  "eslesme": 1.0
+ },
+ "c-zubenelgenubi-a-2": {
+  "once": 0.36,
+  "sure": 2.6,
+  "eslesme": 1.0
+ },
+ "c-zubenelgenubi-b-1": {
+  "once": null,
+  "sure": 3.66,
+  "eslesme": 1.0
+ },
+ "c-zubenelgenubi-b-2": {
+  "once": 0.26,
+  "sure": 2.82,
+  "eslesme": 1.0
+ },
+ "k-despina-a-1": {
+  "once": null,
+  "sure": 3.34,
+  "eslesme": 1.0
+ }
+}
