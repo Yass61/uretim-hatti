@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "Orta yaş (35-45)",
+ "kalinlik": "kalın",
+ "sicaklik_10": 8,
+ "dramatiklik_10": 9,
+ "yakinlik_10": 7,
+ "benzetme": "belgesel ve epik film fragmanı seslendirmesi",
+ "hiz": "orta",
+ "ilk_60sn_kelime_sayisi": 42,
+ "duraklama": "Dramatik sahnelerin ve görsel efektlerin ardından 2 ila 4 saniyelik belirgin sessizlik ve sahneye nefes payı bırakan duraklamalar",
+ "yapay_zeka_mi": "hayır, doğal tonlamalar, mikrofon dinamikleri ve nefes kontrolleri profesyonel bir insan seslendirmenine aittir",
+ "ayri_karakter_sesi": "Var, kavim üyeleri ve şeytan için ayrı canlandırma sesleri kullanılmıştır",
+ "konusma_nasil_okunuyor": "Doğrudan karakter sözleri anlatıcı tarafından değil, sahnedeki ayrı seslendirmenler tarafından dublaj olarak seslendiriliyor; anlatıcı yalnızca olay örgüsünü üçüncü şahıs anlatımıyla aktarıyor",
+ "muzik_sese_gore": "Müzik anlatıcı konuştuğunda geriye çekilip alt frekansları açıyor, anlatıcı sustuğunda yükselerek gerilimi pekiştiriyor",
+ "izleyiciyi_tutan": "Tok, karizmatik ve sahnenin ciddiyetini hissettiren epik vurguları ve tane tane diksiyonu",
+ "yoran": "Tüm anlatı boyunca gergin ve yüksek dramatik ciddiyetin kesintisiz devam etmesi"
+}

@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "30-40",
+ "kalinlik": "orta",
+ "sicaklik_10": 7,
+ "dramatiklik_10": 8,
+ "yakinlik_10": 7,
+ "benzetme": "Dini belgesel ve sesli kitap anlatıcısı",
+ "hiz": "yavaş",
+ "ilk_60sn_kelime_sayisi": 130,
+ "duraklama": "Cümle sonlarında ve dramatik vurgu gerektiren 'başı', 'şehit oldu' gibi kilit kelimelerin ardından 1-2 saniyelik esler veriliyor.",
+ "yapay_zeka_mi": "evet, nefes alımlarının olmaması, perde geçişlerinin kusursuz pürüzsüzlüğü ve ElevenLabs benzeri Türkçe yapay zeka ses modellerinin karakteristik tonlama yapısı belirgin.",
+ "ayri_karakter_sesi": "yok",
+ "konusma_nasil_okunuyor": "Doğrudan aktarılan sözler ve ayet meali, farklı bir karaktere bürünmeden aynı anlatıcı tonuyla ve saygılı, dingin bir vurguyla okunuyor.",
+ "muzik_sese_gore": "Arka plandaki hüzünlü ney ve yaylı melodileri anlatıcının ses seviyesinin altında tutularak anlatıyı destekliyor.",
+ "izleyiciyi_tutan": "Merak uyandıran giriş, sakin ve manevi ağırlığı olan anlatım dili ve duyguya alan bırakan duraklamalar.",
+ "yoran": "Yapay zeka tonlamasının uzun süreli dinlemede hissettirdiği hafif mekanik ritim."
+}

@@ -1,0 +1,19 @@
+{
+ "dil": "Türkçe",
+ "cinsiyet": "Erkek",
+ "algilanan_yas": "30-45",
+ "kalinlik": "orta",
+ "sicaklik_10": 8,
+ "dramatiklik_10": 9,
+ "yakinlik_10": 4,
+ "benzetme": "Cemaate veya samimi bir meclise hikâye/kıssa anlatan coşkulu vaiz veya sohbet hocası",
+ "hiz": "orta-hızlı",
+ "ilk_60sn_kelime_sayisi": 165,
+ "duraklama": "Cümle geçişlerinde ve karakter repliklerinden hemen önce vurguyu artırmak amacıyla yarım ile bir saniyelik kısa esler veriyor.",
+ "yapay_zeka_mi": "hayır, nefes sesleri, ani duygu geçişleri, organik kıkırdama ve canlı tonlama iniş çıkışları tamamen gerçek bir insana ait.",
+ "ayri_karakter_sesi": "Yok, tüm konuşmaları tek anlatıcı seslendiriyor.",
+ "konusma_nasil_okunuyor": "Karakter repliklerini düz metin gibi değil; doğrudan rolün içine girerek şaşkınlık, kurnazlık, kararlılık ve öfke gibi duyguları taklit edip canlandırarak okuyor.",
+ "muzik_sese_gore": "Fon müziği altta dengeli ve hafif tempoda akıyor, anlatıcının sesi miksajda önde ve net duyuluyor.",
+ "izleyiciyi_tutan": "Anlatıcının yüksek enerjisi, samimi halk ağzı üslubu, güldürücü tonlamaları ve olayı tiyatral bir dille sahnelemesi.",
+ "yoran": "Yüksek temponun ve dramatik ses yükselmelerinin videonun başından sonuna kadar neredeyse hiç durulmadan devam etmesi."
+}
