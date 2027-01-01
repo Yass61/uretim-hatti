@@ -1,18 +1,27 @@
 """Furkan 3 · Kervan (onaylı metin 31.12.2026). Ana nesne: hurma çekirdeği ve kumdaki izler. Plan: konular/denetim/furkan-3.md.
 Ses: anime-kare dalı ses/furkan-3 (t87 = Enfâl 7, Gâmidî). y değeri .jpg ise kare kodla canlanır; klip gelince değişir."""
 AD = "FURKAN"; BOLUM = "3. Bölüm · Kervan"; SIRADAKI = "4. Bölüm · En İyi Deve"; KAYNAK = "Kaynak: İbn Hişâm · İbn Sa’d · Buhârî 3951"; KUNYE = "Tilavet: Sa’d el-Gâmidî · Quran Foundation"
+OTO = True; TEMPO = 1.0; SES_LISTE = "furkan-3-masal"; KARE_LISTE = "omer-kare"; CIKTI = "furkan-3-masal"; DENETIM = "konular/denetim/furkan-3.md"   # süreler sesten (ses_bol.py)
+_K = "Anime film look kept exactly as in the picture. Slow, natural motion, steady camera. No face is shown. No new person, object or text appears. No blood. "
+KLIP = {"kk02h": ("kk02b.jpg", _K + "Fine sand drifts over the camel resting marks, the crouching man seen from behind slowly moves his hand over the track, his cloak stirs in the wind.", 5),
+        "kk04h": ("kk04.jpg", _K + "Wind slowly moves loose sand across the camel tracks toward the distant hills, low dust drifts, camera glides forward very slowly.", 4),
+        "kk07h": ("kk07b.jpg", _K + "The man standing on the camel, seen from behind, raises his arms, his torn shirt flutters, the camel shifts its weight, smoke rises from the houses below.", 5),
+        "kk09h": ("kk09.jpg", _K + "A hand takes the sheathed sword down from the wall, the belt swings, lamp light flickers.", 4),
+        "kk10h": ("kk10.jpg", _K + "Two hands pull the saddle strap tight, leather stretches, the horse breathes and shifts.", 4),
+        "kk15h": ("kk15.jpg", _K + "Far away, a few camels and small walking figures move slowly across the desert, dust trails behind them.", 5),
+        "kk17h": ("kk17.jpg", _K + "Small waves wash over the empty shore and slowly erase the caravan tracks in the sand.", 5)}
 KUM = (128, 172, 208); GECE = (120, 96, 70)
-P = [dict(ad="acilis", y="kk01b.jpg", s=7.4, z=(1.0, 1.22), cy=.5, x=(.5, .47), pus=(.08, .05, KUM), kapat=.2), dict(ad="kart", s=1.8),
-     dict(ad="iz", y="kk02b.jpg", s=6.7, z=(1.0, 1.12), cy=.52, ac=.3, pus=(.14, .07, KUM)), dict(ad="adam", y="kk03.jpg", s=5.2, z=(1.12, 1.0), cy=.42, pus=(.14, .08, KUM)),
-     dict(ad="develer", y="mg18", e=4.0, s=3.9), dict(ad="yakin", y="kk04.jpg", s=4.2, z=(1.0, 1.14), cy=.40, pus=(.20, .12, KUM), kapat=.2),
-     dict(ad="kiyi", y="harita-kiyi", e=5.0, s=5.0, ac=.2, toz=.06, isik=0), dict(ad="haberci", y="kk06.jpg", s=5.2, z=(1.0, 1.10), cy=.48, ac=.4, kapat=.3),
-     dict(ad="mekke", y="kk07b.jpg", s=5.6, z=(1.0, 1.10), cy=.40, ac=.3, pus=(.12, .06, (170, 160, 140))), dict(ad="cagri", y="kg08m", e=5, s=4.4),
-     dict(ad="kilic", y="kk09.jpg", s=3.3, z=(1.06, 1.16), cy=.42), dict(ad="kayis", y="kk10.jpg", s=4.0, z=(1.0, 1.10), cy=.42), dict(ad="mizrak", y="kk11.jpg", s=3.4, z=(1.12, 1.02), cy=.45, pus=(.14, .10, KUM)),
-     dict(ad="ordu", y="kk12.jpg", s=5.0, z=(1.0, 1.08), cy=.5, pus=(.24, .22, KUM), kapat=.2),
-     dict(ad="kurtuldu", y="kk13.jpg", s=7.4, z=(1.0, 1.12), cy=.42, ac=.4, pus=(.08, .04, KUM)), dict(ad="cehil", y="kk14b.jpg", s=5.2, z=(1.0, 1.10), cy=.36),
-     dict(ad="yolda", y="kk15.jpg", s=6.6, z=(1.16, 1.0), cy=.40, ac=.4, pus=(.16, .08, KUM)),
-     dict(ad="iki", y="harita-iki", e=7.2, s=7.2, toz=.06, isik=0), dict(ad="ayet", y="kk16.jpg", s=26.4, z=(1.24, 1.24), cy=(.62, .32), toz=.12),
-     dict(ad="bos", y="kk17.jpg", s=5.9, z=(1.0, 1.12), cy=.55, ac=.6, kapat=.3), dict(ad="ordugah", y="kk18.jpg", s=9.0, z=(1.0, 1.20), cy=.55, x=(.5, .56), ac=.6), dict(ad="son", s=6.4)]
+P = [dict(ad="acilis", y="kk01h", e=4.4, s=4, ek=.3, kapat=.2), dict(ad="kart", s=1.8),
+     dict(ad="iz", y="kk02h", s=6.7, z=(1.0, 1.12), cy=.52, ac=.3, pus=(.14, .07, KUM)), dict(ad="adam", y="kk03h", e=4.4, s=4),
+     dict(ad="develer", y="mg18", e=4.0, s=3.9), dict(ad="yakin", y="kk04h", s=4.2, z=(1.0, 1.14), cy=.40, pus=(.20, .12, KUM), kapat=.2),
+     dict(ad="kiyi", y="harita-kiyi", e=5.0, s=5.0, enaz=5.0, ac=.2, toz=.06, isik=0), dict(ad="haberci", y="kk06h", e=4.4, s=4, ac=.4, kapat=.3),
+     dict(ad="mekke", y="kk07h", s=5.6, z=(1.0, 1.10), cy=.40, ac=.3, pus=(.12, .06, (170, 160, 140))), dict(ad="cagri", y="kg08m", e=5, s=4.4),
+     dict(ad="kilic", y="kk09h", s=3.3, z=(1.06, 1.16), cy=.42), dict(ad="kayis", y="kk10h", s=4.0, z=(1.0, 1.10), cy=.42), dict(ad="mizrak", y="kk11h", e=4.4, s=4),
+     dict(ad="ordu", y="kk12h", e=4.4, s=4, z=(1.14, 1.14), cy=1.0, kapat=.2),
+     dict(ad="kurtuldu", y="kk13h", e=4.4, s=4, ac=.4), dict(ad="cehil", y="kk14h", e=4.4, s=4),
+     dict(ad="yolda", y="kk15h", s=6.6, z=(1.16, 1.0), cy=.40, ac=.4, pus=(.16, .08, KUM)),
+     dict(ad="iki", y="harita-iki", e=7.2, s=7.2, enaz=7.2, toz=.06, isik=0), dict(ad="ayet", y="kk16.jpg", s=26.4, z=(1.24, 1.24), cy=(.62, .32), toz=.12),
+     dict(ad="bos", y="kk17h", s=5.9, z=(1.0, 1.12), cy=.55, ac=.6, kapat=.3), dict(ad="ordugah", y="kk18h", e=4.4, s=4, ek=1.6, ac=.6), dict(ad="son", s=6.4)]
 SOZ = [("v1", "acilis", ("acilis", .3), "Deve gübresini|avucunda ufaladı."), ("v2", "acilis", ("acilis", 3.9), "İçinden hurma|çekirdeği çıktı."),
        ("v3", "duz", ("iz", .6), "“Vallahi bu,|Yesrib’in yemi” dedi."), ("v4", "duz", ("iz", 4.0), "Yesrib, Medine’nin|eski adıydı."), ("v5", "duz", ("adam", .5), "Bu, Ebû Süfyân’dı.|O gün henüz|Müslüman değildi."),
        ("v6", "duz", ("develer", .3), "Kureyş’in kervanını|Şam’dan getiriyordu."), ("v7", "merak", ("yakin", .5), "Demek ki Müslümanlar|yakındaydı."), ("v8", "duz", ("kiyi", .6), "Kervanı yoldan çevirdi,|deniz kıyısından kaçırdı."),

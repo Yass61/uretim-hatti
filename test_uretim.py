@@ -384,6 +384,11 @@ def test_bekleyenler():
 
 def test_tarz():
     import glob, sys
+    sys.path.insert(0, "anime"); import bant, types   # bant: var olan kare yeniden çizilmez, eksik olan bulunur
+    _m = types.SimpleNamespace(P=[dict(ad="a", y="x1.jpg", s=1), dict(ad="b", y="k1", s=1), dict(ad="c", y="k2", s=1)], KLIP={"k1": ("x2.jpg", "", 4), "k2": ("x1.jpg", "", 4)}, SES_LISTE="furkan-3-masal")
+    _p = bant.plan(_m, {bant.R + "x1.jpg", bant.V + "k2.mp4"}); assert _p == dict(kare=["x2"], klip=["k1"], ses=True), _p
+    from ses_bol import hizala
+    _h = hizala([["bin", "ordu"], ["kervan", "kurtuldu"]], [(w, i, i + .5) for i, w in enumerate("türkçe oku bin ordu kervan kurtuldu".split())]); assert _h[0][0] == 2 and _h[1][1] == 5.5, _h   # okunan üslup tarifi atılır
     sys.path.insert(0, "anime"); import tarz
     for f in glob.glob("anime/kapi-*-film.json"):
         assert tarz.denetle(json.load(open(f, encoding="utf-8")), True) == [], f   # onaylı bölümler kalıbın kendisidir

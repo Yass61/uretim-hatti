@@ -1,0 +1,126 @@
+name: Bant (film)
+
+# Bir filmi baştan sona üretir: eksik ses, kare ve klip → parça parça çizim → birleştirme → ikinci göz → Telegram. Var olan hiçbir şey yeniden üretilmez.
+# Filmler birbirini beklemez (kilit film başınadır). Bir sahne olmazsa film durmaz; kare kodla canlanır. Yayın YAPMAZ.
+on:
+  workflow_dispatch:
+    inputs:
+      film: { description: "anime/tarif altındaki tarif adı (f03)", required: true }
+      gonder: { description: "Telegram'a gönder", type: boolean, default: true }
+permissions: { contents: write }
+concurrency: { group: "bant-${{ inputs.film }}", cancel-in-progress: false }
+env: { FILM: "${{ inputs.film }}" }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs: { kare: "${{ steps.p.outputs.kare }}", klip: "${{ steps.p.outputs.klip }}", ses: "${{ steps.p.outputs.ses }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "$FILM" | grep -Eq '^[a-z0-9]{1,20}$'; pip install -q requests; git fetch -q --depth 1 --filter=blob:none origin anime-kare:refs/remotes/origin/anime-kare; python3 anime/bant.py plan "$FILM"
+  ses:
+    needs: plan
+    if: needs.plan.outputs.ses == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          bash ffmpeg-kur.sh; pip install -q requests numpy faster-whisper
+          A=$(python3 -c "import sys,importlib; sys.path.insert(0,'anime/tarif'); print(importlib.import_module('$FILM').SES_LISTE)"); python3 -u anime/ses_bol.py "anime/$A-ses.json" "cikti/ses/$A"; python3 -u anime/gozden_gecir.py sesler "anime/$A-ses.json" "cikti/ses/$A" || true
+      - uses: actions/upload-artifact@v4
+        with: { name: dal-ses, path: cikti, retention-days: 2 }
+  kare:
+    needs: plan
+    if: needs.plan.outputs.kare != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy: { fail-fast: false, max-parallel: 6, matrix: { ad: "${{ fromJSON(needs.plan.outputs.kare) }}" } }
+    env: { AD: "${{ matrix.ad }}", GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests pillow; A=$(python3 -c "import sys,importlib; sys.path.insert(0,'anime/tarif'); print(importlib.import_module('$FILM').KARE_LISTE)"); mkdir -p /tmp/k cikti/kare/omer-kare
+          for R in $(python3 -c "import json; L=json.load(open('anime/$A.json')); g=next(x for x in L if x['ad']=='$AD'); print(L[0]['ad'], g.get('duzen',''), *(g.get('levha') or []))"); do curl -fsS --retry 3 -o "/tmp/k/$R.jpg" "https://raw.githubusercontent.com/${{ github.repository }}/anime-kare/kare/omer-kare/$R.jpg"; done
+          python3 -u anime/kare_uret.py "anime/$A.json" /tmp/k "$AD"; cp "/tmp/k/$AD.jpg" cikti/kare/omer-kare/
+      - uses: actions/upload-artifact@v4
+        with: { name: "dal-kare-${{ matrix.ad }}", path: cikti, retention-days: 2 }
+  koy1:
+    needs: [plan, ses, kare]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.ses.result != 'failure' && (needs.ses.result == 'success' || needs.kare.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps: &koy
+      - uses: actions/download-artifact@v4
+        with: { pattern: "dal-*", path: n, merge-multiple: true }
+      - run: |
+          git clone -q --depth 1 --filter=blob:none --no-checkout -b anime-kare "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d && cd d
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"; git read-tree HEAD
+          (cd ../n && find . -type f | sed 's#^\./##') | while read -r f; do git update-index --add --cacheinfo "100644,$(git hash-object -w "../n/$f"),$f"; done
+          git diff --cached --quiet && exit 0
+          T=$(git write-tree); for i in 1 2 3 4 5 6; do C=$(git commit-tree "$T" -p HEAD -m "bant $FILM"); git push -q origin "$C:anime-kare" && exit 0; sleep $((i*4)); git fetch -q --depth 1 --filter=blob:none origin anime-kare; git update-ref HEAD FETCH_HEAD; git read-tree HEAD; (cd ../n && find . -type f | sed 's#^\./##') | while read -r f; do git update-index --add --cacheinfo "100644,$(git hash-object -w "../n/$f"),$f"; done; T=$(git write-tree); done; exit 1
+  klip:
+    needs: [plan, koy1]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.koy1.result != 'failure' && needs.plan.outputs.klip != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    continue-on-error: true
+    strategy: { fail-fast: false, max-parallel: 8, matrix: { ad: "${{ fromJSON(needs.plan.outputs.klip) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - env: { REPLICATE_API_TOKEN: "${{ secrets.REPLICATE_API_TOKEN }}", AD: "${{ matrix.ad }}" }
+        run: pip install -q requests; python3 -u anime/klip_uret.py "$FILM" "$AD" cikti/video/omer-video
+      - uses: actions/upload-artifact@v4
+        with: { name: "dal-klip-${{ matrix.ad }}", path: cikti, retention-days: 2, if-no-files-found: ignore }
+  koy2:
+    needs: klip
+    if: ${{ !cancelled() && needs.klip.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps: *koy
+  cizim:
+    needs: [plan, ses, koy1, klip, koy2]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.ses.result != 'failure' && needs.koy1.result != 'failure' && needs.koy2.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { matrix: { p: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] } }
+    steps:
+      - &kod { uses: actions/checkout@v4 }
+      - &py { uses: actions/setup-python@v5, with: { python-version: "3.12", cache: pip } }
+      - &kur
+        run: |
+          bash ffmpeg-kur.sh; pip install -q -r requirements.txt; python3 -c "import cv2" 2>/dev/null || pip install -q opencv-python-headless
+          git fetch -q --depth 1 --filter=blob:none origin anime-kare:refs/remotes/origin/anime-kare; python3 anime/bant.py getir "$FILM" /tmp/dal
+          echo "A=$(python3 -c "import sys,importlib; sys.path.insert(0,'anime/tarif'); M=importlib.import_module('$FILM'); print(M.SES_LISTE)")" >> "$GITHUB_ENV"
+      - run: python3 -u anime/tarif/dizi.py "$FILM" /tmp/dal/video/omer-video "/tmp/dal/ses/$A" /tmp/g /tmp/x.mp4 parca ${{ matrix.p }} 12
+      - uses: actions/upload-artifact@v4
+        with: { name: "parca-${{ matrix.p }}", path: "/tmp/g/p*.mp4", retention-days: 2 }
+  bitir:
+    needs: cizim
+    if: ${{ !cancelled() && needs.cizim.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GEMINI_GORSEL_API_KEY: "${{ secrets.GEMINI_GORSEL_API_KEY }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}", TELEGRAM_CHAT_ID: "${{ secrets.TELEGRAM_CHAT_ID }}" }
+    steps:
+      - *kod
+      - *py
+      - *kur
+      - uses: actions/download-artifact@v4
+        with: { pattern: "parca-*", path: /tmp/g, merge-multiple: true }
+      - run: |
+          PARCA_HAZIR=12 python3 -u anime/tarif/dizi.py "$FILM" /tmp/dal/video/omer-video "/tmp/dal/ses/$A" /tmp/g /tmp/film.mp4 | tee /tmp/rapor.txt
+          C=$(python3 -c "import sys,importlib; sys.path.insert(0,'anime/tarif'); print(importlib.import_module('$FILM').CIKTI)")
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          rm -rf /tmp/t; git clone -q --depth 1 -b taslak "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/t; cp /tmp/film.mp4 "/tmp/t/$C.mp4"; cd /tmp/t; git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"; git add -f "$C.mp4"; git commit -qm "$C [skip ci]" && for i in 1 2 3 4 5; do git push -q && break; git pull -q --rebase; sleep $((i*3)); done
+      - name: İkinci göz (uyarır, durdurmaz)
+        continue-on-error: true
+        run: |
+          D=$(python3 -c "import sys,importlib; sys.path.insert(0,'anime/tarif'); print(getattr(importlib.import_module('$FILM'),'DENETIM',''))"); [ -z "$D" ] || { ffmpeg -y -v error -i /tmp/film.mp4 -vf scale=540:-2 -crf 30 -c:a aac -b:a 64k /tmp/kucuk.mp4; python3 -u anime/gozden_gecir.py "$D" /tmp/kucuk.mp4; }
+      - if: inputs.gonder
+        run: |
+          python3 -u -c "import telegram; telegram.video('/tmp/film.mp4', 'Taslak hazır: $FILM. ' + next((l for l in open('/tmp/rapor.txt') if l.startswith('hareketli')), '').split(' (')[0] + '. Yayında değil.')"
