@@ -42,3 +42,9 @@ Film: ilk 30 sn tutma, ortalama izleme, tıklama oranı. Shorts: izlemeyi seçen
 - Açılış (Ummaz Selmân): ilk 50 sn'de sonuç anı + üç soru, sonra ad. Kapak: tek çatışma, iki taraf, 1-4 sözcük, yazı üstte; en çok izlenen kapakta kahramanın yüzü örtülü.
 - Karşı örnek: LampLit (kaynak ekranda, peygamber yüzü yok, her gün Shorts) 76 video, video başına 2,6 bin, abone azalıyor. Kaynak ve saygı tek başına izletmiyor.
 - Sınır: yalnız öne çıkanlara bakıldı (hayatta kalan yanlılığı); tıklama ve tutma oranları rakiplerde görünmez.
+
+## Profesyonel düzen (2 Ocak 2027; Yasin: «en çok kişiye ulaşmak için ne gerekiyorsa»)
+1. Filmden önce sınama: Kapı 1-3 tek olay olarak en çok 3 dk'lık Short (açılış Erkam'ın kapısı, başlık karakter sözü). Yayından önce Yasin izler.
+2. 7 Şubat: 25 dk+ film. Kısa yatay film yapılmaz.
+3. Her Short filme bağlanır. 7 gün sonra ölçülür; tutan olay ve kişiden ikinci iş çıkar, tutmayan kalıp tekrarlanmaz.
+4. Ayda 1-2 büyük film, arada haftada 2-3 Short.

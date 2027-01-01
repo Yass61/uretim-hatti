@@ -26,7 +26,7 @@ Kapıyı açtı.
 
 “Bir şey duymadın” dediler. “Duydum” dedi. “Siz Müslüman olmuşsunuz!” Saîd'in (r.a.) üzerine yürüdü. Hz. Fâtıma (r.anhâ) araya girdi. Bir el kalktı. “Evet” dediler. “Müslüman olduk. Ne istersen yap!”
 
-Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü. Yaptığına pişman oldu. Kız kardeşinden sayfayı istedi: “Şu okuduğunuzu bana ver.” Kız kardeşi, “Ona ancak temiz olan dokunur” dedi.
+Hz. Ömer (r.a.) kız kardeşinin yüzündeki kanı gördü. Yaptığına pişman oldu. Kur'ân o günlerde henüz tek bir kitap değildi. Âyetler parça parça iniyor, sayfalara yazılıyordu. Kız kardeşinden sayfayı istedi: “Şu okuduğunuzu bana ver.” Kız kardeşi, “Ona ancak temiz olan dokunur” dedi.
 
 Mekke'nin çekindiği adam kalktı, yıkandı. Sayfayı eline aldı.
 
