@@ -178,3 +178,12 @@ Kaynak: `konular/ornek/dublaj-uslubu/` (Çağrı TR/EN 90 dk'şar, Ömer dizisi 
 - Anlatıcı değişmez: Enceladus, düz okuma.
 - Sınanacak: aynı kişinin sesi kliplerde aynı kalıyor mu. İngilizce sürüm için konuşan klipler ayrıca üretilir (ağız hareketi dile bağlı).
 - Sahâbîler ve Allah Resûlü (s.a.v.) bu yolla KONUŞTURULMAZ; sözlerini anlatıcı aktarır.
+
+## Karakter sesini sabit tutma (02.01.2027, Yasin'in sorusu: «sesler hep aynı mı olacak»)
+Video modeli her klipte sesi yeniden uydurur; aynı ses garanti değildir. Çözüm iki adım:
+1. Oyunculuk ve dudak: minimax-h3, `spokenLine` (vurgu, hız, duygu buradan gelir).
+2. Ses rengi: `vidiq_edit_media op=change_voice`, karakterin SABİT voiceId'siyle. Söz ve zamanlama korunur, dudak bozulmaz. 3 saniyeye 1 kredi (klip başına 2-3).
+Ölçüm (ortanca perde, Hz): Ümeyye 88/165/101 → 84/93/90 · Ebû Cehil 124/105 → 107/103.
+Ortam sesi bu adımda silinir: özgün klibin sessiz yerlerindeki ortam ve hafif oda yankısı karışımda geri eklenir (`anime/deneme/en_iyi_deve_sabit_ses.py`).
+Ses kadrosu (Yasin onayı BEKLENİYOR): Ümeyye bin Halef = J17lijyP1BHYcM7ld0Rg · Ebû Cehil = IuRRIAcbQK5AQk1XevPj · Ümeyye'nin eşi = tek cümle, henüz sabitlenmedi. Bir karaktere verilen ses başka karaktere verilmez; onaydan sonra değişmez.
+Sınır: Türkçe hazır ses az (2 erkek, 2 kadın). Öteki roller yabancı seslerle denenir; Türkçe söyleyiş klipten geldiği için olabilir, her biri kulakla onaylanır.
