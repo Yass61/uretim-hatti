@@ -1,0 +1,171 @@
+{
+ "ozet": "TRT 1'in Mehmed Fetihler Sultanı dizisinin tanıtımında, Sultan II. Mehmed'in İstanbul'un fethine ve tarihi misyonuna dair epik bir yemin eşliğinde savaş hazırlıkları gösterilmektedir. Mehmed'in miğferini takıp sefere odaklanmasıyla fetih vizyonu ve yayın tarihi izleyiciye duyurulur.",
+ "sure_sn": 57,
+ "kanca": {
+  "ilk_kare": "Sultan Mehmed'in saray koridorunda arkasındaki muhafızlarla kararlı adımlarla yürüdüğü puslu ve meşaleli sahne.",
+  "ilk_10sn": "Mehmed ve ardından saraydaki bir kadın figürü gösterilir; ardından atlı birliklerin savaş alanına hücumu eşliğinde epik dış ses yemine başlar.",
+  "soru": "Sultan Mehmed fetih yolundaki bu büyük hazırlığı ve engelleri nasıl aşacak?",
+  "soru_kac_sn": 5,
+  "cevap_kac_sn": 45
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 8,
+   "islev": "kanca",
+   "ne_olur": "Saray koridorundaki yürüyüşten savaş alanındaki atlı hücuma geçiş ve ilk yemin nidası duyulur.",
+   "duygu": "Gerilim ve merak"
+  },
+  {
+   "bas": 9,
+   "bit": 21,
+   "islev": "kuruluş",
+   "ne_olur": "Haliç'te yüzen kadırgalar, ormanda ilerleyen süvariler ve avluda toplanan yeniçeri ordusu gösterilir.",
+   "duygu": "Görkem ve azamet"
+  },
+  {
+   "bas": 22,
+   "bit": 30,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Ayasofya silüeti üzerine ezan sesi yankılanır ve manevi hedef vurgulanır.",
+   "duygu": "Manevi coşku ve beklenti"
+  },
+  {
+   "bas": 31,
+   "bit": 46,
+   "islev": "doruk",
+   "ne_olur": "Zırhını kuşanmış Sultan Mehmed, hazır olduğunu belirten yaverinin ardından savaş miğferini takarak doğrudan kameraya bakar.",
+   "duygu": "Kararlılık ve kudret"
+  },
+  {
+   "bas": 47,
+   "bit": 57,
+   "islev": "sonuç",
+   "ne_olur": "Savaş alanındaki patlama görüntüsünden sonra dizinin logosu ve yayın tarihi anons edilir.",
+   "duygu": "Heyecan ve çağrı"
+  }
+ ],
+ "merak_zinciri": [
+  "Sultan Mehmed'in sefere çıkış hazırlığı ve ordunun gücü gösterilir, bu hazırlığın İstanbul kuşatması olduğu Ayasofya sahnesinde (23. sn) netleşir.",
+  "Hünkârın miğferini takmasıyla (41. sn) fethin ve dizinin başlama anı yayın tarihiyle (50. sn) mühürlenir."
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 60,
+  "diyalog_payi_yuzde": 5,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 35,
+  "konusan_ses_sayisi": 3,
+  "cumle_uzunlugu": "Kısa, ritmik ve aforizma niteliğinde epik cümleler.",
+  "zaman_kipi": "Geniş zaman ve gelecek zaman kipleri.",
+  "dil_ozellikleri": [
+   "05-25 sn arasında her dizede tekrarlanan '... için Bismillah' ritmik nakarat yapısı",
+   "Kafiyeli ve secili fetih yemini dili ('ezilecek dağlar', 'aşılacak yollar', 'açılacak çağlar')"
+  ],
+  "didaktik_mi": "Açık bir ders yerine, tarihi misyon ve kararlılık şuuru epik tirat üzerinden aktarılmaktadır."
+ },
+ "ses": {
+  "anlatici_tonu": "Gür, epik, kararlı ve destansı bir tonlama.",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Koro ve orkestral etnik vokal",
+    "islev": "Mistik ve tarihi atmosferi kurma"
+   },
+   {
+    "sn": 26,
+    "tur": "Ezan sesi",
+    "islev": "Manevi doruk noktasını ve hedefi hissettirme"
+   },
+   {
+    "sn": 33,
+    "tur": "Ritmik savaş davulları ve zurna tınıları",
+    "islev": "Cenk hazırlığı ve tansiyon yükseltme"
+   }
+  ],
+  "sessizlik_anlari": [
+   30
+  ],
+  "efektler": [
+   "At kişnemesi ve nal sesleri (04. sn)",
+   "Kılıç çekilme ve savrulma sesi (06. sn)",
+   "Su şıpırtısı ve ahşap gıcırtısı (11. sn)",
+   "Yeniçeri ayak sesleri (20. sn)",
+   "Metal zırh şıngırtısı (34. sn)",
+   "Miğferin kafaya oturma klik sesi (39. sn)",
+   "Savaş alanı patlama ve barut gürlemesi (48. sn)",
+   "Dizi logosu metalik vuruş efekti (50. sn)"
+  ],
+  "kuran_tilaveti": null
+ },
+ "gorsel": {
+  "cizim_tarzi": "Canlı çekim (live-action) sinematik dönem draması prodüksiyonu.",
+  "renk_paleti": "Koyu kehribar, dumanlı gri, altın sarısı ve gece mavisi tonları.",
+  "isik": "Yüksek kontrastlı düşük anahtar ışıklandırma, pencereden süzülen hacimsel ışık demetleri ve gün batımı ters ışığı.",
+  "arka_plan_ayrintisi": "Osmanlı saray revakları, çinili ve oymalı taş duvarlar, Haliç kıyıları, sisli orman ve Ayasofya silüeti.",
+  "karakter_tasarimi": "Tarihi gerçekçiliğe uygun detaylı örme zırhlar, padişah sarığı, oymalı savaş miğferi ve yeniçeri börkleri.",
+  "karakter_tutarliligi": "Sultan Mehmed karakteri hem sivil saray kıyafetiyle hem de zırhlı muharebe haliyle tutarlıdır.",
+  "kutsal_kisiler_nasil_gosteriliyor": null,
+  "yazi_kullanimi": "Sol üstte kanal logosu, tanıtım sonunda 3 boyutlu metalik 'MEHMED FETİHLER SULTANI' logosu ve altında gün/saat bilgisi."
+ },
+ "teknik": {
+  "hareket_turu": "Tam hareketli sinematik kamera (kaydırma, ileri itme, drone genel çekimleri).",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "32. saniyedeki 'Hazırız hünkarım' repliğinde ve Mehmed'in mimiklerinde tam uyumludur.",
+  "ortalama_klip_sn": 2.5,
+  "yontem_tahmini": "Profesyonel yüksek çözünürlüklü dijital sinema kameraları, CGI destekli mekan/filo uzatmaları ve renk derecelendirme ile çekilmiş dizi prodüksiyonu."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 2,
+   "ne": "Taş kemer altından süzülen ışık huzmeleri içinde silüet halinde yürüyen saray kadını.",
+   "neden_etkili": "Işık-gölge dengesi ve sarayın gizemli atmosferini çok estetik yansıtıyor."
+  },
+  {
+   "sn": 12,
+   "ne": "Altın sarısı gün batımında Haliç'te ilerleyen Osmanlı kadırgaları.",
+   "neden_etkili": "Fethin en bilinen stratejik unsurunu epik bir sinematografiyle görselleştiriyor."
+  },
+  {
+   "sn": 24,
+   "ne": "Ayasofya'nın kubbesinin üzerine çöken gün ışığı ve yükselen ezan sesi.",
+   "neden_etkili": "Hedefin sembolik ve manevi ağırlığını tek bir kompozisyonda hissettiriyor."
+  },
+  {
+   "sn": 41,
+   "ne": "Mehmed'in miğferini takıp doğrudan objektife baktığı yakın plan.",
+   "neden_etkili": "Karakterin kararlılığını, hırsını ve fatih kimliğini izleyiciyle doğrudan göz teması kurarak aktarıyor."
+  },
+  {
+   "sn": 48,
+   "ne": "Savaş meydanında arkasında patlama olurken at süren zırhlı Mehmed.",
+   "neden_etkili": "Aksiyonun doruk noktasını göstererek yüksek bütçeli prodüksiyon kalitesini sergiliyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 14,
+   "ne": "Gemilerin arka planındaki şehir uzatmasının hafif yapay hissettiren CGI dokusu."
+  },
+  {
+   "sn": 20,
+   "ne": "Yeniçeri avlusundaki birliklerin diziliminin fazlasıyla simetrik ve durağan kalması."
+  }
+ ],
+ "kapanis": "Sultan Mehmed'in miğferini kuşanarak kameraya kilitlenmesi, savaş alanındaki infilak anı ve ardından TRT 1 yayın gününü belirten metalik logo ve dış ses anonsuyla fragman sonlanır.",
+ "izleten_3_neden": [
+  "Epik ve kafiyeli fetih yeminiyle örülmüş etkileyici dış ses tiradı.",
+  "Kostüm, zırh ve miğfer detaylarındaki yüksek prodüksiyon işçiliği.",
+  "Tarihi fethin hazırlık safhalarını kadırga, ordu ve lider üçgeninde hızlı tempoda harmanlaması."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Tanıtımda anlatımı birbirine bağlayan ritmik ve kafiyeli bir anahtar kelime/nakarat kullanmak ('... için Bismillah').",
+  "Görsel anlatımı doğrudan metinle senkronize ederek sözü görüntüyle kanıtlamak (dağ denince gemi, çağ denince Ayasofya göstermek).",
+  "Karakterin liderlik ve savaşçı yönünü vurgulamak için miğfer/kılıç kuşanma gibi ikonik hazırlık anlarına odaklanmak.",
+  "Işık demetleri ve düşük açılı ters ışık ile saray ve savaş ortamlarına mistik ve sinematik bir hacim kazandırmak.",
+  "Tarihi atmosferi kuvvetlendirmek için davul, koro ve ezan gibi kültürel ses ögelerini ses kuşağına katmanlı eklemek.",
+  "Ana karakterin kararlılığını pekiştirmek için doğrudan dördüncü duvarı kırıp kameraya baktığı yoğun bir yakın plan yerleştirmek.",
+  "Kurgu ritmini açılıştaki ağır havadan finale doğru hızlanan patlamalı savaş planlarına doğru kademeli olarak artırmak.",
+  "Saray entrikasını temsil eden zarif figürlerle cepheyi temsil eden zırhlı askerler arasında kontrast kurgu kurmak.",
+  "Tanıtım logosu ve yayın tarihi grafiğini dizinin ana materyali olan zırh ve kılıç metali dokusunda tasarlamak.",
+  "Her sahne değişiminde net bir mekânsal kontrast (koridor, deniz, sisli orman, avlu, savaş alanı) sunarak prodüksiyon büyüklüğünü sergilemek."
+ ]
+}

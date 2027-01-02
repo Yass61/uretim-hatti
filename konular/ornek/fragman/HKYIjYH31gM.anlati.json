@@ -1,0 +1,212 @@
+{
+ "ozet": "Antik Yunan kenti Kardia'da entelektüel merakı ve yetenekleriyle öne çıkan Eumenes'in sakin kütüphane günlerinden kanlı savaşlara uzanan geçmişini ve kaderini tanıtan bir anime fragmanıdır. Karakterin zihinsel gelişimi, travmatik anıları ve antik dünyanın çalkantılı siyasi-askeri ortamıyla yüzleşmesi dramatik bir kurguyla sunulmaktadır.",
+ "sure_sn": 122,
+ "kanca": {
+  "ilk_kare": "Beyaz zemin üzerinde stüdyo ve yapım şirketi logoları (MBS Animation ve Lidenfilms)",
+  "ilk_10sn": "Yıkık dökük bir alanda yürüyen Eumenes'in adımları gösterilir, ekranda MÖ 343 Kardia yazısı belirir ve anlatıcı geçmişe dönerek her şeyin o kütüphanede başladığını fısıldar.",
+  "soru": "Sıradan gibi görünen bu zeki gencin ardındaki karanlık ve kanlı geçmiş nedir?",
+  "soru_kac_sn": 10,
+  "cevap_kac_sn": 59
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 17,
+   "islev": "kanca",
+   "ne_olur": "Yıkıntılar arasında dolaşan Eumenes'in iç sesiyle kütüphane günlerine nostaljik ve gizemli bir geçiş yapılır.",
+   "duygu": "Melankoli ve merak"
+  },
+  {
+   "bas": 18,
+   "bit": 46,
+   "islev": "kuruluş",
+   "ne_olur": "Antik kentin limanı, okuldaki dersler, aile meclisi, disk atma idmanları ve sevgilisiyle sakin yürüyüşü gösterilir.",
+   "duygu": "Huzurlu, pastoral ve günlük yaşam ritmi"
+  },
+  {
+   "bas": 47,
+   "bit": 60,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Kanlı bir el, ölmekte olan bir kadının gözü ve kılıç tutan savaşçı bir kadın imgesiyle huzur bozulur.",
+   "duygu": "Şok ve tekinsizlik"
+  },
+  {
+   "bas": 61,
+   "bit": 100,
+   "islev": "dönüm",
+   "ne_olur": "Askeri hazırlıklar, zincirli köle görüntüleri ve babasının 'sen kimsede olmayan bir yeteneğe sahipsin' sözleriyle iç çatışma derinleşir.",
+   "duygu": "Gerilim ve keşif"
+  },
+  {
+   "bas": 101,
+   "bit": 133,
+   "islev": "doruk",
+   "ne_olur": "Eumenes'in kitaplardaki dünyanın gerçekliğin sadece ufak bir parçası olduğunu kavradığı replikle birlikte logo belirir.",
+   "duygu": "Aydınlanma ve epik ağırlık"
+  },
+  {
+   "bas": 134,
+   "bit": 141,
+   "islev": "sonuç",
+   "ne_olur": "Kanlı bir karşılaşma sonrası göz bebeğinde yansıyan figür ve 2027 Ocak yayın tarihi bilgileri ekrana gelir.",
+   "duygu": "Heyecan ve beklenti"
+  },
+  {
+   "bas": 142,
+   "bit": 122,
+   "islev": "sonuç",
+   "ne_olur": "Videonun sonuna eklenmiş farklı bir anime serisine ait koşan karakterler sekansı yer alır.",
+   "duygu": "Dinamizm"
+  }
+ ],
+ "merak_zinciri": [
+  "Eumenes kimdir ve neden yıkıntıları izlemektedir? (0-10 sn)",
+  "Huzurlu kütüphane hayatının arkasında nasıl bir sır gizlenmektedir? (11-46 sn)",
+  "Kanlar içindeki kadın ve kılıçlı silüet kime aittir? (47-60 sn)",
+  "Eumenes gerçekten köle midir yoksa soylu mu, zincirli ayaklar kime aittir? (118-125 sn)",
+  "Yaralı kılıç ustasıyla karşılaşmasında göz bebeğinde parlayan figür kimdir? (135-139 sn)"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 35,
+  "diyalog_payi_yuzde": 45,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 20,
+  "konusan_ses_sayisi": 5,
+  "cumle_uzunlugu": "Orta ve vurucu kısa cümleler",
+  "zaman_kipi": "Geçmiş zaman ve şimdiki zaman",
+  "dil_ozellikleri": [
+   "İç monolog ile dış diyalogların kurgusal geçişi (0:10-0:16)",
+   "Hatırlama tonunda felsefi sorgulama (1:17-1:32)",
+   "Zıtlık: Huzurlu gündelik hayat ile kanlı anıların ardışık kurgusu (0:46-0:49)"
+  ],
+  "didaktik_mi": "Ders doğrudan verilmez; bilginin kitaptan ibaret olmadığı, dünyanın gerçek çelişkilerle dolu olduğu karakterin aydınlanması üzerinden sezdirilir (1:25-1:32)."
+ },
+ "ses": {
+  "anlatici_tonu": "Düşünceli, ağırbaşlı ve melankolik",
+  "muzik": [
+   {
+    "sn": 2,
+    "tur": "Pastoral ve hafif yaylı/flüt temalı ezgi",
+    "islev": "Antik dönemin atmosferini ve dinginliği kurma"
+   },
+   {
+    "sn": 47,
+    "tur": "Düşük frekanslı karanlık ton ve yükselen epik orkestra",
+    "islev": "Travmatik kırılmayı ve askeri ciddiyeti vurgulama"
+   },
+   {
+    "sn": 105,
+    "tur": "Dramatik yaylılar ve vurmalı eşlik",
+    "islev": "Doruk noktasına doğru gerilimi tırmandırma"
+   }
+  ],
+  "sessizlik_anlari": [
+   {
+    "bas": 46,
+    "bit": 47
+   },
+   {
+    "bas": 58,
+    "bit": 59
+   },
+   {
+    "bas": 123,
+    "bit": 124
+   }
+  ],
+  "efektler": [
+   "Toprak zemine basan ayakkabı adımı (0:02)",
+   "Parşömen açılma sesi (0:22)",
+   "Disk fırlatma vınlaması (0:34)",
+   "Kılıç kınından çıkma / çekilme sesi (1:05)",
+   "Darbe ve yüzükoyun yere düşme sesi (1:11)",
+   "Yerde sürüklenen demir pranga zincir şıngırtısı (1:20)",
+   "Kılıç saplanma ve sıçrayan kan efekti (1:35)",
+   "Göz bebeğine ani odaklanma bas vurgusu (1:38)"
+  ],
+  "kuran_tilaveti": null
+ },
+ "gorsel": {
+  "cizim_tarzi": "Klasik çizgi estetiğine sahip geleneksel 2D anime tarzı; temiz çizgi hatları, gölgelendirmelerde dengeli tonlama ve Antik Yunan mimarisine sadık arka plan tasarımları.",
+  "renk_paleti": "Gündelik sahnelerde sıcak toprak tonları, bej, kiremit kırmızısı ve Akdeniz mavisi; anı/travma sahnelerinde desatüre sarımsı sepya tonları ve kan kırmızısı.",
+  "isik": "Açık alanlarda doğal güneş ışığı, iç mekanlarda mum/kandil ışığı kaynağı.",
+  "arka_plan_ayrintisi": "Antik tapınaklar, stoalar, parşömen kütüphaneleri ve liman gemileri dönemine uygun biçimde ayrıntılı çizilmiştir.",
+  "karakter_tasarimi": "Manga çizeri Hitoshi Iwaaki'nin özgün anatomik ve yüz hatları korunmuş; sakin bakışlı, yuvarlak yüzlü ana karakter ile sert hatlı savaşçılar arasındaki kontrast belirgin.",
+  "karakter_tutarliligi": "Ana karakterin çocukluk, gençlik ve yetişkinlik formları arasındaki görsel geçişler tutarlı, yüz modellemesinde kayma görülmemektedir.",
+  "kutsal_kisiler_nasil_gosteriliyor": null,
+  "yazi_kullanimi": "Tarih ve mekan bilgisi (MÖ 343 Kardia), orijinal mangaka ismi, kaligrafik anime logo başlığı ve çıkış tarihi/seslendirme kadrosu şık bir tipografiyle ekrana getirilmiştir."
+ },
+ "teknik": {
+  "hareket_turu": "Karışık: Yaklaşık %60 tam canlandırma ve karakter animasyonu, %40 durağan pan/kaydırma veya yavaş yakınlaşma kareleri.",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Geleneksel Japon animasyonundaki ağız açıp kapama (lip-flap) tekniğine uygun, sesle senkronize.",
+  "ortalama_klip_sn": 2.1,
+  "yontem_tahmini": "Lidenfilms stüdyosu tarafından dijital 2D animasyon yazılımları ve arka plan tabloları birleştirilerek geleneksel anime prodüksiyon boru hattıyla üretilmiştir."
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 48,
+   "ne": "Kanlar içindeki el ve ölmekte olan kadının tek gözüyle doğrudan bakışı",
+   "neden_etkili": "Sakin atmosferi bir anda parçalayan travmatik ve tekinsiz bir görsel kontrast oluşturur."
+  },
+  {
+   "sn": 102,
+   "ne": "Atın bacakları arasından kapıya bakan askerler ve Eumenes'in gözüne ani kesme",
+   "neden_etkili": "Kompozisyon derinliği ve askeri tehdidin ciddiyetini kusursuz aktarır."
+  },
+  {
+   "sn": 120,
+   "ne": "Çıplak ayaklarındaki prangalarla yürüyen köle sahnesi",
+   "neden_etkili": "Karakterin gelecekteki ya da geçmişteki kimlik kaybına ve kölelik statüsüne dair vurucu bir ipucu sunar."
+  },
+  {
+   "sn": 130,
+   "ne": "Siyah zemin üzerine fırça darbesiyle beliren 'Historie' logosu",
+   "neden_etkili": "Seslendirme monoloğunun felsefi ağırlığıyla birleşerek tanıtımı doruğa taşır."
+  },
+  {
+   "sn": 138,
+   "ne": "Göz bebeğinin merkezinde beliren silüet yansıması",
+   "neden_etkili": "Karakterin iç dünyasındaki uyanışı ve gelecekteki stratejist kimliğinin doğuşunu simgeler."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 142,
+   "ne": "Videonun sonuna eklenmiş Ushio to Tora serisine ait uyumsuz tanıtım parçası bütünlüğü bozmaktadır."
+  },
+  {
+   "sn": 33,
+   "ne": "Disk atma sahnesinde figürlerin hareket mekaniği biraz katı ve kısıtlı hissettirmektedir."
+  },
+  {
+   "sn": 44,
+   "ne": "Ağaç altındaki geniş plan statik kalarak sahnenin dinamizmini düşürmektedir."
+  },
+  {
+   "sn": 110,
+   "ne": "Yumruklaşma idmanındaki darbe animasyonu standart şablon hissi vermektedir."
+  },
+  {
+   "sn": 25,
+   "ne": "Oda içi diyalog sahnesindeki karakter pozisyonları durağan bir tablo izlenimi yaratmaktadır."
+  }
+ ],
+ "kapanis": "1:35'ten itibaren ani bir kılıçlı yüzleşme, gözbebeğinde parlayan silüet ve ardından 2027 Ocak yayın tarihiyle seslendirme kadrosu bilgileri ekrana gelir; sonrasında montaja iliştirilmiş başka bir anime sekansı akar.",
+ "izleten_3_neden": [
+  "Hitoshi Iwaaki'nin kültleşmiş tarihi mangasının uzun süredir beklenen anime uyarlaması olması.",
+  "Antik dünya gerçekçiliği ile karakterin zekaya ve stratejiye dayalı gizemli geçmişinin merak uyandırması.",
+  "Huzurlu bir antik kent yaşamından kanlı trajedilere hızla savrulan temposu ve atmosferik müzik kullanımı."
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Fragman açılışında net bir mekan-zaman tabelasıyla izleyiciyi doğrudan atmosfere sokun.",
+  "Dingin ve huzurlu anların arkasına aniden şok edici bir şiddet/travma karesi ekleyerek ritmi kırın.",
+  "Karakterin entelektüel becerisini fiziksel çatışmayla zıtlaştırarak derinlik kazandırın.",
+  "Göz bebeğine yaklaşma (zoom) tekniğini karakterin aydınlanma ya da kırılma anlarında anahtar metafor olarak kullanın.",
+  "Arka planlarda tarihi dönemin mimarisine ve gündelik nesnelerine özen gösterin.",
+  "Müzik geçişlerini sahne duygu değişimleriyle senkronize şekilde sert veya yumuşak kırılmalarla yönetin.",
+  "Diyalogları yalnızca laf kalabalığı olarak değil, felsefi ve tematik bir soru işareti bırakacak şekilde seçin.",
+  "Ana karakterin dış görünüşünü ve yüz anatomisini kilit duygusal anlarda manga kaynağına sadık tutun.",
+  "Askeri ve kitlesel tehditleri geniş ölçekli kompozisyonlar (bacak arasından görünen ordu vb.) ile görselleştirin.",
+  "Logo ve başlık kartını fragmanın en merak uyandırıcı felsefi repliğinin hemen ardından ekrana vurun."
+ ]
+}

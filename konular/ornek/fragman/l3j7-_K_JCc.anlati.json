@@ -1,0 +1,164 @@
+{
+ "ozet": "Mehmed: Fetihler Sultanı dizisinin yeni sezon tanıtımında Sultan Mehmed'in yeni hedefleri ve fetih vizyonu aktarılır. Saray içi entrikalar, savaş hazırlıkları ve siyasi çatışmalar tempolu sahnelerle duyurulur.",
+ "sure_sn": 85,
+ "kanca": {
+  "ilk_kare": "Zırhlı bir savaşçının karanlıkta aydınlanan görüntüsü.",
+  "ilk_10sn": "Savaş alanları, surlar ve fetih sahneleri eşliğinde Roma'nın son kalesine dair dış ses duyulur.",
+  "soru": "Sultan Mehmed'in yeni hedefi neresi olacak ve iç tehditler nasıl aşılacak?",
+  "soru_kac_sn": 10,
+  "cevap_kac_sn": 25
+ },
+ "yapi": [
+  {
+   "bas": 0,
+   "bit": 15,
+   "islev": "kanca",
+   "ne_olur": "Savaş görüntüleri ve Sultan Mehmed'in heybetli girişi gösterilir.",
+   "duygu": "Epik ve kararlı"
+  },
+  {
+   "bas": 15,
+   "bit": 35,
+   "islev": "kuruluş",
+   "ne_olur": "Hedefteki Pontus ve Vatikan vurgulanır, saraydaki hazırlıklar başlar.",
+   "duygu": "Merak ve gerilim"
+  },
+  {
+   "bas": 35,
+   "bit": 60,
+   "islev": "yükselen gerilim",
+   "ne_olur": "Yeniçeri eğitimi, ittifak tartışmaları ve devlet idaresine dair sert konuşmalar gerçekleşir.",
+   "duygu": "Ciddiyet ve baskı"
+  },
+  {
+   "bas": 60,
+   "bit": 75,
+   "islev": "doruk",
+   "ne_olur": "Prensese yönelik casusluk suçlaması ve ormandaki çatışma sahnesi verilir.",
+   "duygu": "Tehlike ve çatışma"
+  },
+  {
+   "bas": 75,
+   "bit": 85,
+   "islev": "sonuç",
+   "ne_olur": "Yayın tarihi ve saati duyurularak sultanın yürüyüşü gösterilir.",
+   "duygu": "Görkem"
+  }
+ ],
+ "merak_zinciri": [
+  "Pontus seferi başarıya ulaşacak mı (sn 24 - 85)?",
+  "İbrahim Bey ile kurulacak bağ engellenecek mi (sn 44 - null)?",
+  "Ormanda saldırıya uğrayan şehzade kurtulacak mı (sn 107 - null)?"
+ ],
+ "anlatim": {
+  "anlatici_payi_yuzde": 25,
+  "diyalog_payi_yuzde": 60,
+  "sessiz_ya_da_yalniz_muzik_yuzde": 15,
+  "konusan_ses_sayisi": 8,
+  "cumle_uzunlugu": "Kısa ve vurucu",
+  "zaman_kipi": "Geniş zaman ve şimdiki zaman",
+  "dil_ozellikleri": [
+   "Tirad ve buyruk içeren hitaplar (sn 11-19)",
+   "Karşıtlık ve koşul cümleleri (sn 100-104)"
+  ],
+  "didaktik_mi": "Devletin bekası ve birliğin önemi üzerine diyaloglar yoluyla dolaylı ders verilir."
+ },
+ "ses": {
+  "anlatici_tonu": "Gür, epik ve davetkar",
+  "muzik": [
+   {
+    "sn": 0,
+    "tur": "Orkestral epik tema",
+    "islev": "Tarihi atmosfer ve ciddiyet oluşturma"
+   },
+   {
+    "sn": 65,
+    "tur": "Hızlı tempolu aksiyon müziği",
+    "islev": "Gerilimi tırmandırma"
+   }
+  ],
+  "sessizlik_anlari": [
+   "1:04"
+  ],
+  "efektler": [
+   "Kılıç şakırtıları (sn 8)",
+   "Top patlaması (sn 7)",
+   "Kalabalık nidası (sn 15)",
+   "Kılıç kınından çıkma sesi (sn 39)",
+   "Vurma ve düşme sesleri (sn 107)"
+  ],
+  "kuran_tilaveti": null
+ },
+ "gorsel": {
+  "cizim_tarzi": "Canlı aksiyon / Sinematik dizi çekimi (animasyon değil)",
+  "renk_paleti": "Koyu altın sarısı, koyu kahverengi, gece mavisi ve kırmızı",
+  "isik": "Mum ışığı ağırlıklı iç mekanlar, sisli ve puslu açık hava",
+  "arka_plan_ayrintisi": "Tarihi saray dekorları, döneme uygun mobilyalar ve kaleler",
+  "karakter_tasarimi": "Dönem zırhları, sarıklar, kaftanlar ve batı tarzı kraliyet giysileri",
+  "karakter_tutarliligi": "Tamamen tutarlı, canlı oyuncular yer alıyor",
+  "kutsal_kisiler_nasil_gosteriliyor": null,
+  "yazi_kullanimi": "Yayın bilgisi veren alt bant ve sezon duyuru grafikleri yer alıyor"
+ },
+ "teknik": {
+  "hareket_turu": "Gerçek kamera çekimleri, dolly, vinç ve el kamerası kullanımı",
+  "yapay_zeka_izleri": [],
+  "dudak_senkronu": "Canlı çekim ve seslendirme tam uyumlu",
+  "ortalama_klip_sn": 2.5,
+  "yontem_tahmini": "Profesyonel film prodüksiyonu, CGI destekli mekanlar ve dijital renk düzenleme"
+ },
+ "en_guclu_5_sahne": [
+  {
+   "sn": 5,
+   "ne": "Sultan Mehmed'in fetih hedefi konuşması",
+   "neden_etkili": "Karakterin otoritesini net hissettiriyor."
+  },
+  {
+   "sn": 20,
+   "ne": "Harita üzerinden Pontus hedefinin açıklanması",
+   "neden_etkili": "Stratejik vizyonu görselleştiriyor."
+  },
+  {
+   "sn": 37,
+   "ne": "Yeniçeri ocağındaki kılıç talimi",
+   "neden_etkili": "Dinamik kamera açıları ve hareketler içeriyor."
+  },
+  {
+   "sn": 50,
+   "ne": "Devletin ikbali uyarısının yapıldığı yüzleşme",
+   "neden_etkili": "Dramatik tansiyonu yükseltiyor."
+  },
+  {
+   "sn": 107,
+   "ne": "Ormandaki kılıçlı pusu sahnesi",
+   "neden_etkili": "Fiziksel gerilim ve tempolu aksiyon sağlıyor."
+  }
+ ],
+ "zayif_5": [
+  {
+   "sn": 7,
+   "ne": "Körfezdeki patlama CGI görselinin yapaylığı."
+  },
+  {
+   "sn": 28,
+   "ne": "Tablo sahnesine geçişin durağanlığı."
+  }
+ ],
+ "kapanis": "Sultan tahtında otururken yeni sezon yayın günü ve saati sesli/yazılı duyurulur.",
+ "izleten_3_neden": [
+  "Tarihi fethin devamına dair merak",
+  "Yüksek prodüksiyonlu kostüm ve dekorlar",
+  "Saray içi iktidar savaşları"
+ ],
+ "tekrarlanabilir_kurallar": [
+  "Açılışı yüksek perdeden bir amaç cümlesiyle yap.",
+  "Fragman boyunca müzik temposunu kademeli artır.",
+  "Diyalogları kısa aforizmalar halinde sun.",
+  "Aksiyon sahnelerini entrika sahneleriyle harmanla.",
+  "Hedef coğrafyayı harita üzerinde somutlaştır.",
+  "İç ve dış çatışma unsurlarını dengeli dağıt.",
+  "Yakın plan yüz ifadeleriyle dramatik tansiyon kur.",
+  "Mekân seslerini ve vuruş efektlerini öne çıkar.",
+  "Merak unsurunu doruk noktasında cevapsız bırak.",
+  "Kapanışta net tarih ve çağrı ile bitir."
+ ]
+}

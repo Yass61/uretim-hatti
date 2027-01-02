@@ -1,0 +1,124 @@
+{
+ "tek_cumle": "Sultan II. Mehmed'in İstanbul'un fethine ve yeni bir çağ açmaya giden kutlu yürüyüşünü, hazırlıklarını ve kararlılığını sergileyen dizi tanıtımı.",
+ "bas_kisi_ve_istegi": "Sultan II. Mehmed; çağ kapatıp çağ açacak fethi gerçekleştirmek ve ordusunu sefere hazırlamak.",
+ "engel": "Aşılması gereken zorlu dağlar, kuşatılması gereken surlar ve fethedilmesi gereken kadim şehir.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Sultan Mehmed sarayda yürürken dış ses fetih yemini niteliğinde şiirsel sözler söyler; atlı akıncılar ve denizde ilerleyen gemiler gösterilir.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 4,
+   "yer": "Saray koridoru",
+   "kisiler": "Sultan II. Mehmed ve muhafızlar",
+   "ne_olur": "Sultan Mehmed saray koridorunda ağır ve kararlı adımlarla yürür.",
+   "ne_degisti": "Hükümdarın kararlı duruşu hissettirildi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Saraydaki dinginlikten savaş hazırlığındaki atlılara geçilir."
+  },
+  {
+   "bas": 4,
+   "bit": 9,
+   "yer": "Savaş alanı / açık arazi",
+   "kisiler": "Zırhlı atlılar / akıncılar",
+   "ne_olur": "Zırhlı atlı kılıcını kaldırır, askerler hücum düzeni alır.",
+   "ne_degisti": "Sefer ve savaş atmosferine girildi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Karadan denize, fethin donanma hazırlığına geçilir."
+  },
+  {
+   "bas": 9,
+   "bit": 16,
+   "yer": "Deniz / Haliç",
+   "kisiler": "Kalyonlar ve gemiciler",
+   "ne_olur": "Osmanlı gemileri suda ilerlerken dış ses dağların gemilerle aşılacağını vurgular.",
+   "ne_degisti": "Fethin stratejik unsuru olan gemiler sahneye girdi.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Denizden tekrar kara ordusunun orman içindeki ilerleyişine bağlanır."
+  },
+  {
+   "bas": 16,
+   "bit": 22,
+   "yer": "Sisli orman ve kışla avlusu",
+   "kisiler": "Süvariler ve Yeniçeriler",
+   "ne_olur": "Atlılar sisli ormanda ilerler, kışla avlusunda yeniçeriler nizami şekilde toplanır.",
+   "ne_degisti": "Ordunun büyüklüğü ve intizamı ortaya kondu.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Hedef olan İstanbul'un simgesi Ayasofya siluetine geçilir."
+  },
+  {
+   "bas": 22,
+   "bit": 30,
+   "yer": "İstanbul silueti / Ayasofya",
+   "kisiler": null,
+   "ne_olur": "Ayasofya'nın kubbesi üzerinde ezan sesi yükselirken gün ağarmaktadır.",
+   "ne_degisti": "Fethin manevi ve tarihsel gayesi somutlaştı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Manevi çağrıdan fethin mimarı Sultan Mehmed'in yüzüne odaklanılır."
+  },
+  {
+   "bas": 30,
+   "bit": 46,
+   "yer": "Otağ / Karargâh",
+   "kisiler": "Sultan II. Mehmed ve muhafızlar",
+   "ne_olur": "Komutanın 'Hazırız hünkârım' sözünün ardından Sultan Mehmed zırhını kuşanıp miğferini başına geçirir.",
+   "ne_degisti": "Sultan sefere ve savaşa bizzat hazır hale geldi.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Miğferin takılışının ardından savaş meydanındaki çarpışmaya kesilir."
+  },
+  {
+   "bas": 47,
+   "bit": 57,
+   "yer": "Savaş meydanı / Başlık ekranı",
+   "kisiler": "Sultan II. Mehmed, savaşçılar",
+   "ne_olur": "Meydanda patlamalar ve hücum anı gösterilir, ardından dizinin yayın tarihi logosu belirir.",
+   "ne_degisti": "Tanıtım doruk noktasına ulaşıp yayın bilgisiyle sonlandı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Tanıtım sona erer."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 12,
+   "iddia": "Gemilerin karadan yürütülerek dağların aşılması stratejisi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 24,
+   "iddia": "İstanbul'un fethinin bir çağ kapatıp yeni bir çağ açacağı ideali.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 32,
+   "ne": "Dramatik etkiyi artırmak amacıyla Sultan'ın miğfer takma ritüeli öncesinde söylenen 'Hazırız hünkârım' repliği."
+  }
+ ],
+ "kaynak_gosterimi": "yok",
+ "onceki_sonraki_bolume_bag": "Dizinin başlangıç bölümü için hazırlanan genel tanıtım fragmanıdır.",
+ "ders_nasil_veriliyor": "Teker teker sıralanan hedefler için 'Bismillah' nakaratı kullanılarak manevi inanç ve milli kararlılık vurgusu işlenmektedir.",
+ "son_30sn": "Sultan Mehmed'e hazır olunduğu bildirilir; Mehmed ağır çekimde kılıç kabzası işlemeli miğferini başına geçirir, ardından savaş alanındaki patlamalar ve hücum sahneleri eşliğinde dizinin yayın bilgileri ekrana gelir.",
+ "gereksiz_uzayan_yerler": [
+  "Miğferin yerleştirilip kilitlenmesi sahnesi ritmi bir miktar yavaşlatmaktadır."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Her aşamayı (bağlar, dağlar, sahalar, çağlar) 'Bismillah' nakaratıyla birbirine bağlayan epik dış ses metni.",
+  "Ayasofya görüntüsü eşliğinde ezan sesine geçilerek hedefin doğrudan manevi boyutuna bağlanması.",
+  "Sözün bitip miğferin takılmasıyla fiziksel eyleme ve aksiyona geçiş yapılması."
+ ],
+ "zayif_3_nokta": [
+  "Fragman yapısı nedeniyle karakter motivasyonları derinlemesine değil, salt epik sloganlarla sunulmuş.",
+  "Savaş alanı ve ordu görüntülerinde dijital efektlerin yapaylığı hissedilmektedir.",
+  "Sultan Mehmed'in zihinsel veya stratejik derinliğinden ziyade yalnızca fiziksel kararlılığına odaklanılmış."
+ ]
+}

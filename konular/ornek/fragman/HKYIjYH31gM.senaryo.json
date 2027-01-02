@@ -1,0 +1,124 @@
+{
+ "tek_cumle": "Antik Yunan kenti Kardiya'da zeki ve meraklı bir çocuk olan Eumenes'in kütüphanedeki günlerinden kanlı rüyalara, savaş ve kölelik gerçeklerine uzanan hayatını anlatan anime tanıtım fragmanı.",
+ "bas_kisi_ve_istegi": "Eumenes; dünyayı, kitapların ötesindeki hakikati ve zihnini kurcalayan gizemli rüyaların ardındaki gerçeği öğrenmek istiyor.",
+ "engel": "Toplumsal sınıf ayrımları, şiddet dolu dış dünya ve geçmişine/rüyalarına dair sırlar.",
+ "acilis": {
+  "ilk_soz_kimin": "Eumenes (yetişkin anlatıcı)",
+  "ilk_15sn": "Yetişkin Eumenes harabeler arasında yürürken ekranda M.Ö. 343 yılı Kardiya kenti yazısı belirir ve her şeyin başladığı kütüphanedeki çocukluğuna geçilir.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 17,
+   "yer": "Kardiya harabeleri ve kütüphane",
+   "kisiler": "Yetişkin Eumenes, Çocuk Eumenes",
+   "ne_olur": "Yetişkin Eumenes geçmişi anımsar, hikayenin kütüphanede başladığını söyler ve çocukluğunun uyuduğu masaya odaklanılır.",
+   "ne_degisti": "Şimdiki zamandan geçmişe dönüldü ve ana hikaye başlatıldı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Eser sahibinin jeneriğiyle çocukluk dönemine geçiş yapılır."
+  },
+  {
+   "bas": 18,
+   "bit": 30,
+   "yer": "Kardiya kenti, okul ve ev içi",
+   "kisiler": "Eumenes, öğretmeni, babası/koruyucusu",
+   "ne_olur": "Öğretmeni ve babası Eumenes'in derste dalgın olmasına rağmen kütüphanede okuduğu kitaplar sayesinde üstün başarı gösterdiğini konuşur.",
+   "ne_degisti": "Eumenes'in akranlarından farklı entelektüel seviyesi tescillendi.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Okuldan günlük sosyal hayata geçilir."
+  },
+  {
+   "bas": 31,
+   "bit": 46,
+   "yer": "Sokak, pazar yeri ve ağaç altı",
+   "kisiler": "Eumenes, arkadaşı, genç kız",
+   "ne_olur": "Arkadaşı disk atma idmanını izlemeyi önerir ama Eumenes genç kızla buluşup el ele gezer ve ağaç altında sohbet eder.",
+   "ne_degisti": "Karakterin huzurlu ve romantik gençlik bağı sergilendi.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 1,
+   "sonraki_sahneye_bag": "Huzurlu atmosfer aniden şok edici bir kâbusla bölünür."
+  },
+  {
+   "bas": 47,
+   "bit": 60,
+   "yer": "Kâbus / zihin dünyası",
+   "kisiler": "Eumenes, kanlar içindeki kadın, savaşçı kadın",
+   "ne_olur": "Eumenes kanlar içindeki can çekişen bir kadının gözlerini ve kılıç tutan savaşçı bir figürü görerek kim olduğunu sorar.",
+   "ne_degisti": "Karakterin bilinçaltındaki bastırılmış travma veya gizem açığa çıktı.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Rüyanın gerçek dünyadaki yankısına geçilir."
+  },
+  {
+   "bas": 61,
+   "bit": 128,
+   "yer": "Şehir meydanı, eğitim alanı, çöl",
+   "kisiler": "Eumenes, akıl hocası, askerler, köle",
+   "ne_olur": "Akıl hocası rüyayı saklamasını söyler; Eumenes dövüş talimi yapar, dünya haritasını inceler ve kitapların dünyayı anlamada yetersiz kaldığını fark eder.",
+   "ne_degisti": "Eumenes'in kitap dünyasından çıkıp çıplak gerçeklikle yüzleşme arzusu doğdu.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Hikayenin başlık kartı ekrana gelir."
+  },
+  {
+   "bas": 129,
+   "bit": 141,
+   "yer": "Kardiya sokakları",
+   "kisiler": "Eumenes, yaralı savaşçı",
+   "ne_olur": "Meydanda bir bıçaklı saldırı gerçekleşir, yaralı adam kanlar içinde Eumenes'e bakar ve yayın bilgisi verilir.",
+   "ne_degisti": "Durgun hayat şiddetle kesişti ve tanıtım zirve noktasında kapandı.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Tanıtım biter, bağımsız stüdyo klibine geçilir."
+  },
+  {
+   "bas": 142,
+   "bit": 122,
+   "yer": "Beyaz boşluk",
+   "kisiler": "Çeşitli anime karakterleri",
+   "ne_olur": "Ushio to Tora ve diğer serilerin karakterlerinin ileriye doğru atıldığı stüdyo tanıtım sekansı gösterilir.",
+   "ne_degisti": "Ana anlatı tamamen sonlandı.",
+   "anlatici_mi_diyalog_mu": null,
+   "gerilim_1_10": 1,
+   "sonraki_sahneye_bag": "Video sonlanır."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 3,
+   "iddia": "M.Ö. 343 yılında Yunan şehir devleti Kardiya'da geçen olaylar.",
+   "kaynak_soyleniyor_mu": "Ekranda yazı ile gösteriliyor."
+  },
+  {
+   "sn": 21,
+   "iddia": "Eumenes adlı tarihi figürün çocukluğunu Kardiya'da geçirdiği ve üstün bir okuma birikimine sahip olduğu iddiası.",
+   "kaynak_soyleniyor_mu": "Diyalogda geçiyor."
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 108,
+   "ne": "Eumenes'e 'o rüyayı kimseye anlatmaman daha hayırlı olur' denilerek kurgulanan gizemli rüya motifi dramatik kurgudur."
+  }
+ ],
+ "kaynak_gosterimi": "Tarihsel vesika yerine Hitoshi Iwaaki'nin 'Historie' adlı kurgusal mangası kaynak olarak sunulmaktadır (00:17).",
+ "onceki_sonraki_bolume_bag": "Bu bir anime fragmanıdır; Ocak 2027'de yayınlanacak olan dizinin başlangıcına çağrı yapar.",
+ "ders_nasil_veriliyor": "Kitaplardaki bilgilerin evrenin ve hayatın yalnızca küçücük bir parçası olduğu, hakikatin dışarıdaki tecrübeyle öğrenileceği iç ses tiradıyla aktarılmaktadır.",
+ "son_30sn": "Resmi yayın ve seslendirme kadrosu kartının ardından videoya montajlanmış bağımsız bir anime stüdyo sekansı yer almaktadır.",
+ "gereksiz_uzayan_yerler": [
+  "01:42 sonrasındaki alakasız stüdyo aksiyon klibi fragmanın tonunu bozmaktadır."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Yetişkin Eumenes'in harabelerdeki hüznünden kütüphanedeki çocukluk uykusuna yapılan şık geçiş.",
+  "Pastoral ve dingin çocukluk sahnelerinin aniden kanlı bir kâbus sekansıyla parçalanarak merak uyandırması.",
+  "'Kitaplar dünyanın sadece ufak bir parçasıdır' aforizmasıyla karakterin odasından çıkıp dünyaya açılma motivasyonunun kurulması."
+ ],
+ "zayif_3_nokta": [
+  "Fragman temposunda rüya ve suikast unsurları arasındaki nedensellik bağı havada kalmaktadır.",
+  "Yardımcı karakterlerin kim olduğu ve Eumenes ile bağları tanıtım içinde yeterince anlaşılamamaktadır.",
+  "Videonun sonuna eklenen farklı animeye ait sahneler ana fragmanın dramatik etkisini dağıtmaktadır."
+ ]
+}

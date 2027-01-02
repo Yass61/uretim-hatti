@@ -1,0 +1,131 @@
+{
+ "tek_cumle": "Fatih Sultan Mehmed'in İstanbul'un fethinin ardından yeni hedef olarak Pontus'u ve Kızıl Elma sayılan Vatikan'ı belirlemesini, buna karşı içerideki muhalefet ve şehzadenin aşkı üzerinden gelişen krizleri konu alan yeni sezon tanıtımı.",
+ "bas_kisi_ve_istegi": "Fatih Sultan Mehmed; Roma'nın kalıntılarını tamamen ortadan kaldırmak, Pontus ve ardından Kızıl Elma (Vatikan) fethini gerçekleştirmek.",
+ "engel": "İbrahim Bey'in Pontus ile kurmak istediği akrabalık bağı, saray içi siyasi muhalefet ve şehzadenin Prenses Julia'ya olan sevdası nedeniyle doğan kriz.",
+ "acilis": {
+  "ilk_soz_kimin": "kişi",
+  "ilk_15sn": "İstanbul kuşatması ve meydan savaşları montajı eşliğinde Mehmed'in 'Roma'nın son kalesi düşene dek Allah'ın aslanları durmayacaktır' sözleri ve yapımcı logosu gösterilir.",
+  "zaman": "ortadan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 14,
+   "yer": "Savaş alanı ve saray koridoru",
+   "kisiler": "Sultan Mehmed, askerler",
+   "ne_olur": "Savaş sahneleri hızla akar, Mehmed fethin devam edeceğini ilan eder.",
+   "ne_degisti": "İstanbul sonrası yeni fetihlerin başlayacağı duyurulur.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Mehmed'in saray avlusuna gelişiyle harita başındaki stratejiye bağlanır."
+  },
+  {
+   "bas": 15,
+   "bit": 30,
+   "yer": "Saray avlusu ve harita odası",
+   "kisiler": "Sultan Mehmed, maiyeti",
+   "ne_olur": "Mehmed harita başında sıradaki hedefin İkinci Roma olan Pontus, nihai hedefin ise Vatikan olduğunu açıklar.",
+   "ne_degisti": "Devletin yeni askeri rotası resmen ilan edilir.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Bu sefere karşı içeride yapılan kulis konuşmalarına geçilir."
+  },
+  {
+   "bas": 31,
+   "bit": 46,
+   "yer": "Saray odası ve divan",
+   "kisiler": "Muhalif beyler, kadınlar, Sultan Mehmed",
+   "ne_olur": "İbrahim Bey'in Pontus'la akrabalık kurma planı konuşulur; Mehmed gerekenin yapılacağını sertçe belirtir.",
+   "ne_degisti": "Sultan Mehmed iç muhalefete karşı tavrını netleştirir.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Şehzadeye yönelik baskı sahnesine geçilir."
+  },
+  {
+   "bas": 47,
+   "bit": 53,
+   "yer": "Saray bahçesi / revaklar",
+   "kisiler": "Şehzade, yaşlı devlet adamı",
+   "ne_olur": "Devlet adamı şehzadeye devletin ikbalinin şahsi sevdadan daha önemli olduğunu hatırlatır.",
+   "ne_degisti": "Şehzadenin duygusal tercihi ile hanedan sorumluluğu karşı karşıya gelir.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Pontus cephesindeki casusluk krizine bağlanır."
+  },
+  {
+   "bas": 54,
+   "bit": 64,
+   "yer": "Pontus sarayı ve Osmanlı otağı",
+   "kisiler": "Pontus Kralı/hükümdarı, Prenses Julia, Sultan Mehmed, Yeniçeri Ağası",
+   "ne_olur": "Prenses Julia'nın casus olduğu ifşa edilir; Mehmed yeniçerinin sefere hazır olup olmadığını sorar ve birlik çağrısı yapar.",
+   "ne_degisti": "Savaş hazırlıkları kesinleşir ve düşman tarafındaki casusluk açığa çıkar.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Şehzadenin ortadan kaybolması krizine geçilir."
+  },
+  {
+   "bas": 65,
+   "bit": 73,
+   "yer": "Harem ve orman",
+   "kisiler": "Saray kadınları, Şehzade, düşman askerleri, Sultan Mehmed",
+   "ne_olur": "Şehzadenin kaybolduğu haberi verilir; aynı anda şehzade ormanda çatışırken 'Julia' diye bağırır. Mehmed tahtta kılıcıyla bekler.",
+   "ne_degisti": "Aşk meselesi fiili bir çatışmaya ve kriz noktasına dönüşür.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Tanıtım kapanış ekranına bağlanır."
+  },
+  {
+   "bas": 74,
+   "bit": 85,
+   "yer": "Saray koridoru (tanıtım grafiği)",
+   "kisiler": "Sultan Mehmed ve muhafızları",
+   "ne_olur": "Dış ses dizinin yeni sezon yayın gününü ve saatini duyurur.",
+   "ne_degisti": "Bölüm tanıtımı tamamlanır.",
+   "anlatici_mi_diyalog_mu": "anlatıcı",
+   "gerilim_1_10": 2,
+   "sonraki_sahneye_bag": "Yok (tanıtım sonu)."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 21,
+   "iddia": "Sıradaki hedefin İkinci Roma olarak Pontus, nihai hedefin ise Vatikan (Kızıl Elma) olduğu ifadesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 42,
+   "iddia": "İbrahim Bey'in Pontus yönetimiyle akrabalık tesis etme girişimi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 54,
+   "iddia": "Prenses Julia'nın Osmanlı sarayına sızmış bir casus olarak nitelendirilmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 54,
+   "ne": "Prenses Julia karakteri ve şehzadenin ona olan aşkı üzerinden kurulan casusluk ve kaçırılma/çatışma örgüsü."
+  },
+  {
+   "sn": 50,
+   "ne": "'Devletin ikbali sizden de sevdanızdan da mühimdir' şeklindeki melodramatik dizi repliği."
+  }
+ ],
+ "kaynak_gosterimi": null,
+ "onceki_sonraki_bolume_bag": "İstanbul'un fethinin tamamlanmasının ardından Karadeniz/Pontus ve İtalya hedeflerini içeren yeni sezona doğrudan geçiş kurar.",
+ "ders_nasil_veriliyor": "Kişisel tutkuların ve aşkın devletin bekasının önüne geçemeyeceği; Türk ve İslam âleminin birliğinin cihan hakimiyeti için şart olduğu mesajıyla veriliyor.",
+ "son_30sn": "Şehzadenin saraydan kaçışı, ormandaki kılıçlı çatışması, Sultan Mehmed'in tahtta kılıç tutuşu ve yeni sezon yayın tarihi anonsu.",
+ "gereksiz_uzayan_yerler": [],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Pontus seferini soyut bir fetih yerine 'İkinci Roma' kavramıyla meşrulaştırıp Roma mirası üzerinden anlatmak.",
+  "Büyük siyasi çatışmayı saray içine ve bir şehzadenin yasak aşk ikilemine bağlayarak kişisel tansiyon üretmek.",
+  "Türk-İslam birliği söylemini iç muhalefet tehdidiyle aynı anda vererek dinamik bir drama zemini kurmak."
+ ],
+ "zayif_3_nokta": [
+  "Tanıtım gereği sahneler çok hızlı kesilmiş ve olayların arka planı yüzeysel kalmış.",
+  "Diyaloglar tarihsel gerçeklikten çok modern dizi kalıplarına ve didaktik slogana yaslanıyor.",
+  "Aşk ve casusluk çatışması klasik melodram formüllerini fazlasıyla tekrar ediyor."
+ ]
+}
