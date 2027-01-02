@@ -58,7 +58,7 @@ for i,(k,a,b,h,(z,cx,cy),_,A,et) in enumerate(S):
     s=round((b-a)/h*24)/24; bas.append(T); g=['-ss',str(a),'-t',str(b-a+.05),'-i',D+k.split('#')[0]+'.mp4']; fl=f"[0:v]{'setpts=PTS/'+str(h)+',minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,' if h!=1 else ''}fps=24,scale={int(1080*z)//2*2}:{int(1920*z)//2*2}:flags=lanczos:force_original_aspect_ratio=increase,crop=1080:1920:(iw-1080)*{cx}:(ih-1920)*{cy},unsharp=5:5:0.45,setsar=1,tpad=stop_mode=clone:stop_duration=1[v0]"; n=0
     for (q,w,m,t) in A:
         yol=f'y{i}_{n}.png'; t.startswith('L:') and (yol:='L'+t[2:]+'.png'); t.startswith('L:') or yazi(m,t,yol,et if t=='k' and n==([j for j,x in enumerate(A) if x[3]=='k']+[0])[0] else None); g+=['-loop','1','-framerate','24','-t',str(s),'-i',yol]
-        fl+=f";[{n+1}:v]format=rgba,fade=in:st={q}:d=0.12:alpha=1,fade=out:st={w-.1}:d=0.1:alpha=1[t{n}];[v{n}][t{n}]overlay=0:0:format=auto[v{n+1}]"; n+=1
+        fl+=f";[{n+1}:v]format=rgba,{f'fade=in:st={q}:d=0.12:alpha=1,' if q>=0 else ''}fade=out:st={w-.1}:d=0.1:alpha=1[t{n}];[v{n}][t{n}]overlay=0:0:format=auto[v{n+1}]"; n+=1
     son=",fade=out:st=%s:d=0.9"%(s-.9) if 0 else ''
     sh(['ffmpeg','-y','-v','error',*g,'-filter_complex',fl+f";[v{n}]format=yuv420p{son}[o]",'-map','[o]','-t',str(s),'-r','24','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p',f'p{i}.mp4']); L.append(f"file 'p{i}.mp4'"); T+=s
 N=int(T*SR); Y=np.zeros(N+SR,np.float32); rng=np.random.default_rng(5)

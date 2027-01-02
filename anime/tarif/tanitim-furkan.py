@@ -1,6 +1,6 @@
 # Tanıtım filmi (Yasin 02.01.2027 08:17). Kurucu: anime/klip_kurgu.py
 IS='/tmp/tanitim-furkan';CIKTI='/tmp/tanitim-furkan/tanitim-furkan.mp4'
-S=[('g17', 0.3, 3.2, 1, (1.0, 0.5, 0.5), None, [(0.3, 2.2, 'Bedir Savaşı’nı\nbiliyor musunuz?', 'a')], None),
+S=[('g17', 0.05, 2.95, 1, (1.0, 0.5, 0.5), None, [(0.3, 2.2, 'Bedir Savaşı’nı\nbiliyor musunuz?', 'a')], None),
  ('g31', 0.2, 3.6, 1, (1.0, 0.5, 0.5), None, [(0.05, 1.85, 'Kur’ân o güne\nbir ad verdi:', 'a'), (2.3, 3.35, 'Yevmü’l-Furkân.', 'a')], None),
  ('g10', 0.3, 3.5, 1, (1.0, 0.5, 0.5), None, [(0.6, 3.0, 'Hak ile bâtılın\nayrıldığı gün.', 'a')], None),
  ('kk01h', 0.3, 4.0, 1, (1.0, 0.5, 0.5), None, [(0.6, 3.2, 'Müslümanlar\nbir kervan için yola çıktı.', 'a')], None),
@@ -10,7 +10,7 @@ S=[('g17', 0.3, 3.2, 1, (1.0, 0.5, 0.5), None, [(0.3, 2.2, 'Bedir Savaşı’nı
  ('g32', 0.2, 3.6, 1, (1.0, 0.5, 0.5), None, [(0.3, 2.75, 'Ve Allah,\nmeleklerle yardım etti.', 'a')], None),
  ('g22', 0.2, 5.0, 0.87, (1.0, 0.5, 0.5), None, [(0.15, 5.3, '', 'L:BASLIK')], None),
  ('p13', 0.3, 3.6, 1, (1.0, 0.5, 0.5), None, [(0.05, 2.6, 'O gün inen âyetler\nve hadislerle.', 'a')], None),
- ('u01k', 0.3, 5.3, 1, (1.0, 0.5, 0.5), None, [(0.03, 1.6, 'Sade, temiz,', 'a'), (1.95, 4.2, 'ailece izleyebileceğiniz\nbir anlatım.', 'a')], None),
+ ('u01k', 0, 3.98, 0.8, (1.0, 0.5, 0.5), None, [(0.03, 1.6, 'Sade, temiz,', 'a'), (1.95, 4.2, 'ailece izleyebileceğiniz\nbir anlatım.', 'a')], None),
  ('kk18h', 0, 4.4, 1, (1.0, 0.5, 0.5), None, [(0.1, 9, '', 'L:TAKVIM')], None),
  ('p18', 0.2, 4.4, 1, (1.0, 0.5, 0.5), None, [(-0.2, 4.0, '', 'L:TAKVIM')], None),
  ('SON', 0, 4.8, 1, (1.0, 0.5, 0.5), None, [], None)]
