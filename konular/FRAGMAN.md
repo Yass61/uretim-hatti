@@ -4,7 +4,7 @@ Yasin'in tarifi (02.01.2027 08:10): sinema fragmanı değil, **tanıtım**: seri
 ## 1. KAPI (yaklaşık 50 sn)
 Hz. Ömer'in (r.a.) hayatını ne kadar biliyorsunuz?
 Allah Resûlü'nü (s.a.v.) öldürmek için kılıcını kuşanan adam, nasıl O'nun en yakınlarından biri oldu?
-Kız kardeşinin evinde ne okudu? Cennetle müjdelendiği hâlde neden kendini hep hesaba çekti? Halife iken neden sırtında un taşıdı?
+Kız kardeşinin evinde ne okudu? Cennetle müjdelendiği hâlde neden kendini hep hesaba çekti? Halife iken neden sırtında çuval taşıdı?
 Kapı, Hz. Ömer'in (r.a.) hayatını bölüm bölüm anlatıyor. Kılıcını kuşandığı günden, Allah Resûlü'nün (s.a.v.) yanına defnedildiği güne kadar.
 Her bölüm hadis ve siyer kaynaklarından. Kısa, sade, temiz. Ailece izleyebilirsiniz.
 SON-A (önce): Kapı, 8 Şubat'ta başlıyor. Takip edin.
