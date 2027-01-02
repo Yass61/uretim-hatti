@@ -128,9 +128,9 @@ Karısı sordu: “Medineli kardeşinin sözünü unuttun mu?”
 
 Her konakta devesini yanı başına bağladı.
 
-*Merak:* Her konakta dönmeye hazırdı. Bedir’e kadar dönemedi.
+*Merak (yeni, Yasin onayı bekliyor):* Niyeti ilk fırsatta dönmekti. Ama Bedir, her konakta biraz daha yaklaşıyordu.
 
-*Merak:* Medine yolunda ise iki Müslüman, Mekkelilere yakalanmıştı.
+*Merak:* O sırada, Medine yolunda iki Müslümanın önü kesildi. Atlı (kendi sesiyle): “Siz Muhammed’e katılacaksınız!” Anlatıcı: Bırakılmaları için tek bir şart vardı. [ani karartma, sessizlik, tek vuruş]
 
 *Görüntü:* **Deve.** Her konakta çadırın yanına bağlı aynı deve, her seferinde daha yorgun. Kapanış: Medine yolunda durdurulan iki yolcu.
 

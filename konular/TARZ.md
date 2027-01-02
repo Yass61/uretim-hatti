@@ -9,6 +9,7 @@ Yasin: «Bir tarzımız olsa, konularda rastgele üretim ve düzeltmelerle uğra
 5. **Dönüm anı:** en sakin, en uzun çekim.
 6. **Tilavet (varsa):** olay tamamlanınca. Önünde onu hazırlayan cümle («Kur'ân şöyle anlatır:»). Bir kez, kesilmez, altında ses yok, meal ekranda.
 7. **Merak (Yasin 28.12.2026: «mini dizi gibi, izleyen diğer bölümü merak etmeli»):** olay tamamlanır, ardından en çok iki kısa cümle sonraki bölümün kapısını açar: biri öne çıkar, bir haber yola çıkar, biri bir şeyi arar. Olmamış şey uydurulmaz, soru sorulmaz, ders verilmez. Yalnız dizinin son bölümü bağlanarak biter (ya da sonraki diziyi açar).
+   **Kesme noktası (Yasin 02.01.2027, Furkan 4'ü izleyince: «bir sonraki bölümü izlemesi için merakla bitmesi lazım, en iyi yabancı dizilerdeki gibi»):** son sahne haber vermez, olayın ORTASINDA kesilir: biri tehdit altındadır ya da karar vermek üzeredir, sonucu söylenmez, ekran aniden kararır. Denetim: son cümleden sonra izleyici «peki ne oldu?» diyebiliyor mu? Bölümün ana kişisinin akıbeti söylenmez (Furkan 4'te «Bedir'e kadar dönemedi» ipliği kapatıyordu). Bekleyen şey kaynakta gerçekten varsa kurulur.
 
 **Dizi bütünü:** sonraki bölümün soğuk açılışı önceki bölümün merakına cevap verir. Her dizide en az iki uzun iplik vardır; başta atılır, birkaç bölüm sonra çözülür (Furkan: «Hangi topluluk?» 1 → 10 → 16; Ümeyye 1 → 4 → 16 → 17; kumda gösterilen yerler 7 → 20; sancaktar kardeşler 11 → 22). Yine de her bölüm tek başına anlaşılır: ilk üç cümlede yer ve kişi söylenir.
 
