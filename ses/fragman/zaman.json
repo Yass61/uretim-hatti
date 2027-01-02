@@ -1,0 +1,97 @@
+{
+ "a1": {
+  "once": null,
+  "sure": 2.8,
+  "eslesme": 1.0
+ },
+ "a2": {
+  "once": 0.88,
+  "sure": 2.5,
+  "eslesme": 1.0
+ },
+ "a3": {
+  "once": 0.58,
+  "sure": 3.02,
+  "eslesme": 1.0
+ },
+ "a4": {
+  "once": 0.5,
+  "sure": 2.34,
+  "eslesme": 1.0
+ },
+ "a5": {
+  "once": 1.08,
+  "sure": 4.66,
+  "eslesme": 1.0
+ },
+ "a6": {
+  "once": 0.84,
+  "sure": 0.58,
+  "eslesme": 1.0
+ },
+ "a7": {
+  "once": null,
+  "sure": 4.1,
+  "eslesme": 1.0
+ },
+ "a8": {
+  "once": 1.18,
+  "sure": 4.86,
+  "eslesme": 0.83
+ },
+ "a9": {
+  "once": 0.46,
+  "sure": 6.9,
+  "eslesme": 0.75
+ },
+ "a10": {
+  "once": 0.7,
+  "sure": 1.46,
+  "eslesme": 1.0
+ },
+ "b1": {
+  "once": null,
+  "sure": 1.44,
+  "eslesme": 1.0
+ },
+ "b2": {
+  "once": 0.72,
+  "sure": 1.1,
+  "eslesme": 1.0
+ },
+ "b3": {
+  "once": 0.48,
+  "sure": 1.04,
+  "eslesme": 1.0
+ },
+ "b4": {
+  "once": 0.7,
+  "sure": 3.2,
+  "eslesme": 1.0
+ },
+ "b5": {
+  "once": 0.7,
+  "sure": 2.5,
+  "eslesme": 1.0
+ },
+ "b6": {
+  "once": 0.62,
+  "sure": 1.48,
+  "eslesme": 1.0
+ },
+ "b7": {
+  "once": null,
+  "sure": 4.3,
+  "eslesme": 1.0
+ },
+ "b8": {
+  "once": 0.9,
+  "sure": 7.8,
+  "eslesme": 0.75
+ },
+ "b9": {
+  "once": 1.26,
+  "sure": 4.96,
+  "eslesme": 1.0
+ }
+}
