@@ -1,0 +1,31 @@
+name: Hazır videoyu takvime koy
+# Sohbette kurulup onaylanan video: "hazir" dalındaki <ad>.mp4 → Instagram, sonra Facebook/TikTok/YouTube. Kayıtta olana ikinci kez göndermez.
+on:
+  workflow_dispatch:
+    inputs:
+      adlar: { description: "kapi-fragman furkan-fragman", required: true }
+permissions: { contents: write }
+concurrency: { group: dagit, cancel-in-progress: false }
+jobs:
+  koy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { POSTPROXY_API_KEY: "${{ secrets.POSTPROXY_API_KEY }}", ADLAR: "${{ inputs.adlar }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: |
+          echo "$ADLAR" | grep -Eq '^[a-z0-9 -]{1,200}$'; pip install -q requests; which ffprobe >/dev/null || bash ffmpeg-kur.sh
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          kaydet() {
+            git add bolumler/*/yayin.jsonl bolumler/*/dagitim.jsonl
+            git diff --cached --quiet || git commit -qm "Takvim: $ADLAR [skip ci]"
+            for i in 1 2 3 4 5 6; do git pull -q --rebase --autostash && git push -q && break; [ "$i" = 6 ] && exit 1; sleep $((i*3)); done
+          }
+          trap kaydet EXIT
+          for AD in $ADLAR; do
+            mkdir -p "bolumler/$AD/uretim"
+            git fetch -q --depth 1 origin hazir; git show "FETCH_HEAD:$AD.mp4" > "bolumler/$AD/uretim/video.mp4"; cp "bolumler/$AD/uretim/video.mp4" "bolumler/$AD/uretim/video-en.mp4"
+            [ -f "bolumler/$AD/yayin.jsonl" ] || python3 paylas.py "bolumler/$AD/bolum.json"
+            for P in facebook tiktok youtube; do python3 dagit.py "$AD" --platform $P || echo "HATA $AD $P"; done
+          done

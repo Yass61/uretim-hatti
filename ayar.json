@@ -1,94 +1,94 @@
 {
-  "_not": "Hattın ayarları. Ses: kör prova tur 3'te Gemini TTS Enceladus (3.1 flash) seçildi; paragraf tek parça okunur. Tilavet: Sa'd el-Gâmidî (EveryAyah). Görsel: sahne başına 1 aday; bilgi sahneleri (ayet, harita, alıntı, son) kodla çizilir.",
-  "butce_usd": 1.5,
-  "ses": {
-    "motor": "gemini",
-    "model": "gemini-3.1-flash-tts-preview",
-    "ses": "Enceladus",
-    "blok": true,
-    "tempo": 1.04
-  },
-  "gorsel": {
-    "saglayici": "pollinations",
-    "aday": 1,
-    "_not": "saglayici: pollinations (ücretsiz FLUX + Real-ESRGAN x2; düşerse görsel başına Gemini yedeği) | gemini | recraft | fal. Yasin 20.12.2026: 'maliyeti uygun olan; aralarında çok fark yok'.",
-    "saglayicilar": {},
-    "toplu": true,
-    "toplu_bekleme_dk": 300,
-    "_toplu": "toplu=true: Gemini Batch API (yarı fiyat, hedef 24 sa). Bölüm üretimi görselleri bekler; toplu_bekleme_dk içinde gelmezse iş iptal edilir ve normal fiyatla üretilir."
-  },
-  "denetim": {
-    "model": "gemini-flash-latest",
-    "gecme_puani": 8,
-    "ornek_kare": 8
-  },
-  "fiyatlar": {
-    "elevenlabs": 0.08,
-    "google": 0.0,
-    "azure": 0.016,
-    "gemini": 0.02
-  },
-  "tilavet": {
-    "okuyucu": "Ghamadi_40kbps"
-  },
-  "yayin": {
-    "_not": "Postproxy. taslak=true: gönderi taslak açılır, panelden elle yayınlanır. İlk bölümler bu şekilde; güven oluşunca false.",
-    "taslak": false,
-    "profiller": [
-      "pXUmdG"
-    ],
-    "takvim": {
-      "gunler": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "saat": "19:00"
-    },
-    "hemen": true,
-    "ara_saat": 2,
-    "duyurular": [
- {
-  "ilk": "2026-12-31",
-  "son": "2027-01-31",
-  "metin": "Bu sayfada her gün kaynağıyla söz, âyet ve hadis var. Ramazan'da: KAPI · Hz. Ömer (r.a.) dizisi."
+ "_not": "Hattın ayarları. Ses: kör prova tur 3'te Gemini TTS Enceladus (3.1 flash) seçildi; paragraf tek parça okunur. Tilavet: Sa'd el-Gâmidî (EveryAyah). Görsel: sahne başına 1 aday; bilgi sahneleri (ayet, harita, alıntı, son) kodla çizilir.",
+ "butce_usd": 1.5,
+ "ses": {
+  "motor": "gemini",
+  "model": "gemini-3.1-flash-tts-preview",
+  "ses": "Enceladus",
+  "blok": true,
+  "tempo": 1.04
  },
- {
-  "ilk": "2027-02-01",
-  "son": "2027-02-07",
-  "metin": "KAPI · Hz. Ömer (r.a.) dizisi Ramazan'ın ilk günü, 8 Şubat 19.00'da bu sayfada başlıyor."
+ "gorsel": {
+  "saglayici": "pollinations",
+  "aday": 1,
+  "_not": "saglayici: pollinations (ücretsiz FLUX + Real-ESRGAN x2; düşerse görsel başına Gemini yedeği) | gemini | recraft | fal. Yasin 20.12.2026: 'maliyeti uygun olan; aralarında çok fark yok'.",
+  "saglayicilar": {},
+  "toplu": true,
+  "toplu_bekleme_dk": 300,
+  "_toplu": "toplu=true: Gemini Batch API (yarı fiyat, hedef 24 sa). Bölüm üretimi görselleri bekler; toplu_bekleme_dk içinde gelmezse iş iptal edilir ve normal fiyatla üretilir."
  },
- {
-  "ilk": "2027-02-08",
-  "son": "2027-02-23",
-  "metin": "KAPI · Hz. Ömer (r.a.) dizisi bu sayfada, 14 bölüm."
- }
-],
-    "kart_onay": "otomatik",
-    "_kart_onay_not": "Yasin 29.12.2026: 'Artık bütün bir sosyal medyanın kontrolü ve paylaşımı sende'. otomatik: kart takvime girer, Telegram'a bilgi ve Durdur düğmesiyle gider. telegram: eski düzen, onaysız çıkmaz."
+ "denetim": {
+  "model": "gemini-flash-latest",
+  "gecme_puani": 8,
+  "ornek_kare": 8
+ },
+ "fiyatlar": {
+  "elevenlabs": 0.08,
+  "google": 0.0,
+  "azure": 0.016,
+  "gemini": 0.02
+ },
+ "tilavet": {
+  "okuyucu": "Ghamadi_40kbps"
+ },
+ "yayin": {
+  "_not": "Postproxy. taslak=true: gönderi taslak açılır, panelden elle yayınlanır. İlk bölümler bu şekilde; güven oluşunca false.",
+  "taslak": false,
+  "profiller": [
+   "pXUmdG"
+  ],
+  "takvim": {
+   "gunler": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "saat": "19:00"
   },
-  "haftalik": {
-    "adet": 9,
-    "aylik_ust": 36,
-    "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
+  "hemen": true,
+  "ara_saat": 2,
+  "duyurular": [
+   {
+    "ilk": "2026-12-31",
+    "son": "2027-01-31",
+    "metin": "Bu sayfada her gün kaynağıyla söz, âyet ve hadis var. Ramazan'da: KAPI · Hz. Ömer (r.a.) dizisi."
+   },
+   {
+    "ilk": "2027-02-01",
+    "son": "2027-02-07",
+    "metin": "KAPI · Hz. Ömer (r.a.) dizisi Ramazan'ın ilk günü, 8 Şubat 19.00'da bu sayfada başlıyor."
+   },
+   {
+    "ilk": "2027-02-08",
+    "son": "2027-02-23",
+    "metin": "KAPI · Hz. Ömer (r.a.) dizisi bu sayfada, 14 bölüm."
+   }
+  ],
+  "kart_onay": "otomatik",
+  "_kart_onay_not": "Yasin 29.12.2026: 'Artık bütün bir sosyal medyanın kontrolü ve paylaşımı sende'. otomatik: kart takvime girer, Telegram'a bilgi ve Durdur düğmesiyle gider. telegram: eski düzen, onaysız çıkmaz."
+ },
+ "haftalik": {
+  "adet": 9,
+  "aylik_ust": 36,
+  "_not": "Her hafta kuyruktan 'yazildi' durumundaki ilk 'adet' bölüm üretilir; ayda en çok 'aylik_ust' bölüm."
+ },
+ "aylik_butce_usd": 16,
+ "dagitim": {
+  "_not": "Instagram dışındaki hesaplar (dagit.py). Hesap Postproxy'ye bağlanınca 'acik' true yapılır. YouTube ana dili İngilizce: yalnız bolum.json'da 'en' alanı olan bölüm gider.",
+  "facebook": {
+   "acik": true,
+   "sayfa": "1423097530897991"
   },
-  "aylik_butce_usd": 16,
-  "dagitim": {
-    "_not": "Instagram dışındaki hesaplar (dagit.py). Hesap Postproxy'ye bağlanınca 'acik' true yapılır. YouTube ana dili İngilizce: yalnız bolum.json'da 'en' alanı olan bölüm gider.",
-    "facebook": {
-      "acik": true,
-      "sayfa": "1423097530897991"
-    },
-    "tiktok": {
-      "acik": true
-    },
-    "youtube": {
-      "acik": false,
-      "kategori": "27"
-    }
+  "tiktok": {
+   "acik": true
+  },
+  "youtube": {
+   "acik": true,
+   "kategori": "27"
   }
+ }
 }
