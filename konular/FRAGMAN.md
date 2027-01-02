@@ -50,3 +50,6 @@
 - «Çocuklara tavsiye» yerine «ailece»: YouTube çocuk videosu saymasın (yorum, bildirim, kişisel reklam kapanır).
 
 - Verilen sözler tutulmalı: Kapı 8 Şubat'tan pazar hariç her akşam 19.00, tamamı 8 Şubat'ta YouTube'da; Furkan 24 Şubat'tan haftada üç bölüm.
+
+## Çekildi (02.01.2027)
+Tarifler: `anime/tarif/fragman-kapi.py` (51 sn), `anime/tarif/fragman-furkan.py` (56 sn). 17 yeni klip, 408 kredi; çizim ~1 $. Yasin izleyip onaylayınca: Kapı 1 Şubat, Furkan 17 Şubat.
