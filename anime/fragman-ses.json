@@ -1,0 +1,58 @@
+{
+ "_not": "Tanıtım filmleri 3. düzen (Yasin onayı 02.01.2027 11:44)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "model": "gemini-3.1-flash-tts-preview",
+  "stil": "Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "paragraf": {
+  "p1": [
+   "a1",
+   "a2",
+   "a3",
+   "a4",
+   "a5",
+   "a6"
+  ],
+  "p2": [
+   "a7",
+   "a8",
+   "a9",
+   "a10"
+  ],
+  "p3": [
+   "b1",
+   "b2",
+   "b3",
+   "b4",
+   "b5",
+   "b6"
+  ],
+  "p4": [
+   "b7",
+   "b8",
+   "b9"
+  ]
+ },
+ "soz": {
+  "a1": "Bir kapıdan, öldürmek için çıktı.",
+  "a2": "Bir kapıdan, öfkeyle girdi.",
+  "a3": "Bir kapıyı, iman etmek için çaldı.",
+  "a4": "Bir kapıda, cennetle müjdelendi.",
+  "a5": "Bir gün sordu: O kapı açılacak mı, kırılacak mı?",
+  "a6": "Kırılacak.",
+  "a7": "Adını herkes bilir. Hayatını merak ediyor musun?",
+  "a8": "Kapı. Hazreti Ömer'in, radıyallahu anh, hayatı.",
+  "a9": "On dört bölüm. Sekiz Şubat'tan itibaren her akşam, pazar hariç. Tamamı YouTube'da.",
+  "a10": "Ömer izin istiyor.",
+  "b1": "Bedir'i biliyor musun?",
+  "b2": "Bir yanda bin kişi.",
+  "b3": "Bir yanda üç yüz.",
+  "b4": "Kaçmak için aldığı deve, onu Bedir'e getirdi.",
+  "b5": "Bir safta baba. Karşısında oğlu.",
+  "b6": "Ve gökten yardım indi.",
+  "b7": "Kur'ân o güne bir ad verdi: Furkan.",
+  "b8": "Yirmi dört Şubat'tan itibaren haftada üç bölüm. Instagram, TikTok, Facebook ve YouTube'da.",
+  "b9": "Gözcü döndü, dedi ki: Medine'nin develeri ölüm taşıyor."
+ }
+}

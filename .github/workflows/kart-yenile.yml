@@ -1,0 +1,22 @@
+name: Takvimdeki kartları yeni düzenle değiştir
+on:
+  workflow_dispatch:
+    inputs:
+      sinir: { description: "bu andan (UTC) önce takvime girmiş kartlar", required: true }
+      adet: { description: "en çok kaç kart", default: "1" }
+permissions: { contents: write }
+concurrency: { group: dagit, cancel-in-progress: false }
+jobs:
+  kart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env: { POSTPROXY_API_KEY: "${{ secrets.POSTPROXY_API_KEY }}", SINIR: "${{ inputs.sinir }}", ADET: "${{ inputs.adet }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          bash ffmpeg-kur.sh; pip install -q -r requirements.txt
+          git config user.name "uretim-hatti"; git config user.email "actions@users.noreply.github.com"
+          python3 -u kart_yenile.py "$SINIR" "$ADET"
