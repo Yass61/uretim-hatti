@@ -1,0 +1,223 @@
+{
+ "tek_cumle": "Hz. Ömer'in İslam'a girdiği andan itibaren adalet, merhamet ve tevazu merkezli hilafet dönemindeki önemli dönüm noktaları ve şehadeti anlatılmaktadır.",
+ "bas_kisi_ve_istegi": "Hz. Ömer; başlangıçta İslam'ı yok etme hırsındayken hidayete erdikten sonra Allah'ın rızasını, adaleti, ümmetin refahını ve dinin izzetini tesis etmek istemektedir.",
+ "engel": "Cahiliye taassubu, kıtlık ve tebaanın açlığı, Nil Nehri kuraklığı gibi krizler, pagan gelenekler ve kendisine kin besleyen Ebu Lü'lüe'nin suikast girişimi.",
+ "acilis": {
+  "ilk_soz_kimin": "anlatıcı",
+  "ilk_15sn": "Mekke'de sabah vaktinde Kâbe ve şehir sokakları kuşbakışı gösterilirken anlatıcı kalplerdeki karanlıktan ve müşriklerin toplantısından bahseder.",
+  "zaman": "baştan"
+ },
+ "sahneler": [
+  {
+   "bas": 0,
+   "bit": 78,
+   "yer": "Mekke sokakları ve Dârünnedve benzeri meclis",
+   "kisiler": "Müşrik ileri gelenleri, Hz. Ömer",
+   "ne_olur": "Müşrikler toplanıp Hz. Muhammed'in ilahlarını inkar ettiğini söylerken Hz. Ömer kılıcını kuşanıp fitneyi bitireceğini söyleyerek yola çıkar.",
+   "ne_degisti": "Ömer, Hz. Peygamber'i öldürme kastıyla kılıcını kuşanarak harekete geçer.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Sokakta karşılaştığı adamın yönlendirmesiyle kız kardeşinin evine gider."
+  },
+  {
+   "bas": 79,
+   "bit": 134,
+   "yer": "Mekke sokakları",
+   "kisiler": "Hz. Ömer, Nuaym b. Abdullah",
+   "ne_olur": "Yolda karşılaştığı kişi Ömer'e önce kendi ev halkının (kız kardeşi Fatıma ve eniştesi Said) Müslüman olduğunu söyler.",
+   "ne_degisti": "Ömer'in öfkesinin hedefi Hz. Peygamber'den kendi ailesine çevrilir.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Öfkeyle kız kardeşi Fatıma'nın evine yönelir."
+  },
+  {
+   "bas": 135,
+   "bit": 253,
+   "yer": "Fatıma bint el-Hattab'ın evi",
+   "kisiler": "Fatıma bint el-Hattab, Said b. Zeyd, Habbab b. Eret, Hz. Ömer",
+   "ne_olur": "Evdekiler Taha Suresi'ni okurken Ömer baskın yapar; Fatıma'nın kararlılığı karşısında yumuşar, yıkanıp sayfaları okur ve etkilenir.",
+   "ne_degisti": "Ömer'in kalbindeki düşmanlık yerini hidayete ve teslimiyete bırakır.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Hz. Peygamber'in yanına gitmeye karar verir."
+  },
+  {
+   "bas": 254,
+   "bit": 345,
+   "yer": "Dârü'l-Erkam",
+   "kisiler": "Hz. Ömer, Hz. Hamza, Hz. Peygamber (temsili nur), sahabeler",
+   "ne_olur": "Ömer kapıyı çalar, Hz. Hamza onu karşılar; Ömer iman ettiğini açıklar, topluca tekbir getirilir ve artık açıkça namaz kılınacağı ilan edilir.",
+   "ne_degisti": "Müslümanlar gizlilikten çıkıp açıkça ibadet edebilecek güce ve cesarete kavuşur.",
+   "anlatici_mi_diyalog_mu": "diyalog",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Zaman sıçramasıyla 20 yıl sonrasına, Ömer'in halifelik dönemine geçilir."
+  },
+  {
+   "bas": 346,
+   "bit": 530,
+   "yer": "Medine sokakları ve çöl kenarındaki çadır/kulübe",
+   "kisiler": "Halife Ömer, yardımcısı Aslam, yaşlı kadın, aç çocuklar",
+   "ne_olur": "Ömer gece teftişinde ağlayan çocukların sesini duyar; tencerede taş kaynatan çaresiz anneyle konuşur ve durumdan habersiz olduğu için kendini suçlar.",
+   "ne_degisti": "Ömer tebaasının açlığını ilk elden öğrenir ve derhal harekete geçer.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Yardım getirmek için bizzat Beytülmal'e gider."
+  },
+  {
+   "bas": 531,
+   "bit": 741,
+   "yer": "Beytülmal ve yoksul ailenin evi",
+   "kisiler": "Halife Ömer, Aslam, yaşlı kadın, çocuklar",
+   "ne_olur": "Ömer un çuvalını bizzat taşır, kendi eliyle ateş yakıp yemek pişirir, çocukları doyurur ve aileye maaş bağlatır.",
+   "ne_degisti": "Ailenin mağduriyeti giderilir, adaletin sarayda değil sokakta tecelli ettiği gösterilir.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 4,
+   "sonraki_sahneye_bag": "Mısır'daki Nil Nehri krizine geçiş yapılır."
+  },
+  {
+   "bas": 742,
+   "bit": 1225,
+   "yer": "Mısır (Fustat) ve Medine",
+   "kisiler": "Amr b. el-As, Mısırlı yaşlı adam, halk, ulak, Halife Ömer",
+   "ne_olur": "Nil kuruyunca halk eski pagan adeti olan kız kurban etmeyi teklif eder. Amr durumu Ömer'e yazar. Ömer nehre hitaben bir mektup yollar; mektup nehre atılınca Nil taşar.",
+   "ne_degisti": "Cahiliye hurafesi engellenir, tevekkül ve tevhid inancı sayesinde Nil yeniden akmaya başlar.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 7,
+   "sonraki_sahneye_bag": "Medine'de süt satan kadının evindeki ahlak imtihanına geçilir."
+  },
+  {
+   "bas": 1226,
+   "bit": 1623,
+   "yer": "Medine sokakları ve sütçü kadının evi",
+   "kisiler": "Halife Ömer, Aslam, sütçü anne, kızı, Asım b. Ömer",
+   "ne_olur": "Gece teftişinde annenin süte su katma ısrarına kızın 'Ömer görmese de Allah görüyor' cevabını duyan Ömer, kızı oğlu Asım ile evlendirir.",
+   "ne_degisti": "Takva ve dürüstlük mükâfatlandırılır, mütevazı bir halk kızı halifenin gelini olur.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Şam cephesindeki Yermük Savaşı haberine geçilir."
+  },
+  {
+   "bas": 1624,
+   "bit": 1734,
+   "yer": "Medine ve Yermük meydanı",
+   "kisiler": "Ulak, Halife Ömer, esirler, Müslüman askerler",
+   "ne_olur": "Yermük Zaferi haberi gelir; Ömer zaferin Allah'a ait olduğunu hatırlatır ve esirlere adil, şefkatli davranılmasını emreder.",
+   "ne_degisti": "Büyük zafer karşısında kibir değil şükür ve esirlere merhamet esası pekiştirilir.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 5,
+   "sonraki_sahneye_bag": "Kudüs'ün anahtarlarının teslim alınması sürecine geçilir."
+  },
+  {
+   "bas": 1735,
+   "bit": 2049,
+   "yer": "Kudüs yolculuğu ve Kudüs surları / Kıyamet Kilisesi",
+   "kisiler": "Halife Ömer, kölesi/hizmetlisi Salim, Ebu Ubeyde b. Cerrah, Patrik Sophronius",
+   "ne_olur": "Ömer tek deveye hizmetçisiyle nöbetleşe binerek Kudüs'e girer; patrik anahtarları teslim eder; Ömer kilise camiye çevrilmesin diye namazı dışarıda kılar.",
+   "ne_degisti": "Kudüs barışla fethedilir, gayrimüslimlerin ibadethaneleri ve hakları teminat altına alınır.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 6,
+   "sonraki_sahneye_bag": "Ömer'in hayatının son günlerine, Medine'ye dönülür."
+  },
+  {
+   "bas": 2050,
+   "bit": 2166,
+   "yer": "Mescid-i Nebevi avlusu ve çevresi",
+   "kisiler": "Halife Ömer, Ebu Lü'lüe (Feyruz), Aslam",
+   "ne_olur": "Feyruz haracın çokluğundan şikayet eder, Ömer zanaatlarına göre adil olduğunu söyler; Feyruz kin güderek tehditkâr bakar.",
+   "ne_degisti": "Suikastın fitili ateşlenir, Ömer'e yönelik ölümcül tehdit belirir.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 8,
+   "sonraki_sahneye_bag": "Sabah namazındaki suikast anına geçilir."
+  },
+  {
+   "bas": 2167,
+   "bit": 2322,
+   "yer": "Mescid-i Nebevi ve Ömer'in vefat odası",
+   "kisiler": "Halife Ömer, Feyruz, sahabe cemaati, şûra üyeleri (Hz. Ali, Hz. Osman vb.), oğlu",
+   "ne_olur": "Feyruz sabah namazında Ömer'i hançerler. Yaralı halife altı kişilik şûra heyetini belirler, namaz ve zimmîlerin haklarına dair vasiyet edip vefat eder.",
+   "ne_degisti": "Hz. Ömer şehit olur; hilafet yeni bir seçim sürecine ve şûra heyetine emanet edilir.",
+   "anlatici_mi_diyalog_mu": "her ikisi",
+   "gerilim_1_10": 9,
+   "sonraki_sahneye_bag": "Bölüm sona erer."
+  }
+ ],
+ "tarihi_iddialar": [
+  {
+   "sn": 83,
+   "iddia": "Hz. Ömer'in İslam'a girmeden önce kız kardeşi Fatıma ve eniştesi Said b. Zeyd'in Müslüman olduğunu Nuaym b. Abdullah'tan öğrenmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 137,
+   "iddia": "Hz. Ömer'in kız kardeşinin evinde Taha Suresi'nin ilk ayetlerini okuyup etkilenerek Müslüman olması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 324,
+   "iddia": "Hz. Ömer'in Müslüman oluşuyla Dârü'l-Erkam'da ilk defa yüksek sesle toplu tekbir getirilmesi ve açık namaz kılınması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 546,
+   "iddia": "Halife Ömer'in gece teftişinde aç çocukları için taş kaynatan anneyi bulup bizzat sırtında un çuvalı taşıması ve pişirmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 825,
+   "iddia": "Mısır fethinden sonra Nil Nehri kuruduğunda eski adete göre kız kurban edilmesinin önlenmesi ve Hz. Ömer'in mektubuyla nehrin akması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1330,
+   "iddia": "Süte su katmayan genç kızın dürüstlüğü üzerine Hz. Ömer'in onu oğlu Asım ile evlendirmesi (Ömer b. Abdülaziz'in anne tarafı soyu).",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 1756,
+   "iddia": "Kudüs'ün fethinde Hz. Ömer'in şehre bir köle/hizmetçiyle nöbetleşe binilen tek deve üzerinde girmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 2002,
+   "iddia": "Hz. Ömer'in Kıyamet Kilisesi içinde namaz kılmayıp Müslümanlar camiye çevirmesin gerekçesiyle dışarıda namaz kılması.",
+   "kaynak_soyleniyor_mu": "hayır"
+  },
+  {
+   "sn": 2195,
+   "iddia": "Ebu Lü'lüe el-Mecusi'nin sabah namazında Hz. Ömer'i hançerlemesi ve Ömer'in 6 kişilik şûra heyeti tayin etmesi.",
+   "kaynak_soyleniyor_mu": "hayır"
+  }
+ ],
+ "uydurma_gorunen_diyalog_ve_ayrinti": [
+  {
+   "sn": 813,
+   "ne": "Mısırlı yaşlı köylü ile Amr b. el-As arasındaki nehir kenarında geçen teatral ve aşırı dramatize edilmiş karşılıklı diyaloglar."
+  },
+  {
+   "sn": 1426,
+   "ne": "Aslam'ın tebeşir benzeri beyaz bir taşla kapıya latin harfine benzer 'Z' işareti çizmesi ve teftişin bu şekilde kurgulanması."
+  },
+  {
+   "sn": 2105,
+   "ne": "Feyruz ile sokak ortasında geçen zanaat pazarlığı ve tehditkar mimiklerin yapay zeka video estetiğiyle abartılması."
+  }
+ ],
+ "kaynak_gosterimi": "hiçbir_kaynak_yok",
+ "onceki_sonraki_bolume_bag": "Müstakil bir biyografi/menkıbe bölümü gibi kurgulanmış; öncesine veya sonrasına doğrudan bir seri atfı bulunmuyor.",
+ "ders_nasil_veriliyor": "Karakterlerin doğrudan ahlaki replikleri (Ömer görmezse Allah görür, adalet sokakta yürür, zafer Allah'ındır) ve dış sesin özetleyici ahlaki çıkarımlarıyla açıkça veriliyor.",
+ "son_30sn": "Hz. Ömer'in mezarına toprak atılması, Medine sokaklarının genel planı, boş kalan bastonu ve gün batımında Mescid-i Nebevi silüeti eşliğinde anlatıcının adaletin ebedi kaldığını belirten kapanış konuşması yer alır.",
+ "gereksiz_uzayan_yerler": [
+  "Nil Nehri krizinde mektubun ulağa verilmesi, çölü geçmesi ve nehir kenarında beklenmesi sahneleri gereğinden fazla uzatılmış.",
+  "Kudüs yolunda devenin yürüyüşü ve nöbetleşe binme sekansı aynı hareket tekrarlarıyla ritmi düşürüyor."
+ ],
+ "en_iyi_3_senaryo_hamlesi": [
+  "Ömer'in Hz. Peygamber'i öldürmeye giderken Taha Suresi ile kırılma yaşaması ve kılıcını bırakıp Müslümanların kalkanı haline gelmesi zıtlığının iyi kurulması.",
+  "Kudüs'e girişte halifenin deveye binmeyip hizmetkârını bindirmesi üzerinden tecessüm eden adalet ve tevazu metaforu.",
+  "Sütçü kızın 'Allah görüyor' sözüyle başlayıp halifenin oğluyla evlendirilmesiyle sonuçlanan halk hikayesi tonundaki sıcak adalet anlatısı."
+ ],
+ "zayif_3_nokta": [
+  "Yapay zeka animasyonlarında dudak senkronizasyonu ve yüz ifadelerindeki donukluk dramatik anların inandırıcılığını zedeliyor.",
+  "Nil Nehri'ne mektup atılması gibi tartışmalı ve zayıf rivayetlerin tarihsel bir olgu gibi sorgusuz ve mucizevi sunulması.",
+  "Olaylar arasında 10-20 yıllık büyük zaman sıçramaları olmasına rağmen geçişlerin sadece anlatıcı cümlesiyle yüzeysel bağlanması."
+ ]
+}
