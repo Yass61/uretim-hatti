@@ -1,0 +1,16 @@
+{
+ "tur": "soz",
+ "soyleyen": "Gece uyanınca okunan dua",
+ "kanca": "Gece uykun bölündüyse",
+ "giris": "Peygamberimiz (s.a.v.) buyurdu: Kim gece uyanır ve şöyle derse:",
+ "soz": "Lâ ilâhe illallâhu vahdehû lâ şerîke leh, lehü'l-mülkü ve lehü'l-hamdü ve hüve alâ külli şey'in kadîr. Elhamdülillâhi ve sübhânallâhi ve lâ ilâhe illallâhu vallâhu ekber, ve lâ havle ve lâ kuvvete illâ billâh.",
+ "tefekkur": "",
+ "aciklama_etiketi": "Sonra ne olur?",
+ "aciklama": "Ardından “Allah'ım, beni bağışla” derse ya da dua ederse, duası kabul edilir.\nKalkıp abdest alır ve namaz kılarsa, namazı da kabul edilir.\nDuanın anlamı: “Allah'tan başka ilâh yoktur. O tektir, ortağı yoktur. Mülk de hamd de O'nundur. O'nun her şeye gücü yeter. Hamd Allah'a aittir. Allah her kusurdan uzaktır. Allah en büyüktür. Güç ve kuvvet ancak Allah'ın yardımıyladır.”",
+ "kaynak": "Buhârî, Teheccüd 21, no. 1154 (Ubâde bin Sâmit r.a.).",
+ "kaynak_ekran": "Buhârî 1154",
+ "arkaplan": "bolumler/teheccud-9-gece-uyaninca/arka.jpg",
+ "ezgi": "varliklar/ezgi/04.mp3",
+ "baslik": "Gece uyanınca okunan dua",
+ "etiketler": ["teheccüd", "dua", "hadis", "zaviye"]
+}

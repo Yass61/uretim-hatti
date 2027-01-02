@@ -25,7 +25,9 @@ def yazi(m,tur,yol,et=None):
         fe=F('Lora_500Medium_Italic.ttf',42); w=fe.getlength(et); gd.text(((1080-w)/2,y-66),et,font=fe,fill=(0,0,0,255),stroke_width=5,stroke_fill=(0,0,0,255)); d.text(((1080-w)/2,y-66),et,font=fe,fill=(232,180,96,255))
     for s in m.split('\n'):
         w=f.getlength(s); gd.text(((1080-w)/2,y),s,font=f,fill=(0,0,0,255),stroke_width=7,stroke_fill=(0,0,0,255)); d.text(((1080-w)/2,y),s,font=f,fill=renk); y+=80
-    Image.alpha_composite(g.filter(ImageFilter.GaussianBlur(7)),im).save(yol)
+    # açık zeminde okunsun: yazının arkasında kenarı belirsiz koyu bant
+    yy=np.arange(1920); alt=1430+40*(m.count('\n')+1); bant=(np.exp(-((yy-alt)/170)**2)*135).astype('uint8'); z=np.zeros((1920,1080,4),'uint8'); z[...,2]=10; z[...,3]=bant[:,None]
+    Image.alpha_composite(Image.alpha_composite(Image.fromarray(z,'RGBA'),g.filter(ImageFilter.GaussianBlur(7))),im).save(yol)
 
 import sys; sys.path.insert(0,'/home/claude/uretim-hatti')
 from kurgu import ALTIN,KREM,F_KLASIK,yazi as yz,_golgeli

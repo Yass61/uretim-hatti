@@ -1,4 +1,4 @@
-# Tanıtım filmleri. METİN ONAYI BEKLİYOR, üretilmedi.
+# Tanıtım filmleri. ÜRETİLDİ 02.01.2027, Yasin'in izlemesi bekleniyor. Son metin ve düzen: `anime/tarif/tanitim-kapi.py`, `tanitim-furkan.py` (kurucu `anime/klip_kurgu.py`).
 Yasin'in tarifi (02.01.2027 08:10): sinema fragmanı değil, **tanıtım**: seri neyi anlatıyor, merak ediyor musun, bölümler nerede, aileye tavsiye. Soru burada serbest, çünkü izleyiciyi doğrudan davet ediyor. Önceki kısa fragman metinleri geri çekildi.
 
 ## 1. KAPI (yaklaşık 50 sn)
@@ -25,3 +25,5 @@ SON-B: Bütün bölümler Zâviye YouTube kanalında.
 - «Çocuklara tavsiye» yerine «ailece izleyebilirsiniz»: YouTube çocuklara yönelik saydığı videoda yorumu, bildirimi, kişisel reklamı kapatıyor (YouTube Yardım 9528076, 9609276, 9527654). Başlık ve etikette «çocuklar için» yazılmaz; gönderi metninde anne babalara seslenilebilir.
 - Takvim: 1 Şubat Kapı SON-A, 17 Şubat Furkan SON-A; SON-B dizi bitip yüklenince ve YouTube kanal tanıtımı olarak.
 - Görüntü eldeki kliplerden; tahmin 0-50 kredi.
+- Yasin 08:17: haftada kaç bölüm olduğu ve dört platform filmde söylenir. Verilen sözler, TUTULMALI: **Kapı** 8 Şubat'tan itibaren pazar hariç her akşam 19.00 (Instagram, TikTok, Facebook) ve dizinin tamamı 8 Şubat'ta YouTube'da. **Furkan** 24 Şubat'tan itibaren haftada üç bölüm, dört platformda. Film hazır olmazsa tanıtımdaki ilgili cümle yayından önce çıkarılır.
+- İkinci son («Bütün bölümler şimdi YouTube'da…») seslendirildi: anime-kare dalı `ses/tanitim/kb.mp3`.
