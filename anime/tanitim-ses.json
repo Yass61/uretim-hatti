@@ -1,0 +1,74 @@
+{
+ "_not": "Furkan 4 yeni son + iki tanıtım filmi (Yasin onayı 02.01.2027 08:17)",
+ "anlatici": {
+  "ses": "Enceladus",
+  "model": "gemini-3.1-flash-tts-preview",
+  "stil": "Türkçe, sakin ve tok bir erkek hikâye anlatıcısı sesiyle, doğal hızda ve düz bir tonla oku. Gerilim katma, duygu ekleme. Cümle sonlarını yutma:"
+ },
+ "paragraf": {
+  "p1": [
+   "x1",
+   "x2",
+   "x3",
+   "x4"
+  ],
+  "p2": [
+   "k1",
+   "k2",
+   "k3",
+   "k4",
+   "k5",
+   "k6"
+  ],
+  "p3": [
+   "k7",
+   "k8",
+   "k9",
+   "k10",
+   "k11",
+   "kb"
+  ],
+  "p4": [
+   "f1",
+   "f2",
+   "f3",
+   "f4",
+   "f5",
+   "f6"
+  ],
+  "p5": [
+   "f7",
+   "f8",
+   "f9",
+   "f11"
+  ]
+ },
+ "soz": {
+  "x1": "Niyeti, ilk fırsatta dönmekti.",
+  "x2": "Ama Bedir, her konakta biraz daha yaklaşıyordu.",
+  "x3": "O sırada, Medine yolunda iki Müslümanın önü kesildi.",
+  "x4": "Bırakılmaları için, tek bir şart vardı.",
+  "k1": "Hazreti Ömer'in, radıyallahu anh, hayatını ne kadar biliyorsunuz?",
+  "k2": "Allah Resûlü'nü, sallallahu aleyhi ve sellem, öldürmek için kılıcını kuşanan adam,",
+  "k3": "nasıl, O'nun en yakınlarından biri oldu?",
+  "k4": "Kız kardeşinin evinde ne okudu?",
+  "k5": "Cennetle müjdelendiği hâlde, neden kendini hep hesaba çekti?",
+  "k6": "Halife iken, neden sırtında çuval taşıdı?",
+  "k7": "Kapı. Hazreti Ömer'in hayatı, on dört kısa bölümde.",
+  "k8": "Hadis ve siyer kaynaklarından. Sade, temiz, ailece izleyebileceğiniz bir anlatım.",
+  "k9": "Sekiz Şubat'tan itibaren, pazar hariç her akşam yeni bir bölüm. Instagram, TikTok ve Facebook'ta.",
+  "k10": "Beklemek istemeyenler için, dizinin tamamı aynı gün YouTube'da.",
+  "k11": "Zâviye'yi takip edin, ilk bölümü kaçırmayın.",
+  "kb": "Bütün bölümler şimdi YouTube'da. Instagram, TikTok ve Facebook'ta da izleyebilirsiniz.",
+  "f1": "Bedir Savaşı'nı biliyor musunuz?",
+  "f2": "Kur'ân o güne bir ad verdi: Yevmülfurkân. Hak ile bâtılın ayrıldığı gün.",
+  "f3": "Müslümanlar bir kervan için yola çıktı. Karşılarında, kendilerinin üç katı bir ordu buldular.",
+  "f4": "Kimi, savaştan kaçmak için Mekke'nin en iyi devesini aldı.",
+  "f5": "Kimi, karşı safta babasını gördü.",
+  "f6": "Ve Allah, meleklerle yardım etti.",
+  "f7": "Furkan. Bedir, yola çıkıştan esirlere kadar, bölüm bölüm.",
+  "f8": "O gün inen âyetler ve hadislerle. Sade, temiz, ailece izleyebileceğiniz bir anlatım.",
+  "f9": "Yirmi dört Şubat'tan itibaren, haftada üç yeni bölüm. Instagram, TikTok, Facebook ve YouTube'da.",
+  "f11": "Zâviye'yi takip edin, ilk bölümü kaçırmayın."
+ }
+}
