@@ -1,31 +1,27 @@
-# Fragmanlar (Yasin isteği, 02.01.2027 02:04). METİN ONAYI BEKLİYOR, üretilmedi.
-Araştırma: `konular/ornek/yardimci/2027-01-02_03yz.md` (yardımcı model, adresler açılıp denetlenmedi), `izleyici-sorulari-omer.md`, `YOUTUBE_PLANI.md`.
+# Tanıtım filmleri. METİN ONAYI BEKLİYOR, üretilmedi.
+Yasin'in tarifi (02.01.2027 08:10): sinema fragmanı değil, **tanıtım**: seri neyi anlatıyor, merak ediyor musun, bölümler nerede, aileye tavsiye. Soru burada serbest, çünkü izleyiciyi doğrudan davet ediyor. Önceki kısa fragman metinleri geri çekildi.
 
-## Çözümleme
-- **İzleyici:** tek olay, merak ve adalet duygusu; yüksek müzikten şikâyet. Türkiye: somut ayrıntı, sakin ses. Batı'daki genç: ilk 3 saniyede net görüntü (hipotez). Arapça: kaynak titizliği (hipotez).
-- **Rakip:** Qabas büyük ve uzun anlatıyor. Yetişkine yönelik Türkçe anime sahâbe dizisi fragmanı aramada çıkmadı: boşluk olabilir, kanıt değil.
-- **Biz:** YouTube sıfırda, Instagram küçük ama söz kartları 7-19 bin gördü. Güçlü yan: konuşan karakterler ve edep çizgisi. Bu yüzden fragman önce Instagram kartlarının kitlesine gösterilir.
-- **Karar:** tek uzun tanıtım değil, dizi başına bir fragman; her birinde tek duygu; yapay soru yok, son cümle açık kalır. Eldeki kliplerle kurulur: 0-50 kredi.
+## 1. KAPI (yaklaşık 50 sn)
+Hz. Ömer'in (r.a.) hayatını ne kadar biliyorsunuz?
+Allah Resûlü'nü (s.a.v.) öldürmek için kılıcını kuşanan adam, nasıl O'nun en yakınlarından biri oldu?
+Kız kardeşinin evinde ne okudu? Cennetle müjdelendiği hâlde neden kendini hep hesaba çekti? Halife iken neden sırtında un taşıdı?
+Kapı, Hz. Ömer'in (r.a.) hayatını bölüm bölüm anlatıyor. Kılıcını kuşandığı günden, Allah Resûlü'nün (s.a.v.) yanına defnedildiği güne kadar.
+Her bölüm hadis ve siyer kaynaklarından. Kısa, sade, temiz. Ailece izleyebilirsiniz.
+SON-A (önce): Kapı, 8 Şubat'ta başlıyor. Takip edin.
+SON-B (hepsi yüklenince): Bütün bölümler Zâviye YouTube kanalında.
 
-## 1. KAPI, 35 sn, duygu: korkudan teslimiyete
-(karanlık, kılıç kuşanılır) "Bu kılıç, Allah Resûlü'nü (s.a.v.) öldürmek için evden çıktı."
-(dar sokak, adımlar) "Mekke onu tanıyordu. Ondan çekiniyordu."
-(kapı üç kez vurulur, bütün ses kesilir) "İçeridekiler yalnız kılıcı gördü."
-(aralıktan ışık) "Kapı açıldı."
-(2 sn sessizlik, kılıç yerde) "O kılıcı taşıyan adam, bir gün O'nun yanına defnedilecekti."
-KAPI · Hz. Ömer (r.a.) · 8 Şubat · Ramazan boyunca
-Dayanak: Kapı 1 ve 3 metni. Hz. Ömer'in (r.a.) yüzü yok.
+## 2. FURKAN (yaklaşık 50 sn)
+Bedir Savaşı'nı biliyor musunuz?
+Kur'ân'ın bir adla andığı o günü: Yevmü'l-Furkân. Hak ile bâtılın ayrıldığı gün.
+Müslümanlar bir kervan için yola çıktı. Karşılarında, kendilerinin üç katı bir ordu buldular.
+Kimi savaştan kaçmak için en iyi deveyi aldı. Kimi karşı safta babasını gördü. Ve Allah, meleklerle yardım etti.
+Furkan, Bedir'i bölüm bölüm anlatıyor. Yola çıkıştan esirlere kadar; o gün inen âyetlerle, hadislerle.
+Kısa, sade, temiz. Ailece izleyebilirsiniz.
+SON-A: Furkan, 24 Şubat'ta başlıyor. Takip edin.
+SON-B: Bütün bölümler Zâviye YouTube kanalında.
 
-## 2. FURKAN, 40 sn, duygu: kaçılamayan gün
-Ümeyye: "Vallahi, Mekke'den çıkmam."
-Ebû Cehil: "Geride kaldığını görürlerse, herkes geride kalır."
-"Biri, savaştan kaçabilmek için Mekke'nin en iyi devesini aldı." (altın deve)
-"Biri, karşı safta babasını gördü." (Ebû Huzeyfe r.a., sırttan)
-(davul kesilir, iki saf) "Ve iki saf, Bedir'de karşı karşıya geldi."
-(ufuk, rüzgâr) "Kur'ân o güne bir ad verdi: Furkan."
-FURKAN · Bedir · 24 Şubat
-Dayanak: Furkan 4 ve 11. metin, Enfâl 41.
-
-## Takvim
-25 Ocak: Kapı'dan 12 sn kesit · 1 Şubat: Kapı fragmanı (Instagram'da sabit, Facebook, TikTok, YouTube) · 7 Şubat: hikâyede "yarın" · 17 Şubat: Furkan fragmanı.
-Kanal fragmanı (İngilizce) ilk üç YouTube Short'unun sonucundan sonra.
+## Karar notları
+- «Bütün bölümler şimdi YouTube'da» ancak doğru olduğunda söylenir: iki son ayrı okutulur, tek görüntü iki kez kullanılır.
+- «Çocuklara tavsiye» yerine «ailece izleyebilirsiniz»: YouTube çocuklara yönelik saydığı videoda yorumu, bildirimi, kişisel reklamı kapatıyor (YouTube Yardım 9528076, 9609276, 9527654). Başlık ve etikette «çocuklar için» yazılmaz; gönderi metninde anne babalara seslenilebilir.
+- Takvim: 1 Şubat Kapı SON-A, 17 Şubat Furkan SON-A; SON-B dizi bitip yüklenince ve YouTube kanal tanıtımı olarak.
+- Görüntü eldeki kliplerden; tahmin 0-50 kredi.
