@@ -56,10 +56,30 @@ def ikinci_sure(b: dict) -> float:
 
 
 def birinci_sure(b: dict) -> float:
+    """1. sayfa. Kartlar ortalama 7 sn izleniyor (30 kart, 02.01.2027 ölçümü); 2. sayfa varsa 1. sayfa kısa tutulur ki sayfa çevrilişi görülsün."""
+    iki = bool(b.get("aciklama"))
     if b.get("ayet"):
         return float(max(7, min(20, round(len(b.get("meal", "").split()) / 2.4 + 4))))
     kelime = len((b.get("giris", "") + " " + b["soz"] + " " + b.get("tefekkur", "")).split())
-    return float(max(9, min(16, round(kelime / 2.2 + 3))))
+    return float(max(6, min(13, round(kelime / 3.3 + 1.5)))) if iki else float(max(9, min(16, round(kelime / 2.2 + 3))))
+
+
+def isaret_katmani(b: dict, yol: str) -> None:
+    """1. sayfanın altındaki «devamı var» işareti: etiket, ok ve iki sayfa noktası."""
+    im = Image.new("RGBA", (G, 190), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = _font("Lora_600SemiBold.ttf", 46)
+    metin = (b.get("devam") or ("Tefsiri geliyor" if b.get("ayet") else "Açıklaması geliyor"))
+    w = f.getlength(metin) + 62
+    x = (G - w) / 2
+    d.rounded_rectangle([x - 44, 8, x + w + 44, 104], 48, fill=(52, 34, 18, 235), outline=(226, 190, 120, 255), width=3)
+    d.text((x, 56), metin, font=f, fill=(250, 232, 196, 255), anchor="lm")
+    ox = x + w - 22
+    d.line([(ox, 38), (ox + 18, 56), (ox, 74)], fill=(226, 190, 120, 255), width=7, joint="curve")
+    for i, dolu in enumerate((True, False)):
+        cx = G / 2 - 20 + i * 40
+        d.ellipse([cx - 9, 140, cx + 9, 158], fill=(250, 232, 196, 255) if dolu else None, outline=(250, 232, 196, 255), width=3)
+    im.save(yol)
 
 
 def sure(b: dict) -> float:
@@ -341,11 +361,18 @@ def uret(bolum_yolu: str, cikti: str) -> str:
     arka = (f"[0:v]scale=1188:2112,crop=w='1188-108*n/{n}':h='2112-192*n/{n}':x='(in_w-out_w)/2':y='(in_h-out_h)/2',"
             f"scale={G}:{Y},setsar=1,format=yuv420p[a];")
     if katman2:
-        yazi = (f"[1:v]format=rgba,fade=in:st=0:d=0.3:alpha=1,fade=out:st={t1 - 0.5}:d=0.6:alpha=1[y1];"
-                f"[3:v]format=rgba,fade=in:st={t1}:d=0.9:alpha=1[y2];"
-                f"[a][y1]overlay=0:0:format=auto[a1];[a1][y2]overlay=0:0:format=auto,"
+        isaret = os.path.join(cikti, "isaret.png")
+        isaret_katmani(b, isaret)
+        # sayfa gözle görülür biçimde çevrilir: 1. sayfa sola çıkar, 2. sayfa sağdan girer
+        k = f"if(lt(t,{t1}),0,if(gt(t,{t1}+0.5),1,(1-cos(PI*(t-{t1})/0.5))/2))"
+        yazi = (f"[1:v]format=rgba,fade=in:st=0:d=0.3:alpha=1[y1];[3:v]format=rgba[y2];"
+                f"[4:v]format=rgba,fade=in:st=1.2:d=0.4:alpha=1[y3];"
+                f"[a][y1]overlay=x='-W*({k})':y=0:format=auto:eval=frame[a1];"
+                f"[a1][y3]overlay=x='-W*({k})+9*sin(2*PI*t/1.1)':y=1385:format=auto:eval=frame[a2];"
+                f"[a2][y2]overlay=x='W-W*({k})':y=0:format=auto:eval=frame,"
                 f"fade=out:st={t - 0.6}:d=0.6,format=yuv420p[v];")
-        ek = ["-loop", "1", "-framerate", "30", "-t", str(t), "-i", katman2]
+        ek = ["-loop", "1", "-framerate", "30", "-t", str(t), "-i", katman2,
+              "-loop", "1", "-framerate", "30", "-t", str(t), "-i", isaret]
     else:
         yazi = (f"[1:v]format=rgba,fade=in:st=0:d=0.3:alpha=1[y];"
                 f"[a][y]overlay=0:0:format=auto,fade=out:st={t - 0.6}:d=0.6,format=yuv420p[v];")
